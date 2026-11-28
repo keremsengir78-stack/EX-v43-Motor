@@ -1,0 +1,4689 @@
+{
+  "cutoff": "2026-11-28T17:30:54.748076+00:00",
+  "scoreboard_cutoff": "2026-11-28T17:27:30.747756+00:00",
+  "status_counts": {
+    "UNVERIFIED_FINAL": 15,
+    "VERIFIED": 18,
+    "STATUS_POSTPONED": 6,
+    "STATUS_SECOND_HALF": 2,
+    "STATUS_SCHEDULED": 59,
+    "STATUS_FIRST_HALF": 3
+  },
+  "official_errors": [
+    {
+      "league": "tr.1",
+      "stage": "official_settlement",
+      "url": null,
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "league": "en.1",
+      "stage": "official_settlement",
+      "url": "https://fantasy.premierleague.com/api/fixtures/",
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "league": "de.1",
+      "stage": "official_settlement",
+      "url": null,
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "league": "de.2",
+      "stage": "official_settlement",
+      "url": null,
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "league": "es.1",
+      "stage": "official_settlement",
+      "url": null,
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "league": "it.1",
+      "stage": "official_settlement",
+      "url": "https://en.legaseriea.it/serie-a",
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "league": "fr.1",
+      "stage": "official_settlement",
+      "url": null,
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "league": "nl.1",
+      "stage": "official_settlement",
+      "url": "https://www.knvb.nl/competities/eredivisie/uitslagen",
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "league": "nl.2",
+      "stage": "official_settlement",
+      "url": "https://www.knvb.nl/competities/keuken-kampioen-divisie/uitslagen",
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "league": "pt.1",
+      "stage": "official_settlement",
+      "url": null,
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "league": "be.1",
+      "stage": "official_settlement",
+      "url": null,
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "league": "no.1",
+      "stage": "official_settlement",
+      "url": null,
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    }
+  ],
+  "metrics": {
+    "2.5_UST": {
+      "models": {
+        "MÜHÜRLÜ": {
+          "brier": 0.21337681763925254,
+          "ece_10_equal_width": 0.19997166500579303,
+          "n": 18,
+          "log_loss": 0.6183668785196513,
+          "accuracy_at_50_pct": 0.7777777777777778,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 5,
+              "hits": 2,
+              "hit_rate": 0.4
+            },
+            {
+              "n": 3,
+              "hits": 3,
+              "hit_rate": 1.0
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "STAT_WORKLOAD": {
+          "brier": 0.21619219099416365,
+          "ece_10_equal_width": 0.062350450281583175,
+          "n": 9,
+          "log_loss": 0.6228208614252874,
+          "accuracy_at_50_pct": 0.6666666666666666,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 5,
+              "hits": 2,
+              "hit_rate": 0.4
+            },
+            {
+              "n": 3,
+              "hits": 3,
+              "hit_rate": 1.0
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "STAT_VENUE5": {
+          "brier": 0.22003069752392862,
+          "ece_10_equal_width": 0.22610996417707843,
+          "n": 14,
+          "log_loss": 0.6328522750129942,
+          "accuracy_at_50_pct": 0.7857142857142857,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 1,
+              "hits": 1,
+              "hit_rate": 1.0
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "EX-V43-POISSON": {
+          "brier": 0.2238963237112903,
+          "ece_10_equal_width": 0.2226119018397578,
+          "n": 9,
+          "log_loss": 0.6388673148797499,
+          "accuracy_at_50_pct": 0.5555555555555556,
+          "predictions_at_least_70_pct": 2,
+          "hit_rate_at_least_70_pct": 1,
+          "bins": [
+            {
+              "n": 3,
+              "hits": 2,
+              "hit_rate": 0.6666666666666666
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 2,
+              "hits": 2,
+              "hit_rate": 1.0
+            }
+          ]
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.22389632371129034,
+          "ece_10_equal_width": 0.2226119018397578,
+          "n": 9,
+          "log_loss": 0.6388673148797499,
+          "accuracy_at_50_pct": 0.5555555555555556,
+          "predictions_at_least_70_pct": 2,
+          "hit_rate_at_least_70_pct": 1,
+          "bins": [
+            {
+              "n": 3,
+              "hits": 2,
+              "hit_rate": 0.6666666666666666
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 2,
+              "hits": 2,
+              "hit_rate": 1.0
+            }
+          ]
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "brier": 0.21158397804520582,
+          "ece_10_equal_width": 0.21424713907098977,
+          "n": 10,
+          "log_loss": 0.6146295719710203,
+          "accuracy_at_50_pct": 0.8,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 5,
+              "hits": 4,
+              "hit_rate": 0.8
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        }
+      },
+      "paired": {
+        "yük_saha5": {
+          "STAT_WORKLOAD": {
+            "brier": 0.23326611215193,
+            "ece_10_equal_width": 0.20639983025270486,
+            "n": 5,
+            "log_loss": 0.6573206366284893,
+            "accuracy_at_50_pct": 0.6,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 2,
+                "hits": 0,
+                "hit_rate": 0.0
+              },
+              {
+                "n": 2,
+                "hits": 2,
+                "hit_rate": 1.0
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          },
+          "STAT_VENUE5": {
+            "brier": 0.23707535335518556,
+            "ece_10_equal_width": 0.12835624338918944,
+            "n": 5,
+            "log_loss": 0.6669431579311565,
+            "accuracy_at_50_pct": 0.6,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 1,
+                "hits": 1,
+                "hit_rate": 1.0
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          }
+        },
+        "mühürlü_referans": {
+          "MÜHÜRLÜ": {
+            "brier": 0.2234868822361404,
+            "ece_10_equal_width": 0.22523757424144883,
+            "n": 10,
+            "log_loss": 0.6387234223722603,
+            "accuracy_at_50_pct": 0.7,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 2,
+                "hits": 0,
+                "hit_rate": 0.0
+              },
+              {
+                "n": 2,
+                "hits": 2,
+                "hit_rate": 1.0
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          },
+          "LİG_GEÇMİŞ_ORANI": {
+            "brier": 0.21158397804520582,
+            "ece_10_equal_width": 0.21424713907098977,
+            "n": 10,
+            "log_loss": 0.6146295719710203,
+            "accuracy_at_50_pct": 0.8,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 5,
+                "hits": 4,
+                "hit_rate": 0.8
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          }
+        }
+      }
+    },
+    "KG_VAR": {
+      "models": {
+        "MÜHÜRLÜ": {
+          "brier": 0.263028968569862,
+          "ece_10_equal_width": 0.19707004950231463,
+          "n": 18,
+          "log_loss": 0.7202874967087701,
+          "accuracy_at_50_pct": 0.5555555555555556,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 7,
+              "hits": 2,
+              "hit_rate": 0.2857142857142857
+            },
+            {
+              "n": 1,
+              "hits": 1,
+              "hit_rate": 1.0
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "STAT_WORKLOAD": {
+          "brier": 0.3027443094290173,
+          "ece_10_equal_width": 0.2986359935588941,
+          "n": 9,
+          "log_loss": 0.8010466638751697,
+          "accuracy_at_50_pct": 0.3333333333333333,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 7,
+              "hits": 2,
+              "hit_rate": 0.2857142857142857
+            },
+            {
+              "n": 1,
+              "hits": 1,
+              "hit_rate": 1.0
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "STAT_VENUE5": {
+          "brier": 0.23917612550820105,
+          "ece_10_equal_width": 0.0872728555080494,
+          "n": 14,
+          "log_loss": 0.6714386622047411,
+          "accuracy_at_50_pct": 0.6428571428571429,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "EX-V43-POISSON": {
+          "brier": 0.2447867469795787,
+          "ece_10_equal_width": 0.24780048862215523,
+          "n": 9,
+          "log_loss": 0.6818736815249573,
+          "accuracy_at_50_pct": 0.4444444444444444,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 4,
+              "hits": 2,
+              "hit_rate": 0.5
+            },
+            {
+              "n": 1,
+              "hits": 1,
+              "hit_rate": 1.0
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.24477955284413458,
+          "ece_10_equal_width": 0.2477716402586678,
+          "n": 9,
+          "log_loss": 0.681813871923413,
+          "accuracy_at_50_pct": 0.4444444444444444,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 4,
+              "hits": 2,
+              "hit_rate": 0.5
+            },
+            {
+              "n": 1,
+              "hits": 1,
+              "hit_rate": 1.0
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "brier": 0.2469047424415696,
+          "ece_10_equal_width": 0.07216173214290275,
+          "n": 10,
+          "log_loss": 0.686859712426607,
+          "accuracy_at_50_pct": 0.5,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 5,
+              "hits": 3,
+              "hit_rate": 0.6
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        }
+      },
+      "paired": {
+        "yük_saha5": {
+          "STAT_WORKLOAD": {
+            "brier": 0.29349598200669036,
+            "ece_10_equal_width": 0.23617493591669209,
+            "n": 5,
+            "log_loss": 0.7826494127114592,
+            "accuracy_at_50_pct": 0.4,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 5,
+                "hits": 2,
+                "hit_rate": 0.4
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          },
+          "STAT_VENUE5": {
+            "brier": 0.2677286215436909,
+            "ece_10_equal_width": 0.1605173544967637,
+            "n": 5,
+            "log_loss": 0.7288772609970082,
+            "accuracy_at_50_pct": 0.4,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          }
+        },
+        "mühürlü_referans": {
+          "MÜHÜRLÜ": {
+            "brier": 0.2685083036605925,
+            "ece_10_equal_width": 0.14259042381477433,
+            "n": 10,
+            "log_loss": 0.7313870537038807,
+            "accuracy_at_50_pct": 0.5,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 5,
+                "hits": 2,
+                "hit_rate": 0.4
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          },
+          "LİG_GEÇMİŞ_ORANI": {
+            "brier": 0.2469047424415696,
+            "ece_10_equal_width": 0.07216173214290275,
+            "n": 10,
+            "log_loss": 0.686859712426607,
+            "accuracy_at_50_pct": 0.5,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 5,
+                "hits": 3,
+                "hit_rate": 0.6
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          }
+        }
+      }
+    },
+    "MS1": {
+      "models": {
+        "MÜHÜRLÜ": {
+          "brier": 0.2871125721011717,
+          "ece_10_equal_width": 0.20749018738068434,
+          "n": 18,
+          "log_loss": 0.7722369243408866,
+          "accuracy_at_50_pct": 0.4444444444444444,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "STAT_WORKLOAD": {
+          "brier": 0.31551052634168836,
+          "ece_10_equal_width": 0.30233909052656543,
+          "n": 9,
+          "log_loss": 0.8313187778014328,
+          "accuracy_at_50_pct": 0.3333333333333333,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "STAT_VENUE5": {
+          "brier": 0.2700574206322243,
+          "ece_10_equal_width": 0.17946201045086965,
+          "n": 14,
+          "log_loss": 0.7353541081079392,
+          "accuracy_at_50_pct": 0.5,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 1,
+              "hits": 0,
+              "hit_rate": 0.0
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "EX-V43-POISSON": {
+          "brier": 0.2585554278209821,
+          "ece_10_equal_width": 0.3205810535060605,
+          "n": 9,
+          "log_loss": 0.7084054779478609,
+          "accuracy_at_50_pct": 0.5555555555555556,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 2,
+              "hits": 1,
+              "hit_rate": 0.5
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.25972737604863255,
+          "ece_10_equal_width": 0.32302637658473327,
+          "n": 9,
+          "log_loss": 0.7106569883279991,
+          "accuracy_at_50_pct": 0.5555555555555556,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 1,
+              "hits": 1,
+              "hit_rate": 1.0
+            },
+            {
+              "n": 1,
+              "hits": 0,
+              "hit_rate": 0.0
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "brier": 0.23498340776389132,
+          "ece_10_equal_width": 0.044241575210004845,
+          "n": 10,
+          "log_loss": 0.6627329548368301,
+          "accuracy_at_50_pct": 0.6,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        }
+      },
+      "paired": {
+        "yük_saha5": {
+          "STAT_WORKLOAD": {
+            "brier": 0.2740876114223248,
+            "ece_10_equal_width": 0.35536062049726114,
+            "n": 5,
+            "log_loss": 0.7409057082627692,
+            "accuracy_at_50_pct": 0.4,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          },
+          "STAT_VENUE5": {
+            "brier": 0.29047446562104917,
+            "ece_10_equal_width": 0.357734663005494,
+            "n": 5,
+            "log_loss": 0.7753123751176169,
+            "accuracy_at_50_pct": 0.4,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 1,
+                "hits": 0,
+                "hit_rate": 0.0
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          }
+        },
+        "mühürlü_referans": {
+          "MÜHÜRLÜ": {
+            "brier": 0.24938028479476068,
+            "ece_10_equal_width": 0.1579260689574456,
+            "n": 10,
+            "log_loss": 0.6908732598274343,
+            "accuracy_at_50_pct": 0.5,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          },
+          "LİG_GEÇMİŞ_ORANI": {
+            "brier": 0.23498340776389132,
+            "ece_10_equal_width": 0.044241575210004845,
+            "n": 10,
+            "log_loss": 0.6627329548368301,
+            "accuracy_at_50_pct": 0.6,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          }
+        }
+      }
+    },
+    "MS2": {
+      "models": {
+        "MÜHÜRLÜ": {
+          "brier": 0.1969227199272348,
+          "ece_10_equal_width": 0.20957811424467987,
+          "n": 18,
+          "log_loss": 0.582638210699059,
+          "accuracy_at_50_pct": 0.7777777777777778,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "STAT_WORKLOAD": {
+          "brier": 0.19966920465519014,
+          "ece_10_equal_width": 0.2841057529641331,
+          "n": 9,
+          "log_loss": 0.5905547873329609,
+          "accuracy_at_50_pct": 0.8888888888888888,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "STAT_VENUE5": {
+          "brier": 0.197656905864409,
+          "ece_10_equal_width": 0.1061591480454438,
+          "n": 14,
+          "log_loss": 0.5843116288137894,
+          "accuracy_at_50_pct": 0.7142857142857143,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "EX-V43-POISSON": {
+          "brier": 0.14109708507496796,
+          "ece_10_equal_width": 0.19933726650964181,
+          "n": 9,
+          "log_loss": 0.44984400856375756,
+          "accuracy_at_50_pct": 0.7777777777777778,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.1414968274282517,
+          "ece_10_equal_width": 0.20207834903625835,
+          "n": 9,
+          "log_loss": 0.4507813363015058,
+          "accuracy_at_50_pct": 0.7777777777777778,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "brier": 0.21545426531270628,
+          "ece_10_equal_width": 0.2968635864829416,
+          "n": 10,
+          "log_loss": 0.6240367159025747,
+          "accuracy_at_50_pct": 0.7,
+          "predictions_at_least_70_pct": 0,
+          "hit_rate_at_least_70_pct": null,
+          "bins": [
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            }
+          ]
+        },
+        "ELO_MS2": {
+          "brier": 0.21163594475797978,
+          "ece_10_equal_width": 0.26120702689430014,
+          "n": 15,
+          "log_loss": 0.6115934296068208,
+          "accuracy_at_50_pct": 0.7333333333333333,
+          "predictions_at_least_70_pct": 1,
+          "hit_rate_at_least_70_pct": 0,
+          "bins": [
+            {
+              "n": 0,
+              "hits": 0,
+              "hit_rate": null
+            },
+            {
+              "n": 1,
+              "hits": 0,
+              "hit_rate": 0.0
+            },
+            {
+              "n": 1,
+              "hits": 0,
+              "hit_rate": 0.0
+            }
+          ]
+        }
+      },
+      "paired": {
+        "yük_saha5": {
+          "STAT_WORKLOAD": {
+            "brier": 0.24622881341139088,
+            "ece_10_equal_width": 0.35247407197278635,
+            "n": 5,
+            "log_loss": 0.688127164452439,
+            "accuracy_at_50_pct": 0.8,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          },
+          "STAT_VENUE5": {
+            "brier": 0.2039221130616421,
+            "ece_10_equal_width": 0.32987821564437547,
+            "n": 5,
+            "log_loss": 0.6015736193613274,
+            "accuracy_at_50_pct": 0.8,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          }
+        },
+        "mühürlü_referans": {
+          "MÜHÜRLÜ": {
+            "brier": 0.2634972584560692,
+            "ece_10_equal_width": 0.36331703182627956,
+            "n": 10,
+            "log_loss": 0.7227736924160115,
+            "accuracy_at_50_pct": 0.6,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          },
+          "LİG_GEÇMİŞ_ORANI": {
+            "brier": 0.21545426531270628,
+            "ece_10_equal_width": 0.2968635864829416,
+            "n": 10,
+            "log_loss": 0.6240367159025747,
+            "accuracy_at_50_pct": 0.7,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          }
+        },
+        "elo_eski_ex": {
+          "ELO_MS2": {
+            "brier": 0.21332895862401058,
+            "ece_10_equal_width": 0.27397112697725234,
+            "n": 9,
+            "log_loss": 0.6144158771889341,
+            "accuracy_at_50_pct": 0.7777777777777778,
+            "predictions_at_least_70_pct": 1,
+            "hit_rate_at_least_70_pct": 0,
+            "bins": [
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 1,
+                "hits": 0,
+                "hit_rate": 0.0
+              }
+            ]
+          },
+          "EX-V43-POISSON": {
+            "brier": 0.14109708507496796,
+            "ece_10_equal_width": 0.19933726650964181,
+            "n": 9,
+            "log_loss": 0.44984400856375756,
+            "accuracy_at_50_pct": 0.7777777777777778,
+            "predictions_at_least_70_pct": 0,
+            "hit_rate_at_least_70_pct": null,
+            "bins": [
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              },
+              {
+                "n": 0,
+                "hits": 0,
+                "hit_rate": null
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "statuses": {
+    "401888241": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.049189+00:00",
+        "sha256": "ea77b32deb5c605768e0e86caeaaa8d1099db4159c69a863a003f6a0370e36a7",
+        "size": 26577
+      },
+      "score": [
+        1,
+        2
+      ],
+      "home": "Alanyaspor",
+      "away": "Konyaspor",
+      "kickoff": "2026-11-27T17:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401888240": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.049189+00:00",
+        "sha256": "ea77b32deb5c605768e0e86caeaaa8d1099db4159c69a863a003f6a0370e36a7",
+        "size": 26577
+      },
+      "score": [
+        3,
+        2
+      ],
+      "home": "Caykur Rizespor",
+      "away": "Kasimpasa",
+      "kickoff": "2026-11-27T17:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401879225": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.147641+00:00",
+        "sha256": "6dbfb8ffac1ca3c450c88e90a17bc502ebe8d3e51d5057fd5ebc4ffa8bb81e3d",
+        "size": 16296
+      },
+      "score": [
+        3,
+        2
+      ],
+      "home": "Nottingham Forest",
+      "away": "Chelsea",
+      "kickoff": "2026-11-27T20:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401884720": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.013458+00:00",
+        "sha256": "54b8f52a1c415be6f2540b6afd961e57e05fde1aa2def2be3c0d6c965192053b",
+        "size": 15312
+      },
+      "score": [
+        3,
+        3
+      ],
+      "home": "Werder Bremen",
+      "away": "Borussia Mönchengladbach",
+      "kickoff": "2026-11-27T19:30:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401885047": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.246061+00:00",
+        "sha256": "6c8a1a044a28d7bb4622717d6daa7d9484f5818620613c0b9a23d81baa9a8db3",
+        "size": 21277
+      },
+      "score": [
+        3,
+        1
+      ],
+      "home": "1. FC Heidenheim 1846",
+      "away": "1. FC Nürnberg",
+      "kickoff": "2026-11-27T17:30:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401885045": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.246061+00:00",
+        "sha256": "6c8a1a044a28d7bb4622717d6daa7d9484f5818620613c0b9a23d81baa9a8db3",
+        "size": 21277
+      },
+      "score": [
+        2,
+        0
+      ],
+      "home": "VfL Bochum",
+      "away": "SV Darmstadt 98",
+      "kickoff": "2026-11-27T17:30:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401882791": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.183111+00:00",
+        "sha256": "7badc71895ac3491c893c2a38f36ad84ebb41eadd6e0ba1dc80eb5a81deb8e07",
+        "size": 14682
+      },
+      "score": [
+        1,
+        3
+      ],
+      "home": "Levante",
+      "away": "Racing Santander",
+      "kickoff": "2026-11-27T20:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401875004": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.146442+00:00",
+        "sha256": "03e6c3450e8c2f360241f4273331d06f5fa02afb5f825bb5d8c6b5ab4b865a86",
+        "size": 12774
+      },
+      "score": [
+        0,
+        0
+      ],
+      "home": "Venezia",
+      "away": "Bologna",
+      "kickoff": "2026-11-27T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401876392": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.125638+00:00",
+        "sha256": "89326ea7588dd136a5d63075fc884f642ff6c1c947d5cf822166fd5e59f583ce",
+        "size": 12508
+      },
+      "score": [
+        1,
+        0
+      ],
+      "home": "Brest",
+      "away": "Paris FC",
+      "kickoff": "2026-11-27T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401875536": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:23.981708+00:00",
+        "sha256": "bbc37dc05848564ef81434d535d07d613d416fab893bf3bd9895292759c9313b",
+        "size": 12082
+      },
+      "score": [
+        1,
+        1
+      ],
+      "home": "FC Groningen",
+      "away": "Willem II",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401875834": {
+      "status": "STATUS_POSTPONED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.217439+00:00",
+        "sha256": "aaa0754861c4be7b0b52bc9224789b913ef62dbc39f4d3fb89fb408eca62c585",
+        "size": 64664
+      },
+      "home": "FC Dordrecht",
+      "away": "Vitesse",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401875833": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.217439+00:00",
+        "sha256": "aaa0754861c4be7b0b52bc9224789b913ef62dbc39f4d3fb89fb408eca62c585",
+        "size": 64664
+      },
+      "score": [
+        4,
+        4
+      ],
+      "home": "Jong Ajax",
+      "away": "Heracles Almelo",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401875832": {
+      "status": "STATUS_POSTPONED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.217439+00:00",
+        "sha256": "aaa0754861c4be7b0b52bc9224789b913ef62dbc39f4d3fb89fb408eca62c585",
+        "size": 64664
+      },
+      "home": "Jong AZ",
+      "away": "TOP Oss",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401875831": {
+      "status": "STATUS_POSTPONED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.217439+00:00",
+        "sha256": "aaa0754861c4be7b0b52bc9224789b913ef62dbc39f4d3fb89fb408eca62c585",
+        "size": 64664
+      },
+      "home": "Jong FC Utrecht",
+      "away": "Almere City",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401875830": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.217439+00:00",
+        "sha256": "aaa0754861c4be7b0b52bc9224789b913ef62dbc39f4d3fb89fb408eca62c585",
+        "size": 64664
+      },
+      "score": [
+        3,
+        2
+      ],
+      "home": "MVV Maastricht",
+      "away": "Jong PSV",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401875829": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.217439+00:00",
+        "sha256": "aaa0754861c4be7b0b52bc9224789b913ef62dbc39f4d3fb89fb408eca62c585",
+        "size": 64664
+      },
+      "score": [
+        6,
+        2
+      ],
+      "home": "NAC Breda",
+      "away": "FC Den Bosch",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401876061": {
+      "status": "STATUS_POSTPONED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.217439+00:00",
+        "sha256": "aaa0754861c4be7b0b52bc9224789b913ef62dbc39f4d3fb89fb408eca62c585",
+        "size": 64664
+      },
+      "home": "VVV-Venlo",
+      "away": "RKC Waalwijk",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401885389": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.178092+00:00",
+        "sha256": "d7628cc3e8907a24e4e0f22d149651df3e388475e1d79bd051e7475b90e0a6ab",
+        "size": 16467
+      },
+      "score": [
+        1,
+        2
+      ],
+      "home": "Maritimo",
+      "away": "C.D. Nacional",
+      "kickoff": "2026-11-27T20:15:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401878930": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261127",
+        "retrieved_at": "2026-11-28T17:27:24.213087+00:00",
+        "sha256": "16a635454b8ea571f2df101cbb18105da819c0d905539733f96675de752ac21d",
+        "size": 13016
+      },
+      "score": [
+        2,
+        2
+      ],
+      "home": "OH Leuven",
+      "away": "KV Kortrijk",
+      "kickoff": "2026-11-27T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:01:11.654059+00:00",
+      "sealed_at": "2026-11-27T12:07:54.653643+00:00"
+    },
+    "401888236": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.243065+00:00",
+        "sha256": "eed942126d50d166ba6152c4924f463e58861a2c3b44d0c0f3323d35c845fa4b",
+        "size": 29083
+      },
+      "score": [
+        3,
+        1
+      ],
+      "home": "Samsunspor",
+      "away": "Genclerbirligi",
+      "kickoff": "2026-11-28T13:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401888368": {
+      "status": "STATUS_SECOND_HALF",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.243065+00:00",
+        "sha256": "eed942126d50d166ba6152c4924f463e58861a2c3b44d0c0f3323d35c845fa4b",
+        "size": 29083
+      },
+      "home": "Gaziantep FK",
+      "away": "Amed SFK",
+      "kickoff": "2026-11-28T16:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401879227": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.283157+00:00",
+        "sha256": "96cc6ee1b39c224d7b32d7ed77a110e343fbe58d084cd9a66037a7a6732b87d5",
+        "size": 38760
+      },
+      "score": [
+        3,
+        0
+      ],
+      "home": "Leeds United",
+      "away": "Coventry City",
+      "kickoff": "2026-11-28T15:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401879226": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.283157+00:00",
+        "sha256": "96cc6ee1b39c224d7b32d7ed77a110e343fbe58d084cd9a66037a7a6732b87d5",
+        "size": 38760
+      },
+      "score": [
+        0,
+        4
+      ],
+      "home": "Manchester United",
+      "away": "Brentford",
+      "kickoff": "2026-11-28T15:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401878752": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.283157+00:00",
+        "sha256": "96cc6ee1b39c224d7b32d7ed77a110e343fbe58d084cd9a66037a7a6732b87d5",
+        "size": 38760
+      },
+      "home": "Ipswich Town",
+      "away": "Aston Villa",
+      "kickoff": "2026-11-28T17:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401884721": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.288586+00:00",
+        "sha256": "5137926b73d03f2dfb9fffa9320dd90282852ffd0ed6ab8244314cccc978caf7",
+        "size": 59466
+      },
+      "score": [
+        5,
+        0
+      ],
+      "home": "FC Cologne",
+      "away": "SV Elversberg",
+      "kickoff": "2026-11-28T14:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401884722": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.288586+00:00",
+        "sha256": "5137926b73d03f2dfb9fffa9320dd90282852ffd0ed6ab8244314cccc978caf7",
+        "size": 59466
+      },
+      "score": [
+        0,
+        0
+      ],
+      "home": "Hamburg SV",
+      "away": "Bayern Munich",
+      "kickoff": "2026-11-28T14:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401884723": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.288586+00:00",
+        "sha256": "5137926b73d03f2dfb9fffa9320dd90282852ffd0ed6ab8244314cccc978caf7",
+        "size": 59466
+      },
+      "score": [
+        2,
+        1
+      ],
+      "home": "Mainz",
+      "away": "1. FC Union Berlin",
+      "kickoff": "2026-11-28T14:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401884719": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.288586+00:00",
+        "sha256": "5137926b73d03f2dfb9fffa9320dd90282852ffd0ed6ab8244314cccc978caf7",
+        "size": 59466
+      },
+      "score": [
+        8,
+        1
+      ],
+      "home": "SC Paderborn 07",
+      "away": "Schalke 04",
+      "kickoff": "2026-11-28T14:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401884726": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.288586+00:00",
+        "sha256": "5137926b73d03f2dfb9fffa9320dd90282852ffd0ed6ab8244314cccc978caf7",
+        "size": 59466
+      },
+      "home": "VfB Stuttgart",
+      "away": "Eintracht Frankfurt",
+      "kickoff": "2026-11-28T17:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401885044": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.343851+00:00",
+        "sha256": "5ce9d1dee828125f9d4e0b3ae9f9c6c5655655580a2bc083d695717d770c44a2",
+        "size": 45695
+      },
+      "score": [
+        2,
+        1
+      ],
+      "home": "Dynamo Dresden",
+      "away": "St. Pauli",
+      "kickoff": "2026-11-28T12:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401885046": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.343851+00:00",
+        "sha256": "5ce9d1dee828125f9d4e0b3ae9f9c6c5655655580a2bc083d695717d770c44a2",
+        "size": 45695
+      },
+      "score": [
+        4,
+        0
+      ],
+      "home": "Hertha Berlin",
+      "away": "Karlsruher SC",
+      "kickoff": "2026-11-28T12:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401885043": {
+      "status": "VERIFIED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.343851+00:00",
+        "sha256": "5ce9d1dee828125f9d4e0b3ae9f9c6c5655655580a2bc083d695717d770c44a2",
+        "size": 45695
+      },
+      "score": [
+        3,
+        0
+      ],
+      "home": "Holstein Kiel",
+      "away": "Kaiserslautern",
+      "kickoff": "2026-11-28T12:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401885039": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.343851+00:00",
+        "sha256": "5ce9d1dee828125f9d4e0b3ae9f9c6c5655655580a2bc083d695717d770c44a2",
+        "size": 45695
+      },
+      "home": "VfL Osnabruck",
+      "away": "Hannover 96",
+      "kickoff": "2026-11-28T19:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401882796": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.342632+00:00",
+        "sha256": "247a3e70a53e98d093f0f92d213e3a920715ba4ad289f69c2aa6910167a1667a",
+        "size": 54089
+      },
+      "score": [
+        0,
+        1
+      ],
+      "home": "Real Betis",
+      "away": "Rayo Vallecano",
+      "kickoff": "2026-11-28T13:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401882790": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.342632+00:00",
+        "sha256": "247a3e70a53e98d093f0f92d213e3a920715ba4ad289f69c2aa6910167a1667a",
+        "size": 54089
+      },
+      "score": [
+        3,
+        4
+      ],
+      "home": "Málaga",
+      "away": "Athletic Club",
+      "kickoff": "2026-11-28T15:15:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401882793": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.342632+00:00",
+        "sha256": "247a3e70a53e98d093f0f92d213e3a920715ba4ad289f69c2aa6910167a1667a",
+        "size": 54089
+      },
+      "home": "Elche",
+      "away": "Atlético Madrid",
+      "kickoff": "2026-11-28T17:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401882789": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.342632+00:00",
+        "sha256": "247a3e70a53e98d093f0f92d213e3a920715ba4ad289f69c2aa6910167a1667a",
+        "size": 54089
+      },
+      "home": "Real Madrid",
+      "away": "Alavés",
+      "kickoff": "2026-11-28T20:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401875081": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.351786+00:00",
+        "sha256": "b0a7d2e43ba99808715bd38764ebb50042cc10ce6a3fcad57dbb2c2525ffd3d5",
+        "size": 37414
+      },
+      "score": [
+        3,
+        0
+      ],
+      "home": "Frosinone",
+      "away": "Parma",
+      "kickoff": "2026-11-28T14:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401874826": {
+      "status": "STATUS_FIRST_HALF",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.351786+00:00",
+        "sha256": "b0a7d2e43ba99808715bd38764ebb50042cc10ce6a3fcad57dbb2c2525ffd3d5",
+        "size": 37414
+      },
+      "home": "Torino",
+      "away": "Lazio",
+      "kickoff": "2026-11-28T17:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401874977": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.351786+00:00",
+        "sha256": "b0a7d2e43ba99808715bd38764ebb50042cc10ce6a3fcad57dbb2c2525ffd3d5",
+        "size": 37414
+      },
+      "home": "Internazionale",
+      "away": "Genoa",
+      "kickoff": "2026-11-28T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401876394": {
+      "status": "STATUS_SECOND_HALF",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.396044+00:00",
+        "sha256": "91362228dc6e9a8758a9660791634c652eae4881c5507a26f4a25e407323b771",
+        "size": 63924
+      },
+      "home": "Angers",
+      "away": "Lens",
+      "kickoff": "2026-11-28T16:15:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401876391": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.396044+00:00",
+        "sha256": "91362228dc6e9a8758a9660791634c652eae4881c5507a26f4a25e407323b771",
+        "size": 63924
+      },
+      "home": "Le Havre AC",
+      "away": "Strasbourg",
+      "kickoff": "2026-11-28T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401876390": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.396044+00:00",
+        "sha256": "91362228dc6e9a8758a9660791634c652eae4881c5507a26f4a25e407323b771",
+        "size": 63924
+      },
+      "home": "Le Mans",
+      "away": "Lille",
+      "kickoff": "2026-11-28T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401876388": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.396044+00:00",
+        "sha256": "91362228dc6e9a8758a9660791634c652eae4881c5507a26f4a25e407323b771",
+        "size": 63924
+      },
+      "home": "Nice",
+      "away": "Troyes",
+      "kickoff": "2026-11-28T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401876387": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.396044+00:00",
+        "sha256": "91362228dc6e9a8758a9660791634c652eae4881c5507a26f4a25e407323b771",
+        "size": 63924
+      },
+      "home": "Paris Saint-Germain",
+      "away": "Lorient",
+      "kickoff": "2026-11-28T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401875537": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.456723+00:00",
+        "sha256": "53f9f33f5aab1885b15f1f25a57e343571e8212753f66e84c27ef340de2ddc62",
+        "size": 36415
+      },
+      "score": [
+        1,
+        0
+      ],
+      "home": "Excelsior",
+      "away": "Telstar",
+      "kickoff": "2026-11-28T15:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401875531": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.456723+00:00",
+        "sha256": "53f9f33f5aab1885b15f1f25a57e343571e8212753f66e84c27ef340de2ddc62",
+        "size": 36415
+      },
+      "home": "PSV Eindhoven",
+      "away": "Go Ahead Eagles",
+      "kickoff": "2026-11-28T17:45:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401875530": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.456723+00:00",
+        "sha256": "53f9f33f5aab1885b15f1f25a57e343571e8212753f66e84c27ef340de2ddc62",
+        "size": 36415
+      },
+      "home": "SC Cambuur",
+      "away": "Sparta Rotterdam",
+      "kickoff": "2026-11-28T20:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401875828": {
+      "status": "STATUS_POSTPONED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.389934+00:00",
+        "sha256": "a7f2c4798061bd1b199d6e52da0d28970305c854b7e994a4e961ad7964a839a8",
+        "size": 9480
+      },
+      "home": "FC Emmen",
+      "away": "Helmond Sport",
+      "kickoff": "2026-11-28T15:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401885392": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.442197+00:00",
+        "sha256": "49abe566b24b6dedfc2de51213a178e4809d72395bec4bacc8370260d05f4823",
+        "size": 50307
+      },
+      "score": [
+        0,
+        0
+      ],
+      "home": "Arouca",
+      "away": "Rio Ave",
+      "kickoff": "2026-11-28T15:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401885388": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.442197+00:00",
+        "sha256": "49abe566b24b6dedfc2de51213a178e4809d72395bec4bacc8370260d05f4823",
+        "size": 50307
+      },
+      "score": [
+        0,
+        2
+      ],
+      "home": "Moreirense",
+      "away": "Santa Clara",
+      "kickoff": "2026-11-28T15:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401885393": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.442197+00:00",
+        "sha256": "49abe566b24b6dedfc2de51213a178e4809d72395bec4bacc8370260d05f4823",
+        "size": 50307
+      },
+      "home": "Académico de Viseu",
+      "away": "Alverca",
+      "kickoff": "2026-11-28T18:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401885385": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.442197+00:00",
+        "sha256": "49abe566b24b6dedfc2de51213a178e4809d72395bec4bacc8370260d05f4823",
+        "size": 50307
+      },
+      "home": "Vitória de Guimaraes",
+      "away": "Estrela",
+      "kickoff": "2026-11-28T20:30:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401878929": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.476839+00:00",
+        "sha256": "6828cca41c0702265d3009ec868a7bf9ca84585b3c248fdf26c26b823f2e6cc1",
+        "size": 48201
+      },
+      "score": [
+        0,
+        2
+      ],
+      "home": "KVC Westerlo",
+      "away": "RAAL La Louvière",
+      "kickoff": "2026-11-28T15:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401878932": {
+      "status": "STATUS_FIRST_HALF",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.476839+00:00",
+        "sha256": "6828cca41c0702265d3009ec868a7bf9ca84585b3c248fdf26c26b823f2e6cc1",
+        "size": 48201
+      },
+      "home": "Cercle Brugge KSV",
+      "away": "KV Mechelen",
+      "kickoff": "2026-11-28T17:15:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401878931": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.476839+00:00",
+        "sha256": "6828cca41c0702265d3009ec868a7bf9ca84585b3c248fdf26c26b823f2e6cc1",
+        "size": 48201
+      },
+      "home": "Lommel SK",
+      "away": "Zulte-Waregem",
+      "kickoff": "2026-11-28T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401878933": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.476839+00:00",
+        "sha256": "6828cca41c0702265d3009ec868a7bf9ca84585b3c248fdf26c26b823f2e6cc1",
+        "size": 48201
+      },
+      "home": "Royal Charleroi SC",
+      "away": "Waasland-Beveren",
+      "kickoff": "2026-11-28T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401843492": {
+      "status": "UNVERIFIED_FINAL",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.608699+00:00",
+        "sha256": "b943d310080e15ede6c14614a32fc3c1a3ebe3884bb61120f12d49449bdf3f80",
+        "size": 25573
+      },
+      "score": [
+        6,
+        0
+      ],
+      "home": "Bodo/Glimt",
+      "away": "KFUM Oslo",
+      "kickoff": "2026-11-28T15:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401843497": {
+      "status": "STATUS_FIRST_HALF",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261128",
+        "retrieved_at": "2026-11-28T17:27:24.608699+00:00",
+        "sha256": "b943d310080e15ede6c14614a32fc3c1a3ebe3884bb61120f12d49449bdf3f80",
+        "size": 25573
+      },
+      "home": "Rosenborg",
+      "away": "Molde",
+      "kickoff": "2026-11-28T17:00:00+00:00",
+      "calculated_at": "2026-11-27T12:08:55.932888+00:00",
+      "sealed_at": "2026-11-27T12:09:44.164030+00:00"
+    },
+    "401888367": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.542270+00:00",
+        "sha256": "cc3e6fc675c62bb9110ad4f3c2389e521b1828093fbb49cfadbbff0ec05aaf9d",
+        "size": 38660
+      },
+      "home": "Çorum FK",
+      "away": "Kocaelispor",
+      "kickoff": "2026-11-29T10:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401888242": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.542270+00:00",
+        "sha256": "cc3e6fc675c62bb9110ad4f3c2389e521b1828093fbb49cfadbbff0ec05aaf9d",
+        "size": 38660
+      },
+      "home": "Eyupspor",
+      "away": "Istanbul Basaksehir",
+      "kickoff": "2026-11-29T13:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401888238": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.542270+00:00",
+        "sha256": "cc3e6fc675c62bb9110ad4f3c2389e521b1828093fbb49cfadbbff0ec05aaf9d",
+        "size": 38660
+      },
+      "home": "Fenerbahce",
+      "away": "Erzurum BB",
+      "kickoff": "2026-11-29T16:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401879229": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.518711+00:00",
+        "sha256": "88887ad35654808c5fd0ce716b486625ceb5eea95751fa2f9d87a0d015672b5a",
+        "size": 77784
+      },
+      "home": "Everton",
+      "away": "Liverpool",
+      "kickoff": "2026-11-29T12:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401879231": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.518711+00:00",
+        "sha256": "88887ad35654808c5fd0ce716b486625ceb5eea95751fa2f9d87a0d015672b5a",
+        "size": 77784
+      },
+      "home": "Brighton & Hove Albion",
+      "away": "Newcastle United",
+      "kickoff": "2026-11-29T14:05:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401879230": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.518711+00:00",
+        "sha256": "88887ad35654808c5fd0ce716b486625ceb5eea95751fa2f9d87a0d015672b5a",
+        "size": 77784
+      },
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "kickoff": "2026-11-29T14:05:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401879228": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.518711+00:00",
+        "sha256": "88887ad35654808c5fd0ce716b486625ceb5eea95751fa2f9d87a0d015672b5a",
+        "size": 77784
+      },
+      "home": "Fulham",
+      "away": "AFC Bournemouth",
+      "kickoff": "2026-11-29T14:05:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401879224": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.518711+00:00",
+        "sha256": "88887ad35654808c5fd0ce716b486625ceb5eea95751fa2f9d87a0d015672b5a",
+        "size": 77784
+      },
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur",
+      "kickoff": "2026-11-29T14:05:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401878753": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.518711+00:00",
+        "sha256": "88887ad35654808c5fd0ce716b486625ceb5eea95751fa2f9d87a0d015672b5a",
+        "size": 77784
+      },
+      "home": "Arsenal",
+      "away": "Manchester City",
+      "kickoff": "2026-11-29T16:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401884724": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.517660+00:00",
+        "sha256": "dcad86f792a9e79fccb5a1103569c5bf0c623bd5120094fff58fa914a1f8cd09",
+        "size": 38953
+      },
+      "home": "SC Freiburg",
+      "away": "RB Leipzig",
+      "kickoff": "2026-11-29T14:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401884725": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.517660+00:00",
+        "sha256": "dcad86f792a9e79fccb5a1103569c5bf0c623bd5120094fff58fa914a1f8cd09",
+        "size": 38953
+      },
+      "home": "TSG Hoffenheim",
+      "away": "FC Augsburg",
+      "kickoff": "2026-11-29T16:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401884727": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.517660+00:00",
+        "sha256": "dcad86f792a9e79fccb5a1103569c5bf0c623bd5120094fff58fa914a1f8cd09",
+        "size": 38953
+      },
+      "home": "Borussia Dortmund",
+      "away": "Bayer Leverkusen",
+      "kickoff": "2026-11-29T18:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401885042": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.604469+00:00",
+        "sha256": "798a0bfc53f56c4a9ce31d3ae6b1f5e33f7c95e4994b194f7fc17a8f5e3539f0",
+        "size": 38559
+      },
+      "home": "1. FC Magdeburg",
+      "away": "Energie Cottbus",
+      "kickoff": "2026-11-29T12:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401885040": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.604469+00:00",
+        "sha256": "798a0bfc53f56c4a9ce31d3ae6b1f5e33f7c95e4994b194f7fc17a8f5e3539f0",
+        "size": 38559
+      },
+      "home": "SpVgg Greuther Fürth",
+      "away": "Arminia Bielefeld",
+      "kickoff": "2026-11-29T12:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401885041": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.604469+00:00",
+        "sha256": "798a0bfc53f56c4a9ce31d3ae6b1f5e33f7c95e4994b194f7fc17a8f5e3539f0",
+        "size": 38559
+      },
+      "home": "TSV Eintracht Braunschweig",
+      "away": "VfL Wolfsburg",
+      "kickoff": "2026-11-29T12:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401882787": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.600556+00:00",
+        "sha256": "55019d6b66aba084747d3a3ee701c85dc44e11672880e9f3b90e064dcf122ac4",
+        "size": 53293
+      },
+      "home": "Valencia",
+      "away": "Osasuna",
+      "kickoff": "2026-11-29T13:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401882794": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.600556+00:00",
+        "sha256": "55019d6b66aba084747d3a3ee701c85dc44e11672880e9f3b90e064dcf122ac4",
+        "size": 53293
+      },
+      "home": "Deportivo",
+      "away": "Barcelona",
+      "kickoff": "2026-11-29T15:15:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401882795": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.600556+00:00",
+        "sha256": "55019d6b66aba084747d3a3ee701c85dc44e11672880e9f3b90e064dcf122ac4",
+        "size": 53293
+      },
+      "home": "Celta Vigo",
+      "away": "Villarreal",
+      "kickoff": "2026-11-29T17:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401882788": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.600556+00:00",
+        "sha256": "55019d6b66aba084747d3a3ee701c85dc44e11672880e9f3b90e064dcf122ac4",
+        "size": 53293
+      },
+      "home": "Real Sociedad",
+      "away": "Sevilla",
+      "kickoff": "2026-11-29T20:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401875031": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.634238+00:00",
+        "sha256": "e80d0172bd154ebe8148df7fc65875dd1d8a721635d6aaebd2a75abd05f98b3b",
+        "size": 51551
+      },
+      "home": "Udinese",
+      "away": "Fiorentina",
+      "kickoff": "2026-11-29T11:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401874992": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.634238+00:00",
+        "sha256": "e80d0172bd154ebe8148df7fc65875dd1d8a721635d6aaebd2a75abd05f98b3b",
+        "size": 51551
+      },
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "kickoff": "2026-11-29T14:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401874769": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.634238+00:00",
+        "sha256": "e80d0172bd154ebe8148df7fc65875dd1d8a721635d6aaebd2a75abd05f98b3b",
+        "size": 51551
+      },
+      "home": "AS Roma",
+      "away": "Monza",
+      "kickoff": "2026-11-29T17:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401874994": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.634238+00:00",
+        "sha256": "e80d0172bd154ebe8148df7fc65875dd1d8a721635d6aaebd2a75abd05f98b3b",
+        "size": 51551
+      },
+      "home": "Como",
+      "away": "Juventus",
+      "kickoff": "2026-11-29T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401876393": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.669306+00:00",
+        "sha256": "67adc2917c56ec81dfc6d7439ed7f59eec4e209540f1f0eb2f7f1a1f134a710e",
+        "size": 38756
+      },
+      "home": "AJ Auxerre",
+      "away": "Marseille",
+      "kickoff": "2026-11-29T14:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401876386": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.669306+00:00",
+        "sha256": "67adc2917c56ec81dfc6d7439ed7f59eec4e209540f1f0eb2f7f1a1f134a710e",
+        "size": 38756
+      },
+      "home": "Toulouse",
+      "away": "Stade Rennais",
+      "kickoff": "2026-11-29T16:15:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401876389": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.669306+00:00",
+        "sha256": "67adc2917c56ec81dfc6d7439ed7f59eec4e209540f1f0eb2f7f1a1f134a710e",
+        "size": 38756
+      },
+      "home": "Lyon",
+      "away": "AS Monaco",
+      "kickoff": "2026-11-29T19:45:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401875538": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.710614+00:00",
+        "sha256": "20c454d9f5c5978ad5f67b74d9ccb64dbc151c24d950057ff83b2e9fd04a0162",
+        "size": 64680
+      },
+      "home": "ADO Den Haag",
+      "away": "FC Utrecht",
+      "kickoff": "2026-11-29T11:15:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401875535": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.710614+00:00",
+        "sha256": "20c454d9f5c5978ad5f67b74d9ccb64dbc151c24d950057ff83b2e9fd04a0162",
+        "size": 64680
+      },
+      "home": "Feyenoord Rotterdam",
+      "away": "Ajax Amsterdam",
+      "kickoff": "2026-11-29T13:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401875534": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.710614+00:00",
+        "sha256": "20c454d9f5c5978ad5f67b74d9ccb64dbc151c24d950057ff83b2e9fd04a0162",
+        "size": 64680
+      },
+      "home": "Fortuna Sittard",
+      "away": "Heerenveen",
+      "kickoff": "2026-11-29T13:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401875532": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.710614+00:00",
+        "sha256": "20c454d9f5c5978ad5f67b74d9ccb64dbc151c24d950057ff83b2e9fd04a0162",
+        "size": 64680
+      },
+      "home": "PEC Zwolle",
+      "away": "AZ Alkmaar",
+      "kickoff": "2026-11-29T15:45:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401875533": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.710614+00:00",
+        "sha256": "20c454d9f5c5978ad5f67b74d9ccb64dbc151c24d950057ff83b2e9fd04a0162",
+        "size": 64680
+      },
+      "home": "NEC Nijmegen",
+      "away": "FC Twente",
+      "kickoff": "2026-11-29T19:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401876062": {
+      "status": "STATUS_POSTPONED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.735405+00:00",
+        "sha256": "a7730f7686d7782f39731d1589f2e2fe9ea99bf68fe42fea38afa0880bade235",
+        "size": 20715
+      },
+      "official_notice": "https://www.knvb.nl/node/72610",
+      "home": "FC Volendam",
+      "away": "FC Eindhoven",
+      "kickoff": "2026-11-29T11:15:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401876063": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.735405+00:00",
+        "sha256": "a7730f7686d7782f39731d1589f2e2fe9ea99bf68fe42fea38afa0880bade235",
+        "size": 20715
+      },
+      "home": "Roda JC Kerkrade",
+      "away": "De Graafschap",
+      "kickoff": "2026-11-29T15:45:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401885390": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.696519+00:00",
+        "sha256": "8ebb7fdc0b7128c3a55a686cc8d75fbe4d263c3841c66280e808fcb1eb9f628a",
+        "size": 26803
+      },
+      "home": "Gil Vicente",
+      "away": "Estoril",
+      "kickoff": "2026-11-29T18:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401885387": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.696519+00:00",
+        "sha256": "8ebb7fdc0b7128c3a55a686cc8d75fbe4d263c3841c66280e808fcb1eb9f628a",
+        "size": 26803
+      },
+      "home": "FC Porto",
+      "away": "Sporting CP",
+      "kickoff": "2026-11-29T20:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401878926": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.761835+00:00",
+        "sha256": "7b0cb9ba351f7eeee762a96fa5cda4292568f208e6c8d8131727557a5096b059",
+        "size": 50265
+      },
+      "home": "Sint-Truidense",
+      "away": "Racing Genk",
+      "kickoff": "2026-11-29T12:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401878928": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.761835+00:00",
+        "sha256": "7b0cb9ba351f7eeee762a96fa5cda4292568f208e6c8d8131727557a5096b059",
+        "size": 50265
+      },
+      "home": "Antwerp",
+      "away": "Anderlecht",
+      "kickoff": "2026-11-29T15:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401878927": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.761835+00:00",
+        "sha256": "7b0cb9ba351f7eeee762a96fa5cda4292568f208e6c8d8131727557a5096b059",
+        "size": 50265
+      },
+      "home": "Standard Liege",
+      "away": "Club Brugge",
+      "kickoff": "2026-11-29T17:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401878925": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.761835+00:00",
+        "sha256": "7b0cb9ba351f7eeee762a96fa5cda4292568f208e6c8d8131727557a5096b059",
+        "size": 50265
+      },
+      "home": "Union St.-Gilloise",
+      "away": "KAA Gent",
+      "kickoff": "2026-11-29T18:15:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401843495": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.757514+00:00",
+        "sha256": "58329fedd36bcad7a35371de298fa9d29f1ef9c348a0afc99dfe4f511d5589cc",
+        "size": 62209
+      },
+      "home": "Fredrikstad",
+      "away": "Aalesund",
+      "kickoff": "2026-11-29T13:30:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401843491": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.757514+00:00",
+        "sha256": "58329fedd36bcad7a35371de298fa9d29f1ef9c348a0afc99dfe4f511d5589cc",
+        "size": 62209
+      },
+      "home": "IK Start",
+      "away": "Sarpsborg FK",
+      "kickoff": "2026-11-29T16:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401843498": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.757514+00:00",
+        "sha256": "58329fedd36bcad7a35371de298fa9d29f1ef9c348a0afc99dfe4f511d5589cc",
+        "size": 62209
+      },
+      "home": "Sandefjord",
+      "away": "Tromso",
+      "kickoff": "2026-11-29T16:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401843494": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.757514+00:00",
+        "sha256": "58329fedd36bcad7a35371de298fa9d29f1ef9c348a0afc99dfe4f511d5589cc",
+        "size": 62209
+      },
+      "home": "SK Brann",
+      "away": "Kristiansund BK",
+      "kickoff": "2026-11-29T16:00:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    },
+    "401843493": {
+      "status": "STATUS_SCHEDULED",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261129",
+        "retrieved_at": "2026-11-28T17:27:24.757514+00:00",
+        "sha256": "58329fedd36bcad7a35371de298fa9d29f1ef9c348a0afc99dfe4f511d5589cc",
+        "size": 62209
+      },
+      "home": "Viking FK",
+      "away": "Vålerenga",
+      "kickoff": "2026-11-29T18:15:00+00:00",
+      "calculated_at": "2026-11-27T12:17:25.550843+00:00",
+      "sealed_at": "2026-11-27T12:19:37.322130+00:00"
+    }
+  },
+  "verified": [
+    {
+      "event_id": "401885047",
+      "kickoff": "2026-11-27T17:30:00+00:00",
+      "teams": {
+        "home": "6418",
+        "away": "269"
+      },
+      "finished": "2026-11-28T17:27:25.812003+00:00",
+      "settled_at": "2026-11-28T17:27:25.812003+00:00",
+      "league": "de.2",
+      "season": 2026,
+      "score": [
+        3,
+        1
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885047",
+        "retrieved_at": "2026-11-28T17:27:25.812003+00:00",
+        "sha256": "417fe956dfe653029299c53c730948725ac323ddd9935a984a8d238ff9b85052",
+        "size": 324669
+      },
+      "official_web_review": {
+        "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13",
+        "fixture": "Heidenheim – Nürnberg",
+        "score": [
+          3,
+          1
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401885045",
+      "kickoff": "2026-11-27T17:30:00+00:00",
+      "teams": {
+        "home": "121",
+        "away": "3812"
+      },
+      "finished": "2026-11-28T17:27:25.953555+00:00",
+      "settled_at": "2026-11-28T17:27:25.953555+00:00",
+      "league": "de.2",
+      "season": 2026,
+      "score": [
+        2,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885045",
+        "retrieved_at": "2026-11-28T17:27:25.953555+00:00",
+        "sha256": "ffdd33546c2a69e8f219167e7c4327679f60b46af209a2337c5fa8fe929806f6",
+        "size": 323132
+      },
+      "official_web_review": {
+        "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13",
+        "fixture": "Bochum – Darmstadt",
+        "score": [
+          2,
+          0
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401885044",
+      "kickoff": "2026-11-28T12:00:00+00:00",
+      "teams": {
+        "home": "7017",
+        "away": "270"
+      },
+      "finished": "2026-11-28T17:27:28.829683+00:00",
+      "settled_at": "2026-11-28T17:27:28.829683+00:00",
+      "league": "de.2",
+      "season": 2026,
+      "score": [
+        2,
+        1
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885044",
+        "retrieved_at": "2026-11-28T17:27:28.829683+00:00",
+        "sha256": "2b2bd1a0b3bc8c5cdab6e99eab01fd565655f4af99c21f63ff42c3c79bc5836f",
+        "size": 324560
+      },
+      "official_web_review": {
+        "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13",
+        "fixture": "Dynamo Dresden – St. Pauli",
+        "score": [
+          2,
+          1
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401885046",
+      "kickoff": "2026-11-28T12:00:00+00:00",
+      "teams": {
+        "home": "129",
+        "away": "4471"
+      },
+      "finished": "2026-11-28T17:27:28.998594+00:00",
+      "settled_at": "2026-11-28T17:27:28.998594+00:00",
+      "league": "de.2",
+      "season": 2026,
+      "score": [
+        4,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885046",
+        "retrieved_at": "2026-11-28T17:27:28.998594+00:00",
+        "sha256": "97a1da2535ad5b265f6bf6082f16c3c8e448aacb823e21c69b300dc271ed6d19",
+        "size": 328006
+      },
+      "official_web_review": {
+        "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13",
+        "fixture": "Hertha – Karlsruher",
+        "score": [
+          4,
+          0
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401885043",
+      "kickoff": "2026-11-28T12:00:00+00:00",
+      "teams": {
+        "home": "7884",
+        "away": "130"
+      },
+      "finished": "2026-11-28T17:27:29.189348+00:00",
+      "settled_at": "2026-11-28T17:27:29.189348+00:00",
+      "league": "de.2",
+      "season": 2026,
+      "score": [
+        3,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885043",
+        "retrieved_at": "2026-11-28T17:27:29.189348+00:00",
+        "sha256": "06208498aa949ea0da1abe27c076c06913253c696588ae83838c66e1987d2baa",
+        "size": 331497
+      },
+      "official_web_review": {
+        "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/13",
+        "fixture": "Holstein Kiel – Kaiserslautern",
+        "score": [
+          3,
+          0
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401884720",
+      "kickoff": "2026-11-27T19:30:00+00:00",
+      "teams": {
+        "home": "137",
+        "away": "268"
+      },
+      "finished": "2026-11-27T21:29:16+00:00",
+      "settled_at": "2026-11-28T17:27:25.564762+00:00",
+      "league": "de.1",
+      "season": 2026,
+      "score": [
+        3,
+        3
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884720",
+        "retrieved_at": "2026-11-28T17:27:25.564762+00:00",
+        "sha256": "3aa060c02aafff785cbdfdeb6741eaf2ff17e3313fa823709f489ef0dfefc851",
+        "size": 420771
+      },
+      "official_web_review": {
+        "url": "https://www.bundesliga.com/en/bundesliga/news/werder-bremen-borussia-monchengladbach-match-report-highlights-matchday-11-40169",
+        "fixture": "Werder Bremen – Mönchengladbach",
+        "score": [
+          3,
+          3
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401882791",
+      "kickoff": "2026-11-27T20:00:00+00:00",
+      "teams": {
+        "home": "1538",
+        "away": "87"
+      },
+      "finished": "2026-11-27T21:55:27+00:00",
+      "settled_at": "2026-11-28T17:27:26.191621+00:00",
+      "league": "es.1",
+      "season": 2026,
+      "score": [
+        1,
+        3
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 1
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882791",
+        "retrieved_at": "2026-11-28T17:27:26.191621+00:00",
+        "sha256": "ef395d8c57ea621cbf1615033e0e51ebf5c3cdcefa5201b85860c55edba1cb74",
+        "size": 430956
+      },
+      "official_web_review": {
+        "url": "https://www.laliga.com/laliga-easports/resultados",
+        "fixture": "Levante – Racing Santander",
+        "score": [
+          1,
+          3
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401875004",
+      "kickoff": "2026-11-27T19:45:00+00:00",
+      "teams": {
+        "home": "17530",
+        "away": "107"
+      },
+      "finished": "2026-11-27T21:38:36+00:00",
+      "settled_at": "2026-11-28T17:27:26.362064+00:00",
+      "league": "it.1",
+      "season": 2026,
+      "score": [
+        0,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875004",
+        "retrieved_at": "2026-11-28T17:27:26.362064+00:00",
+        "sha256": "fe815958702389d620adec64298308c8fa78f5c9b3f046eb1359d5e55f447f44",
+        "size": 387817
+      },
+      "official_web_review": {
+        "url": "https://www.legaseriea.it/serie-a/news/venezia-bologna-2026-2027-0-0-cronaca-risultato-gol",
+        "fixture": "Venezia – Bologna",
+        "score": [
+          0,
+          0
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401885389",
+      "kickoff": "2026-11-27T20:15:00+00:00",
+      "teams": {
+        "home": "552",
+        "away": "3472"
+      },
+      "finished": "2026-11-27T22:10:06+00:00",
+      "settled_at": "2026-11-28T17:27:27.341583+00:00",
+      "league": "pt.1",
+      "season": 2026,
+      "score": [
+        1,
+        2
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 1
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885389",
+        "retrieved_at": "2026-11-28T17:27:27.341583+00:00",
+        "sha256": "ee054ff7daf5535ca60bf18950e6d58a56ab7d4674e12975972e64573f2c484b",
+        "size": 450217
+      },
+      "official_web_review": {
+        "url": "https://www.ligaportugal.pt/",
+        "fixture": "Marítimo – Nacional",
+        "score": [
+          1,
+          2
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401875833",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "teams": {
+        "home": "10597",
+        "away": "3708"
+      },
+      "finished": "2026-11-28T17:27:26.846399+00:00",
+      "settled_at": "2026-11-28T17:27:26.846399+00:00",
+      "league": "nl.2",
+      "season": 2026,
+      "score": [
+        4,
+        4
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/summary?event=401875833",
+        "retrieved_at": "2026-11-28T17:27:26.846399+00:00",
+        "sha256": "1b76acefc88e101f776540ba0413bc6f5fefa1e499ce1e59c0a29c115b3a7740",
+        "size": 323436
+      },
+      "official_web_review": {
+        "url": "https://keukenkampioendivisie.nl/nieuws/jong-ajax-houdt-koploper-heracles-op-gelijkspel-nac-stijgt-naar-plek-twee",
+        "fixture": "Jong Ajax – Heracles Almelo",
+        "score": [
+          4,
+          4
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401875830",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "teams": {
+        "home": "3730",
+        "away": "9983"
+      },
+      "finished": "2026-11-28T17:27:26.980423+00:00",
+      "settled_at": "2026-11-28T17:27:26.980423+00:00",
+      "league": "nl.2",
+      "season": 2026,
+      "score": [
+        3,
+        2
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/summary?event=401875830",
+        "retrieved_at": "2026-11-28T17:27:26.980423+00:00",
+        "sha256": "d31c8e6df28c5a497fdc1cf6d61b57bb01fa641f65ede6790c2c70d43857c318",
+        "size": 292479
+      },
+      "official_web_review": {
+        "url": "https://keukenkampioendivisie.nl/nieuws/jong-ajax-houdt-koploper-heracles-op-gelijkspel-nac-stijgt-naar-plek-twee",
+        "fixture": "MVV Maastricht – Jong PSV",
+        "score": [
+          3,
+          2
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401875829",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "teams": {
+        "home": "141",
+        "away": "271"
+      },
+      "finished": "2026-11-28T17:27:27.184016+00:00",
+      "settled_at": "2026-11-28T17:27:27.184016+00:00",
+      "league": "nl.2",
+      "season": 2026,
+      "score": [
+        6,
+        2
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/summary?event=401875829",
+        "retrieved_at": "2026-11-28T17:27:27.184016+00:00",
+        "sha256": "783bf3ab1a84d750cd1515a719e322835b77d9c2b3cd87f9f576759a9276074e",
+        "size": 323600
+      },
+      "official_web_review": {
+        "url": "https://keukenkampioendivisie.nl/nieuws/jong-ajax-houdt-koploper-heracles-op-gelijkspel-nac-stijgt-naar-plek-twee",
+        "fixture": "NAC Breda – FC Den Bosch",
+        "score": [
+          6,
+          2
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401884721",
+      "kickoff": "2026-11-28T14:30:00+00:00",
+      "teams": {
+        "home": "122",
+        "away": "10388"
+      },
+      "finished": "2026-11-28T16:20:39+00:00",
+      "settled_at": "2026-11-28T17:27:28.020573+00:00",
+      "league": "de.1",
+      "season": 2026,
+      "score": [
+        5,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884721",
+        "retrieved_at": "2026-11-28T17:27:28.020573+00:00",
+        "sha256": "7407575fe5f1666c13536425cb9c3045e73f71c16fb8b3848c8da2c436fc89ff",
+        "size": 389014
+      },
+      "official_web_review": {
+        "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+        "fixture": "Köln – Elversberg",
+        "score": [
+          5,
+          0
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401884722",
+      "kickoff": "2026-11-28T14:30:00+00:00",
+      "teams": {
+        "home": "127",
+        "away": "132"
+      },
+      "finished": "2026-11-28T16:22:25+00:00",
+      "settled_at": "2026-11-28T17:27:28.194360+00:00",
+      "league": "de.1",
+      "season": 2026,
+      "score": [
+        0,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884722",
+        "retrieved_at": "2026-11-28T17:27:28.194360+00:00",
+        "sha256": "c88e54a273bfbcb3664266f3cd2b3a959d279a43b7ee89236e82ce3ee7b7b7cb",
+        "size": 376944
+      },
+      "official_web_review": {
+        "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+        "fixture": "Hamburg – Bayern",
+        "score": [
+          0,
+          0
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401884723",
+      "kickoff": "2026-11-28T14:30:00+00:00",
+      "teams": {
+        "home": "2950",
+        "away": "598"
+      },
+      "finished": "2026-11-28T16:23:51+00:00",
+      "settled_at": "2026-11-28T17:27:28.480880+00:00",
+      "league": "de.1",
+      "season": 2026,
+      "score": [
+        2,
+        1
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884723",
+        "retrieved_at": "2026-11-28T17:27:28.480880+00:00",
+        "sha256": "31ecd1ec39104c2d35e860a232c9aafa71845d7633deb3820273660a983beafe",
+        "size": 391327
+      },
+      "official_web_review": {
+        "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+        "fixture": "Mainz – Union Berlin",
+        "score": [
+          2,
+          1
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401884719",
+      "kickoff": "2026-11-28T14:30:00+00:00",
+      "teams": {
+        "home": "3307",
+        "away": "133"
+      },
+      "finished": "2026-11-28T16:27:48+00:00",
+      "settled_at": "2026-11-28T17:27:28.661856+00:00",
+      "league": "de.1",
+      "season": 2026,
+      "score": [
+        8,
+        1
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884719",
+        "retrieved_at": "2026-11-28T17:27:28.661856+00:00",
+        "sha256": "d48efa902b8990267edf0c19ec662d59ef6fc8fed20cea1233fbdbd358b33c40",
+        "size": 401158
+      },
+      "official_web_review": {
+        "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+        "fixture": "Paderborn – Schalke",
+        "score": [
+          8,
+          1
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401876392",
+      "kickoff": "2026-11-27T19:45:00+00:00",
+      "teams": {
+        "home": "6997",
+        "away": "6851"
+      },
+      "finished": "2026-11-27T21:37:42+00:00",
+      "settled_at": "2026-11-28T17:27:26.508138+00:00",
+      "league": "fr.1",
+      "season": 2026,
+      "score": [
+        1,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876392",
+        "retrieved_at": "2026-11-28T17:27:26.508138+00:00",
+        "sha256": "c6f2ec8d82c2f32945f2773e2313d00f5645bf1820e47da49fd2c16be45c119f",
+        "size": 395689
+      },
+      "official_web_review": {
+        "url": "https://parisfc.fr/en/match-center/men/118501/2026-11-27/brest-vs-paris-fc-ligue-1-mcdonalds/",
+        "fixture": "Brest – Paris FC",
+        "score": [
+          1,
+          0
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    },
+    {
+      "event_id": "401879226",
+      "kickoff": "2026-11-28T15:00:00+00:00",
+      "teams": {
+        "home": "360",
+        "away": "337"
+      },
+      "finished": "2026-11-28T16:54:11+00:00",
+      "settled_at": "2026-11-28T17:27:27.899691+00:00",
+      "league": "en.1",
+      "season": 2026,
+      "score": [
+        0,
+        4
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 0,
+        "MS1": 0,
+        "MS2": 1
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879226",
+        "retrieved_at": "2026-11-28T17:27:27.899691+00:00",
+        "sha256": "a538946236dd5e98f11bbedbf4874d81b6c5dfb43c22bbb94062bfd26056be3c",
+        "size": 424449
+      },
+      "official_web_review": {
+        "url": "https://www.manutd.com/en/news/match-report-united-0-brentford-4-on-28-november",
+        "fixture": "Manchester United – Brentford",
+        "score": [
+          0,
+          4
+        ],
+        "method": "official_web_publication_crosschecked_with_ESPN"
+      }
+    }
+  ],
+  "provisional": [
+    {
+      "event_id": "401888241",
+      "kickoff": "2026-11-27T17:00:00+00:00",
+      "teams": {
+        "home": "9078",
+        "away": "7648"
+      },
+      "finished": "2026-11-28T17:27:25.054140+00:00",
+      "settled_at": "2026-11-28T17:27:25.054140+00:00",
+      "league": "tr.1",
+      "season": 2026,
+      "score": [
+        1,
+        2
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 1
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/summary?event=401888241",
+        "retrieved_at": "2026-11-28T17:27:25.054140+00:00",
+        "sha256": "f8c703244a089057a86da60338c2a9e95376832218fc61ad0f7a2a304958e544",
+        "size": 303895
+      }
+    },
+    {
+      "event_id": "401888240",
+      "kickoff": "2026-11-27T17:00:00+00:00",
+      "teams": {
+        "home": "7656",
+        "away": "6870"
+      },
+      "finished": "2026-11-28T17:27:25.152293+00:00",
+      "settled_at": "2026-11-28T17:27:25.152293+00:00",
+      "league": "tr.1",
+      "season": 2026,
+      "score": [
+        3,
+        2
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/summary?event=401888240",
+        "retrieved_at": "2026-11-28T17:27:25.152293+00:00",
+        "sha256": "ceafb0f59d7ac27ed008702f90e9f6d10182af5fdbdbe04416276eb51394690a",
+        "size": 303420
+      }
+    },
+    {
+      "event_id": "401879225",
+      "kickoff": "2026-11-27T20:00:00+00:00",
+      "teams": {
+        "home": "393",
+        "away": "363"
+      },
+      "finished": "2026-11-27T21:54:18+00:00",
+      "settled_at": "2026-11-28T17:27:25.407802+00:00",
+      "league": "en.1",
+      "season": 2026,
+      "score": [
+        3,
+        2
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879225",
+        "retrieved_at": "2026-11-28T17:27:25.407802+00:00",
+        "sha256": "bf59db99b2eac3f50d92941c9fb0e50c514e02e1ebf5df66c1ef370538cef968",
+        "size": 410051
+      }
+    },
+    {
+      "event_id": "401875536",
+      "kickoff": "2026-11-27T19:00:00+00:00",
+      "teams": {
+        "home": "145",
+        "away": "156"
+      },
+      "finished": "2026-11-27T21:01:08+00:00",
+      "settled_at": "2026-11-28T17:27:26.669917+00:00",
+      "league": "nl.1",
+      "season": 2026,
+      "score": [
+        1,
+        1
+      ],
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/summary?event=401875536",
+        "retrieved_at": "2026-11-28T17:27:26.669917+00:00",
+        "sha256": "cd2022007fa750086c84f6bc440a981d688664391df577a2194420342d12b9e2",
+        "size": 429083
+      }
+    },
+    {
+      "event_id": "401878930",
+      "kickoff": "2026-11-27T19:45:00+00:00",
+      "teams": {
+        "home": "5579",
+        "away": "5786"
+      },
+      "finished": "2026-11-28T17:27:27.523955+00:00",
+      "settled_at": "2026-11-28T17:27:27.523955+00:00",
+      "league": "be.1",
+      "season": 2026,
+      "score": [
+        2,
+        2
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878930",
+        "retrieved_at": "2026-11-28T17:27:27.523955+00:00",
+        "sha256": "1f86a71324f6d368e53612c81eb82112f36a798ad4c51cd984e3764743f3b693",
+        "size": 260317
+      }
+    },
+    {
+      "event_id": "401888236",
+      "kickoff": "2026-11-28T13:00:00+00:00",
+      "teams": {
+        "home": "11429",
+        "away": "996"
+      },
+      "finished": "2026-11-28T17:27:27.676647+00:00",
+      "settled_at": "2026-11-28T17:27:27.676647+00:00",
+      "league": "tr.1",
+      "season": 2026,
+      "score": [
+        3,
+        1
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/summary?event=401888236",
+        "retrieved_at": "2026-11-28T17:27:27.676647+00:00",
+        "sha256": "3094274d30680ea0b42d70b340cb7fbd8624f60430731ede0ed434c8fad2e897",
+        "size": 289915
+      }
+    },
+    {
+      "event_id": "401879227",
+      "kickoff": "2026-11-28T15:00:00+00:00",
+      "teams": {
+        "home": "357",
+        "away": "388"
+      },
+      "finished": "2026-11-28T16:50:49+00:00",
+      "settled_at": "2026-11-28T17:27:27.795233+00:00",
+      "league": "en.1",
+      "season": 2026,
+      "score": [
+        3,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879227",
+        "retrieved_at": "2026-11-28T17:27:27.795233+00:00",
+        "sha256": "ec90951134b1df38866d5f0c7d96d0d24a376d5fa77d15fc64c29a02736a001b",
+        "size": 402149
+      }
+    },
+    {
+      "event_id": "401882796",
+      "kickoff": "2026-11-28T13:00:00+00:00",
+      "teams": {
+        "home": "244",
+        "away": "101"
+      },
+      "finished": "2026-11-28T14:59:24+00:00",
+      "settled_at": "2026-11-28T17:27:29.459819+00:00",
+      "league": "es.1",
+      "season": 2026,
+      "score": [
+        0,
+        1
+      ],
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 0,
+        "MS2": 1
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882796",
+        "retrieved_at": "2026-11-28T17:27:29.459819+00:00",
+        "sha256": "322467abffda40dea8bd2263d143bea9a5edabfb585b9c11fd62ad3079b57743",
+        "size": 404060
+      }
+    },
+    {
+      "event_id": "401882790",
+      "kickoff": "2026-11-28T15:15:00+00:00",
+      "teams": {
+        "home": "99",
+        "away": "93"
+      },
+      "finished": "2026-11-28T17:12:07+00:00",
+      "settled_at": "2026-11-28T17:27:29.569678+00:00",
+      "league": "es.1",
+      "season": 2026,
+      "score": [
+        3,
+        4
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 1
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882790",
+        "retrieved_at": "2026-11-28T17:27:29.569678+00:00",
+        "sha256": "c5b23ea43328ffaae50921d83af28781cbfb9cd83a65373c9b7357002da739eb",
+        "size": 433966
+      }
+    },
+    {
+      "event_id": "401875081",
+      "kickoff": "2026-11-28T14:00:00+00:00",
+      "teams": {
+        "home": "4057",
+        "away": "115"
+      },
+      "finished": "2026-11-28T15:53:02+00:00",
+      "settled_at": "2026-11-28T17:27:29.848391+00:00",
+      "league": "it.1",
+      "season": 2026,
+      "score": [
+        3,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875081",
+        "retrieved_at": "2026-11-28T17:27:29.848391+00:00",
+        "sha256": "0f5c33267cf130466bcf2a33a59ebc6507dcb74cb6be2c1e487a17a644f4a0f7",
+        "size": 451828
+      }
+    },
+    {
+      "event_id": "401875537",
+      "kickoff": "2026-11-28T15:30:00+00:00",
+      "teams": {
+        "home": "2566",
+        "away": "3735"
+      },
+      "finished": "2026-11-28T17:22:42+00:00",
+      "settled_at": "2026-11-28T17:27:29.979708+00:00",
+      "league": "nl.1",
+      "season": 2026,
+      "score": [
+        1,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/summary?event=401875537",
+        "retrieved_at": "2026-11-28T17:27:29.979708+00:00",
+        "sha256": "6aefa9f5089012d3edce3fb1eeea9e604b5d0f341f9e24e5634597db46602a94",
+        "size": 404740
+      }
+    },
+    {
+      "event_id": "401885392",
+      "kickoff": "2026-11-28T15:30:00+00:00",
+      "teams": {
+        "home": "15784",
+        "away": "3822"
+      },
+      "finished": "2026-11-28T17:25:09+00:00",
+      "settled_at": "2026-11-28T17:27:30.136599+00:00",
+      "league": "pt.1",
+      "season": 2026,
+      "score": [
+        0,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885392",
+        "retrieved_at": "2026-11-28T17:27:30.136599+00:00",
+        "sha256": "0a7cd29ef2d1ea5f6d5dbf213f811e5ac3de3c629950fe7668b67007ee5d7dd6",
+        "size": 434338
+      }
+    },
+    {
+      "event_id": "401885388",
+      "kickoff": "2026-11-28T15:30:00+00:00",
+      "teams": {
+        "home": "3696",
+        "away": "12215"
+      },
+      "finished": "2026-11-28T17:24:34+00:00",
+      "settled_at": "2026-11-28T17:27:30.279025+00:00",
+      "league": "pt.1",
+      "season": 2026,
+      "score": [
+        0,
+        2
+      ],
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 0,
+        "MS2": 1
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885388",
+        "retrieved_at": "2026-11-28T17:27:30.279025+00:00",
+        "sha256": "b1869a24a013e0fa64cb5aee8a7df7cf7f58c72fb213dbc595fd3e8cf024c51d",
+        "size": 460350
+      }
+    },
+    {
+      "event_id": "401878929",
+      "kickoff": "2026-11-28T15:00:00+00:00",
+      "teams": {
+        "home": "606",
+        "away": "131235"
+      },
+      "finished": "2026-11-28T17:27:30.487290+00:00",
+      "settled_at": "2026-11-28T17:27:30.487290+00:00",
+      "league": "be.1",
+      "season": 2026,
+      "score": [
+        0,
+        2
+      ],
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 0,
+        "MS2": 1
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878929",
+        "retrieved_at": "2026-11-28T17:27:30.487290+00:00",
+        "sha256": "520b153956d47adb855825924c782dc886afc6e555d8ccb9556711f3c2547a3c",
+        "size": 316404
+      }
+    },
+    {
+      "event_id": "401843492",
+      "kickoff": "2026-11-28T15:00:00+00:00",
+      "teams": {
+        "home": "2980",
+        "away": "22165"
+      },
+      "finished": "2026-11-28T17:27:30.562454+00:00",
+      "settled_at": "2026-11-28T17:27:30.562454+00:00",
+      "league": "no.1",
+      "season": 2026,
+      "score": [
+        6,
+        0
+      ],
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/summary?event=401843492",
+        "retrieved_at": "2026-11-28T17:27:30.562454+00:00",
+        "sha256": "ea9f3d2625e8674215b42a0cb41e09e1b4fb249a4f081f8a1dca7770b8dcc2d6",
+        "size": 281510
+      }
+    }
+  ],
+  "matched": [
+    {
+      "event": "401885047",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.5700033876278936,
+          "MS1": 0.2894502284957914,
+          "MS2": 0.30418957829864
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.5700033876278936,
+          "MS1": 0.2894502284957914,
+          "MS2": 0.30418957829864
+        }
+      },
+      "historical_n": 0
+    },
+    {
+      "event": "401885045",
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_FORM": {
+          "2.5_UST": 0.5926509675919445,
+          "KG_VAR": 0.6051479970464502,
+          "MS1": 0.42990974955501005,
+          "MS2": 0.33373303769251084
+        },
+        "STAT_WORKLOAD": {
+          "2.5_UST": 0.6185339482602704,
+          "KG_VAR": 0.622989710955315,
+          "MS1": 0.4524103135819135,
+          "MS2": 0.34517864067393966
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.6185339482602704,
+          "KG_VAR": 0.622989710955315,
+          "MS1": 0.4524103135819135,
+          "MS2": 0.34517864067393966
+        },
+        "EX-V43-POISSON": {
+          "2.5_UST": 0.5199640780055489,
+          "KG_VAR": 0.5102978075520894,
+          "MS1": 0.579650648802701,
+          "MS2": 0.19220564790092706
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "2.5_UST": 0.5199640780055488,
+          "KG_VAR": 0.5125991191435911,
+          "MS1": 0.5747937980954186,
+          "MS2": 0.1958600272097861
+        },
+        "ELO_MS2": {
+          "MS2": 0.27155478924180354
+        }
+      },
+      "historical_n": 0
+    },
+    {
+      "event": "401885044",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.5581624723976236,
+          "MS1": 0.4020642602852951,
+          "MS2": 0.2572230562240962
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.5581624723976236,
+          "MS1": 0.4020642602852951,
+          "MS2": 0.2572230562240962
+        },
+        "ELO_MS2": {
+          "MS2": 0.357243708560956
+        }
+      },
+      "historical_n": 0
+    },
+    {
+      "event": "401885046",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_FORM": {
+          "2.5_UST": 0.6432946838741614,
+          "KG_VAR": 0.6260029553478329,
+          "MS1": 0.5388721306501304,
+          "MS2": 0.2675598161219224
+        },
+        "STAT_WORKLOAD": {
+          "2.5_UST": 0.6653564821304678,
+          "KG_VAR": 0.6428728032983426,
+          "MS1": 0.5587443169278885,
+          "MS2": 0.2864656853688824
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.6653564821304678,
+          "KG_VAR": 0.6428728032983426,
+          "MS1": 0.5587443169278885,
+          "MS2": 0.2864656853688824
+        },
+        "EX-V43-POISSON": {
+          "2.5_UST": 0.5967748764633514,
+          "KG_VAR": 0.5421668436607742,
+          "MS1": 0.6446429009324186,
+          "MS2": 0.15779189911942806
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "2.5_UST": 0.5967748764633514,
+          "KG_VAR": 0.5418868762397059,
+          "MS1": 0.6450968096006571,
+          "MS2": 0.15747492191004575
+        },
+        "ELO_MS2": {
+          "MS2": 0.134502894492101
+        }
+      },
+      "historical_n": 0
+    },
+    {
+      "event": "401885043",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_FORM": {
+          "2.5_UST": 0.5967123260153283,
+          "KG_VAR": 0.5609728236304868,
+          "MS1": 0.2640785958392775,
+          "MS2": 0.42126220337534165
+        },
+        "STAT_WORKLOAD": {
+          "2.5_UST": 0.6198242533127062,
+          "KG_VAR": 0.5824349002924468,
+          "MS1": 0.26921493744613645,
+          "MS2": 0.44414360317785995
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.6198242533127062,
+          "KG_VAR": 0.5824349002924468,
+          "MS1": 0.26921493744613645,
+          "MS2": 0.44414360317785995
+        },
+        "EX-V43-POISSON": {
+          "2.5_UST": 0.3358465224117201,
+          "KG_VAR": 0.4082297163617307,
+          "MS1": 0.3876364828364918,
+          "MS2": 0.3092837885306271
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "2.5_UST": 0.33584652241172,
+          "KG_VAR": 0.4083835577657289,
+          "MS1": 0.386100477235495,
+          "MS2": 0.3107303289257472
+        },
+        "ELO_MS2": {
+          "MS2": 0.491619636390251
+        }
+      },
+      "historical_n": 0
+    },
+    {
+      "event": "401884720",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_FORM": {
+          "2.5_UST": 0.6717288798896272,
+          "KG_VAR": 0.6229361724759647,
+          "MS1": 0.5200100540803474,
+          "MS2": 0.305021608520391
+        },
+        "STAT_WORKLOAD": {
+          "2.5_UST": 0.6935694453783895,
+          "KG_VAR": 0.6380423551443973,
+          "MS1": 0.5550334700332463,
+          "MS2": 0.32363318207134345
+        },
+        "STAT_VENUE5": {
+          "2.5_UST": 0.6155076010724904,
+          "KG_VAR": 0.5581624723976236,
+          "MS1": 0.6469129664757336,
+          "MS2": 0.2152646720984651
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.6935694453783895,
+          "KG_VAR": 0.6380423551443973,
+          "MS1": 0.5550334700332463,
+          "MS2": 0.32363318207134345
+        },
+        "EX-V43-POISSON": {
+          "2.5_UST": 0.7034532971855716,
+          "KG_VAR": 0.635262198344546,
+          "MS1": 0.6498571638156875,
+          "MS2": 0.1695266741388912
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "2.5_UST": 0.7034532971855715,
+          "KG_VAR": 0.6335254504553817,
+          "MS1": 0.6529978709851771,
+          "MS2": 0.16727117565857644
+        },
+        "ELO_MS2": {
+          "MS2": 0.20143197118712194
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "2.5_UST": 0.6464646464646465,
+          "KG_VAR": 0.6085858585858586,
+          "MS1": 0.45202020202020204,
+          "MS2": 0.3106060606060606
+        }
+      },
+      "historical_n": 396
+    },
+    {
+      "event": "401882791",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 1
+      },
+      "models": {
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5785841799262865,
+          "KG_VAR": 0.5700033876278936,
+          "MS1": 0.46349526338459623,
+          "MS2": 0.3041895782986401
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.5785841799262865,
+          "KG_VAR": 0.5700033876278936,
+          "MS1": 0.46349526338459623,
+          "MS2": 0.3041895782986401
+        },
+        "ELO_MS2": {
+          "MS2": 0.4203775900544911
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "2.5_UST": 0.5127701375245579,
+          "KG_VAR": 0.5638506876227898,
+          "MS1": 0.4774066797642436,
+          "MS2": 0.275049115913556
+        }
+      },
+      "historical_n": 509
+    },
+    {
+      "event": "401875004",
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.546255052432784,
+          "MS1": 0.34356135937346477,
+          "MS2": 0.5261456370706877
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.546255052432784,
+          "MS1": 0.34356135937346477,
+          "MS2": 0.5261456370706877
+        },
+        "ELO_MS2": {
+          "MS2": 0.6661235197295631
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "2.5_UST": 0.492,
+          "KG_VAR": 0.48,
+          "MS1": 0.41,
+          "MS2": 0.35
+        }
+      },
+      "historical_n": 500
+    },
+    {
+      "event": "401885389",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 1
+      },
+      "models": {
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.5342944765446319,
+          "MS1": 0.46349526338459623,
+          "MS2": 0.30418957829864
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.5342944765446319,
+          "MS1": 0.46349526338459623,
+          "MS2": 0.30418957829864
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "2.5_UST": 0.5371287128712872,
+          "KG_VAR": 0.4777227722772277,
+          "MS1": 0.4084158415841584,
+          "MS2": 0.33663366336633666
+        }
+      },
+      "historical_n": 404
+    },
+    {
+      "event": "401875833",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5597590849015929,
+          "KG_VAR": 0.5581624723976236,
+          "MS1": 0.34356135937346477,
+          "MS2": 0.3041895782986401
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.5597590849015929,
+          "KG_VAR": 0.5581624723976236,
+          "MS1": 0.34356135937346477,
+          "MS2": 0.3041895782986401
+        }
+      },
+      "historical_n": 0
+    },
+    {
+      "event": "401875830",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_FORM": {
+          "2.5_UST": 0.6394908341709267,
+          "KG_VAR": 0.6573891688116049,
+          "MS1": 0.3604943333110316,
+          "MS2": 0.4030176712899713
+        },
+        "STAT_WORKLOAD": {
+          "2.5_UST": 0.6254402175672797,
+          "KG_VAR": 0.6585518479004823,
+          "MS1": 0.3362614748285114,
+          "MS2": 0.40915076894046326
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.6254402175672797,
+          "KG_VAR": 0.6585518479004823,
+          "MS1": 0.3362614748285114,
+          "MS2": 0.40915076894046326
+        },
+        "EX-V43-POISSON": {
+          "2.5_UST": 0.610653511095034,
+          "KG_VAR": 0.6274962269554467,
+          "MS1": 0.33845980613038384,
+          "MS2": 0.42669100937133353
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "2.5_UST": 0.610653511095034,
+          "KG_VAR": 0.6273313784203695,
+          "MS1": 0.3368797471483812,
+          "MS2": 0.42836858966466623
+        },
+        "ELO_MS2": {
+          "MS2": 0.4648818170383243
+        }
+      },
+      "historical_n": 0
+    },
+    {
+      "event": "401875829",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.5342944765446319,
+          "MS1": 0.5260546068981001,
+          "MS2": 0.3041895782986401
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.5342944765446319,
+          "MS1": 0.5260546068981001,
+          "MS2": 0.3041895782986401
+        },
+        "ELO_MS2": {
+          "MS2": 0.26954522442127427
+        }
+      },
+      "historical_n": 0
+    },
+    {
+      "event": "401884721",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5597590849015929,
+          "KG_VAR": 0.5581624723976236,
+          "MS1": 0.46349526338459623,
+          "MS2": 0.2572230562240962
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.5597590849015929,
+          "KG_VAR": 0.5581624723976236,
+          "MS1": 0.46349526338459623,
+          "MS2": 0.2572230562240962
+        },
+        "ELO_MS2": {
+          "MS2": 0.3969426994095315
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "2.5_UST": 0.6464646464646465,
+          "KG_VAR": 0.6085858585858586,
+          "MS1": 0.45202020202020204,
+          "MS2": 0.3106060606060606
+        }
+      },
+      "historical_n": 396
+    },
+    {
+      "event": "401884722",
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_FORM": {
+          "2.5_UST": 0.6595934560279202,
+          "KG_VAR": 0.6418917719190137,
+          "MS1": 0.2836677697286097,
+          "MS2": 0.47768070159736914
+        },
+        "STAT_WORKLOAD": {
+          "2.5_UST": 0.6399334151867687,
+          "KG_VAR": 0.640432212655435,
+          "MS1": 0.27830443940927213,
+          "MS2": 0.4977979776109407
+        },
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5971835789725873,
+          "KG_VAR": 0.5700033876278936,
+          "MS1": 0.4020642602852951,
+          "MS2": 0.3556259088897682
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.6399334151867687,
+          "KG_VAR": 0.640432212655435,
+          "MS1": 0.27830443940927213,
+          "MS2": 0.4977979776109407
+        },
+        "EX-V43-POISSON": {
+          "2.5_UST": 0.6429895394521166,
+          "KG_VAR": 0.6217049230397268,
+          "MS1": 0.22534729979418983,
+          "MS2": 0.5638915269767809
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "2.5_UST": 0.6429895394521167,
+          "KG_VAR": 0.6193484262863606,
+          "MS1": 0.2204368889040733,
+          "MS2": 0.5700976904360832
+        },
+        "ELO_MS2": {
+          "MS2": 0.7804429331319365
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "2.5_UST": 0.6464646464646465,
+          "KG_VAR": 0.6085858585858586,
+          "MS1": 0.45202020202020204,
+          "MS2": 0.3106060606060606
+        }
+      },
+      "historical_n": 396
+    },
+    {
+      "event": "401884723",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_FORM": {
+          "2.5_UST": 0.6433884106169254,
+          "KG_VAR": 0.6226458836515646,
+          "MS1": 0.32899813320551596,
+          "MS2": 0.4451835162561731
+        },
+        "STAT_WORKLOAD": {
+          "2.5_UST": 0.6696011785022191,
+          "KG_VAR": 0.6400575765359044,
+          "MS1": 0.3495545583184962,
+          "MS2": 0.45790690629381525
+        },
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5785841799262865,
+          "KG_VAR": 0.5581624723976236,
+          "MS1": 0.3435613593734647,
+          "MS2": 0.41062698876490245
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.6696011785022191,
+          "KG_VAR": 0.6400575765359044,
+          "MS1": 0.3495545583184962,
+          "MS2": 0.45790690629381525
+        },
+        "EX-V43-POISSON": {
+          "2.5_UST": 0.70031378621232,
+          "KG_VAR": 0.6850200645268043,
+          "MS1": 0.5116199517355986,
+          "MS2": 0.27823574250172367
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "2.5_UST": 0.70031378621232,
+          "KG_VAR": 0.6866139549128,
+          "MS1": 0.5045331337783676,
+          "MS2": 0.2843665689674855
+        },
+        "ELO_MS2": {
+          "MS2": 0.37628503724543233
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "2.5_UST": 0.6464646464646465,
+          "KG_VAR": 0.6085858585858586,
+          "MS1": 0.45202020202020204,
+          "MS2": 0.3106060606060606
+        }
+      },
+      "historical_n": 396
+    },
+    {
+      "event": "401884719",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 1,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5597590849015929,
+          "KG_VAR": 0.546255052432784,
+          "MS1": 0.46349526338459623,
+          "MS2": 0.3041895782986401
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.5597590849015929,
+          "KG_VAR": 0.546255052432784,
+          "MS1": 0.46349526338459623,
+          "MS2": 0.3041895782986401
+        },
+        "ELO_MS2": {
+          "MS2": 0.3421325184434158
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "2.5_UST": 0.6464646464646465,
+          "KG_VAR": 0.6085858585858586,
+          "MS1": 0.45202020202020204,
+          "MS2": 0.3106060606060606
+        }
+      },
+      "historical_n": 396
+    },
+    {
+      "event": "401876392",
+      "labels": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 1,
+        "MS2": 0
+      },
+      "models": {
+        "STAT_FORM": {
+          "2.5_UST": 0.6063426614000875,
+          "KG_VAR": 0.6144760854468524,
+          "MS1": 0.3237664163105216,
+          "MS2": 0.41138422842895356
+        },
+        "STAT_WORKLOAD": {
+          "2.5_UST": 0.6249919880782899,
+          "KG_VAR": 0.6315373279123115,
+          "MS1": 0.34412140555458515,
+          "MS2": 0.44239644513585885
+        },
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.546255052432784,
+          "MS1": 0.4020642602852951,
+          "MS2": 0.3556259088897682
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.6249919880782899,
+          "KG_VAR": 0.6315373279123115,
+          "MS1": 0.34412140555458515,
+          "MS2": 0.44239644513585885
+        },
+        "EX-V43-POISSON": {
+          "2.5_UST": 0.5142218373622258,
+          "KG_VAR": 0.5524399661367101,
+          "MS1": 0.41715185039805996,
+          "MS2": 0.3278393128123643
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "2.5_UST": 0.5142218373622258,
+          "KG_VAR": 0.5524646662088558,
+          "MS1": 0.4169180478661353,
+          "MS2": 0.32805886911568727
+        },
+        "ELO_MS2": {
+          "MS2": 0.39527197652901136
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "2.5_UST": 0.5346534653465347,
+          "KG_VAR": 0.5297029702970297,
+          "MS1": 0.45792079207920794,
+          "MS2": 0.30198019801980197
+        }
+      },
+      "historical_n": 404
+    },
+    {
+      "event": "401879226",
+      "labels": {
+        "2.5_UST": 1,
+        "KG_VAR": 0,
+        "MS1": 0,
+        "MS2": 1
+      },
+      "models": {
+        "STAT_FORM": {
+          "2.5_UST": 0.6106580647171176,
+          "KG_VAR": 0.6376022746845341,
+          "MS1": 0.2889729547346936,
+          "MS2": 0.33117179380701656
+        },
+        "STAT_WORKLOAD": {
+          "2.5_UST": 0.5960968758821429,
+          "KG_VAR": 0.6308052073354119,
+          "MS1": 0.36285884308313154,
+          "MS2": 0.3120977871053396
+        },
+        "STAT_VENUE5": {
+          "2.5_UST": 0.5407605295597818,
+          "KG_VAR": 0.5700033876278936,
+          "MS1": 0.2894502284957914,
+          "MS2": 0.2572230562240962
+        },
+        "MÜHÜRLÜ": {
+          "2.5_UST": 0.5960968758821429,
+          "KG_VAR": 0.6308052073354119,
+          "MS1": 0.36285884308313154,
+          "MS2": 0.3120977871053396
+        },
+        "EX-V43-POISSON": {
+          "2.5_UST": 0.6341970189165436,
+          "KG_VAR": 0.6475866510215691,
+          "MS1": 0.40009914308451644,
+          "MS2": 0.36856979723470046
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "2.5_UST": 0.6341970189165435,
+          "KG_VAR": 0.6477913328952168,
+          "MS1": 0.3920689761035102,
+          "MS2": 0.37647696943824743
+        },
+        "ELO_MS2": {
+          "MS2": 0.3497490875392888
+        },
+        "LİG_GEÇMİŞ_ORANI": {
+          "2.5_UST": 0.5326530612244897,
+          "KG_VAR": 0.5428571428571428,
+          "MS1": 0.42857142857142855,
+          "MS2": 0.2979591836734694
+        }
+      },
+      "historical_n": 490
+    }
+  ],
+  "scope_by_utc_fixture_date": {
+    "2026-11-27": {
+      "UNVERIFIED_FINAL": 5,
+      "VERIFIED": 10,
+      "STATUS_POSTPONED": 4
+    },
+    "2026-11-28": {
+      "UNVERIFIED_FINAL": 10,
+      "STATUS_SECOND_HALF": 2,
+      "VERIFIED": 8,
+      "STATUS_SCHEDULED": 16,
+      "STATUS_FIRST_HALF": 3,
+      "STATUS_POSTPONED": 1
+    },
+    "2026-11-29": {
+      "STATUS_SCHEDULED": 43,
+      "STATUS_POSTPONED": 1
+    }
+  }
+}
