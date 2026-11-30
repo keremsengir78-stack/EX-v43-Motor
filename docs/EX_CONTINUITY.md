@@ -1,16 +1,26 @@
 # EX v4.3 — Kalıcı Çalışma Devam Kaydı
 
-> Yetkili çalışma dalı: `ex-v43-development`. Bu belge sohbet özeti değil, doğrulanabilir çalışma devri içindir.
-> Güncelleme: 2026-11-22. EX FINAL: **KİLİTLİ**.
+Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler kendi kesimlerini gösterir. Güncel devam noktası aşağıdadır.
+
+## Güncel devir kaydı
+
+**Kayıt tarihi** 30 Kasım 2026 TRT.
+
+- **Son tamamlanan iş.** 27–29 Kasım’ın 103 fikstürüne ait sonuç denetiminin son arşivli kesimi 28 Kasım 20.35.35 TRT. Resmî yayın ile ESPN’de eşleşen skor sayısı 18’den 26’ya çıktı. Özgün maç önü mühürleriyle 104 pazar tahmini ölçüldü. Ortak örneklemler lig referansı için 18, Yük–Saha-5 için 10, MS2 Elo–eski EX için 14 maçtı. Lig referansı dört pazarda da daha düşük Brier ve log-loss verdi. KG VAR’ın %60–<65 diliminde 3/9 gerçekleşme görüldü. Bu ara bulgularla model seçilmedi veya kalibrasyon değiştirilmedi. [Ara rapor](https://github.com/keremsengir78-stack/EX-v43-Motor/blob/2bf999c5/records/batch-analysis/2026-11-27_2026-11-29/settlement-interim-20261128T173536Z/report.json)
+- **Kod ve arşiv sürümleri.** Bu devir kaydından önce açık araştırma dalı `research/ex-market-model-selection` üzerindeki HEAD `a67f9c50`, PR #2’nin `ex-v43-ucl-research-verification` dalındaki HEAD `d089584a` idi. Son denetim arşivi `ex-evidence-archive` dalında `2bf999c5` ile 28 Kasım 20.35.48 TRT’de mühürlendi. Önceki ara denetim `05fe32e5` ile ayrı tutulur. [PR #2](https://github.com/keremsengir78-stack/EX-v43-Motor/pull/2) · [Son ara denetimin SHA-256 mührü](https://github.com/keremsengir78-stack/EX-v43-Motor/blob/2bf999c5/records/batch-analysis/2026-11-27_2026-11-29/settlement-interim-20261128T173536Z/seal.json) · [Önceki ara denetimin mührü](https://github.com/keremsengir78-stack/EX-v43-Motor/blob/05fe32e5/records/batch-analysis/2026-11-27_2026-11-29/settlement-interim-20261128T173054Z/seal.json)
+- **Son tamamlanan adım ve açık engel.** Son kesimde 7 bitmiş maç resmî skor teyidi bekliyordu, 8 maç sürüyordu, 56 maç başlamamıştı ve 6 maç ertelenmişti. Bunlar 28 Kasım kesiminin durumlarıdır. 28 Kasım 16.30.01 TRT günlük mühründeki üç ≥%70 araştırma adayından Frosinone–Parma MS1 gerçekleşti (3–0), Westerlo–RAAL La Louvière 2.5 ÜST gerçekleşmedi (0–2), Rosenborg–Molde 2.5 ÜST ise o kesimde sonuç bekliyordu. [Günlük tahmin mührü](https://github.com/keremsengir78-stack/EX-v43-Motor/blob/8acadc45/records/batch-analysis/2026-11-28/daily-refresh-1629-trt/seal.json)
+- **Geçerli kurallar.** Manuel çalışma sürer. `main`, zamanlamalar ve özgün maç önü mühürleri korunur. Üretim ağırlıkları %50/%30/%20, form ağırlıkları %40/%30/%20/%10, güven eşiği %70, araştırma/canlı kanıt pencereleri 96/48 saattir. Dört pazar bağımsız hesaplanır. PUP açık talep üzerine hesaplardan sonra çalışır. Tur-2, Auto-Control ve 1,19 ve altı PASS uygulanır. Araştırma olasılığı, onaylı EX-G ve EX FINAL ayrı raporlanır. FINAL için mevcut zorunlu kanıt ve bağımsız kalibrasyon şartları geçerlidir.
+- **Sıradaki somut adım.** `2bf999c5` raporundaki bekleyen olay kimliklerini tek toplu sorguyla güncelle. Önce resmî teyit bekleyen yedi skoru ve Rosenborg–Molde’yi kontrol et. Sonuçlananları takım kimliği, saha yönü ve başlama saati üzerinden özgün mühürle eşleştir. Resmî skoru mümkünse ikinci kaynakla karşılaştır, çelişki veya teyit eksiğini açık bırak. Dört pazarın ölçümlerini ve ortak örneklem karşılaştırmalarını yenile. Üç günlük kapsam kapanmadıysa ayrı zaman damgalı bir ara rapor mühürle.
+- **Güncelleme kuralı.** Her tamamlanan analiz, sonuç denetimi veya karar değişikliğinden sonra bu bölümü güncelle. Son işi, geçerli kuralları, çalışma dalı ve arşiv commitlerini, mühürleri, bekleyen doğrulamaları ve sıradaki somut adımı yaz. İş yarım kalırsa son tamamlanan adımı ve engeli kaydet. Devir kaydını işlemin yürütüldüğü dala commit edip gönder ve commit bağlantısını son yanıta ekle.
 
 ## Yeniden başlama protokolü (sayfa yenileme / yeni sohbet)
-1. Önce bu dosyayı **GitHub'daki `ex-v43-development` dalından** oku; sonra README, ilgili kod, testler ve GitHub commit/CI durumlarını doğrula.
+1. Önce bu dosyayı **GitHub’daki ilgili çalışma dalından** oku; sonra README, ilgili kod, testler ve GitHub commit/CI durumlarını doğrula.
 2. Önceki konuşma, hafıza ve raporları yalnızca **aday kanıt** say. GitHub'da mevcut commit ve testlerle karşılaştır; eski sonuçları yeni tamamlanmış çalışma gibi gösterme.
 3. Her turda: **veri doğrulama → hesaplama → kalibrasyon → test → düzeltme**. Yapılan ile planlananı ayır; başarısız işlemde alternatif yöntem dene, sonuç alınamadıysa engeli kaydet.
-4. Yalnızca `ex-v43-development` üzerinde değişiklik yap. **`main` dalına yazma, birleştirme yapma** (kullanıcının yeni açık onayı olmadıkça).
+4. Görev için yetkilendirilmiş geliştirme, PR veya araştırma dalında çalış. Sonuç kanıtını ayrı arşiv dalına kaydet. **`main` dalına yazma veya birleştirme yapma.**
 5. Otomatik düzeltme **beklemede**, manuel çalışma **aktif**. Kullanıcı ayrıca onaylamadıkça kendiliğinden düzeltme döngüsü açma.
 6. EX FINAL için tüm zorunlu veri, bağımsız kaynak, saha örneklemi, hesap izi, kalibrasyon, Tur-2 ve Auto-Control kapıları gerçekten geçilmelidir. Eksik kanıt varsa FINAL kilitli kalır.
-7. Her anlamlı commit sonrası GitHub CI durumlarını oku; yalnızca doğrulanan sonucu bildir. Her tur sonunda bu dosyanın 'Son doğrulama' bölümünü güncelle; sayfa yenilense bile devam noktası burada olsun.
+7. Her anlamlı commit sonrası GitHub CI durumlarını oku; yalnızca doğrulanan sonucu bildir. Her işin sonunda bu dosyanın **Güncel devir kaydı** bölümünü güncelle.
 
 ## Korunacak teknik kararlar
 - EX v4.3: takım gücü %50, maç koşulları %30, dış etkenler %20. Bu ağırlıklı puanlar tek başına kalibre edilmiş olasılık değildir.
