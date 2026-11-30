@@ -1,0 +1,658 @@
+{
+  "market": {
+    "2.5_UST": {
+      "n": 88,
+      "distinct_probabilities_12dp": 63,
+      "mean": 0.6081297709534182,
+      "max": 0.704722606809071,
+      "ranges": {
+        "<60": 37,
+        "60–<65": 37,
+        "65–<70": 12,
+        "≥70": 2
+      },
+      "verified_prices": 50,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 88
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 1,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "KG_VAR": {
+      "n": 88,
+      "distinct_probabilities_12dp": 63,
+      "mean": 0.5977229122011802,
+      "max": 0.6771204684238129,
+      "ranges": {
+        "<60": 46,
+        "60–<65": 34,
+        "65–<70": 8,
+        "≥70": 0
+      },
+      "verified_prices": 0,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 88
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "MS1": {
+      "n": 88,
+      "distinct_probabilities_12dp": 64,
+      "mean": 0.417108623779042,
+      "max": 0.7018429549483167,
+      "ranges": {
+        "<60": 83,
+        "60–<65": 4,
+        "65–<70": 0,
+        "≥70": 1
+      },
+      "verified_prices": 87,
+      "pass": 3,
+      "decisions": {
+        "BLOCKED": 85,
+        "PASS": 3
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 1,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "MS2": {
+      "n": 88,
+      "distinct_probabilities_12dp": 64,
+      "mean": 0.37102407574868823,
+      "max": 0.6631064914384094,
+      "ranges": {
+        "<60": 87,
+        "60–<65": 0,
+        "65–<70": 1,
+        "≥70": 0
+      },
+      "verified_prices": 87,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 88
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    }
+  },
+  "model": {
+    "STAT_VENUE5": {
+      "n": 128,
+      "distinct_probabilities_12dp": 30,
+      "mean": 0.4722713037749831,
+      "max": 0.7018429549483167,
+      "ranges": {
+        "<60": 123,
+        "60–<65": 4,
+        "65–<70": 0,
+        "≥70": 1
+      },
+      "verified_prices": 83,
+      "pass": 1,
+      "decisions": {
+        "BLOCKED": 127,
+        "PASS": 1
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 1,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "STAT_WORKLOAD": {
+      "n": 224,
+      "distinct_probabilities_12dp": 224,
+      "mean": 0.5134820838966389,
+      "max": 0.704722606809071,
+      "ranges": {
+        "<60": 130,
+        "60–<65": 71,
+        "65–<70": 21,
+        "≥70": 2
+      },
+      "verified_prices": 141,
+      "pass": 2,
+      "decisions": {
+        "BLOCKED": 222,
+        "PASS": 2
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 1,
+      "other_model_ge70_among_selected_below": 0
+    }
+  },
+  "date": {
+    "2026-11-27": {
+      "n": 44,
+      "distinct_probabilities_12dp": 32,
+      "mean": 0.48943192037935435,
+      "max": 0.6935694453783895,
+      "ranges": {
+        "<60": 36,
+        "60–<65": 6,
+        "65–<70": 2,
+        "≥70": 0
+      },
+      "verified_prices": 27,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 44
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "2026-11-28": {
+      "n": 136,
+      "distinct_probabilities_12dp": 99,
+      "mean": 0.4960203750665824,
+      "max": 0.704722606809071,
+      "ranges": {
+        "<60": 99,
+        "60–<65": 25,
+        "65–<70": 9,
+        "≥70": 3
+      },
+      "verified_prices": 88,
+      "pass": 2,
+      "decisions": {
+        "BLOCKED": 134,
+        "PASS": 2
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 2,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "2026-11-29": {
+      "n": 172,
+      "distinct_probabilities_12dp": 154,
+      "mean": 0.5027728963389426,
+      "max": 0.6912933123368615,
+      "ranges": {
+        "<60": 118,
+        "60–<65": 44,
+        "65–<70": 10,
+        "≥70": 0
+      },
+      "verified_prices": 109,
+      "pass": 1,
+      "decisions": {
+        "BLOCKED": 171,
+        "PASS": 1
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    }
+  },
+  "league": {
+    "be.1": {
+      "n": 36,
+      "distinct_probabilities_12dp": 35,
+      "mean": 0.4964018965193258,
+      "max": 0.7039316757864538,
+      "ranges": {
+        "<60": 27,
+        "60–<65": 7,
+        "65–<70": 1,
+        "≥70": 1
+      },
+      "verified_prices": 25,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 36
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "de.1": {
+      "n": 36,
+      "distinct_probabilities_12dp": 34,
+      "mean": 0.5171975604309816,
+      "max": 0.6935694453783895,
+      "ranges": {
+        "<60": 22,
+        "60–<65": 10,
+        "65–<70": 4,
+        "≥70": 0
+      },
+      "verified_prices": 18,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 36
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "de.2": {
+      "n": 16,
+      "distinct_probabilities_12dp": 15,
+      "mean": 0.4726381274209517,
+      "max": 0.6374171497786484,
+      "ranges": {
+        "<60": 14,
+        "60–<65": 2,
+        "65–<70": 0,
+        "≥70": 0
+      },
+      "verified_prices": 10,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 16
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "en.1": {
+      "n": 40,
+      "distinct_probabilities_12dp": 38,
+      "mean": 0.48675048313749547,
+      "max": 0.6616059453200624,
+      "ranges": {
+        "<60": 32,
+        "60–<65": 7,
+        "65–<70": 1,
+        "≥70": 0
+      },
+      "verified_prices": 28,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 40
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "es.1": {
+      "n": 32,
+      "distinct_probabilities_12dp": 30,
+      "mean": 0.4931610975852791,
+      "max": 0.6631064914384094,
+      "ranges": {
+        "<60": 22,
+        "60–<65": 8,
+        "65–<70": 2,
+        "≥70": 0
+      },
+      "verified_prices": 21,
+      "pass": 1,
+      "decisions": {
+        "BLOCKED": 31,
+        "PASS": 1
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "fr.1": {
+      "n": 36,
+      "distinct_probabilities_12dp": 36,
+      "mean": 0.5006149016406181,
+      "max": 0.6810776927701586,
+      "ranges": {
+        "<60": 25,
+        "60–<65": 9,
+        "65–<70": 2,
+        "≥70": 0
+      },
+      "verified_prices": 26,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 36
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "it.1": {
+      "n": 32,
+      "distinct_probabilities_12dp": 31,
+      "mean": 0.5091549583090027,
+      "max": 0.7018429549483167,
+      "ranges": {
+        "<60": 22,
+        "60–<65": 6,
+        "65–<70": 3,
+        "≥70": 1
+      },
+      "verified_prices": 21,
+      "pass": 1,
+      "decisions": {
+        "BLOCKED": 31,
+        "PASS": 1
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 1,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "nl.1": {
+      "n": 36,
+      "distinct_probabilities_12dp": 33,
+      "mean": 0.5065146584356318,
+      "max": 0.6651657198185537,
+      "ranges": {
+        "<60": 21,
+        "60–<65": 12,
+        "65–<70": 3,
+        "≥70": 0
+      },
+      "verified_prices": 20,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 36
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "nl.2": {
+      "n": 16,
+      "distinct_probabilities_12dp": 15,
+      "mean": 0.4836557891794021,
+      "max": 0.6651503493233447,
+      "ranges": {
+        "<60": 12,
+        "60–<65": 2,
+        "65–<70": 2,
+        "≥70": 0
+      },
+      "verified_prices": 9,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 16
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "no.1": {
+      "n": 28,
+      "distinct_probabilities_12dp": 28,
+      "mean": 0.5106215541827658,
+      "max": 0.704722606809071,
+      "ranges": {
+        "<60": 17,
+        "60–<65": 7,
+        "65–<70": 3,
+        "≥70": 1
+      },
+      "verified_prices": 14,
+      "pass": 1,
+      "decisions": {
+        "BLOCKED": 27,
+        "PASS": 1
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 1,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "pt.1": {
+      "n": 28,
+      "distinct_probabilities_12dp": 27,
+      "mean": 0.49168420711035926,
+      "max": 0.6430048583408827,
+      "ranges": {
+        "<60": 24,
+        "60–<65": 4,
+        "65–<70": 0,
+        "≥70": 0
+      },
+      "verified_prices": 21,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 28
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    },
+    "tr.1": {
+      "n": 16,
+      "distinct_probabilities_12dp": 14,
+      "mean": 0.4884419979474292,
+      "max": 0.632276979095091,
+      "ranges": {
+        "<60": 15,
+        "60–<65": 1,
+        "65–<70": 0,
+        "≥70": 0
+      },
+      "verified_prices": 11,
+      "pass": 0,
+      "decisions": {
+        "BLOCKED": 16
+      },
+      "ex_g": 0,
+      "final": 0,
+      "actual_ge70": 0,
+      "other_model_ge70_among_selected_below": 0
+    }
+  },
+  "candidates": [
+    {
+      "date": "2026-11-28",
+      "trt": "17:00",
+      "event_id": "401875081",
+      "match": "Frosinone – Parma",
+      "league": "it.1",
+      "market": "MS1",
+      "model": "STAT_VENUE5",
+      "probability": 0.7018429549483167,
+      "at_least_70": true,
+      "actual": 1,
+      "score": "3-0",
+      "decimal_odds": 1.3703703703703702,
+      "odds_lock": "VERIFIED_INPUT",
+      "odds_issues": [],
+      "decision": "BLOCKED",
+      "issues": [
+        "historical_samples:incomplete",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "ex_g_status": "BLOCKED",
+      "ex_g_probability": null,
+      "ex_final_allowed": false,
+      "source_commit": "8acadc45",
+      "missing_form_windows": {
+        "home": [
+          "venue_last10",
+          "previous_season_venue"
+        ],
+        "away": []
+      },
+      "model_eligibility": {
+        "STAT_FORM": [
+          "strength"
+        ],
+        "STAT_WORKLOAD": [
+          "strength"
+        ],
+        "STAT_VENUE5": [],
+        "A": [
+          "strength",
+          "external"
+        ],
+        "B": [
+          "strength",
+          "external"
+        ],
+        "C": [
+          "strength",
+          "external"
+        ]
+      },
+      "alternatives": {},
+      "workload_available": true
+    },
+    {
+      "date": "2026-11-28",
+      "trt": "18:00",
+      "event_id": "401878929",
+      "match": "KVC Westerlo – RAAL La Louvière",
+      "league": "be.1",
+      "market": "2.5_UST",
+      "model": "STAT_WORKLOAD",
+      "probability": 0.7039316757864538,
+      "at_least_70": true,
+      "actual": 0,
+      "score": "0-2",
+      "decimal_odds": 1.7407407407407407,
+      "odds_lock": "VERIFIED_INPUT",
+      "odds_issues": [],
+      "decision": "BLOCKED",
+      "issues": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "ex_g_status": "BLOCKED",
+      "ex_g_probability": null,
+      "ex_final_allowed": false,
+      "source_commit": "8acadc45",
+      "missing_form_windows": {
+        "home": [],
+        "away": []
+      },
+      "model_eligibility": {
+        "STAT_FORM": [],
+        "STAT_WORKLOAD": [],
+        "STAT_VENUE5": [],
+        "A": [
+          "external"
+        ],
+        "B": [
+          "external"
+        ],
+        "C": [
+          "external"
+        ]
+      },
+      "alternatives": {
+        "STAT_FORM": 0.6760153865022304,
+        "STAT_VENUE5": 0.5971835789725873
+      },
+      "workload_available": true
+    },
+    {
+      "date": "2026-11-28",
+      "trt": "20:00",
+      "event_id": "401843497",
+      "match": "Rosenborg – Molde",
+      "league": "no.1",
+      "market": "2.5_UST",
+      "model": "STAT_WORKLOAD",
+      "probability": 0.704722606809071,
+      "at_least_70": true,
+      "actual": 1,
+      "score": "2-1",
+      "decimal_odds": null,
+      "odds_lock": "BLOCKED",
+      "odds_issues": [
+        "odds:missing"
+      ],
+      "decision": "BLOCKED",
+      "issues": [
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "ex_g_status": "BLOCKED",
+      "ex_g_probability": null,
+      "ex_final_allowed": false,
+      "source_commit": "8acadc45",
+      "missing_form_windows": {
+        "home": [],
+        "away": []
+      },
+      "model_eligibility": {
+        "STAT_FORM": [],
+        "STAT_WORKLOAD": [],
+        "STAT_VENUE5": [],
+        "A": [
+          "external"
+        ],
+        "B": [
+          "external"
+        ],
+        "C": [
+          "external"
+        ]
+      },
+      "alternatives": {
+        "STAT_FORM": 0.675042945665998,
+        "STAT_VENUE5": 0.6155076010724904
+      },
+      "workload_available": true
+    }
+  ],
+  "all": {
+    "n": 352,
+    "distinct_probabilities_12dp": 254,
+    "mean": 0.4984963456705822,
+    "max": 0.704722606809071,
+    "ranges": {
+      "<60": 253,
+      "60–<65": 75,
+      "65–<70": 21,
+      "≥70": 3
+    },
+    "verified_prices": 224,
+    "pass": 3,
+    "decisions": {
+      "BLOCKED": 349,
+      "PASS": 3
+    },
+    "ex_g": 0,
+    "final": 0,
+    "actual_ge70": 2,
+    "other_model_ge70_among_selected_below": 0
+  },
+  "blockers": {
+    "ingestion:blocked": 352,
+    "second_source:unverified": 352,
+    "exg:uncalibrated": 352,
+    "context:unverified": 352,
+    "odds_lock:blocked": 128,
+    "historical_samples:incomplete": 124,
+    "odds_lock:pass_1_19_or_lower": 3
+  },
+  "venue5_missing_sample_teams": {
+    "venue_last10": 30,
+    "previous_season_venue": 32
+  },
+  "venue5_workload_missing_fixtures": 3
+}
