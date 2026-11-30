@@ -1,0 +1,12 @@
+{
+  "status": "AWAITING_96H_WINDOW",
+  "days_trt": ["2026-12-04", "2026-12-05", "2026-12-06"],
+  "arms": {
+    "old": "Existing production research input flow, same code and weights",
+    "expanded": "Identical flow plus verified same-league, directed-team venue history sealed before the shared cutoff"
+  },
+  "sealing": "Use identical fixture universe and shared observation cutoff inside 96h. Preserve final live evidence 48h limit. Separate immutable archives for each arm, with evidence and seals before kickoff. Match keys are competition, event id, directed team ids and kickoff. Preserve exclusions instead of imputing missing form.",
+  "measure": "Compute per-market full model coverage, >=70 count and average probability before results. Once official results are available, compare >=70 hit rates and Brier and log-loss on the same verified fixtures. Store nonintersection coverage separately. Increased candidate count alone cannot establish improvement.",
+  "scheduled": false,
+  "frozen_btts_protocol_change": false
+}
