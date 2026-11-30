@@ -1,0 +1,16 @@
+{
+  "kind": "PROSPECTIVE_RESEARCH_FREEZE",
+  "treatment": "Identical independent-Poisson inputs, with one pregame same-league team-margin difference added to the logit of the expected home-goal share. Coefficient frozen at 0.35. Expected total goals preserved.",
+  "comparator": "Base independent EX Poisson with coefficient zero, same fixtures and inputs, including the same directed form windows and the same cutoff.",
+  "market": "Only same-provider timestamped full 1/X/2, proportional no-vig. Market is a comparator on the available paired subset, never a model input or sample filter for the principal model comparison.",
+  "disjointness": "27–29 November is hypothesis-only. Development used dates before Nov 27. Do not select, adjust or rank with forward results once this is sealed.",
+  "eligibility": "Approved fixtures in the existing 96h research window, with complete same-league venue form on both sides and pre-kickoff sealed evidence. EX FINAL 48h restrictions are unaffected.",
+  "outcomes": "Join on competition, event ID, team IDs in order and kickoff, and official 90-minute score with separate provider corroboration when available. Use one earliest valid forecast per fixture.",
+  "endpoint": "Assess after at least 100 shared verified fixtures and 8 completed TRT ISO weeks. Disclose pending and exclusions. Report classwise Brier, binary log-loss and ECE10 plus multiclass Brier and log-loss. Report >=70 win coverage and mean probability, realized and Wilson 95% interval; use paired whole-week 99% intervals for loss differences and block intervals for high-band reliability where supported.",
+  "success": "More >=70 wins than the reference, with observed >=70 reliability supported by uncertainty intervals and no material overconfidence. Both paired upper loss difference bounds must be <=0 for multiclass Brier and log-loss. Include classwise metrics and market subgroup separately.",
+  "price_value": "EV only on approved calibrated probabilities plus verified prices. For research probabilities record price spread as a research indicator. PASS <=1.19 remains separate.",
+  "production": false,
+  "data_experiment": "Separate experiment under 42db3116. Hold model settings fixed and use shared pregame cutoff. Do not feed that experiment different models to manufacture an input effect.",
+  "btts_freeze_changed": false,
+  "status": "MODEL_FROZEN_NO_ELIGIBLE_WEEKEND_FIXTURES"
+}
