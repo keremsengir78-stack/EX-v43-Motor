@@ -1,0 +1,14 @@
+{
+  "status": "PENDING_PROSPECTIVE_RESULTS",
+  "excluded_tuning_and_success_sample": "2026-11-27 through 2026-11-29 Europe/Istanbul",
+  "frozen_challenger": "side_calibration",
+  "candidate_choice": "Lowest validation log-loss among the two challengers, with Brier as tie-breaker. Existing EX retains priority.",
+  "match_universe": "Approved fixtures with full Poisson form and at least 30 historically observed league results. Predictor captures before kickoff. No filter based on odds or outcomes.",
+  "pairing": "One forecast per event, earliest valid seal. Require matching competition, provider event, directed team IDs, kickoff and verified regulation score. Preserve exclusions and postponed fixtures separately.",
+  "forward_covariates": "Allow additional earlier results only when captured and available before their forecast, with strict finish times or conservative final-observation bounds. Never refit frozen coefficients.",
+  "evaluation": "Compare fixed EX, observed historical league rate and frozen challenger on identical verified forecast events. Measure home and away to score on all eligible teams. Report Brier, log-loss, ECE10, counts and mean probabilities and observed hit rates in [0.65,0.70) and [0.70,1]. Report coverage over all paired verified events, keeping pending cases visible.",
+  "endpoint": "First completed weekly block once at least 100 paired verified events and 8 distinct ISO weeks in TRT are available. No outcome-driven candidate changes.",
+  "intervals": "Paired whole-week bootstrap, deterministic seed 43, 2000 resamples, 99% two-sided empirical interval. Report differences versus each reference. Compare observed rate and forecast rate among candidate high predictions with whole-week blocks when those have adequate support.",
+  "success": "Both upper difference bounds for Brier and log-loss versus both references must be at most zero. Candidate >=70% coverage must exceed EX with evidence that observed rate meets 70% and without demonstrable overconfidence in the high band. Inconclusive support is pending; no candidate quota and no production approval.",
+  "production_effect": "NONE"
+}
