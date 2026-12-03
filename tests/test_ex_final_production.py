@@ -1,12 +1,18 @@
 """Synthetic acceptance only. No production registration is installed."""
 from copy import deepcopy
 from datetime import date, timedelta
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
 from ex_calibrator_registry import MODEL_VERSION, mapping, validate_registration
 from ex_daily_research import daily_analysis
-from ex_history_archive import utc
+from ex_decision import MARKETS
+from ex_history_archive import HistoryArchive, utc
+from ex_production_calibration_samples import sample_progress, settled_production_samples
+from run_ex_prospective_pipeline import settle
 from ex_out_of_sample_audit import audit_out_of_sample
 
 
@@ -76,7 +82,51 @@ class ProductionFinalTests(unittest.TestCase):
             inputs = {**params, "quotes": [quote], "by_team": history, **changes}
             return daily_analysis(fixture, None, None, cutoff, **inputs)
 
-        self.assertIn("exg:uncalibrated", run()["auto_control_by_market"]["MS1"]["issues"])
+        # Start from the actual daily decision, then settle the sealed sample through
+        # the same raw-summary and official-review checks as a regular result run.
+        calibration_parts = {feature: {**parts[feature], "score": value}
+                             for feature, value in zip(parts, (.8, .6, .4), strict=True)}
+        with patch.dict("ex_decision._APPROVED_CALIBRATORS", {}, clear=True):
+            daily = run(quotes=[], component_review={**params["component_review"],
+                                                     "markets": dict.fromkeys(MARKETS, calibration_parts)})
+        for market in MARKETS:
+            score = daily["markets"]["markets"][market]
+            self.assertEqual(.66, score["weighted_score"])
+            self.assertIsNone(score["ex_g"]["probability"])
+            self.assertIn("exg:uncalibrated", daily["auto_control_by_market"][market]["issues"])
+        self.assertEqual([], daily["final_markets"])
+
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            pack = root / "packs/1"
+            pack.mkdir(parents=True)
+            sealed, completed = cutoff + timedelta(minutes=1), kickoff + timedelta(hours=2)
+            (pack / "receipt.json").write_text(json.dumps({"name": "ex-prospective-forecasts",
+                                                           "created_at": sealed.isoformat()}))
+            (pack / "daily-analysis.json").write_text(json.dumps([daily]))
+            target = {"event_id": fixture["event_id"], "league": fixture["league"], "season": 2026,
+                      "teams": fixture["team_ids"], "names": {"home": fixture["home"], "away": fixture["away"]},
+                      "kickoff": fixture["kickoff_at"], "forecast_at": cutoff.isoformat(),
+                      "kind": "PROSPECTIVE_VENUE5_RESEARCH"}
+            competitors = [{"homeAway": side, "team": {"id": club}, "score": goals}
+                           for (side, club), goals in zip(fixture["team_ids"].items(), (2, 1), strict=True)]
+            match = {"id": fixture["event_id"], "date": fixture["kickoff_at"], "competitors": competitors,
+                     "status": {"type": {"state": "post", "name": "STATUS_FULL_TIME", "completed": True}}}
+            raw = json.dumps({"header": {"id": fixture["event_id"], "competitions": [match]}}).encode()
+            official = {"league": "UEL", "date": fixture["date"], "home": fixture["home"], "away": fixture["away"],
+                        "source": "https://www.uefa.com/synthetic-result", "scope": "REVIEWED_OFFICIAL_RESULT",
+                        "verified_at": completed.isoformat(), "score": [2, 1]}
+            archive = HistoryArchive(root / "raw-results", 1, fetch=lambda _: raw, clock=lambda: completed)
+            results, provisional, pending = settle([target], archive, sealed, [official])
+            self.assertEqual((1, [], []), (len(results), provisional, pending))
+            audit_at = completed + timedelta(days=8)
+            samples = settled_production_samples(root / "packs", results, audit_at)
+            self.assertEqual(set(MARKETS), {r["market"] for r in samples})
+            self.assertEqual({.66}, {r["weighted_score"] for r in samples})
+            self.assertEqual({"2.5_UST": 1, "KG_VAR": 1, "MS1": 1, "MS2": 0},
+                             {r["market"]: r["outcome"] for r in samples})
+            self.assertTrue(all(v["eligible_samples"] == v["completed_trt_weeks"] == 1
+                                for v in sample_progress(samples, audit_at).values()))
         with patch.dict("ex_decision._APPROVED_CALIBRATORS", {"MS1": registration()}, clear=True):
             self.assertEqual(["MS1"], run()["final_markets"])
             early_quote = {**quote, "observed_at": (kickoff - timedelta(hours=49)).isoformat()}
