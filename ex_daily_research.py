@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 
 from ex_auto_control import auto_control
 from ex_cross_verify import norm
+from ex_calibrator_registry import MODEL_VERSION
 from ex_decision import MARKETS, assess_market_value, assess_markets
 from ex_research_components import score_components, weather_vector
 from ex_fixture_odds import check_fixture, check_odds
@@ -338,7 +339,8 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
                                    quote=selected_quotes[market])
               for market, value in values_by_market.items()}
     finals = [market for market, result in checks.items() if result["ex_final_allowed"]]
-    return {"fixture": fixture, "as_of": time, "venue5_research": window,
+    return {"fixture": fixture, "as_of": time, "production_score_model_version": MODEL_VERSION,
+            "venue5_research": window,
             "domestic_research": baseline, "domestic_diagnostics": domestic_diagnostics, "markets": decisions, "market_values": values_by_market,
             "observed_inputs": {**(observations or {}), "prematch_weather_forecast": weather,
                                 "dated_domestic_scores": recent_domestic_scores(fixture, snapshot, as_of)},

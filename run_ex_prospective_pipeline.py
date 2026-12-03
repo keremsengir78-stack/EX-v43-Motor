@@ -927,6 +927,11 @@ def main():
             from ex_performance_v1 import settled_daily_pairs
 
             report["performance_v1"] = settled_daily_pairs(args.packs, corroborated + verified_tracking)
+            from ex_production_calibration_samples import sample_progress, settled_production_samples
+
+            production_samples = settled_production_samples(args.packs, corroborated + verified_tracking, current)
+            atomic_write(args.output_dir / "production-calibration-samples.jsonl", jsonl(production_samples))
+            report["production_calibration_progress"] = sample_progress(production_samples, current)
     has_final = report.get("final_markets", 0) > 0
     report.update({"generated_at": current.isoformat(), "production_allowed": has_final,
                    "ex_final_allowed": has_final})
