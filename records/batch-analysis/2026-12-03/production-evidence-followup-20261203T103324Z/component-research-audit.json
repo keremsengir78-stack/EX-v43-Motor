@@ -1,0 +1,503 @@
+{
+  "archive_matches": 7794,
+  "approved_matches": 5996,
+  "examples": 2324,
+  "by_league": {
+    "tr.1": 414,
+    "en.1": 492,
+    "de.1": 396,
+    "de.2": 414,
+    "es.1": 509,
+    "it.1": 500,
+    "fr.1": 404,
+    "nl.1": 425,
+    "nl.2": 540,
+    "pt.1": 404,
+    "be.1": 420,
+    "no.1": 456,
+    "UCL": 273,
+    "UEL": 225,
+    "UECL": 124
+  },
+  "components": {
+    "team_strength": {
+      "eligible": 505,
+      "markets": {
+        "2.5_UST": {
+          "candidate": {
+            "brier": 0.25729833376137795,
+            "ece_10_equal_width": 0.14530400059684562
+          },
+          "reference": {
+            "brier": 0.27161073825503357,
+            "ece_10_equal_width": 0.17516778523489931
+          },
+          "weekly_delta_brier_99pct": null,
+          "validation": {
+            "candidate": {
+              "brier": 0.247522146666751,
+              "ece_10_equal_width": 0.08893020484172076
+            },
+            "reference": {
+              "brier": 0.2613186813186813,
+              "ece_10_equal_width": 0.13846153846153847
+            },
+            "weekly_delta_brier_99pct": null
+          }
+        },
+        "KG_VAR": {
+          "candidate": {
+            "brier": 0.257027531129789,
+            "ece_10_equal_width": 0.07365461054957077
+          },
+          "reference": {
+            "brier": 0.2734228187919463,
+            "ece_10_equal_width": 0.1302013422818792
+          },
+          "weekly_delta_brier_99pct": null,
+          "validation": {
+            "candidate": {
+              "brier": 0.26817918987151873,
+              "ece_10_equal_width": 0.13260011511352182
+            },
+            "reference": {
+              "brier": 0.2854945054945055,
+              "ece_10_equal_width": 0.1758241758241758
+            },
+            "weekly_delta_brier_99pct": null
+          }
+        },
+        "MS1": {
+          "candidate": {
+            "brier": 0.22484837529285168,
+            "ece_10_equal_width": 0.07699231059860229
+          },
+          "reference": {
+            "brier": 0.23348993288590605,
+            "ece_10_equal_width": 0.09865771812080536
+          },
+          "weekly_delta_brier_99pct": null,
+          "validation": {
+            "candidate": {
+              "brier": 0.2301932221795553,
+              "ece_10_equal_width": 0.046361437287465584
+            },
+            "reference": {
+              "brier": 0.24302197802197803,
+              "ece_10_equal_width": 0.10274725274725274
+            },
+            "weekly_delta_brier_99pct": null
+          }
+        },
+        "MS2": {
+          "candidate": {
+            "brier": 0.21079564518538976,
+            "ece_10_equal_width": 0.07097161517486905
+          },
+          "reference": {
+            "brier": 0.22100671140939598,
+            "ece_10_equal_width": 0.09865771812080537
+          },
+          "weekly_delta_brier_99pct": null,
+          "validation": {
+            "candidate": {
+              "brier": 0.2121962501075733,
+              "ece_10_equal_width": 0.03703356005020092
+            },
+            "reference": {
+              "brier": 0.22335164835164836,
+              "ece_10_equal_width": 0.08406593406593407
+            },
+            "weekly_delta_brier_99pct": null
+          }
+        }
+      },
+      "by_league": {
+        "nl.1": 73,
+        "pt.1": 71,
+        "es.1": 83,
+        "en.1": 74,
+        "fr.1": 71,
+        "it.1": 78,
+        "de.1": 55
+      },
+      "status": "RESEARCH_EVALUATED",
+      "splits": {
+        "train": 174,
+        "validation": 182,
+        "test": 149
+      },
+      "latest_training_finish": "2026-09-17T18:59:48+00:00"
+    },
+    "match_conditions": {
+      "eligible": 2021,
+      "markets": {
+        "2.5_UST": {
+          "candidate": {
+            "brier": 0.24463191418155714,
+            "ece_10_equal_width": 0.059800734916976954
+          },
+          "reference": {
+            "brier": 0.24213199068653068,
+            "ece_10_equal_width": 0.0537513356040137
+          },
+          "weekly_delta_brier_99pct": [
+            -0.006632401785343299,
+            0.016851598933207774
+          ],
+          "validation": {
+            "candidate": {
+              "brier": 0.24780026151031348,
+              "ece_10_equal_width": 0.01843326940850656
+            },
+            "reference": {
+              "brier": 0.25689284757037856,
+              "ece_10_equal_width": 0.08434631175124511
+            },
+            "weekly_delta_brier_99pct": [
+              -0.03264013750029516,
+              0.01783816776329645
+            ]
+          },
+          "strength_with_workload_offset": {
+            "validation": {
+              "reference": {
+                "brier": 0.25689284757037856,
+                "ece_10_equal_width": 0.08434631175124511
+              },
+              "candidate": {
+                "brier": 0.2574880870746412,
+                "ece_10_equal_width": 0.0935501452216216
+              },
+              "calibration_only": {
+                "brier": 0.2570688771197442,
+                "ece_10_equal_width": 0.08796942007305411
+              },
+              "weekly_delta_vs_calibration_99pct": [
+                -0.000697877389937331,
+                0.001347266596810136
+              ],
+              "weekly_delta_brier_99pct": [
+                -0.0007467565817088086,
+                0.001987276130234867
+              ]
+            },
+            "test": {
+              "reference": {
+                "brier": 0.24213199068653068,
+                "ece_10_equal_width": 0.0537513356040137
+              },
+              "candidate": {
+                "brier": 0.24290397112573178,
+                "ece_10_equal_width": 0.058485374884298294
+              },
+              "calibration_only": {
+                "brier": 0.24243301673484427,
+                "ece_10_equal_width": 0.05755598364905873
+              },
+              "weekly_delta_vs_calibration_99pct": [
+                -0.0014619280192840745,
+                0.0023481712265899534
+              ],
+              "weekly_delta_brier_99pct": [
+                -0.0017974208737442968,
+                0.0027484349074415417
+              ]
+            },
+            "production_allowed": false
+          }
+        },
+        "KG_VAR": {
+          "candidate": {
+            "brier": 0.24497945844361516,
+            "ece_10_equal_width": 0.03871771632010326
+          },
+          "reference": {
+            "brier": 0.26024832968497164,
+            "ece_10_equal_width": 0.09894087272875084
+          },
+          "weekly_delta_brier_99pct": [
+            -0.0294771791549425,
+            0.0074506395930799135
+          ],
+          "validation": {
+            "candidate": {
+              "brier": 0.24669319119772964,
+              "ece_10_equal_width": 0.03442269882030231
+            },
+            "reference": {
+              "brier": 0.25533301257121227,
+              "ece_10_equal_width": 0.10185559967694172
+            },
+            "weekly_delta_brier_99pct": [
+              -0.022160652759648264,
+              0.0035484174326449484
+            ]
+          },
+          "strength_with_workload_offset": {
+            "validation": {
+              "reference": {
+                "brier": 0.25533301257121227,
+                "ece_10_equal_width": 0.10185559967694172
+              },
+              "candidate": {
+                "brier": 0.25502010149660415,
+                "ece_10_equal_width": 0.10911794792143147
+              },
+              "calibration_only": {
+                "brier": 0.255569735542776,
+                "ece_10_equal_width": 0.1014454626085559
+              },
+              "weekly_delta_vs_calibration_99pct": [
+                -0.005089778518118318,
+                0.0040196778106802175
+              ],
+              "weekly_delta_brier_99pct": [
+                -0.0048960989231093995,
+                0.004404329737327776
+              ]
+            },
+            "test": {
+              "reference": {
+                "brier": 0.26024832968497164,
+                "ece_10_equal_width": 0.09894087272875084
+              },
+              "candidate": {
+                "brier": 0.2593205237304461,
+                "ece_10_equal_width": 0.10465817538970658
+              },
+              "calibration_only": {
+                "brier": 0.26038537353542396,
+                "ece_10_equal_width": 0.11032730313473892
+              },
+              "weekly_delta_vs_calibration_99pct": [
+                -0.004560212775616007,
+                0.0029078679534144765
+              ],
+              "weekly_delta_brier_99pct": [
+                -0.0041488569556214095,
+                0.0025820632810625646
+              ]
+            },
+            "production_allowed": false
+          }
+        },
+        "MS1": {
+          "candidate": {
+            "brier": 0.23383155202851805,
+            "ece_10_equal_width": 0.05119772340029861
+          },
+          "reference": {
+            "brier": 0.21530427348043893,
+            "ece_10_equal_width": 0.03333325535944904
+          },
+          "weekly_delta_brier_99pct": [
+            0.006612494888139227,
+            0.03470606532687114
+          ],
+          "validation": {
+            "candidate": {
+              "brier": 0.24570492551045495,
+              "ece_10_equal_width": 0.017618614357100812
+            },
+            "reference": {
+              "brier": 0.2423687095711139,
+              "ece_10_equal_width": 0.09212937661716097
+            },
+            "weekly_delta_brier_99pct": [
+              -0.016024521087659133,
+              0.023605447946669633
+            ]
+          },
+          "strength_with_workload_offset": {
+            "validation": {
+              "reference": {
+                "brier": 0.2423687095711139,
+                "ece_10_equal_width": 0.09212937661716097
+              },
+              "candidate": {
+                "brier": 0.2427547891786089,
+                "ece_10_equal_width": 0.07032600013603967
+              },
+              "calibration_only": {
+                "brier": 0.24234907561353944,
+                "ece_10_equal_width": 0.08826699181253704
+              },
+              "weekly_delta_vs_calibration_99pct": [
+                -0.001143226713187499,
+                0.0020639598916037654
+              ],
+              "weekly_delta_brier_99pct": [
+                -0.0011751970777426552,
+                0.0020244146744858565
+              ]
+            },
+            "test": {
+              "reference": {
+                "brier": 0.21530427348043893,
+                "ece_10_equal_width": 0.03333325535944904
+              },
+              "candidate": {
+                "brier": 0.21298492769638622,
+                "ece_10_equal_width": 0.029658167343859263
+              },
+              "calibration_only": {
+                "brier": 0.21530496753283346,
+                "ece_10_equal_width": 0.026920269465788148
+              },
+              "weekly_delta_vs_calibration_99pct": [
+                -0.004651171997996967,
+                0.0007994337407984467
+              ],
+              "weekly_delta_brier_99pct": [
+                -0.004684714614207037,
+                0.0008485481714704078
+              ]
+            },
+            "production_allowed": false
+          }
+        },
+        "MS2": {
+          "candidate": {
+            "brier": 0.23091951564841487,
+            "ece_10_equal_width": 0.08306403613706245
+          },
+          "reference": {
+            "brier": 0.20976611431889555,
+            "ece_10_equal_width": 0.05126980845032499
+          },
+          "weekly_delta_brier_99pct": [
+            0.00684322611406304,
+            0.03438245459145417
+          ],
+          "validation": {
+            "candidate": {
+              "brier": 0.21043496983043025,
+              "ece_10_equal_width": 0.009214182792608749
+            },
+            "reference": {
+              "brier": 0.21456112489785775,
+              "ece_10_equal_width": 0.07170727329833534
+            },
+            "weekly_delta_brier_99pct": [
+              -0.017179587701147872,
+              0.011293528915760522
+            ]
+          },
+          "strength_with_workload_offset": {
+            "validation": {
+              "reference": {
+                "brier": 0.21456112489785775,
+                "ece_10_equal_width": 0.07170727329833534
+              },
+              "candidate": {
+                "brier": 0.21455430172831977,
+                "ece_10_equal_width": 0.06611053707050231
+              },
+              "calibration_only": {
+                "brier": 0.2144749132768124,
+                "ece_10_equal_width": 0.07222961604764797
+              },
+              "weekly_delta_vs_calibration_99pct": [
+                -0.0006702043665017854,
+                0.0008025343253344179
+              ],
+              "weekly_delta_brier_99pct": [
+                -0.0009456230764577077,
+                0.0007506154700783869
+              ]
+            },
+            "test": {
+              "reference": {
+                "brier": 0.20976611431889555,
+                "ece_10_equal_width": 0.05126980845032499
+              },
+              "candidate": {
+                "brier": 0.20768744718201446,
+                "ece_10_equal_width": 0.052727093414358134
+              },
+              "calibration_only": {
+                "brier": 0.20997095279647165,
+                "ece_10_equal_width": 0.05595695147544671
+              },
+              "weekly_delta_vs_calibration_99pct": [
+                -0.004381459653640249,
+                -0.000533643223082354
+              ],
+              "weekly_delta_brier_99pct": [
+                -0.003949500526604526,
+                -0.000392527374044205
+              ]
+            },
+            "production_allowed": false
+          }
+        }
+      },
+      "by_league": {
+        "es.1": 330,
+        "nl.1": 253,
+        "fr.1": 246,
+        "it.1": 331,
+        "en.1": 332,
+        "pt.1": 251,
+        "de.1": 242,
+        "UCL": 20,
+        "UEL": 12,
+        "UECL": 4
+      },
+      "status": "RESEARCH_EVALUATED",
+      "splits": {
+        "train": 1130,
+        "validation": 460,
+        "test": 431
+      },
+      "latest_training_finish": "2026-04-09T20:53:06+00:00"
+    },
+    "external_factors": {
+      "eligible": 0,
+      "markets": {},
+      "by_league": {},
+      "status": "INSUFFICIENT_TIMESTAMPED_INPUTS_OR_SAMPLE"
+    }
+  },
+  "coefficients": {
+    "team_strength": {},
+    "match_conditions": {
+      "2.5_UST": [
+        -0.05454557975142635,
+        0.2405375379478231,
+        0.025387958383678903,
+        -0.10258781229901932,
+        0.32662047091371266
+      ],
+      "KG_VAR": [
+        0.32648552806232006,
+        0.5305084438504956,
+        -0.3455658020903531,
+        -0.6443920054444311,
+        -0.029505849106963442
+      ],
+      "MS1": [
+        -0.30190013212117756,
+        -0.4268265100124704,
+        0.9801778245600405,
+        0.4271988652744572,
+        -0.8707671095874365
+      ],
+      "MS2": [
+        -0.7735049007452913,
+        0.29004784312846926,
+        -1.0515505389079838,
+        -0.22135868846826018,
+        0.8206340864876432
+      ]
+    }
+  },
+  "external_coverage": {
+    "sealed_fixture_forecasts": 0,
+    "examples_without_exact_fixture_weather": 2324
+  },
+  "scope": "RETROSPECTIVE_RESEARCH",
+  "production_allowed": false,
+  "ex_final_allowed": false
+}

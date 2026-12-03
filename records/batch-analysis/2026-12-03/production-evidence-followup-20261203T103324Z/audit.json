@@ -1,0 +1,151 @@
+{
+  "code": "303ee36590b178f4c8da5ea4b110fc040a647fd9",
+  "fixtures": 1,
+  "markets": [
+    {
+      "event": "401878749",
+      "match": "Tottenham Hotspur – Fulham",
+      "kickoff_trt": "2026-12-03T23:00:00+03:00",
+      "market": "2.5_UST",
+      "model": "DOMESTIC_POISSON",
+      "before": 0.364960691019223,
+      "after": 0.364960691019223,
+      "verified_prices": [
+        1.8695652173913042
+      ],
+      "status": "BLOCKED",
+      "exg": null,
+      "final": false,
+      "blockers": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "calibration_eligible": false
+    },
+    {
+      "event": "401878749",
+      "match": "Tottenham Hotspur – Fulham",
+      "kickoff_trt": "2026-12-03T23:00:00+03:00",
+      "market": "KG_VAR",
+      "model": "DOMESTIC_POISSON",
+      "before": 0.42324134437239314,
+      "after": 0.42324134437239314,
+      "verified_prices": [],
+      "status": "BLOCKED",
+      "exg": null,
+      "final": false,
+      "blockers": [
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "calibration_eligible": false
+    },
+    {
+      "event": "401878749",
+      "match": "Tottenham Hotspur – Fulham",
+      "kickoff_trt": "2026-12-03T23:00:00+03:00",
+      "market": "MS1",
+      "model": "DOMESTIC_POISSON",
+      "before": 0.44870905706043,
+      "after": 0.44870905706043,
+      "verified_prices": [
+        1.7692307692307692
+      ],
+      "status": "BLOCKED",
+      "exg": null,
+      "final": false,
+      "blockers": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "calibration_eligible": false
+    },
+    {
+      "event": "401878749",
+      "match": "Tottenham Hotspur – Fulham",
+      "kickoff_trt": "2026-12-03T23:00:00+03:00",
+      "market": "MS2",
+      "model": "DOMESTIC_POISSON",
+      "before": 0.26292110515396644,
+      "after": 0.26292110515396644,
+      "verified_prices": [
+        4.6
+      ],
+      "status": "BLOCKED",
+      "exg": null,
+      "final": false,
+      "blockers": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "calibration_eligible": false
+    }
+  ],
+  "gate_by_fixture": {
+    "401878749": {
+      "ingestion": false,
+      "second_source": false,
+      "context": false
+    }
+  },
+  "gate_counts": {
+    "ingestion": 0,
+    "second_source": 0,
+    "context": 0
+  },
+  "multiple_gates": [],
+  "production_calibration_eligible_markets": 0,
+  "production_calibration": {
+    "2.5_UST": {
+      "independent_samples": 0,
+      "complete_trt_weeks": 0
+    },
+    "KG_VAR": {
+      "independent_samples": 0,
+      "complete_trt_weeks": 0
+    },
+    "MS1": {
+      "independent_samples": 0,
+      "complete_trt_weeks": 0
+    },
+    "MS2": {
+      "independent_samples": 0,
+      "complete_trt_weeks": 0
+    }
+  },
+  "form_unique_events": 61,
+  "candidate_official_reports_with_score_agreement": 2,
+  "evidence_attempts": {
+    "bulk": {
+      "source": "https://fantasy.premierleague.com/api/fixtures/",
+      "status": "PROXY_HTTP_403",
+      "missing": "machine-readable official results for batch comparison"
+    },
+    "context": [
+      {
+        "team": "Tottenham",
+        "source": "https://www.tottenhamhotspur.com/news/1269734/spurs-vs-fulham-every-word-of-roberto-de-zerbis-pre-match-press-conference",
+        "observation": "Manager discussed absences and routine rotation",
+        "missing": "replayable raw source with verified publication time",
+        "status": "SEARCH_VISIBLE_PREVIOUS_RAW_HTTP_403"
+      },
+      {
+        "team": "Fulham",
+        "source": "https://www.fulhamfc.com/news/2026/december/02/matchday-preview-spurs/",
+        "observation": "Club preview lists injuries",
+        "missing": "replayable raw source with verified publication time and Fulham rotation evidence",
+        "status": "SEARCH_VISIBLE_PREVIOUS_RAW_HTTP_403"
+      }
+    ]
+  },
+  "prior": "96afa6a9"
+}
