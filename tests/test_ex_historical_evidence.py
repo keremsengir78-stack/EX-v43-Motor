@@ -39,9 +39,20 @@ class HistoricalEvidenceTests(unittest.TestCase):
                 "completed_match_count_14d_archived": 1}
         workload = {"home": load, "away": load}
         cutoff = utc("2026-11-27T18:00:00Z")
-        replay = Mock()
+        replay = Mock(return_value=(b"archive", utc(source["retrieved_at"])))
         self.assertEqual("CONTEXT_CROSS_VERIFIED", reviewed_context(bundle, fixture, workload, cutoff, replay)["status"])
         self.assertEqual(4, replay.call_count)
+        equivalent = {**fixture, "kickoff_at": "2026-11-27T20:00:00+00:00"}
+        self.assertIsNotNone(reviewed_context(bundle, equivalent, workload, cutoff, replay))
+        wrong = {**fixture, "team_ids": {"home": "2", "away": "1"}}
+        self.assertIsNone(reviewed_context(bundle, wrong, workload, cutoff, replay))
+        late = {**entry, "source": {**source, "retrieved_at": "2026-11-27T18:01:00Z"}}
+        side = {**bundle["teams"]["home"], "rotation": late}
+        self.assertIsNone(reviewed_context({**bundle, "teams": {**bundle["teams"], "home": side}},
+                                           fixture, workload, cutoff, replay))
+        replay.return_value = (b"archive", utc("2026-11-27T18:01:00Z"))
+        self.assertIsNone(reviewed_context(bundle, fixture, workload, cutoff, replay))
+        replay.return_value = (b"archive", utc(source["retrieved_at"]))
         self.assertIsNone(reviewed_context(bundle, fixture, {"home": load}, cutoff, replay))
         inflated = {**load, "rest_hours_since_archived_full_time_capped_at_336": 47}
         self.assertIsNone(reviewed_context(bundle, fixture, {**workload, "home": inflated}, cutoff, replay))
