@@ -25,6 +25,24 @@ class HistoricalEvidenceTests(unittest.TestCase):
         conflict = {**row, "official_score": [2, 0]}
         self.assertEqual([], compare_results([primary], [fixture], [row, conflict])[0])
 
+    def test_dfl_display_names_recover_exact_oriented_form_fixture(self):
+        kickoff = "2026-05-17T13:30:00Z"
+        primary = {"event_id": "747328", "competition": "ger.2", "kickoff": utc(kickoff),
+                   "teams": {"home": "2506", "away": "129"}, "score": (6, 1),
+                   "finished": utc("2026-05-18T00:00:00Z"), "source_sha256": "a" * 64}
+        fixture = {"league": "de.2", "names": {"home": "Arminia Bielefeld", "away": "Hertha Berlin"},
+                   "teams": primary["teams"]}
+        official = {"league": "de.2", "date": "2026-05-17", "kickoff_at": kickoff,
+                    "home": "DSC Arminia Bielefeld", "away": "Hertha BSC", "official_score": [6, 1],
+                    "raw_evidence": {"url": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34",
+                                     "sha256": "b" * 64, "retrieved_at": "2026-05-18T00:00:00Z"}}
+        matched, _ = compare_results([primary], [fixture], [official])
+        self.assertEqual(["747328"], [row["event_id"] for row in matched])
+        self.assertEqual("EXACT_OFFICIAL_SCORE_AGREEMENT_LINEAGE_UNCERTIFIED", matched[0]["scope"])
+        for wrong in ({"home": "Hertha BSC", "away": "DSC Arminia Bielefeld"},
+                      {"kickoff_at": "2026-05-17T13:31:00Z"}, {"official_score": [1, 6]}):
+            self.assertFalse(compare_results([primary], [fixture], [{**official, **wrong}])[0])
+
     def test_context_requires_both_teams_and_replays_dated_source_bytes(self):
         fixture = {"event_id": "1", "league": "en.1", "team_ids": {"home": "1", "away": "2"},
                    "kickoff_at": "2026-11-27T20:00:00Z"}

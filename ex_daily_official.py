@@ -317,6 +317,21 @@ ALIASES = {norm(name): norm(target) for name, target in
            {"Internazionale": "Inter", "AC Milan": "Milan", "Hellas Verona": "Verona"}.items()}
 
 
+# DFL and ESPN spellings verified against the full 2. Bundesliga
+# matchday 34 slate (2025/26), including oriented sides, UTC and scores.
+BUNDESLIGA_2_ALIASES = {
+    "dscarminiabielefeld": "arminiabielefeld",
+    "sgdynamodresden": "dynamodresden",
+    "herthabsc": "herthaberlin",
+    "tsveintrachtbraunschweig": "eintrachtbraunschweig",
+    "paderborn": "scpaderborn07",
+    "vflbochum": "bochum",
+    "1kaiserslautern": "kaiserslautern",
+    "elversberg": "svelversberg",
+    "scpreussenmunster": "preussenmunster",
+}
+
+
 def key(league, day, home, away):
     if league in DUTCH:
         return (league, *dutch_identity(day, home, away))
@@ -334,6 +349,8 @@ def key(league, day, home, away):
                       "Bayer Leverkusen": "Leverkusen", "Borussia Monchengladbach": "M'gladbach"}
             value = german.get(value, value)
         normalized = norm(value)
+        if league == "de.2":
+            return BUNDESLIGA_2_ALIASES.get(normalized, normalized)
         if league == "tr.1":
             return {"istanbulbasaksehirfk": "istanbulbasaksehir", "arcacorumfk": "corumfk"}.get(normalized, normalized)
         return ALIASES.get(normalized, normalized) if league == "it.1" else normalized
