@@ -1,0 +1,715 @@
+{
+  "fixture": {
+    "event_id": "401878749",
+    "date": "2026-12-03",
+    "league": "en.1",
+    "kickoff_at": "2026-12-03T20:00:00+00:00",
+    "home": "Tottenham Hotspur",
+    "away": "Fulham",
+    "team_ids": {
+      "home": "367",
+      "away": "370"
+    },
+    "season": 2026,
+    "season_basis": "PROVIDER_SEASON",
+    "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
+    "fixture_checked_at": "2026-12-03T10:15:22.808956+00:00"
+  },
+  "cutoff_trt": "2026-12-03T13:17:10.702900+03:00",
+  "markets": {
+    "2.5_UST": {
+      "original_poisson": 0.3633291562051425,
+      "new_poisson": 0.364960691019223,
+      "quotes": [
+        {
+          "market": "2.5_UST",
+          "bookmaker": "DraftKings",
+          "american_odds": "-115",
+          "decimal_odds": 1.8695652173913042,
+          "observed_at": "2026-12-03T10:15:22.808956+00:00",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
+          "sha256": "d365fd9c91c8f8c19fbb7607c7ade7fbe10e026883eb17cebd56d8dd99e41f7d",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "original_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "18438fbcf887087e8296015fbb609dd43432db8a6b42f3aeb16df4da0c788dae",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "2.5_UST",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "exact_replay_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "18438fbcf887087e8296015fbb609dd43432db8a6b42f3aeb16df4da0c788dae",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "2.5_UST",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "new_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "f36cd92128a9d93df28c8d020cf2e6c53a4dfb58e353d6e19d52436937c6d53f",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "2.5_UST",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "calibration": {
+        "eligible_production_samples": 0,
+        "completed_trt_weeks": 0,
+        "remaining_samples": 100,
+        "remaining_weeks": 8
+      }
+    },
+    "KG_VAR": {
+      "original_poisson": 0.42323656438206303,
+      "new_poisson": 0.42324134437239314,
+      "quotes": [],
+      "original_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "odds_lock:blocked",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "7a3e8c94efa7174e435931c3a921b568c480746e4f46d537cb6b0c7b6549de29",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "KG_VAR",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "exact_replay_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "odds_lock:blocked",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "7a3e8c94efa7174e435931c3a921b568c480746e4f46d537cb6b0c7b6549de29",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "KG_VAR",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "new_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "odds_lock:blocked",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "0c03c10c71fb71e6240612175c8cbd056252cb1ebc579bff7db23c97da9f88ed",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "KG_VAR",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "calibration": {
+        "eligible_production_samples": 0,
+        "completed_trt_weeks": 0,
+        "remaining_samples": 100,
+        "remaining_weeks": 8
+      }
+    },
+    "MS1": {
+      "original_poisson": 0.44250835873504896,
+      "new_poisson": 0.44870905706043,
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "-130",
+          "decimal_odds": 1.7692307692307692,
+          "observed_at": "2026-12-03T10:15:22.808956+00:00",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
+          "sha256": "d365fd9c91c8f8c19fbb7607c7ade7fbe10e026883eb17cebd56d8dd99e41f7d",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "original_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "e78b825600dbb87d4ea61e921abcd3ed43dc777464087bb28590df8e79db351b",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS1",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "exact_replay_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "e78b825600dbb87d4ea61e921abcd3ed43dc777464087bb28590df8e79db351b",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS1",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "new_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "2d31636f63630b85915c1ba94640b5186813bd8907782d7a0632c19d906af295",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS1",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "calibration": {
+        "eligible_production_samples": 0,
+        "completed_trt_weeks": 0,
+        "remaining_samples": 100,
+        "remaining_weeks": 8
+      }
+    },
+    "MS2": {
+      "original_poisson": 0.2678514591859865,
+      "new_poisson": 0.26292110515396644,
+      "quotes": [
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "+360",
+          "decimal_odds": 4.6,
+          "observed_at": "2026-12-03T10:15:22.808956+00:00",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
+          "sha256": "d365fd9c91c8f8c19fbb7607c7ade7fbe10e026883eb17cebd56d8dd99e41f7d",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "original_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "942c65c7ba215b23f06719a150755cf2475d7f65cb7e5af7dfa63907d302c4b9",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS2",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "exact_replay_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "942c65c7ba215b23f06719a150755cf2475d7f65cb7e5af7dfa63907d302c4b9",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS2",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "new_control": {
+        "status": "BLOCKED",
+        "issues": [
+          "ingestion:blocked",
+          "second_source:unverified",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "f3e3e8bad367d7ec2c87f66ee9d53f409e70690ef76d323badaf653987467c38",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS2",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "calibration": {
+        "eligible_production_samples": 0,
+        "completed_trt_weeks": 0,
+        "remaining_samples": 100,
+        "remaining_weeks": 8
+      }
+    }
+  },
+  "control_counts": [
+    {
+      "ingestion:blocked": 4,
+      "second_source:unverified": 4,
+      "exg:uncalibrated": 4,
+      "context:unverified": 4,
+      "odds_lock:blocked": 1
+    },
+    {
+      "ingestion:blocked": 4,
+      "second_source:unverified": 4,
+      "exg:uncalibrated": 4,
+      "context:unverified": 4,
+      "odds_lock:blocked": 1
+    },
+    {
+      "ingestion:blocked": 4,
+      "second_source:unverified": 4,
+      "exg:uncalibrated": 4,
+      "context:unverified": 4,
+      "odds_lock:blocked": 1
+    }
+  ],
+  "independent_form_before_after": [
+    0,
+    0
+  ],
+  "validated_exg": 0,
+  "final": 0,
+  "tests_passed": 967,
+  "workload_before": {
+    "home": {
+      "completed_match_count_14d_archived": 1,
+      "rest_hours_since_archived_full_time_capped_at_336": 291.08,
+      "validated_minutes_proxy_available": true,
+      "source_recent_schedule": {
+        "matches_shown": [
+          {
+            "event_id": "401879224",
+            "kickoff_at": "2026-11-29T14:05Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "366",
+              "away": "367"
+            }
+          },
+          {
+            "event_id": "401878754",
+            "kickoff_at": "2026-11-21T15:00Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "367",
+              "away": "373"
+            }
+          },
+          {
+            "event_id": "401878758",
+            "kickoff_at": "2026-11-07T12:30Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "357",
+              "away": "367"
+            }
+          },
+          {
+            "event_id": "401878761",
+            "kickoff_at": "2026-10-31T17:30Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "367",
+              "away": "384"
+            }
+          },
+          {
+            "event_id": "401878767",
+            "kickoff_at": "2026-10-24T16:30Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "363",
+              "away": "367"
+            }
+          }
+        ],
+        "observed_matches_previous_14_days": 2,
+        "hours_since_last_observed_kickoff": 101.92
+      },
+      "completion_observations": [
+        {
+          "event_id": "401878754",
+          "competition": "eng.1",
+          "kickoff_at": "2026-11-21T15:00:00+00:00",
+          "completion_upper_bound": "2026-11-21T16:55:25+00:00",
+          "completion_provenance": "PROVIDER_END_REGULAR_TIME",
+          "available_at": "2026-11-24T17:31:01.110604+00:00",
+          "source_sha256": "a33a7fee8a5804824e12b76e1dd280f04f3afbd9a2f9a358834a65f60950040a"
+        }
+      ],
+      "observed_european_matches_14d": 0,
+      "important_absences": "NO_REVIEWED_EVIDENCE",
+      "rotation": "NO_REVIEWED_EVIDENCE"
+    },
+    "away": {
+      "completed_match_count_14d_archived": 1,
+      "rest_hours_since_archived_full_time_capped_at_336": 293.64,
+      "validated_minutes_proxy_available": true,
+      "source_recent_schedule": {
+        "matches_shown": [
+          {
+            "event_id": "401879228",
+            "kickoff_at": "2026-11-29T14:05Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "370",
+              "away": "349"
+            }
+          },
+          {
+            "event_id": "401879233",
+            "kickoff_at": "2026-11-21T12:30Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "382",
+              "away": "370"
+            }
+          },
+          {
+            "event_id": "401879241",
+            "kickoff_at": "2026-11-07T15:00Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "370",
+              "away": "361"
+            }
+          },
+          {
+            "event_id": "401879250",
+            "kickoff_at": "2026-10-31T20:00Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "362",
+              "away": "370"
+            }
+          },
+          {
+            "event_id": "401921841",
+            "kickoff_at": "2026-10-28T19:45Z",
+            "competition": "2026-27 English Carabao Cup",
+            "teams": {
+              "home": "370",
+              "away": "384"
+            }
+          }
+        ],
+        "observed_matches_previous_14_days": 2,
+        "hours_since_last_observed_kickoff": 101.92
+      },
+      "completion_observations": [
+        {
+          "event_id": "401879233",
+          "competition": "eng.1",
+          "kickoff_at": "2026-11-21T12:30:00+00:00",
+          "completion_upper_bound": "2026-11-21T14:21:23+00:00",
+          "completion_provenance": "PROVIDER_END_REGULAR_TIME",
+          "available_at": "2026-11-24T17:30:29.916257+00:00",
+          "source_sha256": "d45e0b510bb9a415f4acc1a8ed8004aa6cb1fd6cd510c4642a29f7592317f9c7"
+        }
+      ],
+      "observed_european_matches_14d": 0,
+      "important_absences": "NO_REVIEWED_EVIDENCE",
+      "rotation": "NO_REVIEWED_EVIDENCE"
+    }
+  },
+  "workload_after": {
+    "home": {
+      "completed_match_count_14d_archived": 2,
+      "rest_hours_since_archived_full_time_capped_at_336": 99.98,
+      "validated_minutes_proxy_available": false,
+      "source_recent_schedule": {
+        "matches_shown": [
+          {
+            "event_id": "401879224",
+            "kickoff_at": "2026-11-29T14:05Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "366",
+              "away": "367"
+            }
+          },
+          {
+            "event_id": "401878754",
+            "kickoff_at": "2026-11-21T15:00Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "367",
+              "away": "373"
+            }
+          },
+          {
+            "event_id": "401878758",
+            "kickoff_at": "2026-11-07T12:30Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "357",
+              "away": "367"
+            }
+          },
+          {
+            "event_id": "401878761",
+            "kickoff_at": "2026-10-31T17:30Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "367",
+              "away": "384"
+            }
+          },
+          {
+            "event_id": "401878767",
+            "kickoff_at": "2026-10-24T16:30Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "363",
+              "away": "367"
+            }
+          }
+        ],
+        "observed_matches_previous_14_days": 2,
+        "hours_since_last_observed_kickoff": 101.92
+      },
+      "completion_observations": [
+        {
+          "event_id": "401878754",
+          "competition": "eng.1",
+          "kickoff_at": "2026-11-21T15:00:00+00:00",
+          "completion_upper_bound": "2026-11-21T16:55:25+00:00",
+          "completion_provenance": "PROVIDER_END_REGULAR_TIME",
+          "available_at": "2026-11-24T17:31:01.110604+00:00",
+          "source_sha256": "a33a7fee8a5804824e12b76e1dd280f04f3afbd9a2f9a358834a65f60950040a"
+        },
+        {
+          "event_id": "401879224",
+          "competition": "eng.1",
+          "kickoff_at": "2026-11-29T14:05:00+00:00",
+          "completion_upper_bound": "2026-11-29T16:01:01+00:00",
+          "completion_provenance": "PROVIDER_END_REGULAR_TIME",
+          "available_at": "2026-12-03T10:16:40.123096+00:00",
+          "source_sha256": "dc531af3d3af5adc73c30d6bb7bab31766dbca736bdcee3c6061e314e035e40a"
+        }
+      ],
+      "observed_european_matches_14d": 0,
+      "important_absences": "NO_REVIEWED_EVIDENCE",
+      "rotation": "NO_REVIEWED_EVIDENCE"
+    },
+    "away": {
+      "completed_match_count_14d_archived": 2,
+      "rest_hours_since_archived_full_time_capped_at_336": 99.95,
+      "validated_minutes_proxy_available": false,
+      "source_recent_schedule": {
+        "matches_shown": [
+          {
+            "event_id": "401879228",
+            "kickoff_at": "2026-11-29T14:05Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "370",
+              "away": "349"
+            }
+          },
+          {
+            "event_id": "401879233",
+            "kickoff_at": "2026-11-21T12:30Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "382",
+              "away": "370"
+            }
+          },
+          {
+            "event_id": "401879241",
+            "kickoff_at": "2026-11-07T15:00Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "370",
+              "away": "361"
+            }
+          },
+          {
+            "event_id": "401879250",
+            "kickoff_at": "2026-10-31T20:00Z",
+            "competition": "2026-27 English Premier League",
+            "teams": {
+              "home": "362",
+              "away": "370"
+            }
+          },
+          {
+            "event_id": "401921841",
+            "kickoff_at": "2026-10-28T19:45Z",
+            "competition": "2026-27 English Carabao Cup",
+            "teams": {
+              "home": "370",
+              "away": "384"
+            }
+          }
+        ],
+        "observed_matches_previous_14_days": 2,
+        "hours_since_last_observed_kickoff": 101.92
+      },
+      "completion_observations": [
+        {
+          "event_id": "401879233",
+          "competition": "eng.1",
+          "kickoff_at": "2026-11-21T12:30:00+00:00",
+          "completion_upper_bound": "2026-11-21T14:21:23+00:00",
+          "completion_provenance": "PROVIDER_END_REGULAR_TIME",
+          "available_at": "2026-11-24T17:30:29.916257+00:00",
+          "source_sha256": "d45e0b510bb9a415f4acc1a8ed8004aa6cb1fd6cd510c4642a29f7592317f9c7"
+        },
+        {
+          "event_id": "401879228",
+          "competition": "eng.1",
+          "kickoff_at": "2026-11-29T14:05:00+00:00",
+          "completion_upper_bound": "2026-11-29T16:03:03+00:00",
+          "completion_provenance": "PROVIDER_END_REGULAR_TIME",
+          "available_at": "2026-12-03T10:16:40.293941+00:00",
+          "source_sha256": "175b0bb2775b22ed3e6af435890a07b0d731bd608ab43333b68599ec35ce4208"
+        }
+      ],
+      "observed_european_matches_14d": 0,
+      "important_absences": "NO_REVIEWED_EVIDENCE",
+      "rotation": "NO_REVIEWED_EVIDENCE"
+    }
+  },
+  "findings": {
+    "ingestion:blocked": "fixture_acceptance has no accepted ingestion record. Fixture evidence covers identity; dated raw form evidence and intake review are still required.",
+    "second_source:unverified": "Auto-Control receives no two independently produced form data chains. Official score source needs producer lineage, oriented match identity, kickoff, score, capture time and raw hash.",
+    "context:unverified": "reviewed_context has timed workload for both sides, but no complete date-bound absences and rotation review supported by replayable raw club evidence. Direct access returned 403.",
+    "calibration": "Counts refer to eligible production weighted-score records. Frozen research estimates are excluded."
+  }
+}

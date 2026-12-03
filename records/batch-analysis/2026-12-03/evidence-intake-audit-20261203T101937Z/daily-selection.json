@@ -1,0 +1,158 @@
+{
+  "mode": "NORMAL",
+  "verified_fixture_count": 1,
+  "limits": {
+    "per_market": 3,
+    "combined": 6,
+    "evidence": 3
+  },
+  "markets": {
+    "2.5_UST": [
+      {
+        "event_id": "401878749",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.364960691019223,
+        "EX-V43-PERFORMANCE-V1": 0.36496069101922285,
+        "verified_price": true
+      }
+    ],
+    "KG_VAR": [
+      {
+        "event_id": "401878749",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.42324134437239314,
+        "EX-V43-PERFORMANCE-V1": 0.42645343000241653,
+        "verified_price": false
+      }
+    ],
+    "MS1": [
+      {
+        "event_id": "401878749",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.44870905706043,
+        "EX-V43-PERFORMANCE-V1": 0.43402815886770857,
+        "verified_price": true
+      }
+    ],
+    "MS2": [
+      {
+        "event_id": "401878749",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.26292110515396644,
+        "EX-V43-PERFORMANCE-V1": 0.275770087244399,
+        "verified_price": true
+      }
+    ]
+  },
+  "combined": [
+    {
+      "event_id": "401878749",
+      "fixture": {
+        "event_id": "401878749",
+        "date": "2026-12-03",
+        "league": "en.1",
+        "kickoff_at": "2026-12-03T20:00:00+00:00",
+        "home": "Tottenham Hotspur",
+        "away": "Fulham",
+        "team_ids": {
+          "home": "367",
+          "away": "370"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
+        "fixture_checked_at": "2026-12-03T10:15:22.808956+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401878749",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.364960691019223,
+          "EX-V43-PERFORMANCE-V1": 0.36496069101922285,
+          "verified_price": true
+        },
+        "KG_VAR": {
+          "event_id": "401878749",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.42324134437239314,
+          "EX-V43-PERFORMANCE-V1": 0.42645343000241653,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401878749",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.44870905706043,
+          "EX-V43-PERFORMANCE-V1": 0.43402815886770857,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401878749",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.26292110515396644,
+          "EX-V43-PERFORMANCE-V1": 0.275770087244399,
+          "verified_price": true
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "event_id": "401878749",
+      "fixture": {
+        "event_id": "401878749",
+        "date": "2026-12-03",
+        "league": "en.1",
+        "kickoff_at": "2026-12-03T20:00:00+00:00",
+        "home": "Tottenham Hotspur",
+        "away": "Fulham",
+        "team_ids": {
+          "home": "367",
+          "away": "370"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
+        "fixture_checked_at": "2026-12-03T10:15:22.808956+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401878749",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.364960691019223,
+          "EX-V43-PERFORMANCE-V1": 0.36496069101922285,
+          "verified_price": true
+        },
+        "KG_VAR": {
+          "event_id": "401878749",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.42324134437239314,
+          "EX-V43-PERFORMANCE-V1": 0.42645343000241653,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401878749",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.44870905706043,
+          "EX-V43-PERFORMANCE-V1": 0.43402815886770857,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401878749",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.26292110515396644,
+          "EX-V43-PERFORMANCE-V1": 0.275770087244399,
+          "verified_price": true
+        }
+      },
+      "verified_price_markets": [
+        "2.5_UST",
+        "MS1",
+        "MS2"
+      ],
+      "available_components": 6
+    }
+  ],
+  "pup": [],
+  "production_allowed": false,
+  "ex_final_allowed": false
+}
