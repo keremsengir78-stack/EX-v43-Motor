@@ -1,0 +1,199 @@
+{
+  "archive_head": "f1d53f94ff9c96dd38763542d1cb13eb8331333f",
+  "delta_since": "10daa388",
+  "changed_research_files": 50,
+  "new_production_receipts": [],
+  "new_official_settlement_receipts": [],
+  "source_seals": {
+    "one-off-odds-free-final-audit-20261203T110623Z": {
+      "path": "records/batch-analysis/2026-12-04_06/one-off-odds-free-final-audit-20261203T110623Z",
+      "sha256": "7fb7aa7c683c6522a3a1ca398b78baea7165b6d03a8a529c81dbc302d3f21299"
+    },
+    "production-calibration-chain-20261203T111353Z": {
+      "path": "records/batch-analysis/2026-12-04_06/production-calibration-chain-20261203T111353Z",
+      "sha256": "efee6c69c0c00e1ebdca32e984fe76fd933c5554efde17621b80a3abcaf01248"
+    },
+    "knvb-sample-pilot-20261203T125816Z": {
+      "path": "records/batch-analysis/2026-12-04/knvb-sample-pilot-20261203T125816Z",
+      "sha256": "90cb942e2d1fddb5d3e9c8c1747d7335d1aae8124780548c8d668c9d1465b83e"
+    },
+    "batch-source-intake-20261203T113739Z": {
+      "path": "records/batch-analysis/2026-12-04/batch-source-intake-20261203T113739Z",
+      "sha256": "98cd245d8006c6249a3f5956e980b6c3c38598102be691f1ee0ebddb09112d54"
+    }
+  },
+  "days": {
+    "2026-12-04": {
+      "fixtures": 15,
+      "markets": 60,
+      "counts": {
+        "fixture_current": 15,
+        "full_form_windows": 12,
+        "both_sides_timed_workload": 7,
+        "tur2": 14,
+        "score_distribution": 12,
+        "pup_evaluated": 15,
+        "calculated": 56,
+        "signals": 11,
+        "new_or_changed_predictions": 0,
+        "exg": 0,
+        "standard_final": 0,
+        "odds_free_final": 0,
+        "context": 0,
+        "match_intake": 0,
+        "any_independent_form_result": 0,
+        "fixture_independent": 0,
+        "pup_allowed": 0
+      },
+      "standard_decisions": {
+        "BLOCKED": 58,
+        "PASS": 2
+      },
+      "non_price_issues": {
+        "ingestion:blocked": 60,
+        "second_source:unverified": 60,
+        "fixture_sources:unverified": 60,
+        "exg:uncalibrated": 60,
+        "context:unverified": 60,
+        "historical_samples:incomplete": 12,
+        "market_baselines:missing": 4
+      },
+      "official_probe_count": 17,
+      "first_kickoff": "2026-12-04T17:00:00+00:00"
+    },
+    "2026-12-05": {
+      "fixtures": 41,
+      "markets": 164,
+      "counts": {
+        "fixture_current": 41,
+        "full_form_windows": 31,
+        "both_sides_timed_workload": 25,
+        "tur2": 41,
+        "score_distribution": 31,
+        "pup_evaluated": 41,
+        "calculated": 164,
+        "signals": 21,
+        "new_or_changed_predictions": 0,
+        "exg": 0,
+        "standard_final": 0,
+        "odds_free_final": 0,
+        "context": 0,
+        "match_intake": 0,
+        "any_independent_form_result": 0,
+        "fixture_independent": 0,
+        "pup_allowed": 0
+      },
+      "standard_decisions": {
+        "BLOCKED": 161,
+        "PASS": 3
+      },
+      "non_price_issues": {
+        "ingestion:blocked": 164,
+        "second_source:unverified": 164,
+        "fixture_sources:unverified": 164,
+        "exg:uncalibrated": 164,
+        "context:unverified": 164,
+        "live_evidence:48h_pending": 160,
+        "historical_samples:incomplete": 40
+      },
+      "official_probe_count": 17,
+      "first_kickoff": "2026-12-05T10:30:00+00:00"
+    },
+    "2026-12-06": {
+      "fixtures": 40,
+      "markets": 160,
+      "counts": {
+        "fixture_current": 40,
+        "tur2": 36,
+        "pup_evaluated": 40,
+        "calculated": 144,
+        "full_form_windows": 26,
+        "score_distribution": 26,
+        "signals": 8,
+        "both_sides_timed_workload": 5,
+        "new_or_changed_predictions": 0,
+        "exg": 0,
+        "standard_final": 0,
+        "odds_free_final": 0,
+        "context": 0,
+        "match_intake": 0,
+        "any_independent_form_result": 0,
+        "fixture_independent": 0,
+        "pup_allowed": 0
+      },
+      "standard_decisions": {
+        "BLOCKED": 160
+      },
+      "non_price_issues": {
+        "historical_samples:incomplete": 56,
+        "ingestion:blocked": 160,
+        "second_source:unverified": 160,
+        "fixture_sources:unverified": 160,
+        "live_evidence:48h_pending": 160,
+        "exg:uncalibrated": 160,
+        "context:unverified": 160,
+        "market_baselines:missing": 16
+      },
+      "official_probe_count": 19,
+      "first_kickoff": "2026-12-06T10:30:00+00:00"
+    }
+  },
+  "progress": {
+    "2.5_UST": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8,
+      "prior_production_scores": 0,
+      "new_production_scores": 0,
+      "prior_verified_samples": 0,
+      "prior_completed_trt_weeks": 0,
+      "registered": 0,
+      "exg": 0,
+      "ex_final": 0
+    },
+    "KG_VAR": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8,
+      "prior_production_scores": 0,
+      "new_production_scores": 0,
+      "prior_verified_samples": 0,
+      "prior_completed_trt_weeks": 0,
+      "registered": 0,
+      "exg": 0,
+      "ex_final": 0
+    },
+    "MS1": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8,
+      "prior_production_scores": 0,
+      "new_production_scores": 0,
+      "prior_verified_samples": 0,
+      "prior_completed_trt_weeks": 0,
+      "registered": 0,
+      "exg": 0,
+      "ex_final": 0
+    },
+    "MS2": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8,
+      "prior_production_scores": 0,
+      "new_production_scores": 0,
+      "prior_verified_samples": 0,
+      "prior_completed_trt_weeks": 0,
+      "registered": 0,
+      "exg": 0,
+      "ex_final": 0
+    }
+  },
+  "tests_passed": 971,
+  "new_live_run": false,
+  "reason": "No new admissible production receipt or reviewed outcome in archive delta. Daily tables are from original sealed decisions.",
+  "knvb": "ERİŞİM BEKLİYOR"
+}
