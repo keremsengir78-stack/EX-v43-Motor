@@ -1,0 +1,3001 @@
+{
+  "as_of_trt": "2026-12-03T16:59:41.395759+03:00",
+  "fixture_states": {
+    "scheduled": 14
+  },
+  "live_fixtures": 4,
+  "live_markets": 8,
+  "current_verified_quotes": 0,
+  "fixtures": {
+    "401875522": {
+      "state": "scheduled",
+      "live": true,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875522",
+        "retrieved_at": "2026-12-03T13:58:49.529951247Z",
+        "status": "200",
+        "sha256": "a111c69b05e7dda29e35a921ba2440dde969e1c846bec7a73fff91277797d47a",
+        "size": 160518
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "+195",
+          "decimal_odds": 2.95,
+          "observed_at": "2026-12-03T13:58:49.529951247Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875522",
+          "sha256": "a111c69b05e7dda29e35a921ba2440dde969e1c846bec7a73fff91277797d47a",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "+115",
+          "decimal_odds": 2.15,
+          "observed_at": "2026-12-03T13:58:49.529951247Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875522",
+          "sha256": "a111c69b05e7dda29e35a921ba2440dde969e1c846bec7a73fff91277797d47a",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875522",
+          "observed_at": "2026-12-03T13:58:49.529951247Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875522",
+          "observed_at": "2026-12-03T13:58:49.529951247Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875522",
+          "observed_at": "2026-12-03T13:58:49.529951247Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "3735",
+          "events": [
+            {
+              "id": "401925225",
+              "date": "2026-10-27T19:00Z",
+              "score": "2-0"
+            },
+            {
+              "id": "401875558",
+              "date": "2026-11-01T13:30Z",
+              "score": "4-2"
+            },
+            {
+              "id": "401875555",
+              "date": "2026-11-07T15:30Z",
+              "score": "2-2"
+            },
+            {
+              "id": "401875539",
+              "date": "2026-11-21T20:00Z",
+              "score": "3-1"
+            },
+            {
+              "id": "401875537",
+              "date": "2026-11-28T15:30Z",
+              "score": "1-0"
+            }
+          ]
+        },
+        {
+          "team": "145",
+          "events": [
+            {
+              "id": "401925237",
+              "date": "2026-10-29T20:00Z",
+              "score": "2-0"
+            },
+            {
+              "id": "401875557",
+              "date": "2026-11-01T15:45Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401875548",
+              "date": "2026-11-08T15:45Z",
+              "score": "4-3"
+            },
+            {
+              "id": "401875546",
+              "date": "2026-11-21T20:00Z",
+              "score": "3-1"
+            },
+            {
+              "id": "401875536",
+              "date": "2026-11-27T19:00Z",
+              "score": "1-1"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401884717": {
+      "state": "scheduled",
+      "live": false,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884717",
+        "retrieved_at": "2026-12-03T13:58:49.718473088Z",
+        "status": "200",
+        "sha256": "16e53f74724fc04161509af984dc259b433da4cc1b4317bdd41568df5f82c198",
+        "size": 194670
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "-195",
+          "decimal_odds": 1.5128205128205128,
+          "observed_at": "2026-12-03T13:58:49.718473088Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884717",
+          "sha256": "16e53f74724fc04161509af984dc259b433da4cc1b4317bdd41568df5f82c198",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "+390",
+          "decimal_odds": 4.9,
+          "observed_at": "2026-12-03T13:58:49.718473088Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884717",
+          "sha256": "16e53f74724fc04161509af984dc259b433da4cc1b4317bdd41568df5f82c198",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884717",
+          "observed_at": "2026-12-03T13:58:49.718473088Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [
+            {
+              "market": "MS1",
+              "market_key": "preMatchFullTimeResultHome",
+              "bookmaker": "Bet 365",
+              "fractional_odds": "1/2",
+              "decimal_odds": 1.5,
+              "goal_line": null,
+              "observed_at": "2026-12-03T13:58:49.718473088Z",
+              "published_at": null,
+              "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884717",
+              "sha256": "16e53f74724fc04161509af984dc259b433da4cc1b4317bdd41568df5f82c198",
+              "status": "RESEARCH_ONLY_PROVIDER_TIME_UNVERIFIED"
+            },
+            {
+              "market": "MS2",
+              "market_key": "preMatchFullTimeResultAway",
+              "bookmaker": "Bet 365",
+              "fractional_odds": "9/2",
+              "decimal_odds": 5.5,
+              "goal_line": null,
+              "observed_at": "2026-12-03T13:58:49.718473088Z",
+              "published_at": null,
+              "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884717",
+              "sha256": "16e53f74724fc04161509af984dc259b433da4cc1b4317bdd41568df5f82c198",
+              "status": "RESEARCH_ONLY_PROVIDER_TIME_UNVERIFIED"
+            }
+          ],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884717",
+          "observed_at": "2026-12-03T13:58:49.718473088Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884717",
+          "observed_at": "2026-12-03T13:58:49.718473088Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "11420",
+          "events": [
+            {
+              "id": "401933396",
+              "date": "2026-11-12T10:00Z",
+              "score": "5-4"
+            },
+            {
+              "id": "401884732",
+              "date": "2026-11-21T14:30Z",
+              "score": "5-1"
+            },
+            {
+              "id": "401915299",
+              "date": "2026-11-24T20:00Z",
+              "score": "3-1"
+            },
+            {
+              "id": "401884724",
+              "date": "2026-11-29T14:30Z",
+              "score": "2-2"
+            },
+            {
+              "id": "401932936",
+              "date": "2026-12-02T17:00Z",
+              "score": "5-4"
+            }
+          ]
+        },
+        {
+          "team": "2950",
+          "events": [
+            {
+              "id": "401917029",
+              "date": "2026-10-27T17:00Z",
+              "score": "2-0"
+            },
+            {
+              "id": "401884746",
+              "date": "2026-10-30T19:30Z",
+              "score": "4-1"
+            },
+            {
+              "id": "401884740",
+              "date": "2026-11-07T14:30Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401884733",
+              "date": "2026-11-22T14:30Z",
+              "score": "3-1"
+            },
+            {
+              "id": "401884723",
+              "date": "2026-11-28T14:30Z",
+              "score": "2-1"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401875527": {
+      "state": "scheduled",
+      "live": false,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875527",
+        "retrieved_at": "2026-12-03T13:58:49.419154599Z",
+        "status": "200",
+        "sha256": "c23cb3b2506a4c6ae97ec71044646da637a3e829e688fb6bc0efad2798b60d22",
+        "size": 162406
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "+175",
+          "decimal_odds": 2.75,
+          "observed_at": "2026-12-03T13:58:49.419154599Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875527",
+          "sha256": "c23cb3b2506a4c6ae97ec71044646da637a3e829e688fb6bc0efad2798b60d22",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "+125",
+          "decimal_odds": 2.25,
+          "observed_at": "2026-12-03T13:58:49.419154599Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875527",
+          "sha256": "c23cb3b2506a4c6ae97ec71044646da637a3e829e688fb6bc0efad2798b60d22",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875527",
+          "observed_at": "2026-12-03T13:58:49.419154599Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875527",
+          "observed_at": "2026-12-03T13:58:49.419154599Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875527",
+          "observed_at": "2026-12-03T13:58:49.419154599Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "140",
+          "events": [
+            {
+              "id": "401915529",
+              "date": "2026-11-05T20:00Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401875548",
+              "date": "2026-11-08T15:45Z",
+              "score": "4-3"
+            },
+            {
+              "id": "401875540",
+              "date": "2026-11-22T13:30Z",
+              "score": "5-1"
+            },
+            {
+              "id": "401915514",
+              "date": "2026-11-26T20:00Z",
+              "score": "4-2"
+            },
+            {
+              "id": "401875532",
+              "date": "2026-11-29T15:45Z",
+              "score": "1-1"
+            }
+          ]
+        },
+        {
+          "team": "148",
+          "events": [
+            {
+              "id": "401915303",
+              "date": "2026-11-04T20:00Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401875553",
+              "date": "2026-11-08T15:45Z",
+              "score": "5-2"
+            },
+            {
+              "id": "401875541",
+              "date": "2026-11-21T15:30Z",
+              "score": "4-1"
+            },
+            {
+              "id": "401915298",
+              "date": "2026-11-24T20:00Z",
+              "score": "5-1"
+            },
+            {
+              "id": "401875531",
+              "date": "2026-11-28T17:45Z",
+              "score": "4-0"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401875826": {
+      "state": "scheduled",
+      "live": true,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875826",
+        "retrieved_at": "2026-12-03T13:58:49.643298687Z",
+        "status": "200",
+        "sha256": "e3e983dc0e3fcfc4948cd2b77070a9fa068003768c8e7152ca5ed5a0996f7d03",
+        "size": 157571
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "+130",
+          "decimal_odds": 2.3,
+          "observed_at": "2026-12-03T13:58:49.643298687Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875826",
+          "sha256": "e3e983dc0e3fcfc4948cd2b77070a9fa068003768c8e7152ca5ed5a0996f7d03",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "+170",
+          "decimal_odds": 2.7,
+          "observed_at": "2026-12-03T13:58:49.643298687Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875826",
+          "sha256": "e3e983dc0e3fcfc4948cd2b77070a9fa068003768c8e7152ca5ed5a0996f7d03",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875826",
+          "observed_at": "2026-12-03T13:58:49.643298687Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875826",
+          "observed_at": "2026-12-03T13:58:49.643298687Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875826",
+          "observed_at": "2026-12-03T13:58:49.643298687Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "3775",
+          "events": [
+            {
+              "id": "401925235",
+              "date": "2026-10-27T19:00Z",
+              "score": "4-3"
+            },
+            {
+              "id": "401875872",
+              "date": "2026-10-30T19:00Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401875862",
+              "date": "2026-11-06T19:00Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401875853",
+              "date": "2026-11-14T19:00Z",
+              "score": "6-1"
+            },
+            {
+              "id": "401875842",
+              "date": "2026-11-20T19:00Z",
+              "score": "5-1"
+            }
+          ]
+        },
+        {
+          "team": "18278",
+          "events": [
+            {
+              "id": "401875880",
+              "date": "2026-10-23T18:00Z",
+              "score": "6-2"
+            },
+            {
+              "id": "401875866",
+              "date": "2026-11-02T19:00Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401875857",
+              "date": "2026-11-07T15:30Z",
+              "score": "1-1"
+            },
+            {
+              "id": "401875840",
+              "date": "2026-11-20T19:00Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401875835",
+              "date": "2026-11-23T19:00Z",
+              "score": "3-2"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401876064": {
+      "state": "scheduled",
+      "live": true,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401876064",
+        "retrieved_at": "2026-12-03T13:58:49.554197244Z",
+        "status": "200",
+        "sha256": "60609326444906bd551ed7a7fbaac98818427bc4997625dd24bca28688bf0cc2",
+        "size": 158865
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "-170",
+          "decimal_odds": 1.5882352941176472,
+          "observed_at": "2026-12-03T13:58:49.554197244Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401876064",
+          "sha256": "60609326444906bd551ed7a7fbaac98818427bc4997625dd24bca28688bf0cc2",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "+350",
+          "decimal_odds": 4.5,
+          "observed_at": "2026-12-03T13:58:49.554197244Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401876064",
+          "sha256": "60609326444906bd551ed7a7fbaac98818427bc4997625dd24bca28688bf0cc2",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401876064",
+          "observed_at": "2026-12-03T13:58:49.554197244Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401876064",
+          "observed_at": "2026-12-03T13:58:49.554197244Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401876064",
+          "observed_at": "2026-12-03T13:58:49.554197244Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "155",
+          "events": [
+            {
+              "id": "401875870",
+              "date": "2026-10-30T19:00Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401875859",
+              "date": "2026-11-06T19:00Z",
+              "score": "1-1"
+            },
+            {
+              "id": "401875850",
+              "date": "2026-11-14T19:00Z",
+              "score": "4-0"
+            },
+            {
+              "id": "401875837",
+              "date": "2026-11-21T15:30Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401932564",
+              "date": "2026-12-01T17:45Z",
+              "score": "2-1"
+            }
+          ]
+        },
+        {
+          "team": "18748",
+          "events": [
+            {
+              "id": "401875879",
+              "date": "2026-10-23T18:00Z",
+              "score": "5-4"
+            },
+            {
+              "id": "401875869",
+              "date": "2026-10-30T19:00Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401875860",
+              "date": "2026-11-06T19:00Z",
+              "score": "3-1"
+            },
+            {
+              "id": "401875838",
+              "date": "2026-11-20T19:00Z",
+              "score": "3-0"
+            },
+            {
+              "id": "401875836",
+              "date": "2026-11-23T19:00Z",
+              "score": "3-0"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401875525": {
+      "state": "scheduled",
+      "live": false,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875525",
+        "retrieved_at": "2026-12-03T13:58:49.449657412Z",
+        "status": "200",
+        "sha256": "454e18ea91706866c71e121dbae7d7af74c956a24011ae171d3fed29055c7582",
+        "size": 165314
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "+400",
+          "decimal_odds": 5.0,
+          "observed_at": "2026-12-03T13:58:49.449657412Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875525",
+          "sha256": "454e18ea91706866c71e121dbae7d7af74c956a24011ae171d3fed29055c7582",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "-185",
+          "decimal_odds": 1.5405405405405406,
+          "observed_at": "2026-12-03T13:58:49.449657412Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875525",
+          "sha256": "454e18ea91706866c71e121dbae7d7af74c956a24011ae171d3fed29055c7582",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875525",
+          "observed_at": "2026-12-03T13:58:49.449657412Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875525",
+          "observed_at": "2026-12-03T13:58:49.449657412Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875525",
+          "observed_at": "2026-12-03T13:58:49.449657412Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "3706",
+          "events": [
+            {
+              "id": "401875561",
+              "date": "2026-10-31T20:00Z",
+              "score": "4-0"
+            },
+            {
+              "id": "401875554",
+              "date": "2026-11-07T20:00Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401875542",
+              "date": "2026-11-22T15:45Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401875531",
+              "date": "2026-11-28T17:45Z",
+              "score": "4-0"
+            },
+            {
+              "id": "401932566",
+              "date": "2026-12-01T20:00Z",
+              "score": "3-0"
+            }
+          ]
+        },
+        {
+          "team": "152",
+          "events": [
+            {
+              "id": "401875550",
+              "date": "2026-11-08T13:30Z",
+              "score": "2-2"
+            },
+            {
+              "id": "401875545",
+              "date": "2026-11-22T11:15Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401915801",
+              "date": "2026-11-26T20:00Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401875533",
+              "date": "2026-11-29T19:00Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401932559",
+              "date": "2026-12-02T20:00Z",
+              "score": "1-0"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401843502": {
+      "state": "scheduled",
+      "live": true,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401843502",
+        "retrieved_at": "2026-12-03T13:58:49.426589369Z",
+        "status": "200",
+        "sha256": "046dc4d4ca9fca9c37b10fa1638801be428a379c603f60a315b271f9254e4246",
+        "size": 146024
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "+220",
+          "decimal_odds": 3.2,
+          "observed_at": "2026-12-03T13:58:49.426589369Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401843502",
+          "sha256": "046dc4d4ca9fca9c37b10fa1638801be428a379c603f60a315b271f9254e4246",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "-110",
+          "decimal_odds": 1.9090909090909092,
+          "observed_at": "2026-12-03T13:58:49.426589369Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401843502",
+          "sha256": "046dc4d4ca9fca9c37b10fa1638801be428a379c603f60a315b271f9254e4246",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401843502",
+          "observed_at": "2026-12-03T13:58:49.426589369Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401843502",
+          "observed_at": "2026-12-03T13:58:49.426589369Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401843502",
+          "observed_at": "2026-12-03T13:58:49.426589369Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "2715",
+          "events": [
+            {
+              "id": "401843368",
+              "date": "2026-10-25T18:15Z",
+              "score": "5-1"
+            },
+            {
+              "id": "401843474",
+              "date": "2026-11-01T13:30Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401843477",
+              "date": "2026-11-08T16:00Z",
+              "score": "5-5"
+            },
+            {
+              "id": "401843486",
+              "date": "2026-11-20T18:00Z",
+              "score": "4-2"
+            },
+            {
+              "id": "401843497",
+              "date": "2026-11-28T17:00Z",
+              "score": "2-1"
+            }
+          ]
+        },
+        {
+          "team": "510",
+          "events": [
+            {
+              "id": "401915302",
+              "date": "2026-11-04T20:00Z",
+              "score": "4-1"
+            },
+            {
+              "id": "401843482",
+              "date": "2026-11-08T16:00Z",
+              "score": "5-1"
+            },
+            {
+              "id": "401843483",
+              "date": "2026-11-21T13:00Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401915291",
+              "date": "2026-11-25T20:00Z",
+              "score": "2-0"
+            },
+            {
+              "id": "401843493",
+              "date": "2026-11-29T18:15Z",
+              "score": "7-2"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401875528": {
+      "state": "scheduled",
+      "live": false,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875528",
+        "retrieved_at": "2026-12-03T13:58:49.718473088Z",
+        "status": "200",
+        "sha256": "bb15f03529841c7268a4b536bac7f82f1788047c97dc53bc62c372d55dc1bf59",
+        "size": 164264
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "-320",
+          "decimal_odds": 1.3125,
+          "observed_at": "2026-12-03T13:58:49.718473088Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875528",
+          "sha256": "bb15f03529841c7268a4b536bac7f82f1788047c97dc53bc62c372d55dc1bf59",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "+600",
+          "decimal_odds": 7.0,
+          "observed_at": "2026-12-03T13:58:49.718473088Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875528",
+          "sha256": "bb15f03529841c7268a4b536bac7f82f1788047c97dc53bc62c372d55dc1bf59",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875528",
+          "observed_at": "2026-12-03T13:58:49.718473088Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875528",
+          "observed_at": "2026-12-03T13:58:49.718473088Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875528",
+          "observed_at": "2026-12-03T13:58:49.718473088Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "139",
+          "events": [
+            {
+              "id": "401915829",
+              "date": "2026-11-05T17:45Z",
+              "score": "6-1"
+            },
+            {
+              "id": "401875550",
+              "date": "2026-11-08T13:30Z",
+              "score": "2-2"
+            },
+            {
+              "id": "401875547",
+              "date": "2026-11-22T13:30Z",
+              "score": "3-0"
+            },
+            {
+              "id": "401915815",
+              "date": "2026-11-26T17:45Z",
+              "score": "4-0"
+            },
+            {
+              "id": "401875535",
+              "date": "2026-11-29T13:30Z",
+              "score": "1-1"
+            }
+          ]
+        },
+        {
+          "team": "153",
+          "events": [
+            {
+              "id": "401925224",
+              "date": "2026-10-29T17:45Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401875558",
+              "date": "2026-11-01T13:30Z",
+              "score": "4-2"
+            },
+            {
+              "id": "401875549",
+              "date": "2026-11-08T19:00Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401875544",
+              "date": "2026-11-21T17:45Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401875538",
+              "date": "2026-11-29T11:15Z",
+              "score": "4-3"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401884716": {
+      "state": "scheduled",
+      "live": false,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884716",
+        "retrieved_at": "2026-12-03T13:58:49.808181952Z",
+        "status": "200",
+        "sha256": "5d8f9cc9adff56ebe50a8ead4333e3f16cd903bfa3ffc7189604550aefd8915c",
+        "size": 200568
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "-380",
+          "decimal_odds": 1.263157894736842,
+          "observed_at": "2026-12-03T13:58:49.808181952Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884716",
+          "sha256": "5d8f9cc9adff56ebe50a8ead4333e3f16cd903bfa3ffc7189604550aefd8915c",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "+700",
+          "decimal_odds": 8.0,
+          "observed_at": "2026-12-03T13:58:49.808181952Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884716",
+          "sha256": "5d8f9cc9adff56ebe50a8ead4333e3f16cd903bfa3ffc7189604550aefd8915c",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884716",
+          "observed_at": "2026-12-03T13:58:49.808181952Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [
+            {
+              "market": "MS1",
+              "market_key": "preMatchFullTimeResultHome",
+              "bookmaker": "Bet 365",
+              "fractional_odds": "2/7",
+              "decimal_odds": 1.2857142857142858,
+              "goal_line": null,
+              "observed_at": "2026-12-03T13:58:49.808181952Z",
+              "published_at": null,
+              "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884716",
+              "sha256": "5d8f9cc9adff56ebe50a8ead4333e3f16cd903bfa3ffc7189604550aefd8915c",
+              "status": "RESEARCH_ONLY_PROVIDER_TIME_UNVERIFIED"
+            },
+            {
+              "market": "MS2",
+              "market_key": "preMatchFullTimeResultAway",
+              "bookmaker": "Bet 365",
+              "fractional_odds": "13/2",
+              "decimal_odds": 7.5,
+              "goal_line": null,
+              "observed_at": "2026-12-03T13:58:49.808181952Z",
+              "published_at": null,
+              "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884716",
+              "sha256": "5d8f9cc9adff56ebe50a8ead4333e3f16cd903bfa3ffc7189604550aefd8915c",
+              "status": "RESEARCH_ONLY_PROVIDER_TIME_UNVERIFIED"
+            }
+          ],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884716",
+          "observed_at": "2026-12-03T13:58:49.808181952Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401884716",
+          "observed_at": "2026-12-03T13:58:49.808181952Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "131",
+          "events": [
+            {
+              "id": "401884738",
+              "date": "2026-11-08T14:30Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401884735",
+              "date": "2026-11-21T14:30Z",
+              "score": "4-0"
+            },
+            {
+              "id": "401915517",
+              "date": "2026-11-26T17:45Z",
+              "score": "2-0"
+            },
+            {
+              "id": "401884727",
+              "date": "2026-11-29T18:30Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401932936",
+              "date": "2026-12-02T17:00Z",
+              "score": "5-4"
+            }
+          ]
+        },
+        {
+          "team": "268",
+          "events": [
+            {
+              "id": "401884739",
+              "date": "2026-11-06T19:30Z",
+              "score": "3-1"
+            },
+            {
+              "id": "401933976",
+              "date": "2026-11-12T13:00Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401884731",
+              "date": "2026-11-21T14:30Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401884720",
+              "date": "2026-11-27T19:30Z",
+              "score": "3-3"
+            },
+            {
+              "id": "401932915",
+              "date": "2026-12-01T19:45Z",
+              "score": "2-1"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401888230": {
+      "state": "scheduled",
+      "live": false,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888230",
+        "retrieved_at": "2026-12-03T13:58:49.873712730Z",
+        "status": "200",
+        "sha256": "a99b76a9065ac7f430efa8bf669bb7789e342c17a984ed22e5e771dd08f580d1",
+        "size": 122913
+      },
+      "quotes": [],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888230",
+          "observed_at": "2026-12-03T13:58:49.873712730Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888230",
+          "observed_at": "2026-12-03T13:58:49.873712730Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888230",
+          "observed_at": "2026-12-03T13:58:49.873712730Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "1895",
+          "events": [
+            {
+              "id": "401915522",
+              "date": "2026-11-05T20:00Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401888251",
+              "date": "2026-11-08T18:00Z",
+              "score": "3-0"
+            },
+            {
+              "id": "401888246",
+              "date": "2026-11-22T13:00Z",
+              "score": "4-2"
+            },
+            {
+              "id": "401915506",
+              "date": "2026-11-26T17:45Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401888237",
+              "date": "2026-11-30T18:00Z",
+              "score": "1-1"
+            }
+          ]
+        },
+        {
+          "team": "11429",
+          "events": [
+            {
+              "id": "401888375",
+              "date": "2026-10-24T16:00Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401888261",
+              "date": "2026-11-01T13:00Z",
+              "score": "5-2"
+            },
+            {
+              "id": "401888250",
+              "date": "2026-11-07T13:00Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401888245",
+              "date": "2026-11-21T13:00Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401888236",
+              "date": "2026-11-28T13:00Z",
+              "score": "3-1"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401875523": {
+      "state": "scheduled",
+      "live": false,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875523",
+        "retrieved_at": "2026-12-03T13:58:49.420458203Z",
+        "status": "200",
+        "sha256": "770768a60e0a7f282a7fc8cee0d3c82035811477d62e5bd961191ee52dd9d5b8",
+        "size": 164418
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "+215",
+          "decimal_odds": 3.15,
+          "observed_at": "2026-12-03T13:58:49.420458203Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875523",
+          "sha256": "770768a60e0a7f282a7fc8cee0d3c82035811477d62e5bd961191ee52dd9d5b8",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "+105",
+          "decimal_odds": 2.05,
+          "observed_at": "2026-12-03T13:58:49.420458203Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875523",
+          "sha256": "770768a60e0a7f282a7fc8cee0d3c82035811477d62e5bd961191ee52dd9d5b8",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875523",
+          "observed_at": "2026-12-03T13:58:49.420458203Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875523",
+          "observed_at": "2026-12-03T13:58:49.420458203Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401875523",
+          "observed_at": "2026-12-03T13:58:49.420458203Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "151",
+          "events": [
+            {
+              "id": "401925177",
+              "date": "2026-10-28T17:45Z",
+              "score": "2-2"
+            },
+            {
+              "id": "401875557",
+              "date": "2026-11-01T15:45Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401875552",
+              "date": "2026-11-07T17:45Z",
+              "score": "3-1"
+            },
+            {
+              "id": "401875540",
+              "date": "2026-11-22T13:30Z",
+              "score": "5-1"
+            },
+            {
+              "id": "401875530",
+              "date": "2026-11-28T20:00Z",
+              "score": "2-2"
+            }
+          ]
+        },
+        {
+          "team": "147",
+          "events": [
+            {
+              "id": "401915535",
+              "date": "2026-11-05T17:45Z",
+              "score": "3-1"
+            },
+            {
+              "id": "401875549",
+              "date": "2026-11-08T19:00Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401875541",
+              "date": "2026-11-21T15:30Z",
+              "score": "4-1"
+            },
+            {
+              "id": "401915505",
+              "date": "2026-11-26T20:00Z",
+              "score": "3-1"
+            },
+            {
+              "id": "401875533",
+              "date": "2026-11-29T19:00Z",
+              "score": "1-0"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401888233": {
+      "state": "scheduled",
+      "live": false,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888233",
+        "retrieved_at": "2026-12-03T13:58:49.779109408Z",
+        "status": "200",
+        "sha256": "b317d2df7be434ffead7775c6ffbd6bb9ecc224cc7004aa0ffb47230d12cc29d",
+        "size": 146622
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "-225",
+          "decimal_odds": 1.4444444444444444,
+          "observed_at": "2026-12-03T13:58:49.779109408Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888233",
+          "sha256": "b317d2df7be434ffead7775c6ffbd6bb9ecc224cc7004aa0ffb47230d12cc29d",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "+600",
+          "decimal_odds": 7.0,
+          "observed_at": "2026-12-03T13:58:49.779109408Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888233",
+          "sha256": "b317d2df7be434ffead7775c6ffbd6bb9ecc224cc7004aa0ffb47230d12cc29d",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "2.5_UST",
+          "bookmaker": "DraftKings",
+          "american_odds": "-125",
+          "decimal_odds": 1.8,
+          "observed_at": "2026-12-03T13:58:49.779109408Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888233",
+          "sha256": "b317d2df7be434ffead7775c6ffbd6bb9ecc224cc7004aa0ffb47230d12cc29d",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888233",
+          "observed_at": "2026-12-03T13:58:49.779109408Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "2.5_UST",
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o2.5"
+          ],
+          "observed_opening_total_lines": [
+            "o2.5"
+          ],
+          "exact_catalog_markets": [
+            "2.5_UST",
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888233",
+          "observed_at": "2026-12-03T13:58:49.779109408Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o2.5"
+          ],
+          "observed_opening_total_lines": [
+            "o2.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888233",
+          "observed_at": "2026-12-03T13:58:49.779109408Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "996",
+          "events": [
+            {
+              "id": "401888266",
+              "date": "2026-10-25T13:00Z",
+              "score": "2-0"
+            },
+            {
+              "id": "401888260",
+              "date": "2026-11-02T17:00Z",
+              "score": "5-0"
+            },
+            {
+              "id": "401888251",
+              "date": "2026-11-08T18:00Z",
+              "score": "3-0"
+            },
+            {
+              "id": "401888247",
+              "date": "2026-11-21T10:30Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401888236",
+              "date": "2026-11-28T13:00Z",
+              "score": "3-1"
+            }
+          ]
+        },
+        {
+          "team": "20729",
+          "events": [
+            {
+              "id": "401888269",
+              "date": "2026-10-24T10:30Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401888374",
+              "date": "2026-11-01T10:30Z",
+              "score": "5-1"
+            },
+            {
+              "id": "401888255",
+              "date": "2026-11-07T10:30Z",
+              "score": "2-0"
+            },
+            {
+              "id": "401888249",
+              "date": "2026-11-22T16:00Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401888242",
+              "date": "2026-11-29T13:00Z",
+              "score": "5-1"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401882783": {
+      "state": "scheduled",
+      "live": false,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401882783",
+        "retrieved_at": "2026-12-03T13:58:49.617868536Z",
+        "status": "200",
+        "sha256": "8cd1d21470e4ac4f81ac3059ff28954bca2e368fa3893310e5a72cd7f3368714",
+        "size": 156744
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "-700",
+          "decimal_odds": 1.1428571428571428,
+          "observed_at": "2026-12-03T13:58:49.617868536Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401882783",
+          "sha256": "8cd1d21470e4ac4f81ac3059ff28954bca2e368fa3893310e5a72cd7f3368714",
+          "odds_gate": "PASS_ODDS_1_19_OR_LOWER"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "+1300",
+          "decimal_odds": 14.0,
+          "observed_at": "2026-12-03T13:58:49.617868536Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401882783",
+          "sha256": "8cd1d21470e4ac4f81ac3059ff28954bca2e368fa3893310e5a72cd7f3368714",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401882783",
+          "observed_at": "2026-12-03T13:58:49.617868536Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o4.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401882783",
+          "observed_at": "2026-12-03T13:58:49.617868536Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o4.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401882783",
+          "observed_at": "2026-12-03T13:58:49.617868536Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "83",
+          "events": [
+            {
+              "id": "401882816",
+              "date": "2026-11-08T20:00Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401882804",
+              "date": "2026-11-22T13:00Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401915378",
+              "date": "2026-11-25T17:45Z",
+              "score": "4-1"
+            },
+            {
+              "id": "401882794",
+              "date": "2026-11-29T15:15Z",
+              "score": "5-1"
+            },
+            {
+              "id": "401882700",
+              "date": "2026-12-02T20:30Z",
+              "score": "2-1"
+            }
+          ]
+        },
+        {
+          "team": "85",
+          "events": [
+            {
+              "id": "401928487",
+              "date": "2026-11-13T20:00Z",
+              "score": "5-0"
+            },
+            {
+              "id": "401882798",
+              "date": "2026-11-21T20:00Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401915519",
+              "date": "2026-11-26T17:45Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401882795",
+              "date": "2026-11-29T17:30Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401936416",
+              "date": "2026-12-02T20:00Z",
+              "score": "1-0"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    },
+    "401888234": {
+      "state": "scheduled",
+      "live": false,
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888234",
+        "retrieved_at": "2026-12-03T13:58:49.850712354Z",
+        "status": "200",
+        "sha256": "88cf77656aea7a7a844534f5709f89993a3fb84c4c408a5654993236edc34a72",
+        "size": 154240
+      },
+      "quotes": [
+        {
+          "market": "MS1",
+          "bookmaker": "DraftKings",
+          "american_odds": "+235",
+          "decimal_odds": 3.35,
+          "observed_at": "2026-12-03T13:58:49.850712354Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888234",
+          "sha256": "88cf77656aea7a7a844534f5709f89993a3fb84c4c408a5654993236edc34a72",
+          "odds_gate": "NO_FINAL"
+        },
+        {
+          "market": "MS2",
+          "bookmaker": "DraftKings",
+          "american_odds": "-110",
+          "decimal_odds": 1.9090909090909092,
+          "observed_at": "2026-12-03T13:58:49.850712354Z",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888234",
+          "sha256": "88cf77656aea7a7a844534f5709f89993a3fb84c4c408a5654993236edc34a72",
+          "odds_gate": "NO_FINAL"
+        }
+      ],
+      "attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "EMPTY_PAYLOAD",
+            "KG_VAR": "EMPTY_PAYLOAD",
+            "MS1": "EMPTY_PAYLOAD",
+            "MS2": "EMPTY_PAYLOAD"
+          },
+          "observed_total_lines": [],
+          "observed_opening_total_lines": [],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888234",
+          "observed_at": "2026-12-03T13:58:49.850712354Z"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888234",
+          "observed_at": "2026-12-03T13:58:49.850712354Z"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401888234",
+          "observed_at": "2026-12-03T13:58:49.850712354Z"
+        }
+      ],
+      "recent": [
+        {
+          "team": "7914",
+          "events": [
+            {
+              "id": "401888264",
+              "date": "2026-10-26T16:00Z",
+              "score": "2-0"
+            },
+            {
+              "id": "401888261",
+              "date": "2026-11-01T13:00Z",
+              "score": "5-2"
+            },
+            {
+              "id": "401888252",
+              "date": "2026-11-07T16:00Z",
+              "score": "2-1"
+            },
+            {
+              "id": "401888370",
+              "date": "2026-11-23T17:00Z",
+              "score": "4-2"
+            },
+            {
+              "id": "401888242",
+              "date": "2026-11-29T13:00Z",
+              "score": "5-1"
+            }
+          ]
+        },
+        {
+          "team": "436",
+          "events": [
+            {
+              "id": "401915382",
+              "date": "2026-11-04T17:45Z",
+              "score": "3-2"
+            },
+            {
+              "id": "401888372",
+              "date": "2026-11-08T13:00Z",
+              "score": "5-0"
+            },
+            {
+              "id": "401888244",
+              "date": "2026-11-21T16:00Z",
+              "score": "2-2"
+            },
+            {
+              "id": "401915375",
+              "date": "2026-11-25T20:00Z",
+              "score": "1-0"
+            },
+            {
+              "id": "401888238",
+              "date": "2026-11-29T16:00Z",
+              "score": "3-0"
+            }
+          ]
+        }
+      ],
+      "news_count": 3,
+      "new_accepted_model_inputs": 0,
+      "model_input_status": "Summary recent form provides research context only; no newly admitted complete form or bilateral context."
+    }
+  },
+  "markets": [
+    {
+      "event": "401875522",
+      "date": "2026-12-04",
+      "time": "22:00",
+      "fixture": "Telstar – FC Groningen",
+      "market": "2.5_UST",
+      "reference": 0.8155655067797738,
+      "candidate": 0.8155655067797738,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-04T19:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": true,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "odds:no_verified_current_quote"
+      ]
+    },
+    {
+      "event": "401884717",
+      "date": "2026-12-05",
+      "time": "17:30",
+      "fixture": "RB Leipzig – Mainz",
+      "market": "2.5_UST",
+      "reference": 0.7899564395274564,
+      "candidate": 0.7899564395274564,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-05T14:30:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": false,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "live_window:not_open"
+      ]
+    },
+    {
+      "event": "401875522",
+      "date": "2026-12-04",
+      "time": "22:00",
+      "fixture": "Telstar – FC Groningen",
+      "market": "KG_VAR",
+      "reference": 0.7910176877480427,
+      "candidate": 0.7899248491550249,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-04T19:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": true,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "odds:no_verified_current_quote"
+      ]
+    },
+    {
+      "event": "401875527",
+      "date": "2026-12-05",
+      "time": "22:00",
+      "fixture": "AZ Alkmaar – PSV Eindhoven",
+      "market": "2.5_UST",
+      "reference": 0.7794967285351628,
+      "candidate": 0.7794967285351628,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-05T19:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": false,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "live_window:not_open"
+      ]
+    },
+    {
+      "event": "401875826",
+      "date": "2026-12-04",
+      "time": "22:00",
+      "fixture": "Helmond Sport – Jong FC Utrecht",
+      "market": "2.5_UST",
+      "reference": 0.7650796673678044,
+      "candidate": 0.7650796673678044,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-04T19:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": true,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "odds:no_verified_current_quote"
+      ]
+    },
+    {
+      "event": "401876064",
+      "date": "2026-12-04",
+      "time": "22:00",
+      "fixture": "RKC Waalwijk – Jong AZ",
+      "market": "2.5_UST",
+      "reference": 0.7538651651931256,
+      "candidate": 0.7538651651931256,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-04T19:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": true,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "odds:no_verified_current_quote"
+      ]
+    },
+    {
+      "event": "401875826",
+      "date": "2026-12-04",
+      "time": "22:00",
+      "fixture": "Helmond Sport – Jong FC Utrecht",
+      "market": "KG_VAR",
+      "reference": 0.7402261189350738,
+      "candidate": 0.7440322053597942,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-04T19:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": true,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "odds:no_verified_current_quote"
+      ]
+    },
+    {
+      "event": "401875525",
+      "date": "2026-12-06",
+      "time": "16:30",
+      "fixture": "Go Ahead Eagles – FC Twente",
+      "market": "2.5_UST",
+      "reference": 0.7383837412318612,
+      "candidate": 0.7383837412318612,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-06T13:30:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": false,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "live_window:not_open"
+      ]
+    },
+    {
+      "event": "401843502",
+      "date": "2026-12-04",
+      "time": "21:00",
+      "fixture": "Molde – Viking FK",
+      "market": "2.5_UST",
+      "reference": 0.738235780249153,
+      "candidate": 0.7382357802491528,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-04T18:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": true,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "odds:no_verified_current_quote"
+      ]
+    },
+    {
+      "event": "401875528",
+      "date": "2026-12-06",
+      "time": "16:30",
+      "fixture": "Ajax Amsterdam – FC Utrecht",
+      "market": "2.5_UST",
+      "reference": 0.738089210875202,
+      "candidate": 0.738089210875202,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-06T13:30:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": false,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "live_window:not_open"
+      ]
+    },
+    {
+      "event": "401884716",
+      "date": "2026-12-05",
+      "time": "17:30",
+      "fixture": "Bayer Leverkusen – Borussia Mönchengladbach",
+      "market": "2.5_UST",
+      "reference": 0.7304376036422441,
+      "candidate": 0.7304376036422441,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-05T14:30:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": false,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "live_window:not_open"
+      ]
+    },
+    {
+      "event": "401888230",
+      "date": "2026-12-06",
+      "time": "16:00",
+      "fixture": "Besiktas – Samsunspor",
+      "market": "MS1",
+      "reference": 0.7156417476461188,
+      "candidate": 0.7526038840181741,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-06T13:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": false,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "live_window:not_open"
+      ]
+    },
+    {
+      "event": "401876064",
+      "date": "2026-12-04",
+      "time": "22:00",
+      "fixture": "RKC Waalwijk – Jong AZ",
+      "market": "KG_VAR",
+      "reference": 0.723695101672068,
+      "candidate": 0.7127731130582856,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-04T19:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": true,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "odds:no_verified_current_quote"
+      ]
+    },
+    {
+      "event": "401875523",
+      "date": "2026-12-05",
+      "time": "20:45",
+      "fixture": "Sparta Rotterdam – NEC Nijmegen",
+      "market": "2.5_UST",
+      "reference": 0.7101451774097937,
+      "candidate": 0.7101451774097937,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-05T17:45:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": false,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "live_window:not_open"
+      ]
+    },
+    {
+      "event": "401888233",
+      "date": "2026-12-06",
+      "time": "16:00",
+      "fixture": "Genclerbirligi – Eyupspor",
+      "market": "MS1",
+      "reference": 0.7082509297571933,
+      "candidate": 0.7443292238267545,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-06T13:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": false,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "live_window:not_open"
+      ]
+    },
+    {
+      "event": "401843502",
+      "date": "2026-12-04",
+      "time": "21:00",
+      "fixture": "Molde – Viking FK",
+      "market": "KG_VAR",
+      "reference": 0.7238430732818444,
+      "candidate": 0.7073702697421091,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-04T18:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": true,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "odds:no_verified_current_quote"
+      ]
+    },
+    {
+      "event": "401882783",
+      "date": "2026-12-05",
+      "time": "23:00",
+      "fixture": "Barcelona – Celta Vigo",
+      "market": "MS1",
+      "reference": 0.7066686145935255,
+      "candidate": 0.8496458689736388,
+      "decision": "PASS",
+      "kickoff": "2026-12-05T20:00:00+00:00",
+      "archive_decision": "PASS",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": false,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "live_window:not_open"
+      ]
+    },
+    {
+      "event": "401888234",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "fixture": "Istanbul Basaksehir – Fenerbahce",
+      "market": "2.5_UST",
+      "reference": 0.7063810875631683,
+      "candidate": 0.7063810875631683,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-05T16:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": false,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "live_window:not_open"
+      ]
+    },
+    {
+      "event": "401875527",
+      "date": "2026-12-05",
+      "time": "22:00",
+      "fixture": "AZ Alkmaar – PSV Eindhoven",
+      "market": "KG_VAR",
+      "reference": 0.757155106068965,
+      "candidate": 0.703081739370888,
+      "decision": "BLOCKED",
+      "kickoff": "2026-12-05T19:00:00+00:00",
+      "archive_decision": "BLOCKED",
+      "current_gate_recheck": "BLOCKED",
+      "state": "scheduled",
+      "live": false,
+      "reference_change": 0,
+      "candidate_change": 0,
+      "verified_quote": null,
+      "break_even": null,
+      "open": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "context:unverified",
+        "exg:uncalibrated",
+        "live_window:not_open"
+      ]
+    }
+  ],
+  "exg": 0,
+  "final": 0,
+  "external_context_review": [
+    {
+      "fixture": "Molde – Viking FK",
+      "url": "https://moldestadion.no/nyheter/tabelltoppen-kommer-til-aker-molde-tar-imot-viking-fredag",
+      "result": "Secondary FotMob injury feed; availability unresolved on both sides."
+    },
+    {
+      "fixture": "Telstar – FC Groningen",
+      "url": "https://voetbalkeus.nl/wedstrijden/telstar-fc-groningen/",
+      "result": "Projected lineups, no accepted bilateral review."
+    },
+    {
+      "fixture": "Ajax Amsterdam – FC Utrecht",
+      "url": "https://voetbalkeus.nl/wedstrijden/ajax-fc-utrecht/",
+      "result": "Projected lineups; not accepted."
+    },
+    {
+      "fixture": "Istanbul Basaksehir – Fenerbahce",
+      "url": "https://www.tff.org/Default.aspx?macID=317903&pageID=29",
+      "result": "Official fixture hour matches; no bilateral availability there."
+    }
+  ]
+}
