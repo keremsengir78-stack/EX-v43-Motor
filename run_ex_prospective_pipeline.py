@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 from ex_evidence_store import artifact_base_name
 from ex_cup_team_history import collect_cup_history, reviewed_schedule_plan
 from ex_daily_official import BELGIUM_CALENDAR, belgian_links, belgian_match_hint, league_reviews, UEFA_NEW_CUPS, UEFA_BRIEFINGS, cup_fixture_index, cup_briefing_index
+from ex_batch_evidence import batch_source_loader, form_evidence_batch
 from ex_context_evidence import APPROVED_CONTEXT_REVIEWS, reviewed_context
 from ex_daily_research import daily_analysis, domestic_snapshot
 from ex_decision import MARKETS, WEIGHTS, weighted_evidence
@@ -123,7 +124,7 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
     return quotes, attempts
 
 
-def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, component_model=None, weather=None, cup_sources=None, accepted_reviews=None, verified_results=None):
+def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, component_model=None, weather=None, cup_sources=None, accepted_reviews=None, verified_results=None, reviewed_source_loader=None):
     available = [fact for fact in facts if fact["score"] is not None and fact["finished"]
                  and fact["finished"] <= fact["captured_at"] < now]
     labels = {row["event_id"]: market_labels(*row["score"]) for row in available}
@@ -134,6 +135,7 @@ def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, com
             if row.get("evidence_scope") != "ESPN_SCOREBOARD_RESEARCH":
                 by_team.setdefault(club, []).append(row)
     rows, skipped = [], []
+    load_reviewed_source = reviewed_source_loader or batch_source_loader(cache._load)
     try:
         belgian = archived_belgian_links(manifest, cache, now)
     except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
@@ -259,7 +261,7 @@ def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, com
                                             cup_evidence=(cup_sources or {}).get(league),
                                             ingestion_review=reviews.get("ingestion"),
                                             context_review=reviewed_context(reviews.get("context", APPROVED_CONTEXT_REVIEWS.get((league, event_id))),
-                                                                            identity, side_load, now, cache._load),
+                                                                            identity, side_load, now, load_reviewed_source),
                                             component_review=reviews.get("components"), verified_results=verified_results))
             if kickoff - LIVE_WINDOW > min(captured, board_at):
                 continue
@@ -770,7 +772,11 @@ def main():
             model = audit(facts, as_of=cutoff, external_observations=archived_weather)
             atomic_write(args.output_dir / "component-research-audit.json",
                          (json.dumps(model, indent=2) + "\n").encode())
-        forecasts, skipped = forecast_rows(manifest, archive, facts, cutoff, daily=daily, domestic=domestic, component_model=model, weather=weather, cup_sources=cup_sources, verified_results=verified_results)
+        load_reviewed_source = batch_source_loader(archive._load)
+        forecasts, skipped = forecast_rows(manifest, archive, facts, cutoff, daily=daily, domestic=domestic,
+                                           component_model=model, weather=weather, cup_sources=cup_sources,
+                                           verified_results=verified_results,
+                                           reviewed_source_loader=load_reviewed_source)
         if args.component_research:
             performance = experiment([r for r in facts if r["captured_at"] < cutoff])
             atomic_write(args.output_dir / "performance-v1-audit.json",
@@ -783,6 +789,11 @@ def main():
             skipped.extend({"event_id": event, "reason": "PUBLICATION_AFTER_KICKOFF"} for event in sorted(elapsed))
             daily = [row for row in daily if row["fixture"]["event_id"] not in elapsed]
             forecasts = [row for row in forecasts if row["event_id"] not in elapsed]
+        evidence_batch = form_evidence_batch(daily, facts, cutoff, load_reviewed_source)
+        evidence_batch["reviewed_source_failures"] = list(load_reviewed_source.failures.values())
+        atomic_write(args.output_dir / "form-evidence-batch.json",
+                     (json.dumps(evidence_batch, ensure_ascii=False, indent=2) + "\n").encode())
+
         from ex_daily_selection import daily_selection, verified_fixture_ids
 
         horizon = RESEARCH_WINDOW if manifest.get("research_window_hours") == 96 else LIVE_WINDOW
@@ -817,6 +828,7 @@ def main():
                   "daily_fixture_records": len(daily), "historical_sample_gaps": history_gaps,
                   "paired_model_gaps": paired_model_gaps,
                   "archived_independent_results": len(verified_results),
+                  "form_evidence_batch": {key: value for key, value in evidence_batch.items() if key not in {"events", "context_gaps_by_fixture"}},
                   "fixtures_with_independent_performance_samples": sum(any(
                       group["confirmed_event_ids"]
                       for side in row["domestic_diagnostics"].values()
