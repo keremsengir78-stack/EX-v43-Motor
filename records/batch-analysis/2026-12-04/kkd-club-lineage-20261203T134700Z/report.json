@@ -1,0 +1,434 @@
+{
+  "prior_archive_sha256": "5a6e84fedf458bc54d52eb89268667a511fc17d5d90d6667ce1dfc396d9eb9b9",
+  "prior_scope_events": 292,
+  "prior_scope_windows": 40,
+  "events_scanned": 6,
+  "indexed_official_club_reports": 6,
+  "raw_official_documents": 0,
+  "affected_windows_scanned": 26,
+  "affected_window_uses_scanned": 35,
+  "accepted_independent_events": 0,
+  "accepted_form_windows": 0,
+  "bilateral_context_matches": 0,
+  "sealed_production_scores": 0,
+  "ex_g": 0,
+  "ex_final": 0,
+  "context_status": "Not triggered: no accepted predecessor events",
+  "documents": [
+    {
+      "event": "401875838",
+      "expected_from_espn": {
+        "fixture_id": "401875838",
+        "league": "nl.2",
+        "home_team": "154",
+        "away_team": "18748",
+        "kickoff_at": "2026-11-20T19:00Z",
+        "home_goals": 0,
+        "away_goals": 3
+      },
+      "espn_raw_sha256": [
+        "3e40390f60507a075dec2ff17d0c443a94ee7e4d2c7ee5469d34f12c3ed55c77"
+      ],
+      "url": "https://az.nl/inside-az/nieuws/2026/november/liveblog-vitesse-jong-az",
+      "indexed_club_report_score": [
+        0,
+        3
+      ],
+      "http_attempt": [
+        "curl: (22) The requested URL returned error: 403",
+        "000 https://az.nl/inside-az/nieuws/2026/november/liveblog-vitesse-jong-az",
+        "2026-12-03T13:46:26Z"
+      ],
+      "raw_sha256": null,
+      "verified_publication_timestamp": null,
+      "publisher_role": "club report; exact production chain unverified",
+      "first_blocker": "raw_official_document_unavailable_http_403",
+      "acceptance": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      },
+      "uses": [
+        {
+          "fixture": "401876064",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401876064",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401876064",
+          "side": "away",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401876066",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401876066",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401876066",
+          "side": "home",
+          "window": "current_season"
+        }
+      ]
+    },
+    {
+      "event": "401875842",
+      "expected_from_espn": {
+        "fixture_id": "401875842",
+        "league": "nl.2",
+        "home_team": "3775",
+        "away_team": "4426",
+        "kickoff_at": "2026-11-20T19:00Z",
+        "home_goals": 5,
+        "away_goals": 1
+      },
+      "espn_raw_sha256": [
+        "3e40390f60507a075dec2ff17d0c443a94ee7e4d2c7ee5469d34f12c3ed55c77"
+      ],
+      "url": "https://www.helmondsport.nl/wedstrijd/helmond-sport-haalt-uit-tegen-fc-dordrecht-en-boekt-overtuigende-5-1-overwinning/",
+      "indexed_club_report_score": [
+        5,
+        1
+      ],
+      "http_attempt": [
+        "curl: (22) The requested URL returned error: 403",
+        "000 https://www.helmondsport.nl/wedstrijd/helmond-sport-haalt-uit-tegen-fc-dordrecht-en-boekt-overtuigende-5-1-overwinning/",
+        "2026-12-03T13:46:26Z"
+      ],
+      "raw_sha256": null,
+      "verified_publication_timestamp": null,
+      "publisher_role": "club report; exact production chain unverified",
+      "first_blocker": "raw_official_document_unavailable_http_403",
+      "acceptance": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      },
+      "uses": [
+        {
+          "fixture": "401875826",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401875826",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401875826",
+          "side": "home",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401875824",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401875824",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401875824",
+          "side": "away",
+          "window": "current_season"
+        }
+      ]
+    },
+    {
+      "event": "401875868",
+      "expected_from_espn": {
+        "fixture_id": "401875868",
+        "league": "nl.2",
+        "home_team": "3730",
+        "away_team": "3731",
+        "kickoff_at": "2026-10-31T15:30Z",
+        "home_goals": 1,
+        "away_goals": 2
+      },
+      "espn_raw_sha256": [
+        "8c64014aa12f11d37dd5e8ec061c136a50a42b051ae004b6f103f71bc31950db"
+      ],
+      "url": "https://www.mvv.nl/wedstrijden/31-okt-mvv-maastricht-vvv-venlo-16-30",
+      "indexed_club_report_score": [
+        1,
+        2
+      ],
+      "http_attempt": [
+        "curl: (22) The requested URL returned error: 403",
+        "000 https://www.mvv.nl/wedstrijden/31-okt-mvv-maastricht-vvv-venlo-16-30",
+        "2026-12-03T13:46:26Z"
+      ],
+      "raw_sha256": null,
+      "verified_publication_timestamp": null,
+      "publisher_role": "club report; exact production chain unverified",
+      "first_blocker": "raw_official_document_unavailable_http_403",
+      "acceptance": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      },
+      "uses": [
+        {
+          "fixture": "401875824",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401875824",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401875824",
+          "side": "home",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401876066",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401876066",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401876066",
+          "side": "away",
+          "window": "current_season"
+        }
+      ]
+    },
+    {
+      "event": "401875870",
+      "expected_from_espn": {
+        "fixture_id": "401875870",
+        "league": "nl.2",
+        "home_team": "155",
+        "away_team": "5291",
+        "kickoff_at": "2026-10-30T19:00Z",
+        "home_goals": 1,
+        "away_goals": 2
+      },
+      "espn_raw_sha256": [
+        "58395dc12dce05f90b166c555dcb98f400167bd54da767abb6f00cdca267e7ac"
+      ],
+      "url": "https://almerecity.nl/nieuws/city-pakt-belangrijke-overwinning-op-bezoek-bij-rkc-waalwijk/",
+      "indexed_club_report_score": [
+        1,
+        2
+      ],
+      "http_attempt": [
+        "curl: (22) The requested URL returned error: 403",
+        "000 https://almerecity.nl/nieuws/city-pakt-belangrijke-overwinning-op-bezoek-bij-rkc-waalwijk/",
+        "2026-12-03T13:46:26Z"
+      ],
+      "raw_sha256": null,
+      "verified_publication_timestamp": null,
+      "publisher_role": "club report; exact production chain unverified",
+      "first_blocker": "raw_official_document_unavailable_http_403",
+      "acceptance": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      },
+      "uses": [
+        {
+          "fixture": "401876064",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401876064",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401876064",
+          "side": "home",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401876065",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401876065",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401876065",
+          "side": "away",
+          "window": "current_season"
+        }
+      ]
+    },
+    {
+      "event": "401875937",
+      "expected_from_espn": {
+        "fixture_id": "401875937",
+        "league": "nl.2",
+        "home_team": "3730",
+        "away_team": "5291",
+        "kickoff_at": "2026-09-11T18:00Z",
+        "home_goals": 0,
+        "away_goals": 4
+      },
+      "espn_raw_sha256": [
+        "eaaaab7c677ed8d0394a73a6e79cfdfd35df130452b4b1216f0a1224635cfb65"
+      ],
+      "url": "https://www.mvv.nl/wedstrijden/11-sep-mvv-maastricht-almere-city-fc-20-00",
+      "indexed_club_report_score": [
+        0,
+        4
+      ],
+      "http_attempt": [
+        "curl: (22) The requested URL returned error: 403",
+        "000 https://www.mvv.nl/wedstrijden/11-sep-mvv-maastricht-almere-city-fc-20-00",
+        "2026-12-03T13:46:26Z"
+      ],
+      "raw_sha256": null,
+      "verified_publication_timestamp": null,
+      "publisher_role": "club report; exact production chain unverified",
+      "first_blocker": "raw_official_document_unavailable_http_403",
+      "acceptance": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      },
+      "uses": [
+        {
+          "fixture": "401875824",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401875824",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401875824",
+          "side": "home",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401876065",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401876065",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401876065",
+          "side": "away",
+          "window": "current_season"
+        }
+      ]
+    },
+    {
+      "event": "401875923",
+      "expected_from_espn": {
+        "fixture_id": "401875923",
+        "league": "nl.2",
+        "home_team": "3728",
+        "away_team": "4426",
+        "kickoff_at": "2026-09-18T18:00Z",
+        "home_goals": 3,
+        "away_goals": 0
+      },
+      "espn_raw_sha256": [
+        "2dbc4ebc5a21f3bb542af6f4b39ecb33302636dc6b5b0f269149065d3146e639"
+      ],
+      "url": "https://toposs.nl/nieuws/top-oss-pakt-overtuigende-thuiszege-op-fc-dordrecht",
+      "indexed_club_report_score": [
+        3,
+        0
+      ],
+      "http_attempt": [
+        "curl: (22) The requested URL returned error: 403",
+        "000 https://toposs.nl/nieuws/top-oss-pakt-overtuigende-thuiszege-op-fc-dordrecht",
+        "2026-12-03T13:46:26Z"
+      ],
+      "raw_sha256": null,
+      "verified_publication_timestamp": null,
+      "publisher_role": "club report; exact production chain unverified",
+      "first_blocker": "raw_official_document_unavailable_http_403",
+      "acceptance": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      },
+      "uses": [
+        {
+          "fixture": "401875824",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401875824",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401875824",
+          "side": "away",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401876065",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401876065",
+          "side": "home",
+          "window": "current_season"
+        }
+      ]
+    }
+  ]
+}
