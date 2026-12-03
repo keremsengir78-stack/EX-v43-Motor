@@ -1,0 +1,117 @@
+{
+  "targeted_fixtures": [
+    {
+      "event_id": "401878749",
+      "match": "Tottenham–Fulham",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
+        "observed_at": "2026-12-03T11:18:19.043172+00:00",
+        "http": 200,
+        "sha256": "70b637e8fdb61a91677f37bcfb3244b04e7e75cb9657c2c984d5ae018c498044"
+      },
+      "kickoff": "2026-12-03T20:00Z",
+      "state": "pre",
+      "sides": {
+        "home": "367",
+        "away": "370"
+      }
+    },
+    {
+      "event_id": "401875522",
+      "match": "Telstar–Groningen",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261204",
+        "observed_at": "2026-12-03T11:18:19.133071+00:00",
+        "http": 200,
+        "sha256": "851802ae709152ad406d631df5373b288a2fb7cd0aefeebd196d9e15ba6188be"
+      },
+      "kickoff": "2026-12-04T19:00Z",
+      "state": "pre",
+      "sides": {
+        "home": "3735",
+        "away": "145"
+      }
+    },
+    {
+      "event_id": "401875826",
+      "match": "Helmond–Jong Utrecht",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261204",
+        "observed_at": "2026-12-03T11:18:19.092802+00:00",
+        "http": 200,
+        "sha256": "c9ec484b777ec40a1315b67b95bf7f0e4f71fa8084ec814e58aa44c11daeda69"
+      },
+      "kickoff": "2026-12-04T19:00Z",
+      "state": "pre",
+      "sides": {
+        "home": "3775",
+        "away": "18278"
+      }
+    },
+    {
+      "event_id": "401876064",
+      "match": "RKC–Jong AZ",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261204",
+        "observed_at": "2026-12-03T11:18:19.092802+00:00",
+        "http": 200,
+        "sha256": "c9ec484b777ec40a1315b67b95bf7f0e4f71fa8084ec814e58aa44c11daeda69"
+      },
+      "kickoff": "2026-12-04T19:00Z",
+      "state": "pre",
+      "sides": {
+        "home": "155",
+        "away": "18748"
+      }
+    },
+    {
+      "event_id": "401843502",
+      "match": "Molde–Viking",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261204",
+        "observed_at": "2026-12-03T11:18:19.266935+00:00",
+        "http": 200,
+        "sha256": "54a23574bcb60ef0cec9319c15807ca2fe90886987766a3744a0ee96b7d62199"
+      },
+      "kickoff": "2026-12-04T18:00Z",
+      "state": "pre",
+      "sides": {
+        "home": "2715",
+        "away": "510"
+      }
+    }
+  ],
+  "alternative_sources": [
+    {
+      "match": "Tottenham–Fulham",
+      "url": "https://www.tottenhamhotspur.com/news/1269775/spurs-vs-fulham-how-to-watch-team-news-kit-colours-key-information",
+      "observed_at": "2026-12-03T11:18:18.933496+00:00",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "match": "Tottenham–Fulham",
+      "url": "https://www.tottenhamhotspur.com/match/2645324/tottenham-hotspur-fulham?tab=overview",
+      "observed_at": "2026-12-03T11:18:18.922725+00:00",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "match": "Helmond–Jong Utrecht",
+      "url": "https://www.helmondsport.nl/nieuws/speelschema-helmond-sport-2026-2027/",
+      "observed_at": "2026-12-03T11:18:18.937587+00:00",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "match": "Molde–Viking",
+      "url": "https://www.vikingfotball.no/terminliste",
+      "observed_at": "2026-12-03T11:18:18.931263+00:00",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "match": "RKC–Jong AZ",
+      "url": "https://az.nl/wedstrijden/jong-az",
+      "observed_at": "2026-12-03T11:18:18.922154+00:00",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    }
+  ],
+  "accepted_production_scores": 0
+}
