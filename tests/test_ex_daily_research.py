@@ -253,6 +253,28 @@ class DailyResearchTests(unittest.TestCase):
                        {"kickoff_at": (utc(fixture["kickoff_at"]) + dt.timedelta(minutes=1)).isoformat()}):
             self.assertEqual("UNVERIFIED", corroborated_fixture({**fixture, **change}, board, as_of)["status"])
 
+    def test_registered_november_30_reviews_accept_only_valid_identity_and_time(self):
+        from unittest.mock import patch
+        from ex_daily_research import corroborated_fixture, reviewed_fixture_calendars
+
+        day = "2026-11-30"
+        calendars = reviewed_fixture_calendars()[day]
+        self.assertEqual(8, sum(len(group["fixtures"]) for group in calendars.values()))
+        for league, group in calendars.items():
+            reviewed = utc(group["reviewed_at"])
+            at = reviewed + dt.timedelta(minutes=2)
+            board = {"url": "https://site.api.espn.com/scoreboard", "sha256": "b" * 64,
+                     "retrieved_at": (reviewed + dt.timedelta(minutes=1)).isoformat()}
+            for row in group["fixtures"]:
+                fixture = {**row, "league": league, "date": day, "fixture_source": board["url"],
+                           "fixture_checked_at": board["retrieved_at"]}
+                self.assertEqual("FIXTURE_CROSS_VERIFIED", corroborated_fixture(fixture, board, at)["status"])
+                self.assertEqual("UNVERIFIED", corroborated_fixture({**fixture, "team_ids": {
+                    "home": row["team_ids"]["away"], "away": row["team_ids"]["home"]}}, board, at)["status"])
+                with patch("ex_daily_research.reviewed_fixture_calendars",
+                           return_value={day: {league: {**group, "fixtures": [{}]}}}):
+                    self.assertEqual("UNVERIFIED", corroborated_fixture(fixture, board, at)["status"])
+
     def test_weekend_official_calendar_uses_each_fixtures_own_time(self):
         from unittest.mock import patch
         from ex_daily_research import reviewed_fixture_calendars, reviewed_fixture_source

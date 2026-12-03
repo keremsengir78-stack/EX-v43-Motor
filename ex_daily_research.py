@@ -130,30 +130,33 @@ def reviewed_fixture_calendars():
 def reviewed_fixture_source(fixture, board, as_of):
     """Join a source-owned calendar review to the exact provider-board identity."""
     review = reviewed_fixture_calendars().get(fixture["date"], {}).get(fixture["league"])
-    if not review:
-        return None
-    url = urlsplit(review["url"])
-    if (url.scheme != "https" or not url.hostname or url.username or url.password
-            or not re.fullmatch(r"[0-9a-f]{64}", board.get("sha256", ""))
-            or url.hostname == urlsplit(board["url"]).hostname):
-        return None
-    keys = ("event_id", "team_ids", "home", "away", "kickoff_at")
-    matches = [match for match in review["fixtures"]
-               if all(fixture.get(key) == match[key] for key in keys)]
-    if len(matches) != 1:
-        return None
-    reviewed = utc(matches[0].get("reviewed_at") or review["reviewed_at"])
-    if not reviewed < as_of < utc(fixture["kickoff_at"]):
-        return None
-    local_time = matches[0].get("official_local_time") or review.get("official_local_time")
-    if not isinstance(local_time, str) or not re.fullmatch(r"[0-2][0-9]:[0-5][0-9]", local_time):
+    if not isinstance(review, dict) or not isinstance(board, dict):
         return None
     try:
+        url = urlsplit(review["url"])
+        board_url = urlsplit(board["url"])
+        digest = board["sha256"]
+        if (url.scheme != "https" or not url.hostname or url.username or url.password
+                or not board_url.hostname or url.hostname == board_url.hostname
+                or not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest)):
+            return None
+        keys = ("event_id", "team_ids", "home", "away", "kickoff_at")
+        matches = [match for match in review["fixtures"] if isinstance(match, dict)
+                   and all(fixture.get(key) and fixture[key] == match.get(key) for key in keys)]
+        if len(matches) != 1:
+            return None
+        reviewed = utc(matches[0].get("reviewed_at") or review["reviewed_at"])
+        kickoff = utc(fixture["kickoff_at"])
+        if not reviewed < as_of < kickoff:
+            return None
+        local_time = matches[0].get("official_local_time") or review.get("official_local_time")
+        if not isinstance(local_time, str) or not re.fullmatch(r"[0-2][0-9]:[0-5][0-9]", local_time):
+            return None
         wall_time = datetime.fromisoformat(f"{fixture['date']}T{local_time}")
         offset = timezone(timedelta(hours=review["official_utc_offset_hours"]))
-    except (ValueError, OverflowError, TypeError):
-        return None
-    if wall_time.replace(tzinfo=offset) != utc(fixture["kickoff_at"]):
+        if wall_time.replace(tzinfo=offset) != kickoff:
+            return None
+    except (KeyError, ValueError, OverflowError, TypeError, AttributeError):
         return None
     return {"url": review["url"], "reviewed_at": reviewed.isoformat(),
             "kind": "REVIEWED_OFFICIAL_FIXTURE_CALENDAR"}
