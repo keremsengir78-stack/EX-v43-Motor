@@ -50,3 +50,13 @@ class ProductionCalibrationSamplesTests(unittest.TestCase):
             self.assertEqual(1, sample_progress(rows, utc("2026-12-07T00:00:00Z"))["MS1"]["completed_trt_weeks"])
             self.assertEqual([], settled_production_samples(root, [{**result, "official_review": {}}], cutoff))
             self.assertEqual([], settled_production_samples(root, [result, {**result, "score": [1, 2]}], cutoff))
+            alternate = {**result, "kickoff": "2026-11-29T22:00:00+00:00", "score": (2, 0),
+                         "settled_at": "2026-11-30T00:04:00Z",
+                         "official_review": {**result["official_review"], "verified_at": "2026-11-30T00:07:00Z"}}
+            self.assertEqual(rows, settled_production_samples(root, [alternate, result], cutoff))
+            late = {**alternate, "official_review": {**alternate["official_review"],
+                                                      "verified_at": "2026-12-04T00:00:00Z"}}
+            provisional = {**alternate, "score": [1, 2], "official_review": {}}
+            premature = {**alternate, "official_review": {**alternate["official_review"], "verified_at": kickoff}}
+            self.assertEqual(rows, settled_production_samples(root, [late, provisional, premature, result], cutoff))
+            self.assertEqual([], settled_production_samples(root, [late, provisional, premature], cutoff))

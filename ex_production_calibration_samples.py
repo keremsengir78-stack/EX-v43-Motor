@@ -24,12 +24,21 @@ def settled_production_samples(packs, outcomes, as_of):
     results, conflicted = {}, set()
     for result in outcomes:
         event = result["event_id"]
+        review = result.get("official_review") or {}
+        if review.get("scope") != "REVIEWED_OFFICIAL_RESULT" or not review.get("verified_at"):
+            continue
+        kickoff = utc(result["kickoff"])
+        settled = utc(result["settled_at"])
+        reviewed = utc(review["verified_at"])
+        if not kickoff < min(settled, reviewed) <= max(settled, reviewed) < as_of:
+            continue
+        available = max(settled, reviewed)
+        identity = result["league"], result["teams"], kickoff, tuple(result["score"])
         previous = results.get(event)
-        fields = ("league", "teams", "kickoff", "score")
-        if previous and any(previous[k] != result[k] for k in fields):
+        if previous and previous[0] != identity:
             conflicted.add(event)
-        if previous is None or utc(result["settled_at"]) < utc(previous["settled_at"]):
-            results[event] = result
+        if previous is None or available < previous[1]:
+            results[event] = identity, available, result
 
     samples = {}
     for receipt in sorted(packs.glob("*/receipt.json")):
@@ -44,18 +53,16 @@ def settled_production_samples(packs, outcomes, as_of):
         for daily in json.loads(paths[0].read_bytes()):
             fixture = daily["fixture"]
             event = fixture["event_id"]
-            result = results.get(event)
-            if (event in conflicted or not result or fixture["league"] not in APPROVED_LEAGUES
-                    or daily.get("production_score_model_version") != MODEL_VERSION
-                    or result.get("official_review", {}).get("scope") != "REVIEWED_OFFICIAL_RESULT"):
+            entry = results.get(event)
+            if (event in conflicted or not entry or fixture["league"] not in APPROVED_LEAGUES
+                    or daily.get("production_score_model_version") != MODEL_VERSION):
                 continue
+            identity, measured_at, result = entry
             kickoff = utc(fixture["kickoff_at"])
-            predicted, settled = utc(daily["as_of"]), utc(result["settled_at"])
-            if ((fixture["league"], fixture["team_ids"], kickoff) !=
-                    (result["league"], result["teams"], utc(result["kickoff"]))
-                    or not predicted <= sealed < kickoff < settled < as_of):
+            predicted = utc(daily["as_of"])
+            if ((fixture["league"], fixture["team_ids"], kickoff) != identity[:3]
+                    or not predicted <= sealed < kickoff):
                 continue
-            measured_at = max(settled, utc(result["official_review"]["verified_at"]))
             predicted_second, settled_second = whole_second(predicted), whole_second(measured_at)
             if kickoff.microsecond or not predicted_second < kickoff < settled_second < as_of:
                 continue
