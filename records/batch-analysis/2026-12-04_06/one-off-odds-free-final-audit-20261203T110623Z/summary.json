@@ -1,0 +1,126 @@
+{
+  "kind": "ONE_OFF_REPORT_ONLY",
+  "prior": [
+    "77b5bd79",
+    "df002fc8"
+  ],
+  "dates": {
+    "2026-12-04": {
+      "fixtures": 15,
+      "markets": 60,
+      "counts": {
+        "fixture_current": 15,
+        "full_form_windows": 12,
+        "both_sides_timed_workload": 7,
+        "tur2": 14,
+        "score_distribution": 12,
+        "pup_evaluated": 15,
+        "calculated": 56,
+        "signals": 11,
+        "new_or_changed_predictions": 0,
+        "exg": 0,
+        "standard_final": 0,
+        "odds_free_final": 0,
+        "context": 0,
+        "match_intake": 0,
+        "any_independent_form_result": 0,
+        "fixture_independent": 0,
+        "pup_allowed": 0
+      },
+      "standard_decisions": {
+        "BLOCKED": 58,
+        "PASS": 2
+      },
+      "non_price_issues": {
+        "ingestion:blocked": 60,
+        "second_source:unverified": 60,
+        "fixture_sources:unverified": 60,
+        "exg:uncalibrated": 60,
+        "context:unverified": 60,
+        "historical_samples:incomplete": 12,
+        "market_baselines:missing": 4
+      },
+      "official_probe_count": 17,
+      "first_kickoff": "2026-12-04T17:00:00+00:00"
+    },
+    "2026-12-05": {
+      "fixtures": 41,
+      "markets": 164,
+      "counts": {
+        "fixture_current": 41,
+        "full_form_windows": 31,
+        "both_sides_timed_workload": 25,
+        "tur2": 41,
+        "score_distribution": 31,
+        "pup_evaluated": 41,
+        "calculated": 164,
+        "signals": 21,
+        "new_or_changed_predictions": 0,
+        "exg": 0,
+        "standard_final": 0,
+        "odds_free_final": 0,
+        "context": 0,
+        "match_intake": 0,
+        "any_independent_form_result": 0,
+        "fixture_independent": 0,
+        "pup_allowed": 0
+      },
+      "standard_decisions": {
+        "BLOCKED": 161,
+        "PASS": 3
+      },
+      "non_price_issues": {
+        "ingestion:blocked": 164,
+        "second_source:unverified": 164,
+        "fixture_sources:unverified": 164,
+        "exg:uncalibrated": 164,
+        "context:unverified": 164,
+        "live_evidence:48h_pending": 160,
+        "historical_samples:incomplete": 40
+      },
+      "official_probe_count": 17,
+      "first_kickoff": "2026-12-05T10:30:00+00:00"
+    },
+    "2026-12-06": {
+      "fixtures": 40,
+      "markets": 160,
+      "counts": {
+        "fixture_current": 40,
+        "tur2": 36,
+        "pup_evaluated": 40,
+        "calculated": 144,
+        "full_form_windows": 26,
+        "score_distribution": 26,
+        "signals": 8,
+        "both_sides_timed_workload": 5,
+        "new_or_changed_predictions": 0,
+        "exg": 0,
+        "standard_final": 0,
+        "odds_free_final": 0,
+        "context": 0,
+        "match_intake": 0,
+        "any_independent_form_result": 0,
+        "fixture_independent": 0,
+        "pup_allowed": 0
+      },
+      "standard_decisions": {
+        "BLOCKED": 160
+      },
+      "non_price_issues": {
+        "historical_samples:incomplete": 56,
+        "ingestion:blocked": 160,
+        "second_source:unverified": 160,
+        "fixture_sources:unverified": 160,
+        "live_evidence:48h_pending": 160,
+        "exg:uncalibrated": 160,
+        "context:unverified": 160,
+        "market_baselines:missing": 16
+      },
+      "official_probe_count": 19,
+      "first_kickoff": "2026-12-06T10:30:00+00:00"
+    }
+  },
+  "probe_attempts": 19,
+  "fresh_authorized_prematch_inputs_changed": 0,
+  "summary": "The production decisions use the unchanged engine. Only price-related issues are removed in the reporting view."
+}

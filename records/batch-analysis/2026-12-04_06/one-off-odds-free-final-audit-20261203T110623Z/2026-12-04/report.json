@@ -1,0 +1,1343 @@
+{
+  "forecasts": 8,
+  "historical_matches": 7794,
+  "supplemental_scoreboard_records": 954,
+  "reused_verified_outcomes": 9,
+  "rolling_scoreboard_matches": 963,
+  "skipped": [
+    {
+      "event_id": "401885031",
+      "league": "de.2",
+      "teams": {
+        "home": "2506",
+        "away": "7017"
+      },
+      "missing_venue5": [
+        "home",
+        "away"
+      ],
+      "reason": "VENUE5_HISTORY_INCOMPLETE"
+    },
+    {
+      "event_id": "401885030",
+      "league": "de.2",
+      "teams": {
+        "home": "123",
+        "away": "7013"
+      },
+      "missing_venue5": [
+        "home",
+        "away"
+      ],
+      "reason": "VENUE5_HISTORY_INCOMPLETE"
+    },
+    {
+      "event_id": "401875826",
+      "league": "nl.2",
+      "teams": {
+        "home": "3775",
+        "away": "18278"
+      },
+      "missing_venue5": [
+        "home",
+        "away"
+      ],
+      "reason": "VENUE5_HISTORY_INCOMPLETE"
+    },
+    {
+      "event_id": "401875824",
+      "league": "nl.2",
+      "teams": {
+        "home": "3730",
+        "away": "4426"
+      },
+      "missing_venue5": [
+        "home",
+        "away"
+      ],
+      "reason": "VENUE5_HISTORY_INCOMPLETE"
+    },
+    {
+      "event_id": "401876064",
+      "league": "nl.2",
+      "teams": {
+        "home": "155",
+        "away": "18748"
+      },
+      "missing_venue5": [
+        "home",
+        "away"
+      ],
+      "reason": "VENUE5_HISTORY_INCOMPLETE"
+    },
+    {
+      "event_id": "401876065",
+      "league": "nl.2",
+      "teams": {
+        "home": "3728",
+        "away": "5291"
+      },
+      "missing_venue5": [
+        "home",
+        "away"
+      ],
+      "reason": "VENUE5_HISTORY_INCOMPLETE"
+    },
+    {
+      "event_id": "401876066",
+      "league": "nl.2",
+      "teams": {
+        "home": "154",
+        "away": "3731"
+      },
+      "missing_venue5": [
+        "home",
+        "away"
+      ],
+      "reason": "VENUE5_HISTORY_INCOMPLETE"
+    }
+  ],
+  "daily_fixture_records": 15,
+  "historical_sample_gaps": [
+    {
+      "fixture": {
+        "event_id": "401885030",
+        "date": "2026-12-04",
+        "league": "de.2",
+        "kickoff_at": "2026-12-04T17:30:00+00:00",
+        "home": "Energie Cottbus",
+        "away": "VfL Osnabruck",
+        "team_ids": {
+          "home": "123",
+          "away": "7013"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261204",
+        "fixture_checked_at": "2026-12-03T11:04:58.239844+00:00"
+      },
+      "teams": {
+        "home": {
+          "team_id": "123",
+          "eligible_rows": 12,
+          "current_competitions": [
+            "ger.2"
+          ],
+          "archived_competitions": [
+            "ger.2"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [
+              "401885129",
+              "401885102",
+              "401885084",
+              "401885066",
+              "401885048"
+            ],
+            "venue_last10": [
+              "401885147",
+              "401885129",
+              "401885102",
+              "401885084",
+              "401885066",
+              "401885048"
+            ],
+            "current_season": [
+              "401885147",
+              "401885141",
+              "401885129",
+              "401885128",
+              "401885114",
+              "401885102",
+              "401885099",
+              "401885084",
+              "401885083",
+              "401885066",
+              "401885058",
+              "401885048"
+            ],
+            "previous_season_venue": []
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 5,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 6,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 12,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "de.2",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 5,
+            "venue_last10": 6,
+            "current_season": 12,
+            "previous_season_venue": 0
+          },
+          "missing_samples": [
+            "venue_last10",
+            "previous_season_venue"
+          ],
+          "team": "Energie Cottbus",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        },
+        "away": {
+          "team_id": "7013",
+          "eligible_rows": 12,
+          "current_competitions": [
+            "ger.2"
+          ],
+          "archived_competitions": [
+            "ger.2"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [
+              "401885133",
+              "401885105",
+              "401885086",
+              "401885074",
+              "401885050"
+            ],
+            "venue_last10": [
+              "401885152",
+              "401885133",
+              "401885105",
+              "401885086",
+              "401885074",
+              "401885050"
+            ],
+            "current_season": [
+              "401885152",
+              "401885138",
+              "401885133",
+              "401885120",
+              "401885111",
+              "401885105",
+              "401885093",
+              "401885086",
+              "401885075",
+              "401885074",
+              "401885057",
+              "401885050"
+            ],
+            "previous_season_venue": []
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 5,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 6,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 12,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "de.2",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 5,
+            "venue_last10": 6,
+            "current_season": 12,
+            "previous_season_venue": 0
+          },
+          "missing_samples": [
+            "venue_last10",
+            "previous_season_venue"
+          ],
+          "team": "VfL Osnabruck",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        }
+      }
+    }
+  ],
+  "paired_model_gaps": [
+    {
+      "fixture": {
+        "event_id": "401884718",
+        "date": "2026-12-04",
+        "league": "de.1",
+        "kickoff_at": "2026-12-04T19:30:00+00:00",
+        "home": "Bayern Munich",
+        "away": "SC Paderborn 07",
+        "team_ids": {
+          "home": "132",
+          "away": "3307"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261204",
+        "fixture_checked_at": "2026-12-03T11:04:56.643969+00:00"
+      },
+      "teams": {
+        "home": {
+          "team_id": "132",
+          "eligible_rows": 44,
+          "current_competitions": [
+            "ger.1"
+          ],
+          "archived_competitions": [
+            "ger.1"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [
+              "401884817",
+              "401884790",
+              "401884772",
+              "401884754",
+              "401884736"
+            ],
+            "venue_last10": [
+              "746935",
+              "746954",
+              "746983",
+              "747001",
+              "747020",
+              "401884817",
+              "401884790",
+              "401884772",
+              "401884754",
+              "401884736"
+            ],
+            "current_season": [
+              "401884817",
+              "401884801",
+              "401884791",
+              "401884790",
+              "401884777",
+              "401884772",
+              "401884759",
+              "401884754",
+              "401884740",
+              "401884736"
+            ],
+            "previous_season_venue": [
+              "746718",
+              "746741",
+              "746759",
+              "746776",
+              "746792",
+              "746813",
+              "746818",
+              "746840",
+              "746858",
+              "746880",
+              "746903",
+              "746920",
+              "746935",
+              "746954",
+              "746983",
+              "747001",
+              "747020"
+            ]
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 5,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 10,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 10,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 17,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "de.1",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 5,
+            "venue_last10": 10,
+            "current_season": 10,
+            "previous_season_venue": 17
+          },
+          "missing_samples": [],
+          "team": "Bayern Munich",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        },
+        "away": {
+          "team_id": "3307",
+          "eligible_rows": 44,
+          "current_competitions": [
+            "ger.1"
+          ],
+          "archived_competitions": [
+            "ger.1",
+            "ger.2"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [
+              "401884812",
+              "401884799",
+              "401884766",
+              "401884749",
+              "401884735"
+            ],
+            "venue_last10": [
+              "401884812",
+              "401884799",
+              "401884766",
+              "401884749",
+              "401884735"
+            ],
+            "current_season": [
+              "401884812",
+              "401884800",
+              "401884799",
+              "401884782",
+              "401884773",
+              "401884766",
+              "401884755",
+              "401884749",
+              "401884737",
+              "401884735"
+            ],
+            "previous_season_venue": []
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 5,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 5,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 10,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "de.1",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 5,
+            "venue_last10": 5,
+            "current_season": 10,
+            "previous_season_venue": 0
+          },
+          "missing_samples": [
+            "venue_last10",
+            "previous_season_venue"
+          ],
+          "team": "SC Paderborn 07",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "event_id": "401885030",
+        "date": "2026-12-04",
+        "league": "de.2",
+        "kickoff_at": "2026-12-04T17:30:00+00:00",
+        "home": "Energie Cottbus",
+        "away": "VfL Osnabruck",
+        "team_ids": {
+          "home": "123",
+          "away": "7013"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261204",
+        "fixture_checked_at": "2026-12-03T11:04:58.239844+00:00"
+      },
+      "teams": {
+        "home": {
+          "team_id": "123",
+          "eligible_rows": 12,
+          "current_competitions": [
+            "ger.2"
+          ],
+          "archived_competitions": [
+            "ger.2"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [
+              "401885129",
+              "401885102",
+              "401885084",
+              "401885066",
+              "401885048"
+            ],
+            "venue_last10": [
+              "401885147",
+              "401885129",
+              "401885102",
+              "401885084",
+              "401885066",
+              "401885048"
+            ],
+            "current_season": [
+              "401885147",
+              "401885141",
+              "401885129",
+              "401885128",
+              "401885114",
+              "401885102",
+              "401885099",
+              "401885084",
+              "401885083",
+              "401885066",
+              "401885058",
+              "401885048"
+            ],
+            "previous_season_venue": []
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 5,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 6,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 12,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "de.2",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 5,
+            "venue_last10": 6,
+            "current_season": 12,
+            "previous_season_venue": 0
+          },
+          "missing_samples": [
+            "venue_last10",
+            "previous_season_venue"
+          ],
+          "team": "Energie Cottbus",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        },
+        "away": {
+          "team_id": "7013",
+          "eligible_rows": 12,
+          "current_competitions": [
+            "ger.2"
+          ],
+          "archived_competitions": [
+            "ger.2"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [
+              "401885133",
+              "401885105",
+              "401885086",
+              "401885074",
+              "401885050"
+            ],
+            "venue_last10": [
+              "401885152",
+              "401885133",
+              "401885105",
+              "401885086",
+              "401885074",
+              "401885050"
+            ],
+            "current_season": [
+              "401885152",
+              "401885138",
+              "401885133",
+              "401885120",
+              "401885111",
+              "401885105",
+              "401885093",
+              "401885086",
+              "401885075",
+              "401885074",
+              "401885057",
+              "401885050"
+            ],
+            "previous_season_venue": []
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 5,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 6,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 12,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "de.2",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 5,
+            "venue_last10": 6,
+            "current_season": 12,
+            "previous_season_venue": 0
+          },
+          "missing_samples": [
+            "venue_last10",
+            "previous_season_venue"
+          ],
+          "team": "VfL Osnabruck",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "event_id": "401885376",
+        "date": "2026-12-04",
+        "league": "pt.1",
+        "kickoff_at": "2026-12-04T20:15:00+00:00",
+        "home": "Sporting CP",
+        "away": "Maritimo",
+        "team_ids": {
+          "home": "2250",
+          "away": "552"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261204",
+        "fixture_checked_at": "2026-12-03T11:05:10.891019+00:00"
+      },
+      "teams": {
+        "home": {
+          "team_id": "2250",
+          "eligible_rows": 45,
+          "current_competitions": [
+            "por.1"
+          ],
+          "archived_competitions": [
+            "por.1"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [
+              "401885467",
+              "401885449",
+              "401885431",
+              "401885413",
+              "401885395"
+            ],
+            "venue_last10": [
+              "750512",
+              "750478",
+              "750530",
+              "750550",
+              "401885475",
+              "401885467",
+              "401885449",
+              "401885431",
+              "401885413",
+              "401885395"
+            ],
+            "current_season": [
+              "401885492",
+              "401885475",
+              "401885467",
+              "401885458",
+              "401885449",
+              "401885443",
+              "401885431",
+              "401885427",
+              "401885413",
+              "401885408",
+              "401885395"
+            ],
+            "previous_season_venue": [
+              "750257",
+              "750279",
+              "750298",
+              "750316",
+              "750327",
+              "750346",
+              "750366",
+              "750385",
+              "750405",
+              "750418",
+              "750439",
+              "750459",
+              "750495",
+              "750512",
+              "750478",
+              "750530",
+              "750550"
+            ]
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 5,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 10,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 11,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 17,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "pt.1",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 5,
+            "venue_last10": 10,
+            "current_season": 11,
+            "previous_season_venue": 17
+          },
+          "missing_samples": [],
+          "team": "Sporting CP",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        },
+        "away": {
+          "team_id": "552",
+          "eligible_rows": 10,
+          "current_competitions": [
+            "por.1"
+          ],
+          "archived_competitions": [
+            "por.1"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [
+              "401885478",
+              "401885463",
+              "401885442",
+              "401885435",
+              "401885412"
+            ],
+            "venue_last10": [
+              "401885478",
+              "401885463",
+              "401885442",
+              "401885435",
+              "401885412"
+            ],
+            "current_season": [
+              "401885489",
+              "401885478",
+              "401885471",
+              "401885463",
+              "401885452",
+              "401885442",
+              "401885435",
+              "401885424",
+              "401885412",
+              "401885406"
+            ],
+            "previous_season_venue": []
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 5,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 5,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 10,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "pt.1",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 5,
+            "venue_last10": 5,
+            "current_season": 10,
+            "previous_season_venue": 0
+          },
+          "missing_samples": [
+            "venue_last10",
+            "previous_season_venue"
+          ],
+          "team": "Maritimo",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        }
+      }
+    }
+  ],
+  "archived_independent_results": 9,
+  "fixtures_with_independent_performance_samples": 0,
+  "fixtures_with_timed_workload_both_sides": 7,
+  "domestic_source_coverage": [
+    {
+      "league": "at.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 71,
+        "ESPN": 195
+      },
+      "exact_score_agreements": 11,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "at.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "ESPN": 78
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "az.1",
+      "season_start_year": 2025,
+      "provider": "curated_club_results",
+      "provider_rows": {
+        "curated_club_results": 33
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "az.1",
+      "season_start_year": 2026,
+      "provider": "curated_club_results",
+      "provider_rows": {
+        "curated_club_results": 11
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "be.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 104,
+        "ESPN": 313
+      },
+      "exact_score_agreements": 14,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "be.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "ESPN": 108
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "cz.1",
+      "season_start_year": 2025,
+      "provider": "curated_club_results",
+      "provider_rows": {
+        "curated_club_results": 34
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "cz.1",
+      "season_start_year": 2026,
+      "provider": "curated_club_results",
+      "provider_rows": {
+        "curated_club_results": 15
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "de.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 306,
+        "ESPN": 306
+      },
+      "exact_score_agreements": 110,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "de.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 36,
+        "ESPN": 90
+      },
+      "exact_score_agreements": 13,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "de.2",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 99,
+        "ESPN": 306
+      },
+      "exact_score_agreements": 58,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "de.2",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "ESPN": 108
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "en.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 380,
+        "ESPN": 380
+      },
+      "exact_score_agreements": 380,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "en.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 50,
+        "ESPN": 110
+      },
+      "exact_score_agreements": 50,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "en.2",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 557,
+        "ESPN": 557
+      },
+      "exact_score_agreements": 556,
+      "excluded_score_conflicts": [
+        {
+          "date": "2026-05-12",
+          "home": "southampton",
+          "away": "middlesbrough",
+          "scores": {
+            "openfootball": [
+              0,
+              0
+            ],
+            "ESPN": [
+              2,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "league": "en.2",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 95,
+        "ESPN": 192
+      },
+      "exact_score_agreements": 95,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "es.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 380,
+        "ESPN": 380
+      },
+      "exact_score_agreements": 72,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "es.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 69,
+        "ESPN": 129
+      },
+      "exact_score_agreements": 9,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "fr.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 305,
+        "ESPN": 305
+      },
+      "exact_score_agreements": 109,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "fr.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 45,
+        "ESPN": 99
+      },
+      "exact_score_agreements": 11,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "gr.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 62,
+        "ESPN": 236
+      },
+      "exact_score_agreements": 14,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "gr.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "ESPN": 76
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "it.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 380,
+        "ESPN": 380
+      },
+      "exact_score_agreements": 56,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "it.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 50,
+        "ESPN": 120
+      },
+      "exact_score_agreements": 7,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "nl.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 305,
+        "ESPN": 309
+      },
+      "exact_score_agreements": 110,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "nl.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 63,
+        "ESPN": 117
+      },
+      "exact_score_agreements": 19,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "nl.2",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "ESPN": 380
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "nl.2",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "ESPN": 160
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "no.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "ESPN": 240
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "no.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "ESPN": 216
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "pt.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 306,
+        "ESPN": 306
+      },
+      "exact_score_agreements": 89,
+      "excluded_score_conflicts": [
+        {
+          "date": "2026-05-16",
+          "home": "moreirense",
+          "away": "avs",
+          "scores": {
+            "openfootball": [
+              0,
+              1
+            ],
+            "ESPN": [
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "league": "pt.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 62,
+        "ESPN": 98
+      },
+      "exact_score_agreements": 17,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "sk.1",
+      "season_start_year": 2025,
+      "provider": "curated_club_results",
+      "provider_rows": {
+        "curated_club_results": 32
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "sk.1",
+      "season_start_year": 2026,
+      "provider": "curated_club_results",
+      "provider_rows": {
+        "curated_club_results": 15
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "tr.1",
+      "season_start_year": 2025,
+      "provider": "ESPN",
+      "provider_rows": {
+        "openfootball": 99,
+        "ESPN": 306
+      },
+      "exact_score_agreements": 88,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "tr.1",
+      "season_start_year": 2026,
+      "provider": "ESPN",
+      "provider_rows": {
+        "ESPN": 108
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "ua.1",
+      "season_start_year": 2025,
+      "provider": "curated_club_results",
+      "provider_rows": {
+        "curated_club_results": 30
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    },
+    {
+      "league": "ua.1",
+      "season_start_year": 2026,
+      "provider": "curated_club_results",
+      "provider_rows": {
+        "curated_club_results": 13
+      },
+      "exact_score_agreements": 0,
+      "excluded_score_conflicts": []
+    }
+  ],
+  "domestic_baselines": 12,
+  "daily_research_covered": 14,
+  "final_markets": 0,
+  "market_blockers": {
+    "odds_lock:blocked": 24,
+    "ingestion:blocked": 60,
+    "second_source:unverified": 60,
+    "fixture_sources:unverified": 60,
+    "exg:uncalibrated": 60,
+    "context:unverified": 60,
+    "historical_samples:incomplete": 12,
+    "odds_lock:pass_1_19_or_lower": 2,
+    "market_baselines:missing": 4
+  },
+  "historical_events_quarantined": [],
+  "weather_sources_observed": 0,
+  "weather_errors": {
+    "401888231": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401884718": {
+      "stage": "research_weather",
+      "url": null,
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    "401885031": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401885030": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401882786": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401874984": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401876378": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401875522": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401875826": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401875824": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401876064": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401876065": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401876066": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    },
+    "401885376": {
+      "stage": "research_weather",
+      "url": null,
+      "category": "ACCESS_DENIED",
+      "retry_deferred": false,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    "401843502": {
+      "category": "VENUE_COORDINATES_UNVERIFIED"
+    }
+  },
+  "capture_source_errors": [],
+  "cup_source_errors": {},
+  "cup_team_history_sources": [],
+  "cup_team_history_errors": [],
+  "capture_cache_hits": 0,
+  "capture_network_requests": 30,
+  "alternate_fixtures": {},
+  "alternate_calendar_issues": {},
+  "generated_at": "2026-12-03T11:04:54.305143+00:00",
+  "production_allowed": false,
+  "ex_final_allowed": false
+}
