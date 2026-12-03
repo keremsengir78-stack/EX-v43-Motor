@@ -26,7 +26,7 @@ from run_ex_official_sources import ALTERNATE_CALENDARS, checked, read_evidence
 from ex_rolling_scoreboards import archived_domestic_boards, scoreboard_facts
 from ex_retrospective import observed_season, settled_facts, window, workload
 from run_ex_prematch_archive import LIVE_WINDOW, RESEARCH_WINDOW, prematch_fixtures, summary
-from run_ucl_matchday_inputs import market_quotes, observed_load
+from run_ucl_matchday_inputs import fractional_research_quotes, market_quotes, observed_load
 from run_ex_prospective_validation import evaluate, join_holdout, read_rows
 from run_ex_retrospective import load_facts
 
@@ -84,18 +84,31 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
         missing = set(MARKETS) - {quote["market"] for quote in quotes}
         if not missing:
             break
-        lines = set()
-        parsed = market_quotes(values, source, kickoff, observed_lines=lines)
+        lines, opening_lines, catalog = set(), set(), set()
+        parsed = market_quotes(values, source, kickoff, observed_lines=lines,
+                               opening_lines=opening_lines, catalog=catalog)
+        research = [offer for offer in fractional_research_quotes(values, source)
+                    if offer["market"] in missing and utc(offer["observed_at"]) < utc(kickoff)
+                    and (as_of is None or utc(offer["observed_at"]) < as_of)]
+        research_markets = {offer["market"] for offer in research}
         found = [quote for quote in parsed if quote["market"] in missing
                  and (as_of is None or utc(quote["observed_at"]) < as_of)]
         reasons = {}
         for market in sorted(missing - {quote["market"] for quote in found}):
             if not values:
                 reason = "EMPTY_PAYLOAD"
-            elif market == "2.5_UST" and lines and "o2.5" not in lines:
-                reason = "WRONG_TOTAL_LINE"
+            elif not isinstance(values, list):
+                reason = "INVALID_PAYLOAD"
             elif any(quote["market"] == market for quote in parsed):
                 reason = "TIMESTAMP_OUTSIDE_ANALYSIS"
+            elif market in catalog:
+                reason = "EXACT_MARKET_PRICE_UNVERIFIED"
+            elif market in research_markets:
+                reason = "EXACT_MARKET_RESEARCH_PRICE_ONLY"
+            elif market == "2.5_UST" and "o2.5" in opening_lines:
+                reason = "EXACT_TOTAL_OPENING_ONLY"
+            elif market == "2.5_UST" and lines:
+                reason = "WRONG_TOTAL_LINE"
             else:
                 reason = "NO_VALID_EXACT_MARKET"
             reasons[market] = reason
@@ -103,6 +116,9 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
         attempts.append({"payload": field, "requested_markets": sorted(missing),
                          "found_markets": sorted({quote["market"] for quote in found}),
                          "unresolved": reasons, "observed_total_lines": sorted(lines),
+                         "observed_opening_total_lines": sorted(opening_lines),
+                         "exact_catalog_markets": sorted(missing & (catalog | research_markets)),
+                         "research_only_quotes": research,
                          "source": source["url"], "observed_at": source["retrieved_at"]})
     return quotes, attempts
 

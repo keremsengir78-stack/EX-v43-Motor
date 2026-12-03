@@ -163,6 +163,46 @@ class DailyResearchTests(unittest.TestCase):
         self.assertEqual("WRONG_TOTAL_LINE", attempts[1]["unresolved"]["2.5_UST"])
         self.assertEqual(["2.5_UST"], attempts[-1]["found_markets"])
 
+    def test_quote_diagnostics_keep_opening_and_fractional_out_of_verified_prices(self):
+        from ex_espn_provider import ESPN_LEAGUES
+        from ex_leagues import APPROVED_LEAGUES
+        from run_ex_prospective_pipeline import market_quote_chain
+
+        board_prices = [{"provider": {"name": "DraftKings"}, "total": {"over": {
+            "open": {"line": "o2.5", "odds": "-110"},
+            "close": {"line": "o3.5", "odds": "+110"},
+        }}}]
+        fractional = {"provider": {"name": "Bet 365"}, "bettingOdds": {"teamOdds": {
+            "preMatchOverUnderHandicap": {"value": "2.5"},
+            "preMatchGoalLineOver": {"value": "41/40"},
+        }}}
+        malformed = {"provider": {"name": "Bet 365"}, "bettingOdds": {"teamOdds": []}}
+        exact = {"provider": {"name": "DraftKings"}, "total": {"over": {
+            "close": {"line": "o2.5", "odds": "+110"},
+        }}}
+        for league in APPROVED_LEAGUES:
+            with self.subTest(league=league):
+                slug = ESPN_LEAGUES[league]
+                source = {"url": f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard",
+                          "retrieved_at": "2027-04-16T12:00:00Z", "sha256": "a" * 64}
+                cutoff = utc("2027-04-16T13:00:00Z")
+                kickoff = "2027-04-17T20:00:00Z"
+                payload = {"odds": [fractional, malformed]}
+                quotes, attempts = market_quote_chain(board_prices, source, payload, source,
+                                                     kickoff, as_of=cutoff)
+                self.assertEqual([], quotes)
+                self.assertEqual("EXACT_TOTAL_OPENING_ONLY", attempts[0]["unresolved"]["2.5_UST"])
+                self.assertEqual("EXACT_MARKET_RESEARCH_PRICE_ONLY", attempts[1]["unresolved"]["2.5_UST"])
+                self.assertEqual(2.025, attempts[1]["research_only_quotes"][0]["decimal_odds"])
+                self.assertEqual("NO_VALID_EXACT_MARKET", attempts[1]["unresolved"]["KG_VAR"])
+                quotes, _ = market_quote_chain(board_prices, source, {**payload, "pickcenter": [exact]},
+                                               source, kickoff, as_of=cutoff)
+                self.assertEqual(["2.5_UST"], [q["market"] for q in quotes])
+                bad_price = {"total": {"over": {"close": {"line": "o2.5", "odds": "bad"}}}}
+                _, failed = market_quote_chain([bad_price], source, {}, source, kickoff, as_of=cutoff)
+                self.assertEqual(["2.5_UST"], failed[0]["exact_catalog_markets"])
+                self.assertEqual("EXACT_MARKET_PRICE_UNVERIFIED", failed[0]["unresolved"]["2.5_UST"])
+
     def test_official_briefing_fallback_rechecks_dated_fixture_and_records_failure(self):
         from run_ex_prospective_pipeline import cup_fixture_chain
 

@@ -27,7 +27,7 @@ def timestamp(value):
     return parsed
 
 
-def market_quotes(odds, metadata, kickoff, *, observed_lines=None):
+def market_quotes(odds, metadata, kickoff, *, observed_lines=None, opening_lines=None, catalog=None):
     def object_at(node, *keys):
         for key in keys:
             node = node.get(key) if isinstance(node, dict) else None
@@ -39,12 +39,17 @@ def market_quotes(odds, metadata, kickoff, *, observed_lines=None):
         home = object_at(quote, "moneyline", "home", "close")
         away = object_at(quote, "moneyline", "away", "close")
         over = object_at(quote, "total", "over", "close")
+        opening_line = object_at(quote, "total", "over", "open").get("line")
+        if opening_lines is not None and isinstance(opening_line, str):
+            opening_lines.add(opening_line)
         if observed_lines is not None and isinstance(over.get("line"), str):
             observed_lines.add(over["line"])
         selections = {"MS1": home, "MS2": away}
         if over.get("line") == "o2.5":
             selections["2.5_UST"] = over
         for market, price in selections.items():
+            if catalog is not None and price:
+                catalog.add(market)
             american = price.get("odds")
             if not isinstance(american, str) or not re.fullmatch(r"[+-][0-9]{3,6}", american):
                 continue
@@ -69,15 +74,21 @@ def fractional_research_quotes(payload, source):
     for quote in payload if isinstance(payload, list) else ():
         if not isinstance(quote, dict):
             continue
-        bookmaker = (quote.get("provider") or {}).get("name")
-        if bookmaker != "Bet 365":
+        provider = quote.get("provider")
+        betting = quote.get("bettingOdds")
+        if not isinstance(provider, dict) or provider.get("name") != "Bet 365" or not isinstance(betting, dict):
             continue
-        team = (quote.get("bettingOdds") or {}).get("teamOdds") or {}
+        team = betting.get("teamOdds")
+        if not isinstance(team, dict):
+            continue
+        bookmaker = provider["name"]
         selections = {"MS1": "preMatchFullTimeResultHome", "MS2": "preMatchFullTimeResultAway"}
-        if (team.get("preMatchOverUnderHandicap") or {}).get("value") == "2.5":
+        line = team.get("preMatchOverUnderHandicap")
+        if isinstance(line, dict) and line.get("value") == "2.5":
             selections["2.5_UST"] = "preMatchGoalLineOver"
         for market, key in selections.items():
-            price = (team.get(key) or {}).get("value")
+            selection = team.get(key)
+            price = selection.get("value") if isinstance(selection, dict) else None
             if not isinstance(price, str) or not re.fullmatch(r"[1-9][0-9]{0,5}/[1-9][0-9]{0,5}", price):
                 continue
             observations.append({"market": market, "market_key": key, "bookmaker": bookmaker,
