@@ -1,0 +1,72 @@
+{
+  "pilot": {
+    "event_id": "401885031",
+    "date": "2026-12-04",
+    "league": "de.2",
+    "kickoff_at": "2026-12-04T17:30:00+00:00",
+    "home": "Arminia Bielefeld",
+    "away": "Dynamo Dresden",
+    "team_ids": {
+      "home": "2506",
+      "away": "7017"
+    },
+    "season": 2026,
+    "season_basis": "PROVIDER_SEASON",
+    "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261204",
+    "fixture_checked_at": "2026-12-03T10:35:41.469320+00:00"
+  },
+  "cutoff_trt": "2026-12-03T13:36:00.324058+03:00",
+  "fixtures": 15,
+  "markets": 60,
+  "gate_acceptances": {
+    "ingestion": 0,
+    "second_source": 0,
+    "context": 0
+  },
+  "independent_form_acceptances": 0,
+  "unique_pilot_form_events": 57,
+  "official_exact_score_agreements_lineage_unproven": 0,
+  "archive_official_rows_examined": 54,
+  "archive_comparison_stats": {
+    "distinct_official_rows": 9,
+    "team_identity_unavailable_or_ambiguous": 6,
+    "provider_fixture_unavailable_or_ambiguous": 3
+  },
+  "archive_replay_errors": [],
+  "pilot_context": {
+    "home": {
+      "source": "https://www.arminia.de/neues/schlagzeilen/detail/die-unterstuetzung-der-fans-tragen-zum-erfolg-bei",
+      "missing": "Replayable dated club document and reviewed absences/rotation"
+    },
+    "away": {
+      "source": "https://www.dynamo-dresden.de/aktuelles/news/profis/spieltage-14-bis-18-terminiert",
+      "missing": "Replayable dated absences/rotation document; the schedule notice alone does not cover context"
+    }
+  },
+  "production_eligible": 0,
+  "result_pending": true,
+  "calibration": {
+    "2.5_UST": {
+      "independent_samples": 0,
+      "completed_trt_weeks": 0
+    },
+    "KG_VAR": {
+      "independent_samples": 0,
+      "completed_trt_weeks": 0
+    },
+    "MS1": {
+      "independent_samples": 0,
+      "completed_trt_weeks": 0
+    },
+    "MS2": {
+      "independent_samples": 0,
+      "completed_trt_weeks": 0
+    }
+  },
+  "exg": 0,
+  "final": 0,
+  "market_status_counts": {
+    "BLOCKED": 58,
+    "PASS": 2
+  }
+}

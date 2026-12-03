@@ -1,0 +1,921 @@
+{
+  "eligible": 561,
+  "production_allowed": false,
+  "cohort_flow": {
+    "archive_records": 7794,
+    "excluded_missing_score_or_finish": 150,
+    "excluded_non_same_day_finish": 3319,
+    "non_same_day_completion_by_provenance": {
+      "FINAL_STATUS_CAPTURE_UPPER_BOUND": 2342,
+      "PROVIDER_END_REGULAR_TIME": 14,
+      "ESPN_SCOREBOARD_RESEARCH": 963
+    },
+    "excluded_no_complete_prematch_replay": 3764,
+    "replay_exclusions": {
+      "unsupported_target_competition": 585,
+      "incomplete_team_form_windows": 2788,
+      "missing_or_ambiguous_domestic_league": 391
+    },
+    "overnight_provider_terminal_records": 14,
+    "overnight_complete_replays_research_only": 0
+  },
+  "settings": [
+    0.0,
+    0.5,
+    0.0,
+    1.0
+  ],
+  "training_total_goal_scale": 1.0843488645403945,
+  "cross_league_by_split": [
+    12,
+    24,
+    18
+  ],
+  "splits": [
+    263,
+    135,
+    163
+  ],
+  "validation_brier": {
+    "(0.0, 0.5, 0.0, 1.0)": 0.23681527550140752,
+    "(0.0, 0.5, 0.0, 1.0843488645403945)": 0.2370264591557116,
+    "(0.0, 0.5, -0.08, 1.0)": 0.23717107787786695,
+    "(0.0, 0.5, -0.08, 1.0843488645403945)": 0.23745675661414836,
+    "(0.0, 1.0, 0.0, 1.0)": 0.2368857013474445,
+    "(0.0, 1.0, 0.0, 1.0843488645403945)": 0.2370954667976155,
+    "(0.0, 1.0, -0.08, 1.0)": 0.2372414854106981,
+    "(0.0, 1.0, -0.08, 1.0843488645403945)": 0.23752563189035875,
+    "(0.5, 0.5, 0.0, 1.0)": 0.2369328827714831,
+    "(0.5, 0.5, 0.0, 1.0843488645403945)": 0.237132755143297,
+    "(0.5, 0.5, -0.08, 1.0)": 0.2372876373471601,
+    "(0.5, 0.5, -0.08, 1.0843488645403945)": 0.23756247443849268,
+    "(0.5, 1.0, 0.0, 1.0)": 0.23696660184258683,
+    "(0.5, 1.0, 0.0, 1.0843488645403945)": 0.23716548616275027,
+    "(0.5, 1.0, -0.08, 1.0)": 0.23732167039996924,
+    "(0.5, 1.0, -0.08, 1.0843488645403945)": 0.23759537884701057,
+    "(1.0, 0.5, 0.0, 1.0)": 0.2373254201729821,
+    "(1.0, 0.5, 0.0, 1.0843488645403945)": 0.23748352738583933,
+    "(1.0, 0.5, -0.08, 1.0)": 0.23767085783077657,
+    "(1.0, 0.5, -0.08, 1.0843488645403945)": 0.2379057995629584,
+    "(1.0, 1.0, 0.0, 1.0)": 0.23732947693038378,
+    "(1.0, 1.0, 0.0, 1.0843488645403945)": 0.23748717424543847,
+    "(1.0, 1.0, -0.08, 1.0)": 0.23767554898931897,
+    "(1.0, 1.0, -0.08, 1.0843488645403945)": 0.23790992331611868
+  },
+  "test": {
+    "2.5_UST": {
+      "EX-V43-POISSON": {
+        "brier": 0.24927327325909668,
+        "ece_10_equal_width": 0.07069984123342384,
+        "log_loss": 0.6923599783626895,
+        "accuracy_at_half": 0.5460122699386503,
+        "thresholds": {
+          "0.65": {
+            "n": 50,
+            "hit_rate": 0.64
+          },
+          "0.7": {
+            "n": 22,
+            "hit_rate": 0.5909090909090909
+          },
+          "0.75": {
+            "n": 8,
+            "hit_rate": 0.75
+          },
+          "0.8": {
+            "n": 1,
+            "hit_rate": 0
+          }
+        }
+      },
+      "EX-V43-PERFORMANCE-V1": {
+        "brier": 0.24927327325909668,
+        "ece_10_equal_width": 0.07069984123342384,
+        "log_loss": 0.6923599783626895,
+        "accuracy_at_half": 0.5460122699386503,
+        "thresholds": {
+          "0.65": {
+            "n": 50,
+            "hit_rate": 0.64
+          },
+          "0.7": {
+            "n": 22,
+            "hit_rate": 0.5909090909090909
+          },
+          "0.75": {
+            "n": 8,
+            "hit_rate": 0.75
+          },
+          "0.8": {
+            "n": 1,
+            "hit_rate": 0
+          }
+        }
+      },
+      "paired_weekly_brier_delta_99pct": null
+    },
+    "KG_VAR": {
+      "EX-V43-POISSON": {
+        "brier": 0.2424906588802558,
+        "ece_10_equal_width": 0.0615892943234367,
+        "log_loss": 0.677909534692818,
+        "accuracy_at_half": 0.5644171779141104,
+        "thresholds": {
+          "0.65": {
+            "n": 42,
+            "hit_rate": 0.7142857142857143
+          },
+          "0.7": {
+            "n": 12,
+            "hit_rate": 0.5833333333333334
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "EX-V43-PERFORMANCE-V1": {
+        "brier": 0.24307650617676993,
+        "ece_10_equal_width": 0.062036406823295524,
+        "log_loss": 0.6791038761079594,
+        "accuracy_at_half": 0.5705521472392638,
+        "thresholds": {
+          "0.65": {
+            "n": 41,
+            "hit_rate": 0.7073170731707317
+          },
+          "0.7": {
+            "n": 13,
+            "hit_rate": 0.6153846153846154
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "paired_weekly_brier_delta_99pct": null
+    },
+    "MS1": {
+      "EX-V43-POISSON": {
+        "brier": 0.21568426167811008,
+        "ece_10_equal_width": 0.0700077454277167,
+        "log_loss": 0.6213299687806293,
+        "accuracy_at_half": 0.6380368098159509,
+        "thresholds": {
+          "0.65": {
+            "n": 10,
+            "hit_rate": 0.8
+          },
+          "0.7": {
+            "n": 3,
+            "hit_rate": 0.6666666666666666
+          },
+          "0.75": {
+            "n": 1,
+            "hit_rate": 0
+          },
+          "0.8": {
+            "n": 1,
+            "hit_rate": 0
+          }
+        }
+      },
+      "EX-V43-PERFORMANCE-V1": {
+        "brier": 0.2157847159088934,
+        "ece_10_equal_width": 0.054771278452517856,
+        "log_loss": 0.6216896292818125,
+        "accuracy_at_half": 0.6503067484662577,
+        "thresholds": {
+          "0.65": {
+            "n": 10,
+            "hit_rate": 0.8
+          },
+          "0.7": {
+            "n": 2,
+            "hit_rate": 0.5
+          },
+          "0.75": {
+            "n": 1,
+            "hit_rate": 0
+          },
+          "0.8": {
+            "n": 1,
+            "hit_rate": 0
+          }
+        }
+      },
+      "paired_weekly_brier_delta_99pct": null
+    },
+    "MS2": {
+      "EX-V43-POISSON": {
+        "brier": 0.21237205076145266,
+        "ece_10_equal_width": 0.08527667364937609,
+        "log_loss": 0.6107511362415423,
+        "accuracy_at_half": 0.6687116564417178,
+        "thresholds": {
+          "0.65": {
+            "n": 1,
+            "hit_rate": 1
+          },
+          "0.7": {
+            "n": 1,
+            "hit_rate": 1
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "EX-V43-PERFORMANCE-V1": {
+        "brier": 0.2118505887075059,
+        "ece_10_equal_width": 0.08080308968725924,
+        "log_loss": 0.6094273334011018,
+        "accuracy_at_half": 0.6625766871165644,
+        "thresholds": {
+          "0.65": {
+            "n": 1,
+            "hit_rate": 1
+          },
+          "0.7": {
+            "n": 1,
+            "hit_rate": 1
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "paired_weekly_brier_delta_99pct": null
+    }
+  },
+  "test_europe": {
+    "2.5_UST": {
+      "EX-V43-POISSON": {
+        "brier": 0.23158415779786026,
+        "ece_10_equal_width": 0.12420762228794904,
+        "log_loss": 0.6555378742642964,
+        "accuracy_at_half": 0.6,
+        "thresholds": {
+          "0.65": {
+            "n": 6,
+            "hit_rate": 0.6666666666666666
+          },
+          "0.7": {
+            "n": 2,
+            "hit_rate": 0.5
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "EX-V43-PERFORMANCE-V1": {
+        "brier": 0.23158415779786026,
+        "ece_10_equal_width": 0.12420762228794902,
+        "log_loss": 0.6555378742642964,
+        "accuracy_at_half": 0.6,
+        "thresholds": {
+          "0.65": {
+            "n": 6,
+            "hit_rate": 0.6666666666666666
+          },
+          "0.7": {
+            "n": 2,
+            "hit_rate": 0.5
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "paired_weekly_brier_delta_99pct": null
+    },
+    "KG_VAR": {
+      "EX-V43-POISSON": {
+        "brier": 0.26993958471076096,
+        "ece_10_equal_width": 0.28077795553013984,
+        "log_loss": 0.7345411011345416,
+        "accuracy_at_half": 0.55,
+        "thresholds": {
+          "0.65": {
+            "n": 5,
+            "hit_rate": 0.6
+          },
+          "0.7": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "EX-V43-PERFORMANCE-V1": {
+        "brier": 0.26897469848562455,
+        "ece_10_equal_width": 0.2801958504004952,
+        "log_loss": 0.7325510801251168,
+        "accuracy_at_half": 0.55,
+        "thresholds": {
+          "0.65": {
+            "n": 5,
+            "hit_rate": 0.6
+          },
+          "0.7": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "paired_weekly_brier_delta_99pct": null
+    },
+    "MS1": {
+      "EX-V43-POISSON": {
+        "brier": 0.22099274561386179,
+        "ece_10_equal_width": 0.20824811721372374,
+        "log_loss": 0.6356500242487689,
+        "accuracy_at_half": 0.7,
+        "thresholds": {
+          "0.65": {
+            "n": 1,
+            "hit_rate": 1
+          },
+          "0.7": {
+            "n": 1,
+            "hit_rate": 1
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "EX-V43-PERFORMANCE-V1": {
+        "brier": 0.2201481441856711,
+        "ece_10_equal_width": 0.20912995382182803,
+        "log_loss": 0.633906084254823,
+        "accuracy_at_half": 0.7,
+        "thresholds": {
+          "0.65": {
+            "n": 1,
+            "hit_rate": 1
+          },
+          "0.7": {
+            "n": 1,
+            "hit_rate": 1
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "paired_weekly_brier_delta_99pct": null
+    },
+    "MS2": {
+      "EX-V43-POISSON": {
+        "brier": 0.25303113208239797,
+        "ece_10_equal_width": 0.1707528434339144,
+        "log_loss": 0.6964943471563928,
+        "accuracy_at_half": 0.55,
+        "thresholds": {
+          "0.65": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.7": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "EX-V43-PERFORMANCE-V1": {
+        "brier": 0.25333117604223376,
+        "ece_10_equal_width": 0.15281919966808571,
+        "log_loss": 0.6968201144040254,
+        "accuracy_at_half": 0.55,
+        "thresholds": {
+          "0.65": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.7": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.75": {
+            "n": 0,
+            "hit_rate": null
+          },
+          "0.8": {
+            "n": 0,
+            "hit_rate": null
+          }
+        }
+      },
+      "paired_weekly_brier_delta_99pct": null
+    }
+  },
+  "test_cross_league": 18,
+  "test_start": "2026-10-28",
+  "research_calibration": {
+    "scope": "RECONSTRUCTED_BASELINE_PROBABILITIES",
+    "production_allowed": false,
+    "test_samples": 163,
+    "test_weeks": 4,
+    "markets": {
+      "2.5_UST": {
+        "EX-V43-POISSON": {
+          "selected_on_validation": "platt",
+          "validation_brier": {
+            "identity": 0.2471063092289402,
+            "intercept": 0.2454028471139231,
+            "platt": 0.2444486168498059
+          },
+          "test_reference": {
+            "brier": 0.24927327325909668,
+            "ece_10_equal_width": 0.07069984123342384,
+            "log_loss": 0.6923599783626895
+          },
+          "test_candidate": {
+            "brier": 0.2622063642548526,
+            "ece_10_equal_width": 0.13231828796405848,
+            "log_loss": 0.7216180129571415
+          },
+          "paired_weekly_brier_delta_99pct": null
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "selected_on_validation": "platt",
+          "validation_brier": {
+            "identity": 0.24567094522285038,
+            "intercept": 0.24615349566219802,
+            "platt": 0.24463017818086696
+          },
+          "test_reference": {
+            "brier": 0.2584317690070308,
+            "ece_10_equal_width": 0.14157063224908323,
+            "log_loss": 0.7133838444411436
+          },
+          "test_candidate": {
+            "brier": 0.26240379047333734,
+            "ece_10_equal_width": 0.13303854314937055,
+            "log_loss": 0.7221462519254761
+          },
+          "paired_weekly_brier_delta_99pct": null
+        }
+      },
+      "KG_VAR": {
+        "EX-V43-POISSON": {
+          "selected_on_validation": "identity",
+          "validation_brier": {
+            "identity": 0.24530437898542953,
+            "intercept": 0.2478772310247956,
+            "platt": 0.2469028881708317
+          },
+          "test_reference": {
+            "brier": 0.2424906588802558,
+            "ece_10_equal_width": 0.0615892943234367,
+            "log_loss": 0.677909534692818
+          },
+          "test_candidate": {
+            "brier": 0.2424906588802558,
+            "ece_10_equal_width": 0.0615892943234367,
+            "log_loss": 0.677909534692818
+          },
+          "paired_weekly_brier_delta_99pct": null
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "selected_on_validation": "platt",
+          "validation_brier": {
+            "identity": 0.2479793460040049,
+            "intercept": 0.2481988068862398,
+            "platt": 0.24695705138045637
+          },
+          "test_reference": {
+            "brier": 0.24975052651100418,
+            "ece_10_equal_width": 0.10209126437196736,
+            "log_loss": 0.6933619146221572
+          },
+          "test_candidate": {
+            "brier": 0.25002757894518735,
+            "ece_10_equal_width": 0.10115944890386681,
+            "log_loss": 0.6936312287698645
+          },
+          "paired_weekly_brier_delta_99pct": null
+        }
+      },
+      "MS1": {
+        "EX-V43-POISSON": {
+          "selected_on_validation": "identity",
+          "validation_brier": {
+            "identity": 0.229663493495987,
+            "intercept": 0.2307884979213415,
+            "platt": 0.23220886105919933
+          },
+          "test_reference": {
+            "brier": 0.21568426167811008,
+            "ece_10_equal_width": 0.0700077454277167,
+            "log_loss": 0.6213299687806293
+          },
+          "test_candidate": {
+            "brier": 0.21568426167811008,
+            "ece_10_equal_width": 0.0700077454277167,
+            "log_loss": 0.6213299687806293
+          },
+          "paired_weekly_brier_delta_99pct": null
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "selected_on_validation": "identity",
+          "validation_brier": {
+            "identity": 0.2297416940593877,
+            "intercept": 0.23105902217899787,
+            "platt": 0.23250796522358247
+          },
+          "test_reference": {
+            "brier": 0.21579654761148684,
+            "ece_10_equal_width": 0.04504735317455584,
+            "log_loss": 0.6217525274441587
+          },
+          "test_candidate": {
+            "brier": 0.21579654761148684,
+            "ece_10_equal_width": 0.04504735317455584,
+            "log_loss": 0.6217525274441587
+          },
+          "paired_weekly_brier_delta_99pct": null
+        }
+      },
+      "MS2": {
+        "EX-V43-POISSON": {
+          "selected_on_validation": "intercept",
+          "validation_brier": {
+            "identity": 0.22532325456183164,
+            "intercept": 0.2250341926370193,
+            "platt": 0.22888175068922614
+          },
+          "test_reference": {
+            "brier": 0.21237205076145266,
+            "ece_10_equal_width": 0.08527667364937609,
+            "log_loss": 0.6107511362415423
+          },
+          "test_candidate": {
+            "brier": 0.2118016697493083,
+            "ece_10_equal_width": 0.07860518964458298,
+            "log_loss": 0.6096082802656146
+          },
+          "paired_weekly_brier_delta_99pct": null
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "selected_on_validation": "intercept",
+          "validation_brier": {
+            "identity": 0.22471385133660346,
+            "intercept": 0.22468896115811765,
+            "platt": 0.22832892353858356
+          },
+          "test_reference": {
+            "brier": 0.21077861366645442,
+            "ece_10_equal_width": 0.07839142354081566,
+            "log_loss": 0.6069820386368281
+          },
+          "test_candidate": {
+            "brier": 0.2107272733186669,
+            "ece_10_equal_width": 0.07799730749257905,
+            "log_loss": 0.6068800884038184
+          },
+          "paired_weekly_brier_delta_99pct": null
+        }
+      }
+    },
+    "candidate_settings": [
+      0.0,
+      0.5,
+      0.0,
+      1.0843488645403945
+    ]
+  },
+  "league_ablation": {
+    "validation_n": 24,
+    "test_n": 18,
+    "selected_scale": 0.0,
+    "validation_brier": {
+      "0.0": 0.2476751302520483,
+      "0.5": 0.24833667114622343,
+      "1.0": 0.2505446940296553
+    },
+    "reference_scope": "SAME_CANDIDATE_WITHOUT_LEAGUE_COEFFICIENT",
+    "test": {
+      "2.5_UST": {
+        "EX-V43-POISSON": {
+          "brier": 0.22924162491185984,
+          "ece_10_equal_width": 0.11175898297015222,
+          "log_loss": 0.6508009009298881,
+          "accuracy_at_half": 0.6111111111111112,
+          "thresholds": {
+            "0.65": {
+              "n": 6,
+              "hit_rate": 0.6666666666666666
+            },
+            "0.7": {
+              "n": 2,
+              "hit_rate": 0.5
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.22924162491185984,
+          "ece_10_equal_width": 0.11175898297015222,
+          "log_loss": 0.6508009009298881,
+          "accuracy_at_half": 0.6111111111111112,
+          "thresholds": {
+            "0.65": {
+              "n": 6,
+              "hit_rate": 0.6666666666666666
+            },
+            "0.7": {
+              "n": 2,
+              "hit_rate": 0.5
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "paired_weekly_brier_delta_99pct": null
+      },
+      "KG_VAR": {
+        "EX-V43-POISSON": {
+          "brier": 0.2569105157029736,
+          "ece_10_equal_width": 0.24305643575783561,
+          "log_loss": 0.708046154910529,
+          "accuracy_at_half": 0.6111111111111112,
+          "thresholds": {
+            "0.65": {
+              "n": 5,
+              "hit_rate": 0.6
+            },
+            "0.7": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.2569105157029736,
+          "ece_10_equal_width": 0.24305643575783561,
+          "log_loss": 0.708046154910529,
+          "accuracy_at_half": 0.6111111111111112,
+          "thresholds": {
+            "0.65": {
+              "n": 5,
+              "hit_rate": 0.6
+            },
+            "0.7": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "paired_weekly_brier_delta_99pct": null
+      },
+      "MS1": {
+        "EX-V43-POISSON": {
+          "brier": 0.2140249928065921,
+          "ece_10_equal_width": 0.2561309936317042,
+          "log_loss": 0.6217049552040811,
+          "accuracy_at_half": 0.7777777777777778,
+          "thresholds": {
+            "0.65": {
+              "n": 1,
+              "hit_rate": 1
+            },
+            "0.7": {
+              "n": 1,
+              "hit_rate": 1
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.2140249928065921,
+          "ece_10_equal_width": 0.2561309936317042,
+          "log_loss": 0.6217049552040811,
+          "accuracy_at_half": 0.7777777777777778,
+          "thresholds": {
+            "0.65": {
+              "n": 1,
+              "hit_rate": 1
+            },
+            "0.7": {
+              "n": 1,
+              "hit_rate": 1
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "paired_weekly_brier_delta_99pct": null
+      },
+      "MS2": {
+        "EX-V43-POISSON": {
+          "brier": 0.2460812510722495,
+          "ece_10_equal_width": 0.14531289217289803,
+          "log_loss": 0.6796498827921998,
+          "accuracy_at_half": 0.5555555555555556,
+          "thresholds": {
+            "0.65": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.7": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.2460812510722495,
+          "ece_10_equal_width": 0.14531289217289803,
+          "log_loss": 0.6796498827921998,
+          "accuracy_at_half": 0.5555555555555556,
+          "thresholds": {
+            "0.65": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.7": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "paired_weekly_brier_delta_99pct": null
+      }
+    }
+  },
+  "europe_rating_inputs": 212,
+  "league_ratings_goal_units": {
+    "tr.1": {
+      "rating": null,
+      "appearances": 0
+    },
+    "en.1": {
+      "rating": 0.4523918446918498,
+      "appearances": 88
+    },
+    "de.1": {
+      "rating": 0.008144864946278675,
+      "appearances": 66
+    },
+    "de.2": {
+      "rating": null,
+      "appearances": 0
+    },
+    "es.1": {
+      "rating": -3.378390528655991e-05,
+      "appearances": 78
+    },
+    "it.1": {
+      "rating": -0.06750512745392374,
+      "appearances": 57
+    },
+    "fr.1": {
+      "rating": 0.09281836825724238,
+      "appearances": 60
+    },
+    "nl.1": {
+      "rating": -0.6471864807350678,
+      "appearances": 36
+    },
+    "nl.2": {
+      "rating": null,
+      "appearances": 0
+    },
+    "pt.1": {
+      "rating": 0.16137026266307702,
+      "appearances": 39
+    },
+    "be.1": {
+      "rating": null,
+      "appearances": 0
+    },
+    "no.1": {
+      "rating": null,
+      "appearances": 0
+    }
+  }
+}
