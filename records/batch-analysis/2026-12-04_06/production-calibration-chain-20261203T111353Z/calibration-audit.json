@@ -1,0 +1,112 @@
+{
+  "code": "3d642f02ba899d030867dbaf406f3968cbec94de",
+  "archive_file_count": 77,
+  "artifact_receipts": 70,
+  "unique_fixtures": 253,
+  "daily_and_market_rows": {
+    "daily_rows": 1500,
+    "market_rows": 6000
+  },
+  "weighted_scores_by_market": {
+    "2.5_UST": 0,
+    "KG_VAR": 0,
+    "MS1": 0,
+    "MS2": 0
+  },
+  "registered_calibrators": 0,
+  "official_verified_outcome_events": 9,
+  "official_event_ids_also_in_daily_records": 9,
+  "production_progress": {
+    "2.5_UST": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "KG_VAR": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "MS1": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "MS2": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    }
+  },
+  "searched_branch_paths": {
+    "ex-v43-development": [
+      "ex_baseline_calibration.py",
+      "ex_calibration_audit.py",
+      "ex_calibration_join.py",
+      "ex_calibrator_registry.py",
+      "test_ex_calibration_safety.py",
+      "tests/test_calibration_audit.py",
+      "tests/test_calibration_canonical_timestamps.py",
+      "tests/test_calibration_join.py",
+      "tests/test_calibration_log_loss.py",
+      "tests/test_calibration_safety.py"
+    ],
+    "work": [],
+    "research/ex-market-model-selection": [
+      "ex_baseline_calibration.py",
+      "ex_calibration_audit.py",
+      "ex_calibration_join.py",
+      "ex_calibrator_registry.py",
+      "ex_production_calibration_samples.py",
+      "test_ex_calibration_safety.py",
+      "tests/test_calibration_audit.py",
+      "tests/test_calibration_canonical_timestamps.py",
+      "tests/test_calibration_join.py",
+      "tests/test_calibration_log_loss.py",
+      "tests/test_calibration_safety.py",
+      "tests/test_production_calibration_samples.py"
+    ],
+    "origin/main": []
+  },
+  "reason": "No complete production weighted score in source records. Settlement transport is now implemented; research probabilities remain excluded.",
+  "decision_coverage": {
+    "2026-12-04": {
+      "matches": 15,
+      "markets": 60,
+      "exg": 0,
+      "standard_final": 0,
+      "odds_free_final": 0,
+      "first_blockers": {
+        "ingestion:blocked": 48,
+        "historical_samples:incomplete": 12
+      }
+    },
+    "2026-12-05": {
+      "matches": 41,
+      "markets": 164,
+      "exg": 0,
+      "standard_final": 0,
+      "odds_free_final": 0,
+      "first_blockers": {
+        "ingestion:blocked": 124,
+        "historical_samples:incomplete": 40
+      }
+    },
+    "2026-12-06": {
+      "matches": 40,
+      "markets": 160,
+      "exg": 0,
+      "standard_final": 0,
+      "odds_free_final": 0,
+      "first_blockers": {
+        "historical_samples:incomplete": 56,
+        "ingestion:blocked": 104
+      }
+    }
+  },
+  "local_tests_passed": 970
+}
