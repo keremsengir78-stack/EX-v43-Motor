@@ -1,0 +1,389 @@
+{
+  "mode": "NORMAL",
+  "verified_fixture_count": 15,
+  "limits": {
+    "per_market": 3,
+    "combined": 6,
+    "evidence": 3
+  },
+  "markets": {
+    "2.5_UST": [
+      {
+        "event_id": "401875522",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.8155655067797738,
+        "EX-V43-PERFORMANCE-V1": 0.8155655067797738,
+        "verified_price": false
+      },
+      {
+        "event_id": "401875826",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.7650796673678044,
+        "EX-V43-PERFORMANCE-V1": 0.7650796673678045,
+        "verified_price": false
+      },
+      {
+        "event_id": "401876064",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.7538651651931256,
+        "EX-V43-PERFORMANCE-V1": 0.7538651651931256,
+        "verified_price": false
+      }
+    ],
+    "KG_VAR": [
+      {
+        "event_id": "401875522",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.7910176877480427,
+        "EX-V43-PERFORMANCE-V1": 0.7902168587858134,
+        "verified_price": false
+      },
+      {
+        "event_id": "401875826",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.7402261189350738,
+        "EX-V43-PERFORMANCE-V1": 0.7401153613532877,
+        "verified_price": false
+      },
+      {
+        "event_id": "401843502",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.7238430732818444,
+        "EX-V43-PERFORMANCE-V1": 0.7252923467703346,
+        "verified_price": false
+      }
+    ],
+    "MS1": [
+      {
+        "event_id": "401876064",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.5363006391292549,
+        "EX-V43-PERFORMANCE-V1": 0.5263143121799713,
+        "verified_price": true
+      },
+      {
+        "event_id": "401885031",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.5286270594749607,
+        "EX-V43-PERFORMANCE-V1": 0.5369268491360777,
+        "verified_price": true
+      },
+      {
+        "event_id": "401875826",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.5037169772216048,
+        "EX-V43-PERFORMANCE-V1": 0.5043126212062865,
+        "verified_price": true
+      }
+    ],
+    "MS2": [
+      {
+        "event_id": "401874984",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.5735315095709588,
+        "EX-V43-PERFORMANCE-V1": 0.5736817416791405,
+        "verified_price": true
+      },
+      {
+        "event_id": "401876378",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.5493812922328145,
+        "EX-V43-PERFORMANCE-V1": 0.5455202538774919,
+        "verified_price": true
+      },
+      {
+        "event_id": "401876066",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.48438116180665985,
+        "EX-V43-PERFORMANCE-V1": 0.4644386828166227,
+        "verified_price": true
+      }
+    ]
+  },
+  "combined": [
+    {
+      "event_id": "401875522",
+      "fixture": {
+        "event_id": "401875522",
+        "date": "2026-12-04",
+        "league": "nl.1",
+        "kickoff_at": "2026-12-04T19:00:00+00:00",
+        "home": "Telstar",
+        "away": "FC Groningen",
+        "team_ids": {
+          "home": "3735",
+          "away": "145"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261204",
+        "fixture_checked_at": "2026-12-03T10:41:16.948707+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401875522",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.8155655067797738,
+          "EX-V43-PERFORMANCE-V1": 0.8155655067797738,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401875522",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.7910176877480427,
+          "EX-V43-PERFORMANCE-V1": 0.7902168587858134,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401875522",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.3846803282080159,
+          "EX-V43-PERFORMANCE-V1": 0.3664101129841906,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401875522",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.41906790899810226,
+          "EX-V43-PERFORMANCE-V1": 0.4379037201849008,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401875826",
+      "fixture": {
+        "event_id": "401875826",
+        "date": "2026-12-04",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-04T19:00:00+00:00",
+        "home": "Helmond Sport",
+        "away": "Jong FC Utrecht",
+        "team_ids": {
+          "home": "3775",
+          "away": "18278"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261204",
+        "fixture_checked_at": "2026-12-03T10:41:18.481791+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401875826",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.7650796673678044,
+          "EX-V43-PERFORMANCE-V1": 0.7650796673678045,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401875826",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.7402261189350738,
+          "EX-V43-PERFORMANCE-V1": 0.7401153613532877,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401875826",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.5037169772216048,
+          "EX-V43-PERFORMANCE-V1": 0.5043126212062865,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401875826",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.29637824891423586,
+          "EX-V43-PERFORMANCE-V1": 0.29585334958125625,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401876064",
+      "fixture": {
+        "event_id": "401876064",
+        "date": "2026-12-04",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-04T19:00:00+00:00",
+        "home": "RKC Waalwijk",
+        "away": "Jong AZ",
+        "team_ids": {
+          "home": "155",
+          "away": "18748"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261204",
+        "fixture_checked_at": "2026-12-03T10:41:18.481791+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401876064",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.7538651651931256,
+          "EX-V43-PERFORMANCE-V1": 0.7538651651931256,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401876064",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.723695101672068,
+          "EX-V43-PERFORMANCE-V1": 0.7261034147343725,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401876064",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.5363006391292549,
+          "EX-V43-PERFORMANCE-V1": 0.5263143121799713,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401876064",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.26629239260880777,
+          "EX-V43-PERFORMANCE-V1": 0.27479061700996066,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401843502",
+      "fixture": {
+        "event_id": "401843502",
+        "date": "2026-12-04",
+        "league": "no.1",
+        "kickoff_at": "2026-12-04T18:00:00+00:00",
+        "home": "Molde",
+        "away": "Viking FK",
+        "team_ids": {
+          "home": "2715",
+          "away": "510"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261204",
+        "fixture_checked_at": "2026-12-03T10:41:25.246423+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401843502",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.738235780249153,
+          "EX-V43-PERFORMANCE-V1": 0.738235780249153,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401843502",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.7238430732818444,
+          "EX-V43-PERFORMANCE-V1": 0.7252923467703346,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401843502",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.46815507253926936,
+          "EX-V43-PERFORMANCE-V1": 0.45646060751011897,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401843502",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.3235125894159061,
+          "EX-V43-PERFORMANCE-V1": 0.33428598357003086,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401884718",
+      "fixture": {
+        "event_id": "401884718",
+        "date": "2026-12-04",
+        "league": "de.1",
+        "kickoff_at": "2026-12-04T19:30:00+00:00",
+        "home": "Bayern Munich",
+        "away": "SC Paderborn 07",
+        "team_ids": {
+          "home": "132",
+          "away": "3307"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261204",
+        "fixture_checked_at": "2026-12-03T10:41:08.807080+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401884718",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.7,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401884718",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.5,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "MS2": {
+          "event_id": "401884718",
+          "market": "MS2",
+          "EX-V43-POISSON": 0,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401885376",
+      "fixture": {
+        "event_id": "401885376",
+        "date": "2026-12-04",
+        "league": "pt.1",
+        "kickoff_at": "2026-12-04T20:15:00+00:00",
+        "home": "Sporting CP",
+        "away": "Maritimo",
+        "team_ids": {
+          "home": "2250",
+          "away": "552"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261204",
+        "fixture_checked_at": "2026-12-03T10:41:22.970441+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401885376",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.7,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401885376",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.7,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "MS2": {
+          "event_id": "401885376",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.2,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        }
+      }
+    }
+  ],
+  "evidence": [],
+  "pup": [],
+  "production_allowed": false,
+  "ex_final_allowed": false
+}

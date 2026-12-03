@@ -1,0 +1,392 @@
+{
+  "old_counts": {
+    "distinct_official_rows": 9,
+    "team_identity_unavailable_or_ambiguous": 6,
+    "provider_fixture_unavailable_or_ambiguous": 3
+  },
+  "after": {
+    "exact_scoreboard_agreement": 9,
+    "in_pilot_form": 1,
+    "outside_pilot_form": 8,
+    "accepted_independent": 0
+  },
+  "primary_source": {
+    "producer": "ESPN",
+    "sha256": "9cecc55a5b500a3091577351166888b1e774c5ad975aa953a54f2486230ecbc4",
+    "replayed_at": "2026-12-03T10:42:20.272169+00:00",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20260517"
+  },
+  "official_artifact": "15012380423",
+  "rows": [
+    {
+      "official": {
+        "date": "2026-05-17",
+        "home": "SG Dynamo Dresden",
+        "away": "Holstein Kiel",
+        "kickoff_at": "2026-05-17T13:30:00+00:00",
+        "official_score": [
+          2,
+          1
+        ],
+        "source": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34/sg-dynamo-dresden-vs-holstein-kiel/liveticker",
+        "league": "de.2",
+        "raw_evidence": {
+          "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34",
+          "retrieved_at": "2026-11-25T10:10:53.984994+00:00",
+          "sha256": "d19fb0cf1d44b8f3a2239787d84d5d0de60e17cda50bc0bd1ffdd02544563fac",
+          "size": 864662
+        }
+      },
+      "league": "de.2",
+      "espn_event": "747329",
+      "espn_names": {
+        "home": "Dynamo Dresden",
+        "away": "Holstein Kiel"
+      },
+      "espn_team_ids": {
+        "home": "7017",
+        "away": "7884"
+      },
+      "espn_board_time_utc": "2026-05-17T13:30:00+00:00",
+      "espn_score": [
+        2,
+        1
+      ],
+      "pilot_form": null,
+      "status": "EXACT_OTHER_FIXTURE_OUTSIDE_PILOT_FORM",
+      "production_independent_accepted": false
+    },
+    {
+      "official": {
+        "date": "2026-05-17",
+        "home": "DSC Arminia Bielefeld",
+        "away": "Hertha BSC",
+        "kickoff_at": "2026-05-17T13:30:00+00:00",
+        "official_score": [
+          6,
+          1
+        ],
+        "source": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34/dsc-arminia-bielefeld-vs-hertha-bsc/liveticker",
+        "league": "de.2",
+        "raw_evidence": {
+          "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34",
+          "retrieved_at": "2026-11-25T10:10:53.984994+00:00",
+          "sha256": "d19fb0cf1d44b8f3a2239787d84d5d0de60e17cda50bc0bd1ffdd02544563fac",
+          "size": 864662
+        }
+      },
+      "league": "de.2",
+      "espn_event": "747328",
+      "espn_names": {
+        "home": "Arminia Bielefeld",
+        "away": "Hertha Berlin"
+      },
+      "espn_team_ids": {
+        "home": "2506",
+        "away": "129"
+      },
+      "espn_board_time_utc": "2026-05-17T13:30:00+00:00",
+      "espn_score": [
+        6,
+        1
+      ],
+      "pilot_form": {
+        "event_id": "747328",
+        "league": "ger.2",
+        "team_ids": {
+          "home": "2506",
+          "away": "129"
+        },
+        "kickoff_utc": "2026-05-17T13:30:00+00:00",
+        "score": [
+          6,
+          1
+        ],
+        "primary_producer": "ESPN",
+        "observed_at": "2026-11-25T07:50:41+00:00",
+        "primary_sha256": "a8937b4336244bb83b3c2b4c82ace112be6578bbd276d9dc181d9ca67a8f6d4f",
+        "uses": [
+          {
+            "side": "home",
+            "window": "venue_last10"
+          },
+          {
+            "side": "home",
+            "window": "previous_season_venue"
+          }
+        ],
+        "official_comparison": null,
+        "independent_accepted": false,
+        "missing": "Exact replayable official result with kickoff, oriented teams and independent producer lineage"
+      },
+      "status": "EXACT_PILOT_FORM_AGREEMENT_LINEAGE_UNCERTIFIED",
+      "production_independent_accepted": false
+    },
+    {
+      "official": {
+        "date": "2026-05-17",
+        "home": "Schalke 04",
+        "away": "Eintracht Braunschweig",
+        "kickoff_at": "2026-05-17T13:30:00+00:00",
+        "official_score": [
+          1,
+          0
+        ],
+        "source": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34/fc-schalke-04-vs-eintracht-braunschweig/liveticker",
+        "league": "de.2",
+        "raw_evidence": {
+          "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34",
+          "retrieved_at": "2026-11-25T10:10:53.984994+00:00",
+          "sha256": "d19fb0cf1d44b8f3a2239787d84d5d0de60e17cda50bc0bd1ffdd02544563fac",
+          "size": 864662
+        }
+      },
+      "league": "de.2",
+      "espn_event": "747321",
+      "espn_names": {
+        "home": "Schalke 04",
+        "away": "TSV Eintracht Braunschweig"
+      },
+      "espn_team_ids": {
+        "home": "133",
+        "away": "3067"
+      },
+      "espn_board_time_utc": "2026-05-17T13:30:00+00:00",
+      "espn_score": [
+        1,
+        0
+      ],
+      "pilot_form": null,
+      "status": "EXACT_OTHER_FIXTURE_OUTSIDE_PILOT_FORM",
+      "production_independent_accepted": false
+    },
+    {
+      "official": {
+        "date": "2026-05-17",
+        "home": "SpVgg Greuther Fürth",
+        "away": "Fortuna Düsseldorf",
+        "kickoff_at": "2026-05-17T13:30:00+00:00",
+        "official_score": [
+          3,
+          0
+        ],
+        "source": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34/spvgg-greuther-fuerth-vs-fortuna-duesseldorf/liveticker",
+        "league": "de.2",
+        "raw_evidence": {
+          "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34",
+          "retrieved_at": "2026-11-25T10:10:53.984994+00:00",
+          "sha256": "d19fb0cf1d44b8f3a2239787d84d5d0de60e17cda50bc0bd1ffdd02544563fac",
+          "size": 864662
+        }
+      },
+      "league": "de.2",
+      "espn_event": "747323",
+      "espn_names": {
+        "home": "SpVgg Greuther Fürth",
+        "away": "Fortuna Düsseldorf"
+      },
+      "espn_team_ids": {
+        "home": "3070",
+        "away": "9707"
+      },
+      "espn_board_time_utc": "2026-05-17T13:30:00+00:00",
+      "espn_score": [
+        3,
+        0
+      ],
+      "pilot_form": null,
+      "status": "EXACT_OTHER_FIXTURE_OUTSIDE_PILOT_FORM",
+      "production_independent_accepted": false
+    },
+    {
+      "official": {
+        "date": "2026-05-17",
+        "home": "SV Darmstadt 98",
+        "away": "Paderborn",
+        "kickoff_at": "2026-05-17T13:30:00+00:00",
+        "official_score": [
+          0,
+          2
+        ],
+        "source": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34/sv-darmstadt-98-vs-sc-paderborn-07/liveticker",
+        "league": "de.2",
+        "raw_evidence": {
+          "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34",
+          "retrieved_at": "2026-11-25T10:10:53.984994+00:00",
+          "sha256": "d19fb0cf1d44b8f3a2239787d84d5d0de60e17cda50bc0bd1ffdd02544563fac",
+          "size": 864662
+        }
+      },
+      "league": "de.2",
+      "espn_event": "747327",
+      "espn_names": {
+        "home": "SV Darmstadt 98",
+        "away": "SC Paderborn 07"
+      },
+      "espn_team_ids": {
+        "home": "3812",
+        "away": "3307"
+      },
+      "espn_board_time_utc": "2026-05-17T13:30:00+00:00",
+      "espn_score": [
+        0,
+        2
+      ],
+      "pilot_form": null,
+      "status": "EXACT_OTHER_FIXTURE_OUTSIDE_PILOT_FORM",
+      "production_independent_accepted": false
+    },
+    {
+      "official": {
+        "date": "2026-05-17",
+        "home": "Hannover 96",
+        "away": "1. FC Nürnberg",
+        "kickoff_at": "2026-05-17T13:30:00+00:00",
+        "official_score": [
+          3,
+          3
+        ],
+        "source": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34/hannover-96-vs-1-fc-nuernberg/liveticker",
+        "league": "de.2",
+        "raw_evidence": {
+          "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34",
+          "retrieved_at": "2026-11-25T10:10:53.984994+00:00",
+          "sha256": "d19fb0cf1d44b8f3a2239787d84d5d0de60e17cda50bc0bd1ffdd02544563fac",
+          "size": 864662
+        }
+      },
+      "league": "de.2",
+      "espn_event": "747322",
+      "espn_names": {
+        "home": "Hannover 96",
+        "away": "1. FC Nürnberg"
+      },
+      "espn_team_ids": {
+        "home": "2428",
+        "away": "269"
+      },
+      "espn_board_time_utc": "2026-05-17T13:30:00+00:00",
+      "espn_score": [
+        3,
+        3
+      ],
+      "pilot_form": null,
+      "status": "EXACT_OTHER_FIXTURE_OUTSIDE_PILOT_FORM",
+      "production_independent_accepted": false
+    },
+    {
+      "official": {
+        "date": "2026-05-17",
+        "home": "Karlsruher SC",
+        "away": "Bochum",
+        "kickoff_at": "2026-05-17T13:30:00+00:00",
+        "official_score": [
+          1,
+          2
+        ],
+        "source": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34/karlsruher-sc-vs-vfl-bochum-1848/liveticker",
+        "league": "de.2",
+        "raw_evidence": {
+          "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34",
+          "retrieved_at": "2026-11-25T10:10:53.984994+00:00",
+          "sha256": "d19fb0cf1d44b8f3a2239787d84d5d0de60e17cda50bc0bd1ffdd02544563fac",
+          "size": 864662
+        }
+      },
+      "league": "de.2",
+      "espn_event": "747326",
+      "espn_names": {
+        "home": "Karlsruher SC",
+        "away": "VfL Bochum"
+      },
+      "espn_team_ids": {
+        "home": "4471",
+        "away": "121"
+      },
+      "espn_board_time_utc": "2026-05-17T13:30:00+00:00",
+      "espn_score": [
+        1,
+        2
+      ],
+      "pilot_form": null,
+      "status": "EXACT_OTHER_FIXTURE_OUTSIDE_PILOT_FORM",
+      "production_independent_accepted": false
+    },
+    {
+      "official": {
+        "date": "2026-05-17",
+        "home": "1. FC Magdeburg",
+        "away": "1. FC Kaiserslautern",
+        "kickoff_at": "2026-05-17T13:30:00+00:00",
+        "official_score": [
+          0,
+          1
+        ],
+        "source": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34/1-fc-magdeburg-vs-1-fc-kaiserslautern/liveticker",
+        "league": "de.2",
+        "raw_evidence": {
+          "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34",
+          "retrieved_at": "2026-11-25T10:10:53.984994+00:00",
+          "sha256": "d19fb0cf1d44b8f3a2239787d84d5d0de60e17cda50bc0bd1ffdd02544563fac",
+          "size": 864662
+        }
+      },
+      "league": "de.2",
+      "espn_event": "747325",
+      "espn_names": {
+        "home": "1. FC Magdeburg",
+        "away": "Kaiserslautern"
+      },
+      "espn_team_ids": {
+        "home": "10382",
+        "away": "130"
+      },
+      "espn_board_time_utc": "2026-05-17T13:30:00+00:00",
+      "espn_score": [
+        0,
+        1
+      ],
+      "pilot_form": null,
+      "status": "EXACT_OTHER_FIXTURE_OUTSIDE_PILOT_FORM",
+      "production_independent_accepted": false
+    },
+    {
+      "official": {
+        "date": "2026-05-17",
+        "home": "Elversberg",
+        "away": "SC Preußen Münster",
+        "kickoff_at": "2026-05-17T13:30:00+00:00",
+        "official_score": [
+          3,
+          0
+        ],
+        "source": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34/sv-elversberg-vs-sc-preusen-muenster/liveticker",
+        "league": "de.2",
+        "raw_evidence": {
+          "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2025-2026/34",
+          "retrieved_at": "2026-11-25T10:10:53.984994+00:00",
+          "sha256": "d19fb0cf1d44b8f3a2239787d84d5d0de60e17cda50bc0bd1ffdd02544563fac",
+          "size": 864662
+        }
+      },
+      "league": "de.2",
+      "espn_event": "747324",
+      "espn_names": {
+        "home": "SV Elversberg",
+        "away": "Preußen Münster"
+      },
+      "espn_team_ids": {
+        "home": "10388",
+        "away": "9867"
+      },
+      "espn_board_time_utc": "2026-05-17T13:30:00+00:00",
+      "espn_score": [
+        3,
+        0
+      ],
+      "pilot_form": null,
+      "status": "EXACT_OTHER_FIXTURE_OUTSIDE_PILOT_FORM",
+      "production_independent_accepted": false
+    }
+  ]
+}
