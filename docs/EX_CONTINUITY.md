@@ -4,6 +4,9 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **PERFORMANCE-V1 kapsam tamamlaması, 4 Aralık 2026.** `416b48cf` sonrası, 105 maçın 46 eksik form kaydı işlendi. Arşivden 954 benzersiz ek yerel lig olayı kullanıldı. 17 maç tam V1, 29 maç Saha-5. Toplam 76 V1 ve 29 Saha-5. İki öncelikli ligde 17 V1 ve 5 Saha-5. Yeni kayıtların mührü 16.54.09 TRT. [Tam tablo, adaylar ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/1929cb37c48efc0b24bfd3a0a86ee191587b3d4b/records/batch-analysis/performance-v1-form-delta-20261204T135409Z)
+- **Sıradaki adım.** İlk 42 eş V1 ve lig referansı maçını kendi özgün mühründe ölç. Kapsam ekinin V1 ve Saha-5 kayıtlarını ayrı izleyerek normal süre skorları resmî olarak doğrulandığında eşleştir. Üretim EX FINAL bu araştırma ekinden yayımlanmadı.
+
 - **PERFORMANCE-V1 ileri testi, 4 Aralık 2026.** Mühür 16.48.10 TRT. 15 organizasyonda 75 fikstür tahtası, 105 maç, 420 pazar satırı. V1 59 maçta, dondurulmuş lig referansı 57 maçta, her ikisi 42 maçta dört pazarı tamamladı. ≥%70 sinyal V1 için 18, referans için 9. Doğrulanmış sonuç 0. Araştırma ayarları `(0, 0.5, 0, 1)`, lig referansı önceki araştırmanın 244 maçlık eğitim bölümüne sabit. [Parti ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/cb453c46/records/batch-analysis/performance-v1-forward-20261204T134810Z)
 - **Sıradaki adım.** Yeni normal süre skorlarını mevcut resmî settlement akışından geçir ve `research/performance_v1_forward_settlement.py` ile aynı mühürlü partiyi ölç. Sonuçları olay kimliğiyle bir kez değerlendir. Üretim kararını araştırma olasılığından çıkarma.
 
