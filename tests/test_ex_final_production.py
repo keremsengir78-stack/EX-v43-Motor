@@ -92,6 +92,8 @@ class ProductionFinalTests(unittest.TestCase):
         for market in MARKETS:
             score = daily["markets"]["markets"][market]
             self.assertEqual(.66, score["weighted_score"])
+            self.assertEqual({"status": "ELIGIBLE_PRECALIBRATION", "weighted_score": .66},
+                             daily["production_scores"][market])
             self.assertIsNone(score["ex_g"]["probability"])
             self.assertIn("exg:uncalibrated", daily["auto_control_by_market"][market]["issues"])
         self.assertEqual([], daily["final_markets"])

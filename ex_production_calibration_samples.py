@@ -19,6 +19,22 @@ def whole_second(stamp):
     return stamp.replace(microsecond=0) + dt.timedelta(seconds=bool(stamp.microsecond))
 
 
+def production_score_status(score, gate):
+    """Expose the pre-calibration score only after all non-price evidence gates pass."""
+    blockers = gate.get("issues")
+    valid = (
+        score.get("status") == "EVIDENCE_COMPLETE_UNCALIBRATED"
+        and probability(score.get("weighted_score"))
+        and isinstance(blockers, list)
+        and all(isinstance(issue, str) and (issue.startswith("odds_lock:") or issue in
+                {"exg:uncalibrated", "exg:below_70_percent"}) for issue in blockers)
+    )
+    return {
+        "status": "ELIGIBLE_PRECALIBRATION" if valid else "BLOCKED",
+        "weighted_score": score["weighted_score"] if valid else None,
+    }
+
+
 def settled_production_samples(packs, outcomes, as_of):
     """Join the earliest eligible sealed daily score to an officially reviewed result."""
     results, conflicted = {}, set()
@@ -73,12 +89,8 @@ def settled_production_samples(packs, outcomes, as_of):
             for market, name in zip(MARKETS, ("over25", "btts", "home_win", "away_win"), strict=True):
                 score = daily.get("markets", {}).get("markets", {}).get(market, {})
                 gate = daily.get("auto_control_by_market", {}).get(market, {})
-                blockers = gate.get("issues")
-                if (score.get("status") != "EVIDENCE_COMPLETE_UNCALIBRATED"
-                        or not probability(score.get("weighted_score")) or not probability(baseline.get(name))
-                        or not isinstance(blockers, list)
-                        or any(not isinstance(x, str) or (not x.startswith("odds_lock:") and x not in
-                               {"exg:uncalibrated", "exg:below_70_percent"}) for x in blockers)):
+                production = production_score_status(score, gate)
+                if production["status"] != "ELIGIBLE_PRECALIBRATION" or not probability(baseline.get(name)):
                     continue
                 row = {"fixture_id": event, "market": market, "competition": fixture["league"],
                        "model_version": MODEL_VERSION, "weighted_score": score["weighted_score"],

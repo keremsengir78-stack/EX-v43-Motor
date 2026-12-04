@@ -15,6 +15,16 @@ def research_probability(row, market):
     return baseline.get(KEYS[market], venue.get(market))
 
 
+def research_publication(fixture, as_of, model, probability, *, form_verified):
+    """Availability of a research forecast, independent of price and player news."""
+    valid = (form_verified is True and model in {CANDIDATE, "Saha-5", REFERENCE}
+             and type(probability) in (int, float) and math.isfinite(probability)
+             and 0 <= probability <= 1
+             and check_fixture(fixture, as_of)["status"] == "VERIFIED_INPUT")
+    return {"status": "PUBLISHABLE_RESEARCH" if valid else "BLOCKED",
+            "model": model if valid else None, "probability": probability if valid else None}
+
+
 def daily_selection(rows, verified_ids, *, pup_requested=False):
     count = len(verified_ids)
     dense = count >= 30
@@ -22,6 +32,7 @@ def daily_selection(rows, verified_ids, *, pup_requested=False):
     ranked = {market: [] for market in MARKETS}
     combined, evidence, pup = [], [], []
     seen = set()
+    publications = []
     for row in rows:
         fixture = row["fixture"]
         event = fixture["event_id"]
@@ -40,11 +51,16 @@ def daily_selection(rows, verified_ids, *, pup_requested=False):
         verified_prices = []
         for market in MARKETS:
             probability = research_probability(row, market)
+            candidate = row.get("performance_v1", {}).get(CANDIDATE, {}).get(KEYS[market])
+            publication = research_publication(fixture, row["as_of"],
+                CANDIDATE if candidate is not None else REFERENCE if score else "Saha-5",
+                candidate if candidate is not None else probability, form_verified=True)
+            if publication["status"] == "PUBLISHABLE_RESEARCH":
+                publications.append({"event_id": event, "market": market, **publication})
             price = values[market]["odds_lock"]
             if (type(probability) not in (float, int) or not math.isfinite(probability)
                     or not 0 <= probability <= 1 or price.get("decision") == "PASS_ODDS_1_19_OR_LOWER"):
                 continue
-            candidate = row.get("performance_v1", {}).get(CANDIDATE, {}).get(KEYS[market])
             signal = {"event_id": event, "market": market, REFERENCE: probability, CANDIDATE: candidate,
                       "verified_price": price["status"] == "VERIFIED_INPUT"}
             ranked[market].append(signal)
@@ -71,7 +87,7 @@ def daily_selection(rows, verified_ids, *, pup_requested=False):
             "limits": {"per_market": market_limit, "combined": combined_limit, "evidence": evidence_limit},
             "markets": {market: items[:market_limit] for market, items in ranked.items()},
             "combined": combined[:combined_limit], "evidence": evidence[:evidence_limit],
-            "pup": pup, "production_allowed": False, "ex_final_allowed": False}
+            "pup": pup, "research_publications": publications, "production_allowed": False, "ex_final_allowed": False}
 
 
 def combined_research_selection(rows):

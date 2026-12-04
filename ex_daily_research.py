@@ -16,6 +16,7 @@ from ex_fixture_odds import check_fixture, check_odds
 from ex_history_archive import utc
 from ex_engine import form_sample_rows, weighted_form
 from ex_team_identity import team_identities
+from ex_production_calibration_samples import production_score_status
 from ex_leagues import APPROVED_LEAGUES, CUP_HISTORY_SLUGS, UEFA_CUPS, season_bounds
 from ex_ucl_baseline import cross_league_baseline
 from run_ucl_baselines import CUTOFF, FIXTURE_CONFIG, captured_rows, select_rows, team_index, verified_bytes
@@ -341,6 +342,10 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
     finals = [market for market, result in checks.items() if result["ex_final_allowed"]]
     return {"fixture": fixture, "as_of": time, "production_score_model_version": MODEL_VERSION,
             "venue5_research": window,
+            "production_scores": {
+                market: production_score_status(decisions["markets"][market], checks[market])
+                for market in MARKETS
+            },
             "domestic_research": baseline, "domestic_diagnostics": domestic_diagnostics, "markets": decisions, "market_values": values_by_market,
             "observed_inputs": {**(observations or {}), "prematch_weather_forecast": weather,
                                 "dated_domestic_scores": recent_domestic_scores(fixture, snapshot, as_of)},

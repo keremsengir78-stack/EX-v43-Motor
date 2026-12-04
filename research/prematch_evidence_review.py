@@ -8,6 +8,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from ex_daily_research import daily_analysis
+from ex_daily_selection import research_publication
+from ex_performance_v1 import CANDIDATE
 from ex_history_archive import utc
 from ex_performance_v1 import KEYS
 from run_ex_prematch_archive import summary
@@ -29,7 +31,7 @@ def sealed_file(root, name):
     return json.loads(raw)
 
 
-def review(row, evidence, payload, board, board_event, cutoff, prior, observations=()):
+def review(row, evidence, payload, board, board_event, cutoff, prior, observations=(), form=None):
     event = row["event_id"]
     kickoff = utc(row["kickoff"])
     if not cutoff < kickoff:
@@ -46,9 +48,9 @@ def review(row, evidence, payload, board, board_event, cutoff, prior, observatio
     except (ValueError, KeyError, TypeError, AttributeError) as exc:
         source_issue = source_issue or str(exc)
 
-    fingerprint = [evidence.get("sha256", source_issue), board.get("sha256"),
+    fingerprint = ["decision-path-v2", evidence.get("sha256", source_issue), board.get("sha256"),
                    row["displayed_markets"], kickoff-timedelta(hours=48)<=cutoff,
-                   list(observations)]
+                   list(observations), form is not None]
     if (prior and prior.get("fingerprint") == fingerprint
             and prior.get("summary_source", {}).get("retrieved_at") == evidence.get("retrieved_at")):
         return {**prior, "changed": False}
@@ -105,7 +107,17 @@ def review(row, evidence, payload, board, board_event, cutoff, prior, observatio
         if not source_valid:
             status = {**status, "status": "BLOCKED", "ex_final_allowed": False,
                       "issues": [*status["issues"], "fixture:summary_unverified"]}
-        markets[market] = dict(model=row["displayed_model"], probability=display[market],
+        minimums = {"venue5": 5} if row["displayed_model"] == "Saha-5" else {
+            "venue5": 5, "venue10": 10, "current_season": 1, "previous_season_venue": 1}
+        valid_form = bool(source_valid and form and all(
+            form.get(side, {}).get("team_id") == team_id
+            and all(form[side]["counts"].get(key, 0) >= minimum for key, minimum in minimums.items())
+            for side, team_id in row["teams"].items()))
+        publication = research_publication(identity, cutoff.isoformat(),
+            CANDIDATE if row["displayed_model"] == "PERFORMANCE-V1" else row["displayed_model"],
+            display[market], form_verified=valid_form)
+        markets[market] = dict(research_publication=publication,
+                               production_score=decisions["production_scores"][market], model=row["displayed_model"], probability=display[market],
                                odds=value.get("observed_quotes", []), research_odds=observations,
                                quote_attempts=[(item["payload"], item["unresolved"].get(market)) for item in quote_attempts
                                                if market in item["requested_markets"]],
@@ -116,7 +128,7 @@ def review(row, evidence, payload, board, board_event, cutoff, prior, observatio
                 context=context, markets=markets, changed=True)
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("base", type=Path)
     parser.add_argument("boards", type=Path)
@@ -126,7 +138,7 @@ def main():
     parser.add_argument("--previous", type=Path)
     parser.add_argument("--player-reviews", type=Path)
     parser.add_argument("--form-audit", type=Path)
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     cutoff = utc(args.cutoff)
     base = sealed_file(args.base, "report.json")
     sources = json.loads((args.output / "sources.json").read_bytes())
@@ -151,7 +163,7 @@ def main():
             raw = (args.output / "raw" / f"{source['sha256']}.json").read_bytes()
             assert digest(raw) == source["sha256"]
             payload = json.loads(raw)
-        evaluated = review(row, source, payload, board, board_event, cutoff, previous.get(event), player_reviews.get(event, ()))
+        evaluated = review(row, source, payload, board, board_event, cutoff, previous.get(event), player_reviews.get(event, ()), form_audit.get(event))
         evaluated.update(row=row, form_evidence=form_audit.get(event))
         fixtures[event] = evaluated
         for market in KEYS:
@@ -163,6 +175,8 @@ def main():
                              market, row["displayed_model"], row["displayed_markets"][market],
                              evaluated["fixture_status"], evaluated.get("official_fixture", {}).get("status"),
                              bool(evaluated.get("live_window")), cell(odds), cell(research_odds),
+                             item.get("research_publication", {}).get("status", "ARCHIVE_ONLY"),
+                             item.get("production_score", {}).get("status", "ARCHIVE_ONLY"),
                              item.get("decision", {}).get("status", "ARCHIVE_ONLY"),
                              cell(item.get("decision", {}).get("issues", [])),
                              cell(evaluated.get("context", {})),
@@ -172,13 +186,25 @@ def main():
     (out / "report.json").write_text(json.dumps(dict(cutoff=cutoff.isoformat(),
         cutoff_trt=cutoff.astimezone(TRT).isoformat(), fixtures=fixtures,
         forecast_changes=0, source_count=len(sources)), ensure_ascii=False, indent=2)+'\n')
+    candidates = sorted(
+        ([event, market, item["model"], item["probability"], item["decision"]["status"]]
+         for event, row in fixtures.items() for market, item in row["markets"].items()
+         if item["research_publication"]["status"] == "PUBLISHABLE_RESEARCH" and item["probability"] >= .70),
+        key=lambda candidate: (-candidate[3], candidate[0], candidate[1]))
+    with (out / "candidates.csv").open("w", newline="") as handle:
+        writer = csv.writer(handle, lineterminator="\n")
+        writer.writerow(["event", "match", "kickoff_trt", "market", "model", "research_probability", "production_decision"])
+        for event, market, model, probability, decision in candidates:
+            row = fixtures[event]["row"]
+            writer.writerow([event, row["names"]["home"] + "–" + row["names"]["away"],
+                             row["kickoff_trt"], market, model, probability, decision])
     with (out / "markets.csv").open("w", newline="") as handle:
         writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(["event", "kickoff_trt", "league", "home", "away", "market", "model", "research_probability",
                          "fixture_check", "official_fixture_gate", "live_window", "verified_odds", "research_odds",
-                         "production_decision", "production_issues", "team_context", "form_audit", "forecast_seal_or_commit"])
+                         "research_publication", "production_score", "production_decision", "production_issues", "team_context", "form_audit", "forecast_seal_or_commit"])
         writer.writerows(csv_rows)
-    paths = [out / n for n in ("report.json", "markets.csv", "sources.json")]
+    paths = [out / n for n in ("report.json", "markets.csv", "sources.json", "candidates.csv")]
     (out / "seal.json").write_text(json.dumps({"sha256": {p.name:digest(p.read_bytes()) for p in paths}}, indent=2)+'\n')
 
 

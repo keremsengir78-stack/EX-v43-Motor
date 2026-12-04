@@ -6,6 +6,7 @@ import datetime as dt
 import json
 from pathlib import Path
 from statistics import mean
+import sys
 from urllib.parse import urlsplit
 
 from ex_evidence_store import artifact_base_name
@@ -631,6 +632,11 @@ def select_evaluation_rows(model, rows, design=None):
 
 
 def main():
+    if sys.argv[1:2] == ["review-sealed-research"]:
+        from research.prematch_evidence_review import main as review_main
+
+        review_main(sys.argv[2:])
+        return
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--cache", type=Path, required=True)
