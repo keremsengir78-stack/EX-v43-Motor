@@ -4,6 +4,9 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **V1 sonuç alım bağlantısı.** `run_ex_prospective_pipeline.py settle-v1 ORIGINAL SETTLEMENT_PACKS --addition DELTA --auto-official` özgün V1 mühürlerinden benzersiz maçları çıkarır, mevcut bağımsız doğrulanmış sonuçları tekrar kullanır ve yalnız süresi gelen maçları standart sonuç alımına yollar. Yetkili inceleme dosyası için `--official FILE` kullanılabilir. Yeni resmî teyitli sonuçlar `SETTLEMENT_PACKS` altında V1 onay akışının okuyabildiği ayrı sonuç paketi olarak yazılır.
+- **İlk kontrol.** 4 Aralık 17.55 TRT'de 76 V1 maçı beklemede, sonuç isteği 0. İlk maç Galatasaray–Çaykur Rizespor 20.00 TRT. En erken 21.30 TRT'de skor incelemesi açılır. Otomatik zamanlama etkinleştirilmedi. Yeni kabul oluştuğunda günlük V1 onay komutunu aynı sonuç arşiviyle çalıştır.
+
 - **V1 bağımsız seçim kabulü.** `689ad3fd` üzerine `15c07250`. `two-day-research` komutunda `--v1-original-batch`, `--v1-addition` ve `--v1-settlements` ile çalışır. `cb453c46` ve `1929cb37` mühürlerinden 76 benzersiz V1 maç önü kaydı, pazar başına 76. Doğrulanmış skor eşleşmesi 0. İlk aşama için pazar başına 30 ortak eğitim örneği, dondurma sonrası en az 100 ortak bağımsız örnek ve sekiz tamamlanmış TRT haftası gerekiyor. V1 onaylı seçim 0, EX FINAL 0. 977 test geçti. [Ayrı listeler, rapor ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/3434e27ebe5c59c40dee086574bbb96789b7b0c4/records/batch-analysis/performance-v1-approval-20261204)
 - **Sıradaki adım.** Resmî normal süre skorları mevcut sonuç doğrulama akışından geçince aynı arşivleri yeniden eşleştir. Yeterli eğitim oluşursa katsayıyı bağımsız kayıtların tahmininden önce dondur. Model ve üretim kuralları korunur.
 
