@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
 
 from ex_espn_provider import ESPN_LEAGUES
 from ex_history_archive import utc
@@ -29,11 +30,56 @@ class CalendarIntake:
         self.sources = {}
         self.conflicts = set()
         self.matches = {}
+        self.pending = {}
         for package in dict.fromkeys(map(Path, packages)):
             try:
-                self._load(package)
+                if (package / "crosscheck.json").is_file():
+                    self._load_knvb(package)
+                else:
+                    self._load(package)
             except (OSError, ValueError, KeyError, TypeError, AttributeError) as error:
                 self.errors.append({"package": str(package), "error": str(error)})
+
+    def _load_knvb(self, package):
+        manifest = json.loads((package / "crosscheck.json").read_bytes())
+        url = "https://www.knvb.nl/competities/keuken-kampioen-divisie/programma"
+        raw = (package / "knvb.html").read_bytes()
+        digest = hashlib.sha256(raw).hexdigest()
+        captured = utc(manifest["captured_at"])
+        if manifest["url"] != url or manifest["sha256"] != digest:
+            raise ValueError("KNVB archive identity mismatch")
+        html = raw.decode()
+        months = "januari februari maart april mei juni juli augustus september oktober november december".split()
+        local = ZoneInfo("Europe/Amsterdam")
+        found = {}
+        for item in manifest["rows"]:
+            kickoff = utc(item["kickoff_utc"])
+            if not captured < kickoff:
+                raise ValueError("KNVB observation must predate kickoff")
+            wall = kickoff.astimezone(local)
+            date = f"{wall.day} {months[wall.month - 1]} {wall.year}"
+            tables = re.findall(r'<div class="table-wrapper table-timetable".*?(?=<div class="table-wrapper|$)', html, re.S)
+            rows = []
+            for table in tables:
+                if f" {date}</span>" not in table:
+                    continue
+                for row in table.split('<div class="row">')[1:]:
+                    codes = re.findall(r'clubcode=([A-Z0-9]+)"', row)
+                    direction = re.findall(r'class="value (home|away)"', row)
+                    times = re.findall(r'class="value center">([0-9:]+)<', row)
+                    if (direction == ["home", "away"] and codes == [item["knvb_club_codes"][s] for s in ("home", "away")]
+                            and times == [wall.strftime("%H:%M")]):
+                        rows.append(row)
+            if len(rows) != 1 or item["espn_event_id"] in found:
+                raise ValueError("KNVB candidate cannot be uniquely traced to HTML")
+            # The source rows carry club codes. An ESPN locator cannot supply a missing KNVB event ID.
+            found[item["espn_event_id"]] = {
+                "scope": "FIXTURE_CANDIDATE_ONLY", "reason": "MISSING_OFFICIAL_EVENT_ID",
+                "team_ids": item["team_ids"], "official_team_codes": item["knvb_club_codes"],
+                "kickoff_at": kickoff.isoformat(), "url": url, "sha256": digest,
+                "observed_at": captured.isoformat(),
+            }
+        self.pending.update(found)
 
     def _load(self, package):
         manifest = json.loads((package / "fixtures.json").read_bytes())
@@ -109,7 +155,7 @@ class CalendarIntake:
                 "espn_team_ids": fixture["team_ids"], "kickoff_at": kickoff.isoformat()}
 
     def report(self):
-        return {"sources": self.sources, "errors": self.errors,
+        return {"sources": self.sources, "errors": self.errors, "pending_candidates": self.pending,
                 "leagues": {league: ("PACKAGE_LOADED" if any(s["league"] == league for s in self.sources.values())
                                      else "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED")
                             for league in ESPN_LEAGUES}}

@@ -1,7 +1,7 @@
 """Review timestamped pregame evidence against a sealed research batch."""
 import argparse
 import csv
-from datetime import timedelta
+from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 from pathlib import Path
@@ -20,6 +20,11 @@ from run_ucl_matchday_inputs import observed_load
 TRT = ZoneInfo("Europe/Istanbul")
 
 
+def next_trt_days(cutoff):
+    day = cutoff.astimezone(TRT).date()
+    return tuple((day + timedelta(days=n)).isoformat() for n in (1, 2))
+
+
 def digest(raw):
     return hashlib.sha256(raw).hexdigest()
 
@@ -36,7 +41,7 @@ def review(row, evidence, payload, board, board_event, cutoff, prior, observatio
     event = row["event_id"]
     kickoff = utc(row["kickoff"])
     if not cutoff < kickoff:
-        return {"fixture_status": "ARCHIVE_ONLY_STARTED", "changed": False, "markets": {}}
+        return {**(prior or {"markets": {}}), "fixture_status": "ARCHIVE_ONLY_STARTED", "changed": False}
     source_valid = False
     source_issue = evidence.get("error")
     try:
@@ -51,8 +56,9 @@ def review(row, evidence, payload, board, board_event, cutoff, prior, observatio
 
     fingerprint = ["decision-path-v2", evidence.get("sha256", source_issue), board.get("sha256"),
                    row["displayed_markets"], kickoff-timedelta(hours=48)<=cutoff,
-                   list(observations), form, sorted(calendar_intake.sources) if calendar_intake else []]
-    if (prior and prior.get("fingerprint") == fingerprint
+                   list(observations), form, sorted(key for key, source in calendar_intake.sources.items()
+                   if source["league"] == row["league"]) if calendar_intake else []]
+    if (source_valid and prior and prior.get("fingerprint") == fingerprint
             and prior.get("summary_source", {}).get("retrieved_at") == evidence.get("retrieved_at")):
         return {**prior, "changed": False}
     checked = utc(evidence["retrieved_at"]) if source_valid else utc(board["retrieved_at"])
@@ -117,9 +123,9 @@ def review(row, evidence, payload, board, board_event, cutoff, prior, observatio
             for side, team_id in row["teams"].items()))
         publication = research_publication(identity, cutoff.isoformat(),
             CANDIDATE if row["displayed_model"] == "PERFORMANCE-V1" else row["displayed_model"],
-            display[market], form_verified=valid_form)
+            (display or {}).get(market), form_verified=valid_form)
         markets[market] = dict(research_publication=publication,
-                               production_score=decisions["production_scores"][market], model=row["displayed_model"], probability=display[market],
+                               production_score=decisions["production_scores"][market], model=row["displayed_model"], probability=(display or {}).get(market),
                                odds=value.get("observed_quotes", []), research_odds=observations,
                                quote_attempts=[(item["payload"], item["unresolved"].get(market)) for item in quote_attempts
                                                if market in item["requested_markets"]],
@@ -130,25 +136,56 @@ def review(row, evidence, payload, board, board_event, cutoff, prior, observatio
                 context=context, markets=markets, changed=True)
 
 
+def form_package_links(package, fixtures, cutoff):
+    """Locate exact event uses. This diagnostic never admits independent form."""
+    report = json.loads((package / "report.json").read_bytes())
+    result = {"inventory_events": len(report["matches"]), "linked_events": [], "accepted_events": 0,
+              "new_complete_windows": 0}
+    matches = {r["espn_event_id"]: r for r in report["matches"]}
+    links = {}
+    for event, row in fixtures.items():
+        if row["row"]["league"] != "de.2":
+            continue
+        for side, form in (row.get("form_evidence") or {}).items():
+            for window, evidence in form["windows"].items():
+                for item in evidence:
+                    if item["event_id"] in matches:
+                        links.setdefault(item["event_id"], []).append([event, side, window])
+    if links:
+        files = {"dfb13.html", *(matches[key]["espn_source"] for key in links)}
+        for filename in files:
+            source = report["sources"][filename]
+            if digest((package / filename).read_bytes()) != source["sha256"] or utc(source["captured_at"]) >= cutoff:
+                raise ValueError("Form package document hash or cutoff mismatch")
+        result["linked_events"] = [{"event_id": event, "uses": uses,
+                                    "status": "REQUIRES_STANDARD_INDEPENDENT_SOURCE_ACCEPTANCE"}
+                                   for event, uses in sorted(links.items())]
+    return result
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("base", type=Path)
     parser.add_argument("boards", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("cutoff")
-    parser.add_argument("days", nargs="+")
-    parser.add_argument("--previous", type=Path)
+    parser.add_argument("days", nargs="*")
+    parser.add_argument("--previous", type=Path, action="append", default=[])
+    parser.add_argument("--historical-form-package", type=Path)
     parser.add_argument("--player-reviews", type=Path)
     parser.add_argument("--form-audit", type=Path)
     parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--league")
     args = parser.parse_args(argv)
-    cutoff = utc(args.cutoff)
+    cutoff = datetime.now(timezone.utc) if args.cutoff == "now" else utc(args.cutoff)
+    days = args.days or next_trt_days(cutoff)
     base = sealed_file(args.base, "report.json")
     sources = json.loads((args.output / "sources.json").read_bytes())
     board_index = {r["sha256"]: {**r, "retrieved_at": r["observed_at"]}
                    for r in sealed_file(args.boards, "raw/sources.json") if "sha256" in r}
-    previous = sealed_file(args.previous, "report.json")["fixtures"] if args.previous else {}
+    previous = {}
+    for archive in args.previous:
+        previous.update(sealed_file(archive, "report.json")["fixtures"])
     player_reviews = json.loads(args.player_reviews.read_bytes()) if args.player_reviews else {}
     form_audit = json.loads(args.form_audit.read_bytes()) if args.form_audit else {}
     calendar_intake = CalendarIntake(args.official_calendar_package)
@@ -156,9 +193,13 @@ def main(argv=None):
     csv_rows = []
     verified_boards = {}
     for row in base["fixtures"]:
-        if row["kickoff_trt"][:10] not in args.days or (args.league and row["league"] != args.league):
+        if utc(row["kickoff"]).astimezone(TRT).date().isoformat() not in days or (args.league and row["league"] != args.league):
             continue
         event = row["event_id"]
+        if event in fixtures:
+            if fixtures[event]["row"] != row:
+                raise ValueError(f"Conflicting sealed records for event {event}")
+            continue
         board = board_index[row["source_sha256"]]
         board_digest = board["sha256"]
         if board_digest not in verified_boards:
@@ -175,6 +216,11 @@ def main(argv=None):
             assert digest(raw) == source["sha256"]
             payload = json.loads(raw)
         evaluated = review(row, source, payload, board, board_event, cutoff, previous.get(event), player_reviews.get(event, ()), form_audit.get(event), calendar_intake, board_events)
+        candidate = calendar_intake.pending.get(event)
+        if (candidate and candidate["team_ids"] == row["teams"]
+                and utc(candidate["kickoff_at"]) == utc(row["kickoff"])
+                and utc(candidate["observed_at"]) < cutoff):
+            evaluated["calendar_candidate"] = candidate
         evaluated.update(row=row, form_evidence=form_audit.get(event))
         fixtures[event] = evaluated
         for market in KEYS:
@@ -183,24 +229,32 @@ def main(argv=None):
             research_odds = item.get("research_odds", [])
             cell = lambda value: json.dumps(value, ensure_ascii=False, separators=(",", ":"))
             csv_rows.append([event, row["kickoff_trt"], row["league"], row["names"]["home"], row["names"]["away"],
-                             market, row["displayed_model"], row["displayed_markets"][market],
+                             market, row["displayed_model"], (row["displayed_markets"] or {}).get(market),
                              evaluated["fixture_status"], evaluated.get("official_fixture", {}).get("status"),
                              bool(evaluated.get("live_window")), cell(odds), cell(research_odds),
                              item.get("research_publication", {}).get("status", "ARCHIVE_ONLY"),
                              item.get("production_score", {}).get("status", "ARCHIVE_ONLY"),
                              item.get("decision", {}).get("status", "ARCHIVE_ONLY"),
-                             cell(item.get("decision", {}).get("issues", [])),
+                             cell(item.get("decision", {}).get("issues", []) or (["PROBABILITY_INPUT_MISSING"] if (row["displayed_markets"] or {}).get(market) is None else [])),
                              cell(evaluated.get("context", {})),
                              cell(form_audit.get(event) or (row.get("coverage_update") or {}).get("detail", [])),
                              (row.get("coverage_update") or {}).get("model") and base["sealed_at"] or base.get("base_commit")])
     out = args.output
+    form_package_status = None
+    if args.historical_form_package:
+        try:
+            form_package_status = form_package_links(args.historical_form_package, fixtures, cutoff)
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            form_package_status = {"status": "BLOCKED", "error": str(error), "new_complete_windows": 0}
     (out / "report.json").write_text(json.dumps(dict(cutoff=cutoff.isoformat(),
         cutoff_trt=cutoff.astimezone(TRT).isoformat(), fixtures=fixtures,
-        forecast_changes=0, source_count=len(sources), calendar_intake=calendar_intake.report()), ensure_ascii=False, indent=2)+'\n')
+        forecast_changes=0, source_count=len(sources), calendar_intake=calendar_intake.report(),
+        target_days=list(days), historical_form_package=form_package_status), ensure_ascii=False, indent=2)+'\n')
     candidates = sorted(
         ([event, market, item["model"], item["probability"], item["decision"]["status"]]
          for event, row in fixtures.items() for market, item in row["markets"].items()
-         if item["research_publication"]["status"] == "PUBLISHABLE_RESEARCH" and item["probability"] >= .70),
+         if row["fixture_status"] != "ARCHIVE_ONLY_STARTED"
+         and item["research_publication"]["status"] == "PUBLISHABLE_RESEARCH" and item["probability"] >= .70),
         key=lambda candidate: (-candidate[3], candidate[0], candidate[1]))
     with (out / "candidates.csv").open("w", newline="") as handle:
         writer = csv.writer(handle, lineterminator="\n")

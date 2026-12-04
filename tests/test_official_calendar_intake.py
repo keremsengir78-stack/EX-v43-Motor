@@ -59,3 +59,18 @@ class CalendarIntakeTests(unittest.TestCase):
             intake = CalendarIntake([copy])
             self.assertEqual(1,len(intake.errors))
             self.assertFalse(intake.matches)
+
+    def test_knvb_club_codes_are_not_official_event_ids(self):
+        package = self.package.parent / "knvb-kkd-2026-12-06"
+        intake = CalendarIntake([package, self.package])
+        self.assertEqual([], intake.errors)
+        self.assertEqual(4, len(intake.pending))
+        self.assertEqual({"MISSING_OFFICIAL_EVENT_ID"},
+                         {p["reason"] for p in intake.pending.values()})
+        self.assertEqual(9, len(intake.matches))
+
+    def test_two_day_target_crosses_utc_and_year_boundaries(self):
+        from research.prematch_evidence_review import next_trt_days
+
+        self.assertEqual(("2027-01-01", "2027-01-02"),
+                         next_trt_days(utc("2026-12-30T22:15:00Z")))

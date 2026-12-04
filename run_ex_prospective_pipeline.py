@@ -634,7 +634,7 @@ def select_evaluation_rows(model, rows, design=None):
 
 
 def main():
-    if sys.argv[1:2] == ["review-sealed-research"]:
+    if sys.argv[1:2] in (["review-sealed-research"], ["two-day-research"]):
         from research.prematch_evidence_review import main as review_main
 
         review_main(sys.argv[2:])
