@@ -18,7 +18,7 @@ def mapping(score, intercept, slope):
     return 1 / (1 + math.exp(-value)) if value >= 0 else math.exp(value) / (1 + math.exp(value))
 
 
-def validate_registration(entry, market):
+def validate_registration(entry, market, *, model_version=MODEL_VERSION):
     """Recompute chronological holdout and paired reference results on review."""
     try:
         audit = entry["holdout"]
@@ -26,7 +26,7 @@ def validate_registration(entry, market):
         leagues = set(entry["competitions"])
         fit_at = canonical_utc(entry["frozen_at"])
         approved_at = canonical_utc(entry["approved_at"])
-        if (entry["model_version"] != MODEL_VERSION or not entry["id"] or entry["market"] != market
+        if (entry["model_version"] != model_version or not entry["id"] or entry["market"] != market
                 or not leagues or not leagues <= APPROVED_LEAGUES.keys()
                 or not entry["independent_review"].startswith("https://")
                 or not _historical_measured(audit) or audit["evaluation"]["market"] != market

@@ -193,7 +193,12 @@ def main(argv=None):
     parser.add_argument("--form-audit", type=Path)
     parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--league")
+    parser.add_argument("--v1-original-batch", type=Path)
+    parser.add_argument("--v1-addition", type=Path, action="append", default=[])
+    parser.add_argument("--v1-settlements", type=Path)
     args = parser.parse_args(argv)
+    if bool(args.v1_original_batch) != bool(args.v1_settlements):
+        parser.error("V1 approval requires an original batch and a verified settlement archive")
     cutoff = datetime.now(timezone.utc) if args.cutoff == "now" else utc(args.cutoff)
     days = args.days or next_trt_days(cutoff)
     base = sealed_file(args.base, "report.json")
@@ -288,8 +293,24 @@ def main(argv=None):
         writer.writerows(csv_rows)
     final_path = out / "final-selections.csv"
     write_final_selections(final_path, fixtures)
+    approval_paths = []
+    if args.v1_original_batch:
+        from research.performance_v1_approval import run as run_v1_approval
+
+        approval = run_v1_approval(args.v1_original_batch, args.v1_addition,
+                                   args.v1_settlements, fixtures, cutoff)
+        (out / "v1-approval.json").write_text(json.dumps(approval, indent=2) + "\n")
+        with (out / "v1-approved-selections.csv").open("w", newline="") as handle:
+            writer = csv.writer(handle, lineterminator="\n")
+            writer.writerow(["event", "TRT", "match", "market", "probability", "bookmaker",
+                             "decimal_odds", "break_even", "calibration_id"])
+            for s in approval["selections"]:
+                writer.writerow([s["event_id"], s["kickoff_trt"], s["match"]["home"] + "–" + s["match"]["away"],
+                                 s["market"], s["calibrated_probability"], s["bookmaker"],
+                                 s["decimal_odds"], s["break_even"], s["calibration_id"]])
+        approval_paths = [out / "v1-approval.json", out / "v1-approved-selections.csv"]
     paths = [out / n for n in ("report.json", "markets.csv", "sources.json", "candidates.csv")] + [final_path]
-    (out / "seal.json").write_text(json.dumps({"sha256": {p.name:digest(p.read_bytes()) for p in paths}}, indent=2)+'\n')
+    (out / "seal.json").write_text(json.dumps({"sha256": {p.name:digest(p.read_bytes()) for p in paths + approval_paths}}, indent=2)+'\n')
 
 
 if __name__ == "__main__":
