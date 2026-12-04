@@ -4,6 +4,9 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Son çalışma, 4 Aralık 2026 TRT.** `298478df` sonrasında, mevcut 6.670 nihai skorla geriye dönük PERFORMANCE-V1 araştırması tamamlandı. Kronolojik eğitim, doğrulama ve ortak bağımsız test 244/117/123 maç. Dört pazarda iki hata ölçütü de lig referansından düşük kaldı. Son yedi gündeki bitişleri form girdisinden çıkaran ve ayarları sadece erken dilimlerde yeniden seçen kontrol kararı değiştirmedi. Test sonuçları yayın zamanını veya tarihsel skor sürümünü kanıtlamaz. Üretim kalibrasyonu örneği 0. [Rapor](https://github.com/keremsengir78-stack/EX-v43-Motor/blob/55cd40e016b7e5cd8db7678c2286885a11439c6e/records/historical-facts/retrospective-final-score-test-20261204T134245Z/report.json) · [Araştırma dosyalarının SHA-256 özeti](https://github.com/keremsengir78-stack/EX-v43-Motor/blob/55cd40e016b7e5cd8db7678c2286885a11439c6e/records/historical-facts/retrospective-final-score-test-20261204T134245Z/seal.json)
+- **Sıradaki adım.** Dört pazar için ayrı ileriye dönük değerlendirmede aday ayarlarını sonraki maçlar başlamadan sabitle ve aynı maçlarda lig referansını da kaydet. Üretim kuralları ve mevcut dondurulmuş deneyler korunur.
+
 **Kayıt tarihi** 3 Aralık 2026 TRT.
 
 - **Son tamamlanan iş.** KG VAR araştırma adayı 347 erken maçla eğitildi ve sonraki 206 tarihsel maçta seçildi. 27–29 Kasım örneklemi geliştirme ve ölçümün dışında kaldı. Poisson ev ve deplasman gol olasılıklarındaki ortalama fazla tahmin sırasıyla 2,57 ve 2,73 yüzde puan. Taraf bazlı KG VAR adayı mevcut EX'ten daha yüksek Brier ve log-loss verdi. 17 yeni maç önü tahmini araştırma için donduruldu. [Rapor](https://github.com/keremsengir78-stack/EX-v43-Motor/blob/d2695e5f/records/batch-analysis/2026-11-30/btts-independent-20261130T054548Z/README.md)
