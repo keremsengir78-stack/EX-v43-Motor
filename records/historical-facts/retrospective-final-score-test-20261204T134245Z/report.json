@@ -1,0 +1,178 @@
+{
+  "model": "EX-V43-PERFORMANCE-V1",
+  "cohort": "retrospective final scores, no publication or revision guarantees",
+  "finished_archive_rows": 6670,
+  "feature_counts": {
+    "0": 554,
+    "7": 517
+  },
+  "common_form": 517,
+  "splits": [
+    244,
+    117,
+    123
+  ],
+  "split_ranges": [
+    [
+      "2026-08-16",
+      "2026-10-12"
+    ],
+    [
+      "2026-10-13",
+      "2026-10-27"
+    ],
+    [
+      "2026-10-28",
+      "2026-11-23"
+    ]
+  ],
+  "competition_counts": {
+    "ita.1": 25,
+    "fra.1": 22,
+    "esp.1": 22,
+    "por.1": 14,
+    "eng.1": 22,
+    "ned.1": 18
+  },
+  "scenarios": {
+    "0": {
+      "selected_settings": [
+        0.0,
+        0.5,
+        0.0,
+        1.0
+      ],
+      "training_goal_scale": 1.0719935493909323,
+      "validation_brier": 0.23891888898755473
+    },
+    "7": {
+      "selected_settings": [
+        0.5,
+        0.5,
+        0.0,
+        1.0
+      ],
+      "training_goal_scale": 1.076445395859783,
+      "validation_brier": 0.23947127386197886
+    }
+  },
+  "markets": {
+    "2.5_UST": {
+      "league_reference": {
+        "n": 123,
+        "brier": 0.25724898584523,
+        "log_loss": 0.7078532846865218,
+        "high_candidates": 18,
+        "high_hits": 13,
+        "high_verified": 18
+      },
+      "performance_v1": {
+        "0": {
+          "n": 123,
+          "brier": 0.25433552222307426,
+          "log_loss": 0.7020893649191368,
+          "high_candidates": 13,
+          "high_hits": 9,
+          "high_verified": 13
+        },
+        "7": {
+          "n": 123,
+          "brier": 0.25496518674372515,
+          "log_loss": 0.7031380563034844,
+          "high_candidates": 11,
+          "high_hits": 8,
+          "high_verified": 11
+        }
+      },
+      "decision": "FORWARD_TEST_WORTHWHILE"
+    },
+    "KG_VAR": {
+      "league_reference": {
+        "n": 123,
+        "brier": 0.2547479557223893,
+        "log_loss": 0.702953805436618,
+        "high_candidates": 0,
+        "high_hits": 0,
+        "high_verified": 0
+      },
+      "performance_v1": {
+        "0": {
+          "n": 123,
+          "brier": 0.24377316316765232,
+          "log_loss": 0.6804079177537907,
+          "high_candidates": 11,
+          "high_hits": 7,
+          "high_verified": 11
+        },
+        "7": {
+          "n": 123,
+          "brier": 0.24507074349543956,
+          "log_loss": 0.6829620572494567,
+          "high_candidates": 9,
+          "high_hits": 6,
+          "high_verified": 9
+        }
+      },
+      "decision": "FORWARD_TEST_WORTHWHILE"
+    },
+    "MS1": {
+      "league_reference": {
+        "n": 123,
+        "brier": 0.25131573934599366,
+        "log_loss": 0.6977988257680453,
+        "high_candidates": 0,
+        "high_hits": 0,
+        "high_verified": 0
+      },
+      "performance_v1": {
+        "0": {
+          "n": 123,
+          "brier": 0.21111359534090315,
+          "log_loss": 0.6108360910987888,
+          "high_candidates": 0,
+          "high_hits": 0,
+          "high_verified": 0
+        },
+        "7": {
+          "n": 123,
+          "brier": 0.21137484978142618,
+          "log_loss": 0.6113323234987931,
+          "high_candidates": 0,
+          "high_hits": 0,
+          "high_verified": 0
+        }
+      },
+      "decision": "FORWARD_TEST_WORTHWHILE"
+    },
+    "MS2": {
+      "league_reference": {
+        "n": 123,
+        "brier": 0.2416582172066878,
+        "log_loss": 0.6778255701485907,
+        "high_candidates": 0,
+        "high_hits": 0,
+        "high_verified": 0
+      },
+      "performance_v1": {
+        "0": {
+          "n": 123,
+          "brier": 0.20724041875654464,
+          "log_loss": 0.6007569111857438,
+          "high_candidates": 1,
+          "high_hits": 1,
+          "high_verified": 1
+        },
+        "7": {
+          "n": 123,
+          "brier": 0.20989392253067876,
+          "log_loss": 0.6062441334558714,
+          "high_candidates": 1,
+          "high_hits": 1,
+          "high_verified": 1
+        }
+      },
+      "decision": "FORWARD_TEST_WORTHWHILE"
+    }
+  },
+  "production_calibration_examples": 0
+}
