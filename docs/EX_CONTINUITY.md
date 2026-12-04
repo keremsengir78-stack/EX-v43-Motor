@@ -4,6 +4,9 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **DFB günlük fikstür kabulü.** `ba095fb2` ayrı araştırma dalında `548dd63c` ham HTML paketini normal günlük komuta `--official-calendar-package` ile bağladı. 4 Aralık 17.29.03 TRT kesiminde pilotun beşi dahil dokuz olay eşleşti. 36 pazarın özgün yüzdeleri korundu, ikinci çevrimdışı koşuda dokuz karar yeniden kullanıldı. Üretim girdileri tamamlanan maç, yeni üretim skoru mührü ve FINAL sıfır. 973 test başarılı. [Denetim ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/0cbb8a7335fa43a4e2b831f9ff0a9c61356ce708/records/batch-analysis/dfb-daily-intake-matchday14-20261204)
+- **Bekleyen kanıt.** Dokuz maçın bağımsız form kaynakları, iki takımın tarihli bağlamı ve pazar bazındaki onaylı ağırlıklı girdileri bekleniyor. Diğer ligler mevcut kaynak incelemelerini kullanır. Yeni ham paket sağlayacak lig için kaynak ve kimlik eşlemesi denetlenir. DFB belgesini yeniden indirme.
+
 - **2. Bundesliga 2.5 ÜST üretim pilotu.** `9f3f502c` partisine dayanarak canlı pencere ve tam araştırma modeli bulunan beş fiyatlı maç seçildi. Form bağlantılarında 236 benzersiz geçmiş olay, standart kayıtlı bağımsız form incelemesi 0. Üretime uygun maç, yeni üretim skoru mührü, kalibrasyon örneği ve FINAL 0. [Tekrar kullanılabilir pilot denetimi ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/5d4efb1098f06541c20e20182993aa37728da1b7/records/batch-analysis/de2-over25-production-pilot-20261204)
 - **Sıradaki somut girdi.** Karlsruher–Holstein Kiel (ESPN `401885032`) için DFB 14. hafta ham resmî fikstür kaydı ya da aynı kimlik ve başlangıcı kanıtlayan özgün kulüp kaydı. 5 Aralık 13.00 CET başlangıcı kulüp yayınlarında görüldü. Ham alım engeli giderilince belgeyi aynı beş maçla tek seferde eşleştir. Bağımsız form, iki taraflı bağlam ve üç üretim bileşenini standart hat üzerinden değerlendir. Mevcut sonuç eşleştiricisini ve özgün mühürleri koru.
 
