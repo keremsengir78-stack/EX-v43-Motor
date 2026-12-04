@@ -164,7 +164,7 @@ def reviewed_fixture_source(fixture, board, as_of):
             "kind": "REVIEWED_OFFICIAL_FIXTURE_CALENDAR"}
 
 
-def corroborated_fixture(fixture, board, as_of, cup_evidence=None):
+def corroborated_fixture(fixture, board, as_of, cup_evidence=None, *, calendar_intake=None):
     result = {"status": "UNVERIFIED", "scope": "FIXTURE_IDENTITY_ONLY", "sources": []}
     if not board:
         return result
@@ -173,7 +173,9 @@ def corroborated_fixture(fixture, board, as_of, cup_evidence=None):
             or utc(board["retrieved_at"]) != utc(fixture["fixture_checked_at"])):
         return result
     if fixture["league"] not in UEFA_CUPS and cup_evidence is None:
-        reviewed = reviewed_fixture_source(fixture, board, as_of)
+        reviewed = (calendar_intake.match(fixture, board, as_of) if calendar_intake else None)
+        if reviewed is None:
+            reviewed = reviewed_fixture_source(fixture, board, as_of)
         if reviewed:
             result.update(status="FIXTURE_CROSS_VERIFIED", sources=[board, reviewed])
         return result
@@ -253,7 +255,7 @@ def fixture_acceptance(review, fixture, as_of):
 
 
 def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, by_team=None, observations=None, quotes=(), board_evidence=None, component_model=None,
-                   strength=None, workload=None, weather=None, cup_evidence=None, ingestion_review=None, context_review=None, component_review=None, verified_results=None):
+                   strength=None, workload=None, weather=None, cup_evidence=None, ingestion_review=None, context_review=None, component_review=None, verified_results=None, calendar_intake=None):
     """Join the two models for display while leaving their evaluation cohorts separate."""
     baseline = None
     recomputed = False
@@ -318,7 +320,7 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
         selected_quotes[market] = selected
         value = assess_market_value(market, decisions["markets"][market]["ex_g"], selected, time)
         values_by_market[market] = {**value, "observed_quotes": offers}
-    evidence = corroborated_fixture(fixture, board_evidence, as_of, cup_evidence)
+    evidence = corroborated_fixture(fixture, board_evidence, as_of, cup_evidence, calendar_intake=calendar_intake)
     ingestion = fixture_acceptance(ingestion_review, fixture, as_of)
     context = fixture_acceptance(context_review, fixture, as_of)
     if not live_window or evidence["status"] != "FIXTURE_CROSS_VERIFIED" or (

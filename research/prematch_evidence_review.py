@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 from ex_daily_research import daily_analysis
 from ex_daily_selection import research_publication
 from ex_performance_v1 import CANDIDATE
+from ex_official_calendar_intake import CalendarIntake
 from ex_history_archive import utc
 from ex_performance_v1 import KEYS
 from run_ex_prematch_archive import summary
@@ -31,7 +32,7 @@ def sealed_file(root, name):
     return json.loads(raw)
 
 
-def review(row, evidence, payload, board, board_event, cutoff, prior, observations=(), form=None):
+def review(row, evidence, payload, board, board_event, cutoff, prior, observations=(), form=None, calendar_intake=None, board_events=()):
     event = row["event_id"]
     kickoff = utc(row["kickoff"])
     if not cutoff < kickoff:
@@ -50,7 +51,7 @@ def review(row, evidence, payload, board, board_event, cutoff, prior, observatio
 
     fingerprint = ["decision-path-v2", evidence.get("sha256", source_issue), board.get("sha256"),
                    row["displayed_markets"], kickoff-timedelta(hours=48)<=cutoff,
-                   list(observations), form is not None]
+                   list(observations), form, sorted(calendar_intake.sources) if calendar_intake else []]
     if (prior and prior.get("fingerprint") == fingerprint
             and prior.get("summary_source", {}).get("retrieved_at") == evidence.get("retrieved_at")):
         return {**prior, "changed": False}
@@ -70,7 +71,8 @@ def review(row, evidence, payload, board, board_event, cutoff, prior, observatio
             load = {}
     decisions = daily_analysis(identity, display, None, cutoff, board_evidence=board,
                                observations={"summary_source": evidence} if source_valid else {},
-                               quotes=quotes)
+                               quotes=quotes, calendar_intake=calendar_intake if (source_valid and calendar_intake
+                                   and calendar_intake.unique_provider_event(identity, board_events)) else None)
     context = {}
     for side, team_id in row["teams"].items():
         published_rosters = [item for item in (payload or {}).get("rosters", ())
@@ -138,6 +140,8 @@ def main(argv=None):
     parser.add_argument("--previous", type=Path)
     parser.add_argument("--player-reviews", type=Path)
     parser.add_argument("--form-audit", type=Path)
+    parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
+    parser.add_argument("--league")
     args = parser.parse_args(argv)
     cutoff = utc(args.cutoff)
     base = sealed_file(args.base, "report.json")
@@ -147,23 +151,30 @@ def main(argv=None):
     previous = sealed_file(args.previous, "report.json")["fixtures"] if args.previous else {}
     player_reviews = json.loads(args.player_reviews.read_bytes()) if args.player_reviews else {}
     form_audit = json.loads(args.form_audit.read_bytes()) if args.form_audit else {}
+    calendar_intake = CalendarIntake(args.official_calendar_package)
     fixtures = {}
     csv_rows = []
+    verified_boards = {}
     for row in base["fixtures"]:
-        if row["kickoff_trt"][:10] not in args.days:
+        if row["kickoff_trt"][:10] not in args.days or (args.league and row["league"] != args.league):
             continue
         event = row["event_id"]
         board = board_index[row["source_sha256"]]
-        board_raw = (args.boards / "raw" / f"{board['sha256']}.json").read_bytes()
-        assert digest(board_raw) == board["sha256"]
-        board_event = next(x for x in json.loads(board_raw)["events"] if x["id"] == event)
+        board_digest = board["sha256"]
+        if board_digest not in verified_boards:
+            board_raw = (args.boards / "raw" / f"{board_digest}.json").read_bytes()
+            if digest(board_raw) != board_digest:
+                raise ValueError("Archive scoreboard hash mismatch")
+            verified_boards[board_digest] = json.loads(board_raw)["events"]
+        board_events = verified_boards[board_digest]
+        board_event = next(x for x in board_events if x["id"] == event)
         source = sources.get(event, {"error": "source not collected"})
         payload = None
         if "sha256" in source:
             raw = (args.output / "raw" / f"{source['sha256']}.json").read_bytes()
             assert digest(raw) == source["sha256"]
             payload = json.loads(raw)
-        evaluated = review(row, source, payload, board, board_event, cutoff, previous.get(event), player_reviews.get(event, ()), form_audit.get(event))
+        evaluated = review(row, source, payload, board, board_event, cutoff, previous.get(event), player_reviews.get(event, ()), form_audit.get(event), calendar_intake, board_events)
         evaluated.update(row=row, form_evidence=form_audit.get(event))
         fixtures[event] = evaluated
         for market in KEYS:
@@ -185,7 +196,7 @@ def main(argv=None):
     out = args.output
     (out / "report.json").write_text(json.dumps(dict(cutoff=cutoff.isoformat(),
         cutoff_trt=cutoff.astimezone(TRT).isoformat(), fixtures=fixtures,
-        forecast_changes=0, source_count=len(sources)), ensure_ascii=False, indent=2)+'\n')
+        forecast_changes=0, source_count=len(sources), calendar_intake=calendar_intake.report()), ensure_ascii=False, indent=2)+'\n')
     candidates = sorted(
         ([event, market, item["model"], item["probability"], item["decision"]["status"]]
          for event, row in fixtures.items() for market, item in row["markets"].items()

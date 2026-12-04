@@ -129,7 +129,7 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
     return quotes, attempts
 
 
-def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, component_model=None, weather=None, cup_sources=None, accepted_reviews=None, verified_results=None, reviewed_source_loader=None):
+def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, component_model=None, weather=None, cup_sources=None, accepted_reviews=None, verified_results=None, reviewed_source_loader=None, calendar_intake=None):
     if accepted_reviews is None:
         accepted_reviews = APPROVED_PREMATCH_REVIEWS
     available = [fact for fact in facts if fact["score"] is not None and fact["finished"]
@@ -269,7 +269,9 @@ def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, com
                                             ingestion_review=reviews.get("ingestion"),
                                             context_review=reviewed_context(reviews.get("context", APPROVED_CONTEXT_REVIEWS.get((league, event_id))),
                                                                             identity, side_load, now, load_reviewed_source),
-                                            component_review=reviews.get("components"), verified_results=verified_results))
+                                            component_review=reviews.get("components"), verified_results=verified_results,
+                                            calendar_intake=calendar_intake if calendar_intake and
+                                            calendar_intake.unique_provider_event(identity, events.values()) else None))
             if kickoff - LIVE_WINDOW > min(captured, board_at):
                 continue
             if short is None:
@@ -641,6 +643,7 @@ def main():
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--cache", type=Path, required=True)
     parser.add_argument("--capture", type=Path)
+    parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--daily-capture")
     parser.add_argument("--component-research", action="store_true")
     parser.add_argument("--pup", action="store_true", help="Run explicit post-analysis PUP checks")
@@ -785,11 +788,14 @@ def main():
             model = audit(facts, as_of=cutoff, external_observations=archived_weather)
             atomic_write(args.output_dir / "component-research-audit.json",
                          (json.dumps(model, indent=2) + "\n").encode())
+        from ex_official_calendar_intake import CalendarIntake
+
+        calendar_intake = CalendarIntake(args.official_calendar_package)
         load_reviewed_source = batch_source_loader(archive._load)
         forecasts, skipped = forecast_rows(manifest, archive, facts, cutoff, daily=daily, domestic=domestic,
                                            component_model=model, weather=weather, cup_sources=cup_sources,
                                            verified_results=verified_results,
-                                           reviewed_source_loader=load_reviewed_source)
+                                           reviewed_source_loader=load_reviewed_source, calendar_intake=calendar_intake)
         if args.component_research:
             performance = experiment([r for r in facts if r["captured_at"] < cutoff])
             atomic_write(args.output_dir / "performance-v1-audit.json",
@@ -815,6 +821,7 @@ def main():
                                     pup_requested=args.pup)
         atomic_write(args.output_dir / "daily-selection.json",
                      (json.dumps(selection, ensure_ascii=False, indent=2) + "\n").encode())
+        atomic_write(args.output_dir / "calendar-intake.json", (json.dumps(calendar_intake.report(), indent=2) + "\n").encode())
         atomic_write(args.output_dir / "daily-analysis.json", (json.dumps(daily, indent=2) + "\n").encode())
         atomic_write(args.output_dir / "forecasts.jsonl", jsonl(forecasts))
         context, issues = alternate_context(manifest, args.cache)
