@@ -1,0 +1,52 @@
+{
+  "prior_seal_sha256": "ff04d3eb510147105e180c6e53f89cd91991db1788b67570851f6e096f63b380",
+  "near_window_seal_sha256": "9d9e626af73dd97fa980c6e86fd5c81d1162af94ff618634a790ef2f83e2293d",
+  "league_potential_upper_bounds": {
+    "nl.2": 40,
+    "de.2": 14,
+    "no.1": 8,
+    "es.1": 8,
+    "it.1": 8,
+    "nl.1": 8,
+    "tr.1": 8,
+    "fr.1": 8,
+    "pt.1": 7,
+    "de.1": 7
+  },
+  "source_checks": [
+    {
+      "label": "kkd",
+      "url": "https://keukenkampioendivisie.nl/teams/jong-az",
+      "http": 403,
+      "observed_at": "2026-12-04T09:22:33.238316247Z",
+      "raw_received": false
+    },
+    {
+      "label": "dfl",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/confirmed-kick-off-times-dates-2026-27-fixtures-23955",
+      "http": 403,
+      "observed_at": "2026-12-04T09:22:33.243823602Z",
+      "raw_received": false
+    }
+  ],
+  "processed_new_packages": 0,
+  "accepted_events": 0,
+  "completed_windows": 0,
+  "production_scores": 0,
+  "calibration": 0,
+  "exg": 0,
+  "ex_final": 0,
+  "nearest_window": [
+    "401876064",
+    "away",
+    "venue_last5"
+  ],
+  "open_events": [
+    "401875836",
+    "401875838",
+    "401875869",
+    "401875891",
+    "401875932"
+  ],
+  "missing": "Original match-bound fixture UTC and separately sourced raw final scores with independently documented lineage."
+}
