@@ -1,7 +1,10 @@
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest import TestCase
 from unittest.mock import Mock, patch
 
-from ex_batch_evidence import batch_source_loader, form_evidence_batch
+from ex_batch_evidence import batch_source_loader, form_evidence_batch, prior_form_reviews
 from ex_history_archive import utc
 
 
@@ -34,7 +37,29 @@ class BatchEvidenceTests(TestCase):
             self.assertEqual(4, len(result["events"][0]["uses"]))
             self.assertEqual(2, raw.call_count)
             self.assertEqual({"de.2": 2}, result["missing_bilateral_context_by_league"])
-            reviewed[captures[0]["sha256"]]["upstream_ids"] = [captures[1]["url"]]
-            blocked = form_evidence_batch(daily, [fact], cutoff, loader)
-            self.assertEqual(0, blocked["accepted_independent_events"])
+            self.assertEqual(1, result["incremental_review_counts"]["newly_accepted"])
+            with TemporaryDirectory() as temp:
+                path = Path(temp) / "1" / "forecasts" / "form-evidence-batch.json"
+                path.parent.mkdir(parents=True)
+                path.write_text(json.dumps(result))
+                prior = prior_form_reviews(Path(temp))
+            second_loader = batch_source_loader(raw)
+            repeated = form_evidence_batch(daily, [fact], cutoff, second_loader, previous_reviews=prior)
+            self.assertEqual(1, repeated["incremental_review_counts"]["reused"])
+            self.assertEqual(0, repeated["incremental_review_counts"]["newly_accepted"])
             self.assertEqual(2, raw.call_count)
+            linked = form_evidence_batch(daily[:1], [fact], cutoff, second_loader, previous_reviews=prior)
+            self.assertEqual(2, len(linked["events"][0]["uses"]))
+            self.assertEqual(2, raw.call_count)
+            pair[0]["source"] = {**pair[0]["source"], "sha256": "c" * 64}
+            reviewed["c" * 64] = {**reviewed[captures[0]["sha256"]]}
+            with patch.dict("ex_batch_evidence.APPROVED_FORM_LINEAGES", {"c" * 64: reviewed["c" * 64]}):
+                changed = form_evidence_batch(daily, [fact], cutoff, second_loader, previous_reviews=prior)
+                self.assertEqual(1, changed["incremental_review_counts"]["reexamined"])
+                self.assertEqual(1, changed["incremental_review_counts"]["newly_accepted"])
+            pair[0]["source"] = captures[0]
+            reviewed[captures[0]["sha256"]]["upstream_ids"] = [captures[1]["url"]]
+            blocked = form_evidence_batch(daily, [fact], cutoff, loader, previous_reviews=prior)
+            self.assertEqual(1, blocked["incremental_review_counts"]["reexamined"])
+            self.assertEqual(0, blocked["accepted_independent_events"])
+            self.assertEqual(4, raw.call_count)

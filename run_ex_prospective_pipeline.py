@@ -11,7 +11,7 @@ from urllib.parse import urlsplit
 from ex_evidence_store import artifact_base_name
 from ex_cup_team_history import collect_cup_history, reviewed_schedule_plan
 from ex_daily_official import BELGIUM_CALENDAR, belgian_links, belgian_match_hint, league_reviews, UEFA_NEW_CUPS, UEFA_BRIEFINGS, cup_fixture_index, cup_briefing_index
-from ex_batch_evidence import batch_source_loader, form_evidence_batch
+from ex_batch_evidence import batch_source_loader, form_evidence_batch, prior_form_reviews
 from ex_context_evidence import APPROVED_CONTEXT_REVIEWS, reviewed_context
 from ex_daily_research import daily_analysis, domestic_snapshot
 from ex_decision import MARKETS, WEIGHTS, weighted_evidence
@@ -639,6 +639,7 @@ def main():
     parser.add_argument("--component-research", action="store_true")
     parser.add_argument("--pup", action="store_true", help="Run explicit post-analysis PUP checks")
     parser.add_argument("--prior-pregame", type=Path)
+    parser.add_argument("--prior-form-reviews", type=Path)
     parser.add_argument("--component-archive", type=Path)
     parser.add_argument("--domestic-packs", type=Path)
     parser.add_argument("--plan", type=Path)
@@ -795,7 +796,8 @@ def main():
             skipped.extend({"event_id": event, "reason": "PUBLICATION_AFTER_KICKOFF"} for event in sorted(elapsed))
             daily = [row for row in daily if row["fixture"]["event_id"] not in elapsed]
             forecasts = [row for row in forecasts if row["event_id"] not in elapsed]
-        evidence_batch = form_evidence_batch(daily, facts, cutoff, load_reviewed_source)
+        evidence_batch = form_evidence_batch(daily, facts, cutoff, load_reviewed_source,
+                                             previous_reviews=prior_form_reviews(args.prior_form_reviews))
         evidence_batch["reviewed_source_failures"] = list(load_reviewed_source.failures.values())
         atomic_write(args.output_dir / "form-evidence-batch.json",
                      (json.dumps(evidence_batch, ensure_ascii=False, indent=2) + "\n").encode())
