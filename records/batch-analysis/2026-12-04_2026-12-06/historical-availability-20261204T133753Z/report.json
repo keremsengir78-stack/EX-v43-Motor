@@ -1,0 +1,76 @@
+{
+  "as_of_trt": "2026-12-04T16:37:53.366499+03:00",
+  "historical_artifact": "15008847334",
+  "historical_sha256": "78e80322891034a27a97661caf7f6afcfcd657097c262bb5c798ab210a12aa00",
+  "historical_rows": 6820,
+  "captured_finished_rows": 6670,
+  "first_capture": "2026-11-24T11:46:14.676001+00:00",
+  "latest_target_kickoff": "2026-11-23T20:00:00+00:00",
+  "targets_with_any_eligible_prior_input": 0,
+  "full_weighted_production_matches": 0,
+  "incomplete_component_research_matches_with_cutoff_proof": 0,
+  "training_validation_holdout": [
+    0,
+    0,
+    0
+  ],
+  "eligible_production_calibration": 0,
+  "historical_metrics": {
+    "2.5_UST": {
+      "n": 0,
+      "brier": null,
+      "log_loss": null,
+      "calibration": null,
+      "high_coverage": null,
+      "high_hit_rate": null
+    },
+    "KG_VAR": {
+      "n": 0,
+      "brier": null,
+      "log_loss": null,
+      "calibration": null,
+      "high_coverage": null,
+      "high_hit_rate": null
+    },
+    "MS1": {
+      "n": 0,
+      "brier": null,
+      "log_loss": null,
+      "calibration": null,
+      "high_coverage": null,
+      "high_hit_rate": null
+    },
+    "MS2": {
+      "n": 0,
+      "brier": null,
+      "log_loss": null,
+      "calibration": null,
+      "high_coverage": null,
+      "high_hit_rate": null
+    }
+  },
+  "evaluation_rule": "Only original capture of earlier finished result before target kickoff; target label withheld from input. If cohort exists, chronological training, validation and independent test on common fixtures.",
+  "daily_fixtures": 96,
+  "daily_markets": 384,
+  "last_status_observation_cutoff": "2026-12-04T16:32:24.709712+03:00",
+  "daily_audit_reused": true,
+  "counts_before_after": {
+    "complete_windows": [
+      0,
+      0
+    ],
+    "independent_historical_test_n": [
+      0,
+      0
+    ],
+    "new_production": [
+      0,
+      0
+    ],
+    "ex_final": [
+      0,
+      0
+    ]
+  },
+  "daily_seal_sha256": "79bad6a7fe83b5da61859b78189c1d249624eb4101b72ac42157f5d0b5833ecd"
+}
