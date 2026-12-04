@@ -82,6 +82,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 - **KNVB örnek istek kapanışı.** Resmî 20 Kasım fikstüründe öncelikli iki olay için Wnr 479 ve 595 bulundu. Ham PDF isteği 403 döndü. Fikstür belgesi final skor kanıtını taşımıyor. Yeni standart/B kabulü ve üretim skoru 0. Yedi maçlık güncel Hollandaca talep hazır ve gönderilmedi. Örnek 29 form penceresinde 37 kullanımı hedefliyor. Özgün API/XML, veri zinciri ve saklama izni geldiğinde normal kabulden devam et. [Rapor, taslak ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/80e1d997/records/batch-analysis/2026-12-04/vdc-request-close-20261204T084606Z)
 
+- **741625 açık kaynak pilotu.** ESPN ned.2 summary ham JSON alındı ve 6 Nisan 2026 14.45 UTC, TOP Oss ev, Jong Utrecht deplasman, 3–1 final doğrulandı. Lig ve rakip kulüp dizininde skor eşleşti. TOP Oss, lig ve Utrecht ham sayfaları HTTP 403. ESPN olay düzeyinde üretici zincirini açıklamıyor. Standart ve B kabulü 0. Üç form penceresi etkilenecek. Özgün resmî sonuç belgesi ve olay düzeyinde bağımsız kaynak kökeni geldiğinde ortak form kabulüne dön. [Ham kayıt, rapor ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/88f9aca9/records/batch-analysis/2026-12-04/club-source-pilot-741625-20261204T090023Z)
+
 - **Güncelleme kuralı.** Her tamamlanan analiz, sonuç denetimi veya karar değişikliğinden sonra bu bölümü güncelle. Son işi, geçerli kuralları, çalışma dalı ve arşiv commitlerini, mühürleri, bekleyen doğrulamaları ve sıradaki somut adımı yaz. İş yarım kalırsa son tamamlanan adımı ve engeli kaydet. Devir kaydını işlemin yürütüldüğü dala commit edip gönder ve commit bağlantısını son yanıta ekle.
 
 ## Yeniden başlama protokolü (sayfa yenileme / yeni sohbet)
