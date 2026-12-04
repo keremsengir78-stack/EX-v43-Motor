@@ -3,7 +3,9 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
+from ex_daily_research import daily_analysis
 from ex_decision import MARKETS
 from ex_history_archive import HistoryArchive, utc
 from ex_history_sources import ESPN
@@ -68,6 +70,24 @@ class ArchiveChainTests(unittest.TestCase):
             self.assertEqual(set(APPROVED_LEAGUES), {row["league"] for row in forecasts})
             self.assertEqual([], skipped)
             self.assertTrue(all(row["tur2"] and not row["ex_final_allowed"] for row in daily))
+            fixture = daily[0]["fixture"]
+            scope = {"fixture": fixture, "accepted_at": now.isoformat()}
+            ingestion = {**scope, "status": "INGESTED_CROSS_VERIFIED", "independent_sources_confirmed": 2}
+            components = {**scope, "status": "COMPONENTS_CROSS_VERIFIED", "markets": {}}
+            key = (fixture["league"], fixture["event_id"])
+            with patch.dict("run_ex_prospective_pipeline.APPROVED_PREMATCH_REVIEWS",
+                            {key: {"ingestion": ingestion, "components": components}}, clear=True):
+                with patch("run_ex_prospective_pipeline.daily_analysis", wraps=daily_analysis) as analyze:
+                    forecast_rows(manifest, archive, facts, as_of, daily=[])
+                approved = next(call for call in analyze.call_args_list if call.args[0] == fixture)
+                self.assertEqual(approved.kwargs["ingestion_review"], ingestion)
+                self.assertEqual(approved.kwargs["component_review"], components)
+                self.assertTrue(all(call.kwargs["ingestion_review"] is None
+                                    for call in analyze.call_args_list if call.args[0] != fixture))
+                with patch("run_ex_prospective_pipeline.daily_analysis") as analyze:
+                    forecast_rows(manifest, archive, facts, as_of, daily=[], accepted_reviews={})
+                self.assertTrue(all(call.kwargs["ingestion_review"] is None
+                                    for call in analyze.call_args_list))
             sealed = as_of + dt.timedelta(minutes=1)
             (pre / "capture.json").write_text(json.dumps(manifest))
             (pre / "forecasts.jsonl").write_bytes(jsonl(forecasts))

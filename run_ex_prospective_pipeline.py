@@ -31,6 +31,10 @@ from run_ucl_matchday_inputs import fractional_research_quotes, market_quotes, o
 from run_ex_prospective_validation import evaluate, join_holdout, read_rows
 from run_ex_retrospective import load_facts
 
+# Code-reviewed ingestion and component approvals keyed by (league, event_id).
+# Provider payloads and capture manifests cannot register production evidence.
+APPROVED_PREMATCH_REVIEWS = {}
+
 
 def jsonl(rows):
     return "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows).encode()
@@ -125,6 +129,8 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
 
 
 def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, component_model=None, weather=None, cup_sources=None, accepted_reviews=None, verified_results=None, reviewed_source_loader=None):
+    if accepted_reviews is None:
+        accepted_reviews = APPROVED_PREMATCH_REVIEWS
     available = [fact for fact in facts if fact["score"] is not None and fact["finished"]
                  and fact["finished"] <= fact["captured_at"] < now]
     labels = {row["event_id"]: market_labels(*row["score"]) for row in available}
@@ -252,7 +258,7 @@ def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, com
                 quotes, observations["odds_source_attempts"] = market_quote_chain(
                     match.get("odds") or event.get("odds"), board_source, payload, source, kickoff.isoformat(),
                     as_of=now)
-                reviews = (accepted_reviews or {}).get((league, event_id), {})
+                reviews = accepted_reviews.get((league, event_id), {})
                 daily.append(daily_analysis(identity, short, domestic, now, venue_recomputed=consistent,
                                             by_team=domestic_teams, observations=observations, quotes=quotes,
                                             board_evidence=board_source, component_model=component_model,
