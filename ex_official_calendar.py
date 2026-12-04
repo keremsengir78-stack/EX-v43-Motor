@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 from ex_official_report_html import plain
 
-ZONES = {"sk.1": "Europe/Bratislava", "ua.1": "Europe/Kyiv", "az.1": "Asia/Baku"}
+ZONES = {"de.2": "Europe/Berlin", "sk.1": "Europe/Bratislava", "ua.1": "Europe/Kyiv", "az.1": "Asia/Baku"}
 
 
 def fields(pattern, text):
@@ -63,7 +63,26 @@ def sabah_fixtures(html):
             yield None, time[1], time[2], names, [None, None], None, False
 
 
-PARSERS = {"sk.1": slovak_fixtures, "ua.1": ukrainian_fixtures, "az.1": sabah_fixtures}
+def dfb_second_division_fixtures(html):
+    for row in re.split(r'<div\s+class="c-MatchTable-row"\s*>', html)[1:]:
+        match = re.search(r'id="match_(\d+)"', row)
+        stamp = re.search(r'(\d{2}\.\d{2}\.\d{4})\s+(\d{2}:\d{2}) Uhr', row)
+        teams = re.findall(
+            r'class="c-MatchTable-col c-MatchTable-team c-MatchTable-team--(home|away)"[^>]*>'
+            r'.*?href="[^"]*/teams/([a-z0-9-]+)[^"]*"[^>]*>(.*?)</a>', row, re.S,
+        )
+        if not match or not stamp or [side for side, _, _ in teams] != ["home", "away"]:
+            continue
+        link = re.search(
+            rf'href="(/datencenter/[^"]+-{match[1]}|https://datencenter\.dfb\.de/datencenter/[^"]+-{match[1]})"',
+            row,
+        )
+        if link:
+            yield (match[1], *stamp.groups(), [plain(name) for _, _, name in teams],
+                   [slug for _, slug, _ in teams], link[1], True)
+
+
+PARSERS = {"de.2": dfb_second_division_fixtures, "sk.1": slovak_fixtures, "ua.1": ukrainian_fixtures, "az.1": sabah_fixtures}
 
 
 def calendar_fixtures(league, html, evidence, day):
