@@ -4,6 +4,9 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **5–6 Aralık karar yolları.** `6df03868` ile normal günlük seçimde araştırma yayını, kalibrasyon öncesi üretim uygunluğu ve FINAL ayrı gösterilir. `run_ex_prospective_pipeline.py review-sealed-research` ile 149aed5b kanıt kesiminde 81 maç ve 324 yayınlanabilir araştırma pazarı doğrulandı. Mühürlü yüzdelerde değişiklik 0. Yüksek sinyal 32, standart PASS 3, BLOCKED 321, gerçek üretim skoru, kalibrasyon örneği ve FINAL 0. İkinci koşuda 81 kayıt yeniden kullanıldı. [Rapor ve SHA-256 özeti](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/9f3f502cc535d0b7473da91d9b4427b42f965770/records/batch-analysis/prematch-decision-path-20261204)
+- **Sıradaki adım.** B deneyi için yetkili ve veri kökeni belgeli lig/sezon sonuç dosyası ile bağımsız örneklem kaynağı bekleniyor. Bu uygulamada B kabulü ve yeni tam pencere 0. Maç önü üretim girdileri ve bağımsız kalibrasyon koşulları aynı kurallarla aranır.
+
 - **5–6 Aralık maç önü kanıt denetimi.** 4 Aralık 17.04.39 TRT kesiminde 81 maç ve 324 pazar işlendi. 57 V1, 24 Saha-5. ESPN kimliği 81 maçta eşleşti, 198 fiyat gözlemi mevcut pazar denetiminden geçti, 3 PASS ve 321 BLOCKED. Onaylı EX-G ve EX FINAL 0. Maç önü oyuncu haberleri ayrı saklandı. Geçerli yeni model girdisi oluşmadığı için 324 mühürlü yüzde aynen kullanıldı. [Tablo, kaynaklar ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/149aed5b0f77d3acfe9fccc8febcd3cb986ac0c7/records/batch-analysis/prematch-evidence-review-20261204T140439Z)
 - **Sonraki haftanın akışı.** Yeni mühürlü fikstür ve kanıt özetleriyle `research/prematch_evidence_review.py` aracını çalıştır. `--previous` ile aynı özet, gözlem ve pencere durumundaki kararları yeniden kullan. Yeni kadro haberini zaman ve kimlik doğrulamasıyla değerlendir. Oyuncu etkisi için onaylı hesap yoksa araştırma yüzdesini değiştirme. Mevcut üretim kapıları geçerli.
 
