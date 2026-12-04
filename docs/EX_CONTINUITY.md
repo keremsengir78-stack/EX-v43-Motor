@@ -4,6 +4,9 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **5–6 Aralık maç önü kanıt denetimi.** 4 Aralık 17.04.39 TRT kesiminde 81 maç ve 324 pazar işlendi. 57 V1, 24 Saha-5. ESPN kimliği 81 maçta eşleşti, 198 fiyat gözlemi mevcut pazar denetiminden geçti, 3 PASS ve 321 BLOCKED. Onaylı EX-G ve EX FINAL 0. Maç önü oyuncu haberleri ayrı saklandı. Geçerli yeni model girdisi oluşmadığı için 324 mühürlü yüzde aynen kullanıldı. [Tablo, kaynaklar ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/149aed5b0f77d3acfe9fccc8febcd3cb986ac0c7/records/batch-analysis/prematch-evidence-review-20261204T140439Z)
+- **Sonraki haftanın akışı.** Yeni mühürlü fikstür ve kanıt özetleriyle `research/prematch_evidence_review.py` aracını çalıştır. `--previous` ile aynı özet, gözlem ve pencere durumundaki kararları yeniden kullan. Yeni kadro haberini zaman ve kimlik doğrulamasıyla değerlendir. Oyuncu etkisi için onaylı hesap yoksa araştırma yüzdesini değiştirme. Mevcut üretim kapıları geçerli.
+
 - **PERFORMANCE-V1 kapsam tamamlaması, 4 Aralık 2026.** `416b48cf` sonrası, 105 maçın 46 eksik form kaydı işlendi. Arşivden 954 benzersiz ek yerel lig olayı kullanıldı. 17 maç tam V1, 29 maç Saha-5. Toplam 76 V1 ve 29 Saha-5. İki öncelikli ligde 17 V1 ve 5 Saha-5. Yeni kayıtların mührü 16.54.09 TRT. [Tam tablo, adaylar ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/1929cb37c48efc0b24bfd3a0a86ee191587b3d4b/records/batch-analysis/performance-v1-form-delta-20261204T135409Z)
 - **Sıradaki adım.** İlk 42 eş V1 ve lig referansı maçını kendi özgün mühründe ölç. Kapsam ekinin V1 ve Saha-5 kayıtlarını ayrı izleyerek normal süre skorları resmî olarak doğrulandığında eşleştir. Üretim EX FINAL bu araştırma ekinden yayımlanmadı.
 
