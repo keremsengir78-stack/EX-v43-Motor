@@ -634,6 +634,11 @@ def select_evaluation_rows(model, rows, design=None):
 
 
 def main():
+    if sys.argv[1:2] == ["settle-v1"]:
+        from research.performance_v1_settlement import main as settle_v1
+
+        settle_v1(sys.argv[2:])
+        return
     if sys.argv[1:2] in (["review-sealed-research"], ["two-day-research"]):
         from research.prematch_evidence_review import main as review_main
 
