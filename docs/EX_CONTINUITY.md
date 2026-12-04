@@ -90,6 +90,15 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 - **Eerste Divisie pencere önceliği.** 292 olayın eksik alanları ve 40 pencerenin bağımlılıkları mühürlendi. 11 dizin saati ipucu ayrı tutuldu. İlk pencere RKC–Jong AZ deplasman son beş; beş resmî saat/kimlik bağı ve bağımsız ikinci ham sonuç gerekiyor. Aynı olaylar altı başka pencereye katkı sağlar, tek başına başka tam pencere açmaz. AZ ve Utrecht takım arşivi ham istekleri 403. Yeni standart/B kabulü ve tahmin 0. [Denetim ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/65b01c98/records/batch-analysis/2026-12-04/kkd-window-priority-20261204T091008Z)
 
+- **Sıradaki form kabulü · RKC Waalwijk–Jong AZ (`401876064`).** 910bf09d sonrası mühürlü sıralamada Jong AZ deplasman son beş ilk sırada. Beş KNVB skoru arşivde. Her olay için yönlü takım kimliklerine bağlanan ham UTC başlangıç belgesi, bağımsız ikinci ham sonuç ve ayrık üretici zinciri belgesi açık.
+  - `401875836` · 2026-11-23 · Jong Ajax–Jong AZ. KNVB Wnr 659 dizin ipucunu özgün belgeyle doğrula. Ayrıca ayrı kökeni belgelenmiş ham sonuç gerekiyor.
+  - `401875838` · 2026-11-20 · Vitesse–Jong AZ. KNVB Wnr 479 dizin ipucunu özgün belgeyle doğrula. Ayrıca ayrı kökeni belgelenmiş ham sonuç gerekiyor.
+  - `401875869` · 2026-10-30 · Roda JC Kerkrade–Jong AZ. Resmî maç kimliği ve kesin saati taşıyan fikstür kaydını edin. Ayrıca ayrı kökeni belgelenmiş ham sonuç gerekiyor.
+  - `401875891` · 2026-10-16 · VVV-Venlo–Jong AZ. Resmî maç kimliği ve kesin saati taşıyan fikstür kaydını edin. Ayrıca ayrı kökeni belgelenmiş ham sonuç gerekiyor.
+  - `401875932` · 2026-09-14 · Jong PSV–Jong AZ. Resmî maç kimliği ve kesin saati taşıyan fikstür kaydını edin. Ayrıca ayrı kökeni belgelenmiş ham sonuç gerekiyor.
+  - **Sonraki işlem.** Beş olayı kapsayan özgün fikstür ve ikinci sonuç paketini teslim al. Belge özeti, gözlem zamanı, maç ve takım kimliği ile veri kökenini doğruladıktan sonra ortak kabul akışına geçir. Arşivdeki KNVB skorlarını yeniden sorgulama.
+  - **Sayaçlar.** 292 olay ve 40 pencere izleniyor. Öncelikli pencerede 0/5 olay kabul edildi. Yeni ham belge, standart kabul, B kabulü, tamamlanan pencere, gerçek yeniden kullanım, üretim skoru, kalibrasyon örneği, EX-G ve EX FINAL 0. [Mühürlü öncelik arşivi](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/65b01c98/records/batch-analysis/2026-12-04/kkd-window-priority-20261204T091008Z)
+
 - **Güncelleme kuralı.** Her tamamlanan analiz, sonuç denetimi veya karar değişikliğinden sonra bu bölümü güncelle. Son işi, geçerli kuralları, çalışma dalı ve arşiv commitlerini, mühürleri, bekleyen doğrulamaları ve sıradaki somut adımı yaz. İş yarım kalırsa son tamamlanan adımı ve engeli kaydet. Devir kaydını işlemin yürütüldüğü dala commit edip gönder ve commit bağlantısını son yanıta ekle.
 
 ## Yeniden başlama protokolü (sayfa yenileme / yeni sohbet)
