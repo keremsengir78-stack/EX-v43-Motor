@@ -1,0 +1,68 @@
+{
+  "source_sha256": "78e80322891034a27a97661caf7f6afcfcd657097c262bb5c798ab210a12aa00",
+  "eligible_target_labels": 6670,
+  "terminal_evidence": {
+    "PROVIDER_END_REGULAR_TIME": 4328,
+    "FINAL_STATUS_CAPTURE_UPPER_BOUND": 2342
+  },
+  "earliest_capture_utc": "2026-11-24T11:46:14.676001+00:00",
+  "latest_target_start_utc": "2026-11-23T20:00:00+00:00",
+  "raw_local_matching_final_ids": 447,
+  "raw_meta_field_counts": {
+    "lastUpdatedAt": 439
+  },
+  "earliest_receipts_by_kind": {
+    "historical-facts": "2026-11-25T09:36:37Z",
+    "weekly-capacity": "2026-11-25T07:44:13Z",
+    "ucl-domestic-research": "2026-11-25T07:50:41Z",
+    "settlement-and-performance": "2026-11-25T02:06:32Z",
+    "verified-outcome": "2026-11-25T02:06:32Z",
+    "settlement-source": "2026-11-26T06:04:04Z",
+    "official-source-probe": "2026-11-25T10:07:39Z",
+    "retrospective-research": "2026-11-25T07:19:08Z"
+  },
+  "verified_target_pre_cutoff_publication": 0,
+  "missing_immutable_publication_or_pre_cutoff_score_version": 6670,
+  "train_validation_test": [
+    0,
+    0,
+    0
+  ],
+  "production_calibration_admitted": 0,
+  "model": "PERFORMANCE-V1 full form research versus training-only league frequencies; blocked before fitting",
+  "markets": {
+    "2.5_UST": {
+      "n": 0,
+      "brier": null,
+      "log_loss": null,
+      "high_candidates": 0,
+      "hits": 0,
+      "verified_high": 0
+    },
+    "KG_VAR": {
+      "n": 0,
+      "brier": null,
+      "log_loss": null,
+      "high_candidates": 0,
+      "hits": 0,
+      "verified_high": 0
+    },
+    "MS1": {
+      "n": 0,
+      "brier": null,
+      "log_loss": null,
+      "high_candidates": 0,
+      "hits": 0,
+      "verified_high": 0
+    },
+    "MS2": {
+      "n": 0,
+      "brier": null,
+      "log_loss": null,
+      "high_candidates": 0,
+      "hits": 0,
+      "verified_high": 0
+    }
+  },
+  "interpretation": "End-of-play and response update metadata do not attest to publication of the specific immutable score version. No pre-cutoff score capture present in inspected cache or linked facts."
+}
