@@ -1,0 +1,279 @@
+{
+  "cutoff_trt": "2026-12-04T12:39:46.482924+03:00",
+  "states": {
+    "Başlamadı": 96
+  },
+  "markets": 384,
+  "verified": 0,
+  "high": {
+    "all": {
+      "total": {
+        "candidates": 40,
+        "unique_fixtures": 25,
+        "verified": 0,
+        "hits": 0,
+        "misses": 0,
+        "pending": 40,
+        "rate": null
+      },
+      "Poisson": {
+        "candidates": 22,
+        "unique_fixtures": 14,
+        "verified": 0,
+        "hits": 0,
+        "misses": 0,
+        "pending": 22,
+        "rate": null
+      },
+      "Saha-5": {
+        "candidates": 18,
+        "unique_fixtures": 11,
+        "verified": 0,
+        "hits": 0,
+        "misses": 0,
+        "pending": 18,
+        "rate": null
+      }
+    },
+    "without_pass": {
+      "total": {
+        "candidates": 39,
+        "unique_fixtures": 24,
+        "verified": 0,
+        "hits": 0,
+        "misses": 0,
+        "pending": 39,
+        "rate": null
+      },
+      "Poisson": {
+        "candidates": 21,
+        "unique_fixtures": 13,
+        "verified": 0,
+        "hits": 0,
+        "misses": 0,
+        "pending": 21,
+        "rate": null
+      },
+      "Saha-5": {
+        "candidates": 18,
+        "unique_fixtures": 11,
+        "verified": 0,
+        "hits": 0,
+        "misses": 0,
+        "pending": 18,
+        "rate": null
+      }
+    }
+  },
+  "original_sealed_at": "2026-12-03T10:43:20.918876+00:00",
+  "original_seal_sha256": "4ed1271feb3a3a1b1b2c5ac16b92a4d40886975be30ff0559dddd9f21e57ed49",
+  "combined_seal_sha256": "d8e9e758e10b86723f8df06689c3493449883668366856cdf8e886ba1f845cb6",
+  "board_sources": {
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205": {
+      "sha256": "97e2819c2ca46168ba7c32f4d0fa6238ce5b8aa084d9a5ae1f580b55623d6ecc",
+      "observed_at": "2026-12-04T09:39:00.857885547Z",
+      "file": "fb819dc65d8362a965cd37cc3b82f280b1f6b924fb2ac0f88698c84dc5419922.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206": {
+      "sha256": "b5509941f23c1f01aebdb580985ab8b1e50df2dedfc60bd493566f10e98cd994",
+      "observed_at": "2026-12-04T09:39:00.954994245Z",
+      "file": "17326a53cecd482fefba03d2d0833de8b5be73095169e862023bc247bab16212.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261204": {
+      "sha256": "0562617e084eb48b81cfcec5c329d7f4862a13f9187bbc5dd13fd5199baedab4",
+      "observed_at": "2026-12-04T09:39:00.892703913Z",
+      "file": "96663bcf543c3d98d831d776ee8d2d3e0287ec1d1ca4720129f456d53776dd28.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261205": {
+      "sha256": "4a22899dcf7d480cdd093cab2cbf5deee43d9f875c8b6f92f9e9c123cf2f745d",
+      "observed_at": "2026-12-04T09:39:00.972071076Z",
+      "file": "f4ff2374234e5412feb6639c06746746a0b17b14408ddd07edc67a7735f75752.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206": {
+      "sha256": "9fd0937e1c3f23303b65c8a7d8ca2f5702b5dbb7d6abf84e5ea0515ed3ec02aa",
+      "observed_at": "2026-12-04T09:39:00.868935449Z",
+      "file": "cdd8280a18b7272b64d9a828efe397e96f7200903f4e07822d61e943a13a53a7.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261204": {
+      "sha256": "741d2ed80811ae88fd94d3eed922857571e7f3a39dd8bf12e120a5cddcb75ab8",
+      "observed_at": "2026-12-04T09:39:00.972071085Z",
+      "file": "956615981a09bcb3b5a22660742e69e31aac744fe3027d69d29f1467c276a194.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261205": {
+      "sha256": "71a1faed47b0a3c4dacac48daf12f6161ffda39277266f9f6426eb6a06f27745",
+      "observed_at": "2026-12-04T09:39:00.905083134Z",
+      "file": "6a0bac350817eb46190ee067383be1ad9a5b023595d96063f6495084e18fb674.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206": {
+      "sha256": "fcbb085cc024f47230122484547e9cfdc828a731a33b0894011467da06f94510",
+      "observed_at": "2026-12-04T09:39:00.876643835Z",
+      "file": "88e0f4c7a2591fc6bbe26bc76ded09c45d793abe3b6382577d6679bf2d33f1b4.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261204": {
+      "sha256": "5c0924b0f214e24110ffde4c5285c37bc4bdf52ac6e92c15a99a759b06b9f325",
+      "observed_at": "2026-12-04T09:39:01.024730479Z",
+      "file": "70a9902b420d82e3add10e32211a59fa92db923ebb7b192f2feb8daaaf41fe97.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205": {
+      "sha256": "35e96fafe5a0e577feef4857bc3fad6f9dcfea34cae42a8bb7fe5b34c62c6675",
+      "observed_at": "2026-12-04T09:39:01.011113183Z",
+      "file": "4ca8b9f00ff9f8b33e55ef5d8ae87b34dc7f3a79094739bef9a077bac1fac5f9.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261206": {
+      "sha256": "19be6bb239370ef4f641be3f2f139491b6d68f9368508cc7826539152146c83a",
+      "observed_at": "2026-12-04T09:39:01.025807377Z",
+      "file": "e11c759663badf90282c50cf5d325acf32359fecb76cd562f5534d0635a7f8df.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261204": {
+      "sha256": "05796cf8152afb7741025911856e86be45bd0d55c4270c104144c8c9f91063b2",
+      "observed_at": "2026-12-04T09:39:01.028267890Z",
+      "file": "6b924aa5c00962d92ae6ce556da47631f0b01d74b563d33285b18e5d37e0c9e8.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261205": {
+      "sha256": "09e9700fc91808e8402f471bc9ac2de8c03ccab99b0ce5e04077f65403cc3e98",
+      "observed_at": "2026-12-04T09:39:01.141283049Z",
+      "file": "cb328377c521c736656a84103190b057f51d7e5647e38758c8d64cc3e00287ed.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261206": {
+      "sha256": "68e58b82635e66d69f0fdafbc17f2a67c19ce2f50b7890cb605610028517a0ec",
+      "observed_at": "2026-12-04T09:39:01.108766156Z",
+      "file": "443d06c5319403b75de456ecdc2f205fca3620eaf038914be90cce4079b2f957.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261204": {
+      "sha256": "fe249814b1bc0e62671d778f87ae1ee59b606f7f356916ad89f7a75e5e0512de",
+      "observed_at": "2026-12-04T09:39:01.108766166Z",
+      "file": "ac971d5d34608e52be307ea9474d7866bedba152e098fbbc5231763fc2f6e46e.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205": {
+      "sha256": "0c8cdc4478ff9d7c0241ab2afdf29a53d7575341e778e23e41c5fbea8e0862fa",
+      "observed_at": "2026-12-04T09:39:01.142940567Z",
+      "file": "f707751ecd52b559a618d41860d799a82bb0731ecc95561bbb17b5026312b31d.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206": {
+      "sha256": "b2cae43d52fdb7a5aa9277137c2bb30691281da2295488671e935f2df6d2dd02",
+      "observed_at": "2026-12-04T09:39:01.176266049Z",
+      "file": "3095f266aa483b5d937bb9cc2c2091290a15c68df109c23ebdab997320af4014.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261204": {
+      "sha256": "dd734e44884b6333baff8c08ba9dcc6a12fed0f3432987a19e1a86290084ff8c",
+      "observed_at": "2026-12-04T09:39:01.205139522Z",
+      "file": "bb55cd92060ff94ca32871708fc3992f24b2e1155ea1cd1dda00c90536a0fdec.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261205": {
+      "sha256": "25960c6e309a41757e7955976aa567d58365f506825232d97915ced288112ee9",
+      "observed_at": "2026-12-04T09:39:01.208712666Z",
+      "file": "a7f38b396499029d85cad5ec5f476ff911ebd25f6a0803c9abec791907c8f94e.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261206": {
+      "sha256": "b0e279d0573d9908231251ca63a9d9403e511b8ad895d0932f08125d00228148",
+      "observed_at": "2026-12-04T09:39:01.204853691Z",
+      "file": "1531b01b50b45186d22d3dc954ef974eb5bc41fa071026f567a195b573c442ba.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261204": {
+      "sha256": "902b9f528f638d417b3a3b01d00e4d0d91d24813997b692d9f25a68a0d652dad",
+      "observed_at": "2026-12-04T09:39:01.325818807Z",
+      "file": "ad1c725cccf828c3fc8273ab5aded27cec5f9b396790d9f3a864410189ba21a3.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261206": {
+      "sha256": "d169a75093e825f9f960067ae869e787c21916bd32ef9179b407e49765b96022",
+      "observed_at": "2026-12-04T09:39:01.325815582Z",
+      "file": "14718c37b2aa4d40848b52cd617cc942dad9d7dd65787c428e9e5e7563acbee1.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261204": {
+      "sha256": "b252906208fe154e615663f1c520c6a1558a428048547682b2df3407584b3f02",
+      "observed_at": "2026-12-04T09:39:01.349191650Z",
+      "file": "e8b531f04a2ea5a65ae615992aecc72eda0e680b67807cb65e5a7f67ac28679a.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261205": {
+      "sha256": "b7b79bfc5d87ec2cef3381aadaf453b4edc203631c5468392d0a28698346df4b",
+      "observed_at": "2026-12-04T09:39:01.347741634Z",
+      "file": "2f8e2696f13650cae086ae536ae346f8034b3ec8347b8631d848c9205eedabc8.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261206": {
+      "sha256": "411206c7349157dc252c449e322b14f63cae39960d0b680def85051acd292ee3",
+      "observed_at": "2026-12-04T09:39:01.402059342Z",
+      "file": "69c8632a0a729cdd16cf413da02a130e4aa27680d23e436a7d7b8a08d2b32387.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261204": {
+      "sha256": "4c09cd76072696d599392ef28265d86186278e25b1dcaf62af780aef5073291c",
+      "observed_at": "2026-12-04T09:39:01.391902967Z",
+      "file": "bf8f701c2570b58a4ae9880adabe8623b5e1cd13ea760f442f7810b4e3e9ffef.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261205": {
+      "sha256": "ac2b1a1794b05f24dde884808259aef1dd58cac472da8ec9fe331760d073e05c",
+      "observed_at": "2026-12-04T09:39:01.373217527Z",
+      "file": "1ad97f74cc82a21e40f3f4f875662882224ac8b55394c2ae6f058d29acaa4736.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261206": {
+      "sha256": "dd1ca5e95dd3b40f3ae98d444b8609b946266965d17a4263e03387d64697626d",
+      "observed_at": "2026-12-04T09:39:01.378791527Z",
+      "file": "c2916cfe80aa634b47cf96e00f626546165fb5ddba875966aea8a70e50ee697a.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261204": {
+      "sha256": "4fd47b1e60f231e716030e52d67a3ddae7899af414126cd56bfae1b259b50719",
+      "observed_at": "2026-12-04T09:39:01.429495289Z",
+      "file": "03b8582d3033ec471f42381e0a0f5bbbcd93c758a2feb39077b8bed1f7a30b1b.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261205": {
+      "sha256": "e01818e47d85af89c69b2480e6dc7acbcb639a643da87012795f969c514214bb",
+      "observed_at": "2026-12-04T09:39:01.407326160Z",
+      "file": "34cc790c0b5bcf031360c30c4a441ad83eeac8473c47e36c55ca122c8f9e73bf.json"
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261206": {
+      "sha256": "8c56e15e3cb1c19afcbadf70f03009acb03404dd805cd60e85615ea802ef6db7",
+      "observed_at": "2026-12-04T09:39:01.461316915Z",
+      "file": "a66ef4b8d49d06b47a931eb6a5f4b0b52235b7d007d75aa5cdcee7532f49dd43.json"
+    }
+  },
+  "metrics": {
+    "2.5_UST": {
+      "Poisson": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null
+      },
+      "Saha-5": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null
+      }
+    },
+    "KG_VAR": {
+      "Poisson": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null
+      },
+      "Saha-5": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null
+      }
+    },
+    "MS1": {
+      "Poisson": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null
+      },
+      "Saha-5": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null
+      }
+    },
+    "MS2": {
+      "Poisson": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null
+      },
+      "Saha-5": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null
+      }
+    }
+  },
+  "official_review": "No completed fixtures; no official score requests needed for this cutoff."
+}
