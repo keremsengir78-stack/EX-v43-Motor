@@ -103,6 +103,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 - **Sezon paketi farkı.** Mevcut 10 liglik pencere eşlemesine göre Eerste Divisie en çok 40, 2. Bundesliga en çok 14 pencereyi kapsıyor. İki yeni resmî kaynak adresi denendi ve ikisi de ham istekte HTTP 403 döndü. Yeni paket, kabul, pencere ve üretim 0. İlk hedef RKC–Jong AZ deplasman son beş. Beş maç için özgün kimlik/UTC belgesi ve bağımsız kökenli ikinci ham skor bekleniyor. [Denetim ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/761b95bf/records/batch-analysis/2026-12-04/season-package-delta-20261204T092247Z)
 
+- **Form kanıtı politika kararı.** 41 resmî ham belgenin özeti doğrulandı. Ham alan eşleşmesi 9, standart kabul 0, B uygunluğu 0. Dokuz olayın üretici/dağıtım zinciri belirsiz. 124 olayda resmî belgeye kesin UTC/kimlik bağı, 690 olayda resmî ham sonuç bağlantısı açık. Kanıtlanmış uygulama hatası 0. Standart bağımsızlık koşulu korunuyor. B için sıradaki girdi, özgün yetkili KNVB 2025/26–2026/27 API/XML ve mühürlü örneklem için ayrıca bağımsız ham belgeler içeren veri paketi. [Karar ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/0c1bdfc1/records/batch-analysis/2026-12-04/form-policy-decision-20261204T092702Z)
+
 - **Güncelleme kuralı.** Her tamamlanan analiz, sonuç denetimi veya karar değişikliğinden sonra bu bölümü güncelle. Son işi, geçerli kuralları, çalışma dalı ve arşiv commitlerini, mühürleri, bekleyen doğrulamaları ve sıradaki somut adımı yaz. İş yarım kalırsa son tamamlanan adımı ve engeli kaydet. Devir kaydını işlemin yürütüldüğü dala commit edip gönder ve commit bağlantısını son yanıta ekle.
 
 ## Yeniden başlama protokolü (sayfa yenileme / yeni sohbet)
