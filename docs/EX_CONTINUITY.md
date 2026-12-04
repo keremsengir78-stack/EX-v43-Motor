@@ -80,6 +80,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 - **47298856537 dosya denetimi.** GitHub ZIP özetleri doğrulanan üç paketin 42 dosyası açıldı. ESPN paketindeki 23 ham belgede 79 tamamlanmış Premier League olayı var. Açık form olay kimliğiyle kesişim 0. Diğer iki paket işlenmiş tablolar içeriyor, özgün ham belge ve olay düzeyinde köken zinciri eksik. Kesin hedef eşleşmesi, standart kabul, B kabulü ve üretim skoru 0. Sıradaki girdi yetkili özgün KNVB Eerste Divisie 2025/26–2026/27 sonuç API/XML paketi, köken belgesi ve saklama izni. [Dosya envanteri ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/a77c6874/records/batch-analysis/2026-12-04/artifact-intake-47298856537-20261204T084125Z)
 
+- **KNVB örnek istek kapanışı.** Resmî 20 Kasım fikstüründe öncelikli iki olay için Wnr 479 ve 595 bulundu. Ham PDF isteği 403 döndü. Fikstür belgesi final skor kanıtını taşımıyor. Yeni standart/B kabulü ve üretim skoru 0. Yedi maçlık güncel Hollandaca talep hazır ve gönderilmedi. Örnek 29 form penceresinde 37 kullanımı hedefliyor. Özgün API/XML, veri zinciri ve saklama izni geldiğinde normal kabulden devam et. [Rapor, taslak ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/80e1d997/records/batch-analysis/2026-12-04/vdc-request-close-20261204T084606Z)
+
 - **Güncelleme kuralı.** Her tamamlanan analiz, sonuç denetimi veya karar değişikliğinden sonra bu bölümü güncelle. Son işi, geçerli kuralları, çalışma dalı ve arşiv commitlerini, mühürleri, bekleyen doğrulamaları ve sıradaki somut adımı yaz. İş yarım kalırsa son tamamlanan adımı ve engeli kaydet. Devir kaydını işlemin yürütüldüğü dala commit edip gönder ve commit bağlantısını son yanıta ekle.
 
 ## Yeniden başlama protokolü (sayfa yenileme / yeni sohbet)
