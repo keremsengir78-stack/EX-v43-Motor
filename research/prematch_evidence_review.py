@@ -163,6 +163,23 @@ def form_package_links(package, fixtures, cutoff):
     return result
 
 
+def write_final_selections(path, fixtures):
+    selections = []
+    for event, fixture in fixtures.items():
+        if fixture["fixture_status"] != "ESPN_IDENTITY_RECHECKED":
+            continue
+        row = fixture["row"]
+        for market, item in fixture["markets"].items():
+            decision = item["decision"]
+            if decision["status"] == "FINAL" and decision["ex_final_allowed"] is True:
+                selections.append((row["kickoff_trt"], event, row["names"]["home"], row["names"]["away"],
+                                   market, decision["ex_g"]["probability"]))
+    with path.open("w", newline="") as handle:
+        writer = csv.writer(handle, lineterminator="\n")
+        writer.writerow(["kickoff_trt", "event", "home", "away", "market", "ex_g"])
+        writer.writerows(sorted(selections))
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("base", type=Path)
@@ -269,7 +286,9 @@ def main(argv=None):
                          "fixture_check", "official_fixture_gate", "live_window", "verified_odds", "research_odds",
                          "research_publication", "production_score", "production_decision", "production_issues", "team_context", "form_audit", "forecast_seal_or_commit"])
         writer.writerows(csv_rows)
-    paths = [out / n for n in ("report.json", "markets.csv", "sources.json", "candidates.csv")]
+    final_path = out / "final-selections.csv"
+    write_final_selections(final_path, fixtures)
+    paths = [out / n for n in ("report.json", "markets.csv", "sources.json", "candidates.csv")] + [final_path]
     (out / "seal.json").write_text(json.dumps({"sha256": {p.name:digest(p.read_bytes()) for p in paths}}, indent=2)+'\n')
 
 
