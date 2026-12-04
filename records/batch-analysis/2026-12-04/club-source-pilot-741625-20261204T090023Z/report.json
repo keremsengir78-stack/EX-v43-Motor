@@ -1,0 +1,64 @@
+{
+  "event_id": "741625",
+  "league": "nl.2",
+  "kickoff_utc": "2026-04-06T14:45Z",
+  "sides": {
+    "home": [
+      "3728",
+      3
+    ],
+    "away": [
+      "18278",
+      1
+    ]
+  },
+  "observations": {
+    "club": {
+      "url": "https://toposs.nl/nieuws/top-oss-knokt-zich-langs-jong-fc-utrecht-na-sterke-tweede-helft",
+      "attempted_at": "2026-12-04T08:59:47.597302521Z",
+      "raw_sha256": null,
+      "status": 403
+    },
+    "league": {
+      "url": "https://keukenkampioendivisie.nl/wedstrijden/top-oss-vs-jong-fc-utrecht-2025-2026",
+      "attempted_at": "2026-12-04T09:00:04.784719993Z",
+      "raw_sha256": null,
+      "status": 403
+    },
+    "utrecht": {
+      "url": "https://live-be.fcutrecht.nl/nieuws/2026/april/jong-fc-utrecht-geeft-voorsprong-weg-in-oss/",
+      "attempted_at": "2026-12-04T09:00:04.782910846Z",
+      "raw_sha256": null,
+      "status": 403
+    },
+    "espn": {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/summary?event=741625",
+      "attempted_at": "2026-12-04T08:59:47.860083992Z",
+      "raw_sha256": "9a52d143116a9d14ca2d2cbc2e8800f9eb4535ef559cc68416dd30dcb81938ea",
+      "status": 200
+    }
+  },
+  "score_crosscheck_indexed_sources": [
+    "league",
+    "utrecht"
+  ],
+  "utrecht_published_date": "2026-04-06",
+  "espn_meta_last_updated_at": "2026-04-06T16:34:05Z",
+  "espn_producer_fields": {
+    "boxscoreSource": "full",
+    "playByPlaySource": "full"
+  },
+  "event_bound_producer_lineage_proven": false,
+  "eligible_prior_windows": 3,
+  "counts": {
+    "target_events": 1,
+    "raw_documents": 1,
+    "score_matches_public": 1,
+    "raw_pair_matches": 0,
+    "production_accepted": 0,
+    "research_B_accepted": 0,
+    "linked_windows": 0,
+    "reused_events": 0,
+    "production_scores": 0
+  }
+}
