@@ -88,6 +88,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 - **Eerste Divisie ayrık belge denetimi.** 292 olayın mevcut envanteri üzerinde 11 resmî dizin fikstür numarası ve UTC saati ESPN ham kaydıyla eşleşti, 23 pencereye temas ediyor. Üç yeni KNVB ham belge isteği HTTP 403 döndü. Kabul edilebilir ham sonuç/başlama saati birleşimi ve bağımsız köken oluşmadı. Standart, B, üretim ve kalibrasyon sayaçları 0. Sıradaki adım mevcut 124 resmî skor kaydına bağlanabilir özgün maç kimliği ve saat belgeleri ile bağımsız sonuç kökenini almaktır. [Rapor ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/b56292c3/records/batch-analysis/2026-12-04/kkd-split-evidence-20261204T090754Z)
 
+- **Eerste Divisie pencere önceliği.** 292 olayın eksik alanları ve 40 pencerenin bağımlılıkları mühürlendi. 11 dizin saati ipucu ayrı tutuldu. İlk pencere RKC–Jong AZ deplasman son beş; beş resmî saat/kimlik bağı ve bağımsız ikinci ham sonuç gerekiyor. Aynı olaylar altı başka pencereye katkı sağlar, tek başına başka tam pencere açmaz. AZ ve Utrecht takım arşivi ham istekleri 403. Yeni standart/B kabulü ve tahmin 0. [Denetim ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/65b01c98/records/batch-analysis/2026-12-04/kkd-window-priority-20261204T091008Z)
+
 - **Güncelleme kuralı.** Her tamamlanan analiz, sonuç denetimi veya karar değişikliğinden sonra bu bölümü güncelle. Son işi, geçerli kuralları, çalışma dalı ve arşiv commitlerini, mühürleri, bekleyen doğrulamaları ve sıradaki somut adımı yaz. İş yarım kalırsa son tamamlanan adımı ve engeli kaydet. Devir kaydını işlemin yürütüldüğü dala commit edip gönder ve commit bağlantısını son yanıta ekle.
 
 ## Yeniden başlama protokolü (sayfa yenileme / yeni sohbet)
