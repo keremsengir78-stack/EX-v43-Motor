@@ -10,13 +10,30 @@ from pathlib import Path
 import subprocess
 import sys
 
+from ex_historical_features import market_labels
 from ex_history_archive import atomic_write, utc
 from ex_leagues import APPROVED_LEAGUES
+from ex_espn_provider import ESPN_LEAGUES
 from ex_performance_v1 import CANDIDATE, KEYS, forecast, replay
 from research.performance_v1_approval import SETTINGS, run as approve_v1, sealed_predictions
 from research.performance_v1_settlement import main as settle
 from research.prematch_evidence_review import TRT, next_trt_days, sealed_file, write_final_selections
 from run_ex_prospective_pipeline import portable_facts
+
+
+def observed_league_reference(facts, competition, cutoff):
+    """Calculate a pre-match benchmark from results available at this cutoff."""
+    totals = Counter()
+    count = 0
+    for fact in facts:
+        if (fact["competition"] == competition and fact["score"] is not None
+                and fact["finished"] is not None
+                and max(fact["finished"], fact["captured_at"]) < cutoff):
+            totals.update(market_labels(*fact["score"]))
+            count += 1
+    if count < 30:
+        return None, count
+    return {market: totals[market] / count for market in KEYS}, count
 
 
 def main(argv=None):
@@ -50,6 +67,7 @@ def main(argv=None):
     captures = {json.loads(p.read_bytes())["day"]:p for p in args.use_capture}
     refs = {row["league"]: row["league_reference"]
             for row in sealed_file(args.original, "report.json")["fixtures"] if row.get("league_reference")}
+    live_references = {}
     last_day = (end - timedelta(seconds=1)).date()
     for offset in range((last_day - start.date()).days + 1):
         utc_day = (start.date() + timedelta(days=offset)).isoformat()
@@ -70,7 +88,10 @@ def main(argv=None):
         if result.returncode:
             errors.append({"date":utc_day,"error":"daily pipeline failed","returncode":result.returncode})
             continue
-        facts = portable_facts(output / "v1-research-inputs.jsonl")
+        facts_path = output / "v1-research-inputs.jsonl"
+        facts = portable_facts(facts_path)
+        facts_sha256 = hashlib.sha256(facts_path.read_bytes()).hexdigest()
+        day_references = {}
         daily_report = json.loads((output / "report.json").read_bytes())
         errors.extend(daily_report["capture_source_errors"])
         daily = [row for row in json.loads((output / "daily-analysis.json").read_bytes())
@@ -94,6 +115,19 @@ def main(argv=None):
             row,old,_=live[event]
             modeled=forecast(features,SETTINGS)[1]
             live[event]=(row,old,{m:modeled[k] for m,k in KEYS.items()})
+            league = row["fixture"]["league"]
+            if league not in refs:
+                cutoff = target["as_of"]
+                key = league, cutoff
+                if key not in day_references:
+                    day_references[key] = observed_league_reference(facts, ESPN_LEAGUES[league], cutoff)
+                reference, count = day_references[key]
+                if reference is not None:
+                    live_references[event] = (reference, {
+                        "method": "PREMATCH_LEAGUE_RATE_V1", "count": count,
+                        "cutoff": cutoff.isoformat(), "facts_sha256": facts_sha256,
+                        "facts_path": f"{utc_day}/{facts_path.name}",
+                    })
     seal = datetime.now(timezone.utc)
     new = []
     production = []
@@ -112,9 +146,11 @@ def main(argv=None):
             values = v1 or daily["venue5_research"]
             model = "PERFORMANCE-V1" if v1 else "Saha-5" if values else None
             if values:
+                reference, reference_source = live_references.get(event, (refs.get(f["league"]), None))
                 new.append(dict(event_id=event, kickoff=kickoff.isoformat(), league=f["league"],
                     names={side:f[side] for side in ("home","away")},teams=f["team_ids"],
-                    observed_at=daily["as_of"], performance_v1=v1, league_reference=refs.get(f["league"]),
+                    observed_at=daily["as_of"], performance_v1=v1, league_reference=reference,
+                    league_reference_source=reference_source,
                     displayed_model=model, displayed_markets=values))
         if seal < kickoff and any(
                 q["status"] == "ELIGIBLE_PRECALIBRATION" for q in daily["production_scores"].values()):
@@ -166,7 +202,7 @@ def main(argv=None):
 
     with (args.output / "settlement-progress.json").open("w") as handle, redirect_stdout(handle):
         settlement_args = [str(args.original), str(args.settlements)]
-        for path in args.addition:
+        for path in (*args.addition, args.output):
             settlement_args.extend(["--addition", str(path)])
         settle(settlement_args + (["--auto-official"] if args.auto_official else []))
 

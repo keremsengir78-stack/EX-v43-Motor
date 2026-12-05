@@ -1,10 +1,11 @@
 import contextlib
 import io
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from research.performance_v1_daily import main
+from research.performance_v1_daily import main, observed_league_reference
 
 
 class DailyV1Tests(unittest.TestCase):
@@ -16,3 +17,16 @@ class DailyV1Tests(unittest.TestCase):
             with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
                 main(["original", "settlements", str(output), "cache", "facts"])
             self.assertEqual(b"original seal", seal.read_bytes())
+
+    def test_league_reference_excludes_scores_not_available_before_cutoff(self):
+        cutoff = datetime(2026, 12, 5, tzinfo=timezone.utc)
+        past = cutoff - timedelta(days=1)
+        rows = [dict(competition="ger.2", score=(2, 1), finished=past, captured_at=past)
+                for _ in range(29)]
+        rows.append(dict(competition="ger.2", score=(0, 0), finished=past, captured_at=cutoff))
+        self.assertEqual((None, 29), observed_league_reference(rows, "ger.2", cutoff))
+        rows.append(dict(competition="ger.2", score=(0, 2), finished=past, captured_at=past))
+        reference, count = observed_league_reference(rows, "ger.2", cutoff)
+        self.assertEqual(30, count)
+        self.assertEqual(29 / 30, reference["MS1"])
+        self.assertEqual(1 / 30, reference["MS2"])
