@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Yalnız fark kontrolü.** 5 Aralık 09.26 TRT'de 15 organizasyonun 45 tarih panosu kontrol edildi. 6–7 Aralık'taki 49 uygun fikstürün kimliği, takım yönü ve başlama zamanı önceki mühürlerle eşleşti. Yeni, kalkmış veya değişmiş fikstür 0. Tahmin yeniden hesabı 0. Mevcut sonuç alımı tek doğrulanmış maçı ve dört pazarı tekrar saymadan bağladı. 11 resmî teyit bekliyor, eğitim pazar başına 1/30. Yeni üretim mührü, V1 onayı, EX FINAL 0. Zamanlama etkin değil. [Fark denetimi ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/bb9f92448ba6fd7d67ffaaeac9507f344753e698/records/batch-analysis/v1-delta-only-20261205)
+
 - **Birleşik günlük V1 koşusu.** `06ff7b22` tahminleri mühürledikten sonra sonuç alımı ve iki ayrı onay dışa aktarımını çalıştırır. 6–7 Aralık'ta 49 maç, 196 pazar, tamamı önceki mühürden. 13 ham ≥%70 sinyali, fiyatı bulunan PASS dışı 4 sinyal, V1 onayı ve EX FINAL 0. Çevrimdışı tekrar aynı tablolara ve 1 doğrulanmış V1 maçına ulaştı. 981 test geçti. Zamanlama için yeni canlı tahmin mührü bekleniyor. [Koşu ve liste](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/894a2389b0498ca2609e6e3dcbb534886f8c6c75/records/batch-analysis/v1-daily-rollout-20261205)
 - **Kalan adım.** Sonuç alımında 11 maç için resmî ham belge erişimi açık. Hedefli yeni adreslerde ham alım 403 verdi. Pazar başına lig referansıyla ortak eğitim sayısı 1, açık 29. Dondurma sonrası 100 bağımsız örnek ve sekiz tamamlanmış TRT haftası gerekli.
 
