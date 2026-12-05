@@ -3,12 +3,14 @@ import argparse
 from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
+from time import sleep
 
 from ex_daily_official import league_reviews
 from ex_history_archive import HistoryArchive, atomic_write, paced_download, utc
 from ex_leagues import APPROVED_LEAGUES
 from ex_retrospective import observed_season
 from research.performance_v1_approval import paired_outcomes, sealed_predictions
+from ex_production_calibration_samples import whole_second
 from research.prematch_evidence_review import sealed_file
 from run_ex_prospective_pipeline import archive_history, jsonl, settle
 
@@ -78,6 +80,12 @@ def main(argv=None):
             atomic_write(pack / "settlement" / "tracked-verified-outcomes.jsonl", jsonl(new))
             atomic_write(pack / "receipt.json", (json.dumps({
                 "kind":"LOCAL_VERIFIED_V1_SETTLEMENT", "created_at":clock().isoformat()})+"\n").encode())
+            # Canonical sample times round forward. Wait until the new local receipt
+            # is eligible at a real cutoff so first-run and replay counts agree.
+            receipt = utc(json.loads((pack / "receipt.json").read_bytes())["created_at"])
+            wait = (whole_second(receipt) - clock()).total_seconds()
+            if wait >= 0:
+                sleep(wait + .001)
             archive_history(args.settlement_packs, [], clock(), verified_outcomes=verified, conflicts=conflicts)
     else:
         pending.extend({"event_id":r["event_id"],"reason":"OFFICIAL_REVIEW_REQUIRED"} for r in due)

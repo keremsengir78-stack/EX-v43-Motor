@@ -255,7 +255,7 @@ def fixture_acceptance(review, fixture, as_of):
 
 
 def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, by_team=None, observations=None, quotes=(), board_evidence=None, component_model=None,
-                   strength=None, workload=None, weather=None, cup_evidence=None, ingestion_review=None, context_review=None, component_review=None, verified_results=None, calendar_intake=None):
+                   strength=None, workload=None, weather=None, cup_evidence=None, ingestion_review=None, context_review=None, component_review=None, verified_results=None, calendar_intake=None, archived_research_only=False):
     """Join the two models for display while leaving their evaluation cohorts separate."""
     baseline = None
     recomputed = False
@@ -335,6 +335,8 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
             "league": fixture["league"], "as_of": time,
             "full_historical_windows": bool(values),
             "live_evidence_window": live_window, "live_evidence_starts_at": live_start.isoformat()}
+    if archived_research_only and not values:
+        gate["production_recompute_available"] = False
     gate_inputs = {"ingestion": ingestion, "context_evidence": context, "fixture_evidence": evidence,
                    "pup_requested": False}
     checks = {market: auto_control({**gate, "market": market, "odds_lock": value["odds_lock"]},

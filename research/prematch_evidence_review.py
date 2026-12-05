@@ -54,7 +54,7 @@ def review(row, evidence, payload, board, board_event, cutoff, prior, observatio
     except (ValueError, KeyError, TypeError, AttributeError) as exc:
         source_issue = source_issue or str(exc)
 
-    fingerprint = ["decision-path-v2", evidence.get("sha256", source_issue), board.get("sha256"),
+    fingerprint = ["decision-path-v3", evidence.get("sha256", source_issue), board.get("sha256"),
                    row["displayed_markets"], kickoff-timedelta(hours=48)<=cutoff,
                    list(observations), form, sorted(key for key, source in calendar_intake.sources.items()
                    if source["league"] == row["league"]) if calendar_intake else []]
@@ -77,7 +77,7 @@ def review(row, evidence, payload, board, board_event, cutoff, prior, observatio
             load = {}
     decisions = daily_analysis(identity, display, None, cutoff, board_evidence=board,
                                observations={"summary_source": evidence} if source_valid else {},
-                               quotes=quotes, calendar_intake=calendar_intake if (source_valid and calendar_intake
+                               quotes=quotes, archived_research_only=True, calendar_intake=calendar_intake if (source_valid and calendar_intake
                                    and calendar_intake.unique_provider_event(identity, board_events)) else None)
     context = {}
     for side, team_id in row["teams"].items():

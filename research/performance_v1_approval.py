@@ -35,8 +35,11 @@ def sealed_predictions(primary, additions, as_of):
     chosen = {}
     for path in dict.fromkeys([primary, *additions]):
         pack = reference if path == primary else sealed_file(path, "report.json")
-        if path != primary and (pack["kind"] != "PROSPECTIVE_RESEARCH_FORM_DELTA"
-                or pack.get("base_sha256") != primary_digest or tuple(pack["settings"]) != SETTINGS):
+        if path != primary and (
+                tuple(pack["settings"]) != SETTINGS or
+                (pack["kind"] == "PROSPECTIVE_RESEARCH_FORM_DELTA" and pack.get("base_sha256") != primary_digest)
+                or (pack["kind"] == "PROSPECTIVE_RESEARCH" and pack.get("model") != CANDIDATE)
+                or pack["kind"] not in {"PROSPECTIVE_RESEARCH_FORM_DELTA", "PROSPECTIVE_RESEARCH"}):
             raise ValueError("Incompatible V1 addition")
         seal = utc(pack["sealed_at"])
         if not utc(pack["cutoff"]) <= seal < as_of:
@@ -46,7 +49,7 @@ def sealed_predictions(primary, additions, as_of):
             raise ValueError("Prediction receipt and seal disagree")
         for fixture in pack["fixtures"]:
             addition = fixture.get("coverage_update") or {}
-            values = (fixture.get("performance_v1") if path == primary else
+            values = (fixture.get("performance_v1") if pack["kind"] == "PROSPECTIVE_RESEARCH" else
                       addition.get("markets") if addition.get("model") == "PERFORMANCE-V1" else None)
             kickoff, seen = utc(fixture["kickoff"]), utc(fixture["observed_at"])
             if not values or not seen <= seal < kickoff:
@@ -224,6 +227,17 @@ def run(primary, additions, settlement_packs, fixtures, as_of):
     archive_history(settlement_packs, [], as_of, verified_outcomes=verified, conflicts=set())
     rows = paired_outcomes(predictions, verified, as_of)
     by_market = defaultdict(list)
+    coverage = defaultdict(Counter)
+    paired_keys = {(r["fixture_id"], r["market"]) for r in rows}
+    for key, pred in predictions.items():
+        league = coverage[pred["competition"]]
+        league["sealed_markets"] += 1
+        if key in paired_keys:
+            league["verified_markets"] += 1
+        elif utc(pred["kickoff_at"]) + timedelta(minutes=90) > as_of:
+            league["awaiting_full_time_markets"] += 1
+        else:
+            league["official_result_not_verified_markets"] += 1
     for row in rows:
         by_market[row["market"]].append(row)
     counts = Counter(m for _,m in predictions)
@@ -233,6 +247,11 @@ def run(primary, additions, settlement_packs, fixtures, as_of):
         chosen = [s for event, f in fixtures.items()
                   if market in f["markets"] and (s := selection(
                       f,market,f["markets"][market],predictions.get((event,market)),approval,as_of))]
-        statuses[market].update(eligible_prematch_examples=counts[market], approved_selections=len(chosen))
+        raw_records = [{**r, "probability": r["weighted_score"]} for r in by_market[market]]
+        statuses[market].update(eligible_prematch_examples=counts[market], approved_selections=len(chosen),
+            raw_high_candidates=sum(key[1] == market and p["weighted_score"] >= .70
+                                    for key, p in predictions.items()),
+            verified_raw_high_group=high_group(raw_records))
         selections.extend(chosen)
-    return dict(markets=statuses, selections=selections, sealed_match_count=len({e for e,_ in predictions}))
+    return dict(markets=statuses, selections=selections, sealed_match_count=len({e for e,_ in predictions}),
+                settlement_by_league=coverage)

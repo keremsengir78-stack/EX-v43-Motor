@@ -66,3 +66,18 @@ class Tur2AutoControlSafetyTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ArchivedProductionReplayTests(unittest.TestCase):
+    def test_missing_production_replay_is_not_a_numeric_mismatch(self):
+        from ex_auto_control import auto_control
+
+        missing = auto_control({"recompute_consistent": False,
+                                "production_recompute_available": False})
+        mismatch = auto_control({"recompute_consistent": False,
+                                 "production_recompute_available": True})
+        self.assertIn("tur2:production_recompute_unavailable", missing["issues"])
+        self.assertNotIn("tur2:recompute_mismatch", missing["issues"])
+        self.assertIn("tur2:recompute_mismatch", mismatch["issues"])
+        self.assertFalse(missing["ex_final_allowed"])
+        self.assertFalse(mismatch["ex_final_allowed"])

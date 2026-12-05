@@ -634,6 +634,11 @@ def select_evaluation_rows(model, rows, design=None):
 
 
 def main():
+    if sys.argv[1:2] == ["daily-v1"]:
+        from research.performance_v1_daily import main as daily_v1
+
+        daily_v1(sys.argv[2:])
+        return
     if sys.argv[1:2] == ["settle-v1"]:
         from research.performance_v1_settlement import main as settle_v1
 
@@ -650,6 +655,7 @@ def main():
     parser.add_argument("--capture", type=Path)
     parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--daily-capture")
+    parser.add_argument("--export-v1-research-inputs", action="store_true")
     parser.add_argument("--component-research", action="store_true")
     parser.add_argument("--pup", action="store_true", help="Run explicit post-analysis PUP checks")
     parser.add_argument("--prior-pregame", type=Path)
@@ -806,6 +812,13 @@ def main():
             atomic_write(args.output_dir / "performance-v1-audit.json",
                          (json.dumps(performance, indent=2) + "\n").encode())
             attach_daily(daily, facts, cutoff, performance)
+        if args.export_v1_research_inputs:
+            atomic_write(args.output_dir / "v1-research-inputs.jsonl", jsonl([
+                {**row, **{field: row[field].isoformat() if row[field] is not None else None
+                          for field in ("kickoff", "captured_at", "finished")}}
+                for row in facts if row["score"] is not None and row["finished"]
+                and row["finished"] < cutoff and row["captured_at"] < cutoff
+            ]))
         publication_check = archive.clock()
         elapsed = {row["fixture"]["event_id"] for row in daily
                    if publication_check >= utc(row["fixture"]["kickoff_at"])}
