@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Normal süre sonuç kuralı araştırması.** `01201bf4`, 90 bitmiş V1 maçında arşivdeki DFB 13. hafta özgün paketiyle 4 yeni resmî sonuç etiketini özgün mühürlü V1 ile eşleştirdi. İki ESPN gözleminde skor/kimlik çelişkisi 0. Ortak lig referansı 0, likidite kanıtı 0. Standart kabul yeni skor 0. Araştırma karşılaştırması ürün kararına aktarılmadı, lig referansı deneyi bu parti için kapandı. 982 test geçti. [Lig/tarih tablosu, olay izi ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/a92470620ef5b9482755ce8d878acdf8a54fff18/records/batch-analysis/v1-official-result-candidate-20261205)
+
 - **157 V1 olayının fark denetimi.** 156 açık kayıtta 90 ESPN normal süre finali resmî paket teyidi bekliyor, 64 tamamlanmadı ve 2 paket kimliği çözülemedi. Ertelenmiş olarak doğrulanan kayıt 0. Lig referansı mühürlü açık 41 maçtan 3'ü bitmiş. Yeni kabul ve tahmin hesabı 0. V1 eğitim pazar başına 1/30, bağımsız test 0.
 - **Araştırma kuralı sürüm 1.** 115 eksik referanstan 81'i dondurulmuş yöntemin öncesinde, 34'ü 30 lig örneği altında. Yeniden kurulan referans 0. Üretim incelemesi öncesi ayrı tutulur. [Durum ve kural karşılaştırması](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/486f6f1d7b9949196cfd7eec8209cdec428ac2b5/records/batch-analysis/v1-open-scores-and-reference-review-20261205)
 
