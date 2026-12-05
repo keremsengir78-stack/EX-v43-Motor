@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **V1 günlük uygulama.** `5916f810` ayrı uygulama dalında. `093e6ab2` ham sonuç paketi yeniden sorgulanmadan okundu. Telstar–Groningen 1–1, pazar başına 1 doğrulanmış V1 ve lig referansı örneği. İkinci koşuda 81 maç kaydı yeniden kullanıldı, listeler aynı kaldı. 980 test geçti. [Tablolar ve mühür](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/26665e36363d04a2c1364acd4d6415018a53d5f3/records/batch-analysis/v1-daily-application-20261205)
+- **Tek komut.** `python run_ex_prospective_pipeline.py daily-v1 ORIGINAL SETTLEMENT_PACKS OUTPUT CACHE FACTS --addition DELTA` mevcut sonuçları bağlar, sonraki iki TRT tarihi için normal günlük motoru çalıştırır ve özgün tahminleri korur. Gerektiğinde `--domestic-packs`, `--weekly-scoreboards`, `--official-calendar-package` ve erişim incelemesinden sonra `--auto-official` sağlanabilir. 6–7 Aralık canlı fikstürü 49 maç ve 196 pazar, tamamı mevcut mühürden. Zamanlama etkin değil.
+- **Kalan kabul.** Pazar başına 29 ortak eğitim örneği, dondurma sonrası 100 bağımsız örnek ve sekiz TRT haftası eksik. 5–6 Aralık araştırma tablosunda 324 pazar, ≥%70 sinyal 32, fiyat ve PASS sonrası 6 araştırma sinyali, V1 onayı ve EX FINAL 0. Tur‑2, üretim yeniden hesabı yokken bunu ayrı gösterir. Bağımsız form paketi için kabul edilebilir yeni kaynak yok.
+
 - **V1 sonuç alım bağlantısı.** `run_ex_prospective_pipeline.py settle-v1 ORIGINAL SETTLEMENT_PACKS --addition DELTA --auto-official` özgün V1 mühürlerinden benzersiz maçları çıkarır, mevcut bağımsız doğrulanmış sonuçları tekrar kullanır ve yalnız süresi gelen maçları standart sonuç alımına yollar. Yetkili inceleme dosyası için `--official FILE` kullanılabilir. Yeni resmî teyitli sonuçlar `SETTLEMENT_PACKS` altında V1 onay akışının okuyabildiği ayrı sonuç paketi olarak yazılır.
 - **İlk kontrol.** 4 Aralık 17.55 TRT'de 76 V1 maçı beklemede, sonuç isteği 0. İlk maç Galatasaray–Çaykur Rizespor 20.00 TRT. En erken 21.30 TRT'de skor incelemesi açılır. Otomatik zamanlama etkinleştirilmedi. Yeni kabul oluştuğunda günlük V1 onay komutunu aynı sonuç arşiviyle çalıştır.
 
