@@ -1,5 +1,6 @@
 """Run the next two Istanbul dates, preserving forecasts already sealed."""
 import argparse
+from collections import Counter
 from contextlib import redirect_stdout
 import csv
 from datetime import date, datetime, time, timedelta, timezone
@@ -12,9 +13,9 @@ import sys
 from ex_history_archive import atomic_write, utc
 from ex_leagues import APPROVED_LEAGUES
 from ex_performance_v1 import CANDIDATE, KEYS, forecast, replay
-from research.performance_v1_approval import SETTINGS, sealed_predictions
+from research.performance_v1_approval import SETTINGS, run as approve_v1, sealed_predictions
 from research.performance_v1_settlement import main as settle
-from research.prematch_evidence_review import TRT, next_trt_days, sealed_file
+from research.prematch_evidence_review import TRT, next_trt_days, sealed_file, write_final_selections
 from run_ex_prospective_pipeline import portable_facts
 
 
@@ -37,17 +38,13 @@ def main(argv=None):
     start, end = [datetime.combine(date.fromisoformat(day), time(), TRT).astimezone(timezone.utc)
                   for day in (days[0], (date.fromisoformat(days[1])+timedelta(days=1)).isoformat())]
     args.output.mkdir(parents=True, exist_ok=True)
+    if (args.output / "seal.json").exists():
+        parser.error("Output already has a forecast seal. Use a fresh run directory.")
     previous = {}
     for path in (args.original, *args.addition):
         for row in sealed_file(path, "report.json")["fixtures"]:
             previous[row["event_id"]] = row
     seals = sealed_predictions(args.original, args.addition, now)
-    with (args.output / "settlement-progress.json").open("w") as handle, redirect_stdout(handle):
-        settlement_args = [str(args.original), str(args.settlements)]
-        for path in args.addition:
-            settlement_args.extend(["--addition", str(path)])
-        settle(settlement_args + (["--auto-official"] if args.auto_official else []))
-
     live = {}
     errors = []
     captures = {json.loads(p.read_bytes())["day"]:p for p in args.use_capture}
@@ -101,6 +98,7 @@ def main(argv=None):
     new = []
     production = []
     table = []
+    decisions = {}
     for event,(daily,old,v1) in sorted(live.items(),key=lambda pair:pair[1][0]["fixture"]["kickoff_at"]):
         f=daily["fixture"]
         kickoff=utc(f["kickoff_at"])
@@ -113,21 +111,35 @@ def main(argv=None):
         else:
             values = v1 or daily["venue5_research"]
             model = "PERFORMANCE-V1" if v1 else "Saha-5" if values else None
-            if v1:
+            if values:
                 new.append(dict(event_id=event, kickoff=kickoff.isoformat(), league=f["league"],
                     names={side:f[side] for side in ("home","away")},teams=f["team_ids"],
-                    observed_at=daily["as_of"], performance_v1=v1, league_reference=refs.get(f["league"])))
+                    observed_at=daily["as_of"], performance_v1=v1, league_reference=refs.get(f["league"]),
+                    displayed_model=model, displayed_markets=values))
         if seal < kickoff and any(
                 q["status"] == "ELIGIBLE_PRECALIBRATION" for q in daily["production_scores"].values()):
             production.append(daily)
+        decisions[event] = {
+            "row": {"event_id": event, "league": f["league"], "kickoff": kickoff.isoformat(),
+                    "kickoff_trt": timestamp, "teams": f["team_ids"],
+                    "names": {side: f[side] for side in ("home", "away")}},
+            "fixture_status": "ESPN_IDENTITY_RECHECKED" if seal < kickoff else "ARCHIVE_ONLY_STARTED",
+            "official_fixture": daily["fixture_evidence"], "live_window": daily["live_evidence_window"],
+            "markets": {},
+        }
         for market in KEYS:
             score=daily["production_scores"][market]
             gate=daily["auto_control_by_market"][market]
+            odds = daily["market_values"][market]["observed_quotes"]
+            decisions[event]["markets"][market] = {
+                "model": model, "probability": (values or {}).get(market), "decision": gate, "odds": odds,
+                "research_publication": {"status": "PUBLISHABLE_RESEARCH" if values and seal < kickoff else "BLOCKED"},
+            }
             table.append([event,timestamp,f["league"],f["home"],f["away"],market,model,
                            (values or {}).get(market),gate["status"],score["status"],
-                           ";".join(gate["issues"]),bool(old)])
+                           ";".join(gate["issues"]),bool(old),json.dumps(odds)])
     fields=["event","kickoff_trt","league","home","away","market","model","research_probability",
-            "production_decision","production_score","issues","original_reused"]
+            "production_decision","production_score","issues","original_reused","verified_quotes"]
     with (args.output/"live-markets.csv").open("w",newline="") as f:
         writer=csv.writer(f,lineterminator="\n")
         writer.writerow(fields)
@@ -147,6 +159,57 @@ def main(argv=None):
                 live_matches=len(table)//4, original_sealed_matches=len({event for event,_ in seals}))
     raw=(json.dumps(report,indent=2)+"\n").encode()
     atomic_write(args.output/"report.json",raw)
-    atomic_write(args.output/"seal.json",(json.dumps(dict(sealed_at=seal.isoformat(),sha256={
-        name:hashlib.sha256((args.output/name).read_bytes()).hexdigest()
-        for name in ("report.json","live-markets.csv","settlement-progress.json")}),indent=2)+"\n").encode())
+    with (args.output/"seal.json").open("w") as handle:
+        json.dump({"sealed_at":seal.isoformat(),"sha256":{
+            name:hashlib.sha256((args.output/name).read_bytes()).hexdigest()
+            for name in ("report.json","live-markets.csv")}},handle,indent=2)
+
+    with (args.output / "settlement-progress.json").open("w") as handle, redirect_stdout(handle):
+        settlement_args = [str(args.original), str(args.settlements)]
+        for path in args.addition:
+            settlement_args.extend(["--addition", str(path)])
+        settle(settlement_args + (["--auto-official"] if args.auto_official else []))
+
+    observed = datetime.now(timezone.utc)
+    approval = approve_v1(args.original, [*args.addition,args.output], args.settlements, decisions, observed)
+    atomic_write(args.output/"v1-approval.json", (json.dumps(approval, indent=2)+"\n").encode())
+    write_final_selections(args.output/"final-selections.csv", decisions)
+    with (args.output/"v1-approved-selections.csv").open("w",newline="") as handle:
+        writer=csv.writer(handle,lineterminator="\n")
+        writer.writerow(("event","TRT","home","away","market","calibrated_probability","decimal_odds","decision"))
+        for pick in approval["selections"]:
+            writer.writerow([pick["event_id"],pick["kickoff_trt"],pick["match"]["home"],pick["match"]["away"],
+                             pick["market"],pick["calibrated_probability"],pick["decimal_odds"],pick["status"]])
+    funnel = {m:Counter(raw_high=0, verified_price=0, nonpass_with_price=0,
+                       raw_high_nonpass_with_price=0, approved=0) for m in KEYS}
+    candidates = []
+    for fixture in decisions.values():
+        if fixture["fixture_status"] == "ARCHIVE_ONLY_STARTED":
+            continue
+        for market,item in fixture["markets"].items():
+            has_price = bool(item["odds"])
+            nonpass = has_price and item["decision"]["status"] != "PASS"
+            high = item["probability"] is not None and item["probability"] >= .70
+            counts = funnel[market]
+            counts["raw_high"] += high
+            counts["verified_price"] += has_price
+            counts["nonpass_with_price"] += nonpass
+            counts["raw_high_nonpass_with_price"] += high and nonpass
+            if high:
+                candidates.append({**fixture["row"],"market":market,"model":item["model"],
+                                   "probability":item["probability"],"decision":item["decision"]["status"]})
+    for market,row in approval["markets"].items():
+        funnel[market]["approved"] = row["approved_selections"]
+        funnel[market]["calibrated_high"] = row["selection_funnel"]["calibrated_high"]
+    candidates.sort(key=lambda row:(-row["probability"],row["event_id"],row["market"]))
+    with (args.output/"research-candidates.csv").open("w",newline="") as handle:
+        writer=csv.writer(handle,lineterminator="\n")
+        writer.writerow(("event","TRT","home","away","market","model","probability","decision"))
+        for pick in candidates:
+            writer.writerow([pick["event_id"],pick["kickoff_trt"],pick["names"]["home"],pick["names"]["away"],
+                             pick["market"],pick["model"],pick["probability"],pick["decision"]])
+    files = ("report.json","live-markets.csv","seal.json","settlement-progress.json","v1-approval.json",
+             "final-selections.csv","v1-approved-selections.csv","research-candidates.csv")
+    audit = dict(funnel=funnel,completed_at=observed.isoformat(),
+                 sha256={name:hashlib.sha256((args.output/name).read_bytes()).hexdigest() for name in files})
+    atomic_write(args.output/"decision-audit.json",(json.dumps(audit,indent=2)+"\n").encode())

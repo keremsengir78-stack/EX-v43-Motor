@@ -244,6 +244,13 @@ def run(primary, additions, settlement_packs, fixtures, as_of):
     selections, statuses = [], {}
     for market in KEYS:
         statuses[market], approval = calibrate_market(by_market[market], market, APPROVED.get(market), as_of)
+        eligible = [p for (event, m), p in predictions.items() if m == market and event in fixtures
+                    and approval and p["competition"] in approval["competitions"]
+                    and as_of < utc(p["kickoff_at"])]
+        statuses[market]["selection_funnel"] = {
+            "calibrated_high": sum(mapping(p["weighted_score"], *approval["coefficients"]) > .70
+                                   for p in eligible)
+        }
         chosen = [s for event, f in fixtures.items()
                   if market in f["markets"] and (s := selection(
                       f,market,f["markets"][market],predictions.get((event,market)),approval,as_of))]
