@@ -1,0 +1,136 @@
+{
+  "markets": {
+    "2.5_UST": {
+      "raw_at_least_70": 14,
+      "production_inputs_accepted": 0,
+      "sealed_production_scores": 0,
+      "verified_weekend_results": 0,
+      "approved_calibrations": 0,
+      "archived_verified_price": 38,
+      "raw_high_nonpass_after_price": 2,
+      "pass_decisions": 0,
+      "final_decisions": 0,
+      "first_reported_gate_before": {
+        "tur2:recompute_mismatch": 81
+      },
+      "first_reported_gate_after": {
+        "tur2:production_recompute_unavailable": 81
+      },
+      "all_open_gates": {
+        "tur2:production_recompute_unavailable": 81,
+        "historical_samples:incomplete": 81,
+        "ingestion:blocked": 81,
+        "second_source:unverified": 81,
+        "fixture_sources:unverified": 74,
+        "exg:uncalibrated": 81,
+        "context:unverified": 81,
+        "odds_lock:blocked": 43,
+        "live_evidence:48h_pending": 26
+      }
+    },
+    "KG_VAR": {
+      "raw_at_least_70": 12,
+      "production_inputs_accepted": 0,
+      "sealed_production_scores": 0,
+      "verified_weekend_results": 0,
+      "approved_calibrations": 0,
+      "archived_verified_price": 0,
+      "raw_high_nonpass_after_price": 0,
+      "pass_decisions": 0,
+      "final_decisions": 0,
+      "first_reported_gate_before": {
+        "tur2:recompute_mismatch": 81
+      },
+      "first_reported_gate_after": {
+        "tur2:production_recompute_unavailable": 81
+      },
+      "all_open_gates": {
+        "tur2:production_recompute_unavailable": 81,
+        "historical_samples:incomplete": 81,
+        "odds_lock:blocked": 81,
+        "ingestion:blocked": 81,
+        "second_source:unverified": 81,
+        "fixture_sources:unverified": 74,
+        "exg:uncalibrated": 81,
+        "context:unverified": 81,
+        "live_evidence:48h_pending": 26
+      }
+    },
+    "MS1": {
+      "raw_at_least_70": 6,
+      "production_inputs_accepted": 0,
+      "sealed_production_scores": 0,
+      "verified_weekend_results": 0,
+      "approved_calibrations": 0,
+      "archived_verified_price": 80,
+      "raw_high_nonpass_after_price": 4,
+      "pass_decisions": 1,
+      "final_decisions": 0,
+      "first_reported_gate_before": {
+        "tur2:recompute_mismatch": 81
+      },
+      "first_reported_gate_after": {
+        "tur2:production_recompute_unavailable": 81
+      },
+      "all_open_gates": {
+        "tur2:production_recompute_unavailable": 81,
+        "historical_samples:incomplete": 81,
+        "ingestion:blocked": 81,
+        "second_source:unverified": 81,
+        "fixture_sources:unverified": 74,
+        "exg:uncalibrated": 81,
+        "context:unverified": 81,
+        "odds_lock:pass_1_19_or_lower": 1,
+        "odds_lock:blocked": 1,
+        "live_evidence:48h_pending": 26
+      }
+    },
+    "MS2": {
+      "raw_at_least_70": 0,
+      "production_inputs_accepted": 0,
+      "sealed_production_scores": 0,
+      "verified_weekend_results": 0,
+      "approved_calibrations": 0,
+      "archived_verified_price": 80,
+      "raw_high_nonpass_after_price": 0,
+      "pass_decisions": 2,
+      "final_decisions": 0,
+      "first_reported_gate_before": {
+        "tur2:recompute_mismatch": 81
+      },
+      "first_reported_gate_after": {
+        "tur2:production_recompute_unavailable": 81
+      },
+      "all_open_gates": {
+        "tur2:production_recompute_unavailable": 81,
+        "historical_samples:incomplete": 81,
+        "ingestion:blocked": 81,
+        "second_source:unverified": 81,
+        "fixture_sources:unverified": 74,
+        "exg:uncalibrated": 81,
+        "context:unverified": 81,
+        "odds_lock:pass_1_19_or_lower": 2,
+        "odds_lock:blocked": 1,
+        "live_evidence:48h_pending": 26
+      }
+    }
+  },
+  "verified_prospective_v1_outside_weekend": 1,
+  "historical_development_commit": "55cd40e0",
+  "form_package_comparison": {
+    "standard_new_windows": 0,
+    "package_new_windows": 0,
+    "status": "NO_QUALIFYING_PRIMARY_PACKAGE"
+  },
+  "reused_on_replay": 81,
+  "archived_official_error_reused": [
+    {
+      "league": "es.1",
+      "stage": "official_settlement",
+      "url": null,
+      "category": "INVALID_SOURCE_CONTENT",
+      "retry_deferred": false,
+      "error": "No official current-season matchday links"
+    }
+  ]
+}
