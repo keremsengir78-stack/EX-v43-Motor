@@ -1,0 +1,149 @@
+{
+  "model": "EX-V43-PERFORMANCE-V1",
+  "settings": [
+    0.0,
+    0.5,
+    0.0,
+    1.0
+  ],
+  "candidate_rule": "OFFICIAL-REGULATION-RESULT-1",
+  "standard": {
+    "matches": [],
+    "markets": {
+      "2.5_UST": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null,
+        "over_70_verified": 0,
+        "over_70_realized": 0,
+        "sealed_league_reference_pairs": 0
+      },
+      "KG_VAR": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null,
+        "over_70_verified": 0,
+        "over_70_realized": 0,
+        "sealed_league_reference_pairs": 0
+      },
+      "MS1": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null,
+        "over_70_verified": 0,
+        "over_70_realized": 0,
+        "sealed_league_reference_pairs": 0
+      },
+      "MS2": {
+        "n": 0,
+        "brier": null,
+        "log_loss": null,
+        "over_70_verified": 0,
+        "over_70_realized": 0,
+        "sealed_league_reference_pairs": 0
+      }
+    }
+  },
+  "candidate": {
+    "matches": [
+      {
+        "event": "401885040",
+        "score": [
+          0,
+          0
+        ],
+        "probabilities": {
+          "2.5_UST": 0.5261881886628237,
+          "KG_VAR": 0.5586876555155031,
+          "MS1": 0.44221507571464497,
+          "MS2": 0.307217661737472
+        },
+        "sealed_at": "2026-11-26T12:37:42+00:00",
+        "artifact_id": "15117967351",
+        "original_league_reference": null
+      },
+      {
+        "event": "401885043",
+        "score": [
+          3,
+          0
+        ],
+        "probabilities": {
+          "2.5_UST": 0.3358465224117203,
+          "KG_VAR": 0.4081920531159789,
+          "MS1": 0.3880038638461848,
+          "MS2": 0.30893830678967765
+        },
+        "sealed_at": "2026-11-26T12:07:21+00:00",
+        "artifact_id": "15115487972",
+        "original_league_reference": null
+      },
+      {
+        "event": "401885045",
+        "score": [
+          2,
+          0
+        ],
+        "probabilities": {
+          "2.5_UST": 0.5199640780055486,
+          "KG_VAR": 0.5136921648445726,
+          "MS1": 0.5724407812511537,
+          "MS2": 0.19763980412778262
+        },
+        "sealed_at": "2026-11-26T10:51:17+00:00",
+        "artifact_id": "15109141169",
+        "original_league_reference": null
+      },
+      {
+        "event": "401885046",
+        "score": [
+          4,
+          0
+        ],
+        "probabilities": {
+          "2.5_UST": 0.5967748764633517,
+          "KG_VAR": 0.5428762625948587,
+          "MS1": 0.6434880694892616,
+          "MS2": 0.1585993376422465
+        },
+        "sealed_at": "2026-11-26T12:07:21+00:00",
+        "artifact_id": "15115487972",
+        "original_league_reference": null
+      }
+    ],
+    "markets": {
+      "2.5_UST": {
+        "n": 4,
+        "brier": 0.2877317485870436,
+        "log_loss": 0.7720389322442034,
+        "over_70_verified": 0,
+        "over_70_realized": 0,
+        "sealed_league_reference_pairs": 0
+      },
+      "KG_VAR": {
+        "n": 4,
+        "brier": 0.2593367313410283,
+        "log_loss": 0.7115725288392736,
+        "over_70_verified": 0,
+        "over_70_realized": 0,
+        "sealed_league_reference_pairs": 0
+      },
+      "MS1": {
+        "n": 4,
+        "brier": 0.2200002714975314,
+        "log_loss": 0.6323048980523611,
+        "over_70_verified": 0,
+        "over_70_realized": 0,
+        "sealed_league_reference_pairs": 0
+      },
+      "MS2": {
+        "n": 4,
+        "brier": 0.0635102027904351,
+        "log_loss": 0.28236264099855746,
+        "over_70_verified": 0,
+        "over_70_realized": 0,
+        "sealed_league_reference_pairs": 0
+      }
+    }
+  }
+}
