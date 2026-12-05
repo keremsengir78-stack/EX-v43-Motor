@@ -30,3 +30,18 @@ class DailyV1Tests(unittest.TestCase):
         self.assertEqual(30, count)
         self.assertEqual(29 / 30, reference["MS1"])
         self.assertEqual(1 / 30, reference["MS2"])
+
+
+class DateRangeTests(unittest.TestCase):
+    def test_default_and_explicit_inclusive_trt_dates(self):
+        from datetime import date
+        from ex_history_archive import utc
+        from research.performance_v1_daily import target_days
+
+        now = utc("2026-12-04T21:30:00Z")
+        self.assertEqual(("2026-12-05", "2026-12-06"), target_days(now))
+        self.assertEqual(("2026-12-08",), target_days(now, date(2026,12,8), date(2026,12,8)))
+        self.assertEqual(("2026-12-06", "2026-12-07", "2026-12-08"),
+                         target_days(now,date(2026,12,6),date(2026,12,8)))
+        with self.assertRaises(ValueError):
+            target_days(now,date(2026,12,4),date(2026,12,5))

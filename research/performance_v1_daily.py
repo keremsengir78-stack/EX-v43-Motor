@@ -1,4 +1,4 @@
-"""Run the next two Istanbul dates, preserving forecasts already sealed."""
+"""Query an inclusive Istanbul date range, preserving forecasts already sealed."""
 import argparse
 from collections import Counter
 from contextlib import redirect_stdout
@@ -17,8 +17,18 @@ from ex_espn_provider import ESPN_LEAGUES
 from ex_performance_v1 import CANDIDATE, KEYS, forecast, replay
 from research.performance_v1_approval import SETTINGS, run as approve_v1, sealed_predictions
 from research.performance_v1_settlement import main as settle
-from research.prematch_evidence_review import TRT, next_trt_days, sealed_file, write_final_selections
+from research.prematch_evidence_review import TRT, sealed_file, write_final_selections
 from run_ex_prospective_pipeline import portable_facts
+
+
+def target_days(now, start_date=None, end_date=None):
+    today = now.astimezone(TRT).date()
+    first = start_date or today
+    last = end_date or (first + timedelta(days=1))
+    if first < today or last < first or last > (now + timedelta(hours=96)).astimezone(TRT).date():
+        raise ValueError("Select an inclusive TRT range from today through the 96-hour horizon")
+    return tuple((first + timedelta(days=offset)).isoformat()
+                 for offset in range((last-first).days+1))
 
 
 def observed_league_reference(facts, competition, cutoff):
@@ -43,6 +53,8 @@ def main(argv=None):
     parser.add_argument("output", type=Path)
     parser.add_argument("cache", type=Path)
     parser.add_argument("facts", type=Path)
+    parser.add_argument("--from-trt", type=date.fromisoformat)
+    parser.add_argument("--through-trt", type=date.fromisoformat)
     parser.add_argument("--addition", type=Path, action="append", default=[])
     parser.add_argument("--use-capture", type=Path, action="append", default=[])
     parser.add_argument("--domestic-packs", type=Path)
@@ -51,9 +63,12 @@ def main(argv=None):
     parser.add_argument("--auto-official", action="store_true")
     args = parser.parse_args(argv)
     now = datetime.now(timezone.utc)
-    days = next_trt_days(now)
+    try:
+        days = target_days(now, args.from_trt, args.through_trt)
+    except ValueError as error:
+        parser.error(str(error))
     start, end = [datetime.combine(date.fromisoformat(day), time(), TRT).astimezone(timezone.utc)
-                  for day in (days[0], (date.fromisoformat(days[1])+timedelta(days=1)).isoformat())]
+                  for day in (days[0], (date.fromisoformat(days[-1])+timedelta(days=1)).isoformat())]
     args.output.mkdir(parents=True, exist_ok=True)
     if (args.output / "seal.json").exists():
         parser.error("Output already has a forecast seal. Use a fresh run directory.")
@@ -64,6 +79,9 @@ def main(argv=None):
     seals = sealed_predictions(args.original, args.addition, now)
     live = {}
     errors = []
+    boards_read = []
+    sources_by_event = {}
+    input_fingerprints = {}
     captures = {json.loads(p.read_bytes())["day"]:p for p in args.use_capture}
     refs = {row["league"]: row["league_reference"]
             for row in sealed_file(args.original, "report.json")["fixtures"] if row.get("league_reference")}
@@ -92,10 +110,35 @@ def main(argv=None):
         facts = portable_facts(facts_path)
         facts_sha256 = hashlib.sha256(facts_path.read_bytes()).hexdigest()
         day_references = {}
+        capture = json.loads((captures.get(utc_day) or (output/"capture.json")).read_bytes())
+        for league, board_report in capture["reports"].items():
+            boards_read.append({"utc_date":utc_day, "league":league, **board_report["board"]})
         daily_report = json.loads((output / "report.json").read_bytes())
         errors.extend(daily_report["capture_source_errors"])
         daily = [row for row in json.loads((output / "daily-analysis.json").read_bytes())
                  if start <= utc(row["fixture"]["kickoff_at"]) < end]
+        available_ids = {row["fixture"]["event_id"] for row in daily}
+        for league, board_report in capture["reports"].items():
+            meta = board_report["board"]
+            try:
+                raw = (args.cache / "raw" / meta["sha256"]).read_bytes()
+                if hashlib.sha256(raw).hexdigest() != meta["sha256"]:
+                    raise ValueError("Provider board does not match its capture")
+                board_events = json.loads(raw)["events"]
+            except (OSError, ValueError, KeyError) as error:
+                errors.append({"date": utc_day, "league": league, "error": str(error)})
+                continue
+            for event in board_events:
+                kickoff = utc(event["date"])
+                if (event["id"] in available_ids or not start <= kickoff < end
+                        or event["status"]["type"]["name"] != "STATUS_SCHEDULED"
+                        or kickoff <= now):
+                    continue
+                fixture, = event["competitions"]
+                names = {side["homeAway"]:side["team"]["displayName"] for side in fixture["competitors"]}
+                errors.append({"event":event["id"],"league":league,"kickoff_trt":kickoff.astimezone(TRT).isoformat(),
+                               "names":names,"error":("OUTSIDE_96_HOUR_WINDOW" if kickoff > now+timedelta(hours=96)
+                                                       else "PREMATCH_SUMMARY_OR_DAILY_INPUT_UNAVAILABLE")})
         targets = []
         for row in daily:
             f=row["fixture"]
@@ -107,14 +150,23 @@ def main(argv=None):
                     f["league"],f["team_ids"],target["kickoff"]):
                 errors.append({"event":event,"error":"live identity conflict with original seal"})
                 continue
-            if not old:
+            if not old or old.get("input_fingerprint"):
                 targets.append(target)
+                sources_by_event[event] = {
+                    "board":capture["reports"][f["league"]]["board"],
+                    "summary":row["observed_inputs"].get("summary_source"),
+                    "facts_sha256":facts_sha256, "facts_path":f"{utc_day}/{facts_path.name}",
+                }
             live[event] = (row, old, None)
         for target, features in replay(facts, targets):
             event=target["event_id"]
             row,old,_=live[event]
+            marker = hashlib.sha256(json.dumps([SETTINGS, features],sort_keys=True).encode()).hexdigest()
+            input_fingerprints[event] = marker
+            if old and marker == old.get("input_fingerprint"):
+                continue
             modeled=forecast(features,SETTINGS)[1]
-            live[event]=(row,old,{m:modeled[k] for m,k in KEYS.items()})
+            live[event]=(row,None,{m:modeled[k] for m,k in KEYS.items()})
             league = row["fixture"]["league"]
             if league not in refs:
                 cutoff = target["as_of"]
@@ -150,7 +202,11 @@ def main(argv=None):
                 new.append(dict(event_id=event, kickoff=kickoff.isoformat(), league=f["league"],
                     names={side:f[side] for side in ("home","away")},teams=f["team_ids"],
                     observed_at=daily["as_of"], performance_v1=v1, league_reference=reference,
-                    league_reference_source=reference_source,
+                    league_reference_source=reference_source or (
+                        {"method":"ORIGINAL_ARCHIVE_LEAGUE_RATE"} if reference is not None else
+                        {"status":"LEAGUE_REFERENCE_INSUFFICIENT"}),
+                    source_evidence=sources_by_event[event],
+                    input_fingerprint=input_fingerprints.get(event),
                     displayed_model=model, displayed_markets=values))
         if seal < kickoff and any(
                 q["status"] == "ELIGIBLE_PRECALIBRATION" for q in daily["production_scores"].values()):
@@ -174,6 +230,13 @@ def main(argv=None):
             table.append([event,timestamp,f["league"],f["home"],f["away"],market,model,
                            (values or {}).get(market),gate["status"],score["status"],
                            ";".join(gate["issues"]),bool(old),json.dumps(odds)])
+    for error in errors:
+        if error.get("error") not in {"PREMATCH_SUMMARY_OR_DAILY_INPUT_UNAVAILABLE", "OUTSIDE_96_HOUR_WINDOW"} or error["event"] in decisions:
+            continue
+        for market in KEYS:
+            table.append([error["event"],error["kickoff_trt"],error["league"],error["names"]["home"],
+                          error["names"]["away"],market,None,None,"BLOCKED","BLOCKED",error["error"],False,"[]"])
+    table.sort(key=lambda row:(row[1],row[0],tuple(KEYS).index(row[5])))
     fields=["event","kickoff_trt","league","home","away","market","model","research_probability",
             "production_decision","production_score","issues","original_reused","verified_quotes"]
     with (args.output/"live-markets.csv").open("w",newline="") as f:
@@ -190,15 +253,23 @@ def main(argv=None):
             atomic_write(pack/"receipt.json",(json.dumps({
                 "name":"ex-prospective-forecasts", "created_at":publication.isoformat(),
                 "sha256":hashlib.sha256(body).hexdigest()})+"\n").encode())
+    league_counts = {league:{"fixtures":0,"calculated":0} for league in APPROVED_LEAGUES}
+    for fixture in decisions.values():
+        c = league_counts[fixture["row"]["league"]]
+        c["fixtures"] += 1
+        c["calculated"] += all(m["probability"] is not None for m in fixture["markets"].values())
+    for event, league in {(r[0], r[2]) for r in table if r[0] not in decisions}:
+        league_counts[league]["fixtures"] += 1
     report=dict(kind="PROSPECTIVE_RESEARCH",model=CANDIDATE,settings=SETTINGS,cutoff=now.isoformat(),
-                sealed_at=seal.isoformat(),fixtures=new,days=days,errors=errors,
+                sealed_at=seal.isoformat(),fixtures=new,days=days,errors=errors,boards_read=boards_read,league_counts=league_counts,
                 live_matches=len(table)//4, original_sealed_matches=len({event for event,_ in seals}))
     raw=(json.dumps(report,indent=2)+"\n").encode()
     atomic_write(args.output/"report.json",raw)
     with (args.output/"seal.json").open("w") as handle:
+        facts_paths = {r["source_evidence"]["facts_path"] for r in new}
         json.dump({"sealed_at":seal.isoformat(),"sha256":{
             name:hashlib.sha256((args.output/name).read_bytes()).hexdigest()
-            for name in ("report.json","live-markets.csv")}},handle,indent=2)
+            for name in ("report.json","live-markets.csv",*sorted(facts_paths))}},handle,indent=2)
 
     with (args.output / "settlement-progress.json").open("w") as handle, redirect_stdout(handle):
         settlement_args = [str(args.original), str(args.settlements)]
@@ -244,8 +315,23 @@ def main(argv=None):
         for pick in candidates:
             writer.writerow([pick["event_id"],pick["kickoff_trt"],pick["names"]["home"],pick["names"]["away"],
                              pick["market"],pick["model"],pick["probability"],pick["decision"]])
+    with (args.output/"playable-selections.csv").open("w",newline="") as handle:
+        writer=csv.writer(handle,lineterminator="\n")
+        writer.writerow(("event","TRT","home","away","market","calibrated_probability","decimal_odds","approval"))
+        for pick in approval["selections"]:
+            writer.writerow([pick["event_id"],pick["kickoff_trt"],pick["match"]["home"],pick["match"]["away"],
+                             pick["market"],pick["calibrated_probability"],pick["decimal_odds"],"V1_APPROVED_SELECTION"])
+        for event, fixture in decisions.items():
+            if fixture["fixture_status"] != "ESPN_IDENTITY_RECHECKED":
+                continue
+            row = fixture["row"]
+            for market, item in fixture["markets"].items():
+                gate = item["decision"]
+                if gate["status"] == "FINAL" and gate["ex_final_allowed"] is True and len(item["odds"]) == 1:
+                    writer.writerow([event,row["kickoff_trt"],row["names"]["home"],row["names"]["away"],
+                                     market,gate["ex_g"]["probability"],item["odds"][0]["decimal_odds"],"EX FINAL"])
     files = ("report.json","live-markets.csv","seal.json","settlement-progress.json","v1-approval.json",
-             "final-selections.csv","v1-approved-selections.csv","research-candidates.csv")
+             "final-selections.csv","v1-approved-selections.csv","research-candidates.csv","playable-selections.csv")
     audit = dict(funnel=funnel,completed_at=observed.isoformat(),
                  sha256={name:hashlib.sha256((args.output/name).read_bytes()).hexdigest() for name in files})
     atomic_write(args.output/"decision-audit.json",(json.dumps(audit,indent=2)+"\n").encode())

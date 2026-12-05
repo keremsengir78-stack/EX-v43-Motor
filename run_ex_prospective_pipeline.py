@@ -682,7 +682,7 @@ def main():
         from run_ex_prematch_archive import collect_registered, seed_recent_pregame
 
         day = dt.date.fromisoformat(args.daily_capture)
-        if not current.date() <= day <= (current + RESEARCH_WINDOW).date():
+        if not (current - dt.timedelta(days=1)).date() <= day <= (current + RESEARCH_WINDOW).date():
             parser.error("Choose an upcoming UTC date within the 96-hour research horizon")
         args.capture = args.output_dir / "capture.json"
         daily_archive = HistoryArchive(args.cache, 26 * len(APPROVED_LEAGUES), fetch=paced_download(.75))
