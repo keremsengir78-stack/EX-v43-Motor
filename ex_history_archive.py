@@ -17,6 +17,7 @@ HOSTS = {"site.api.espn.com", "www.uefa.com", "archive-api.open-meteo.com", "api
 HOSTS.update({
     "fantasy.premierleague.com", "www.premierleague.com", "en.legaseriea.it", "www.legaseriea.it", "images.legaseriea.it", "www.laliga.com", "www.bundesliga.com",
     "www.tottenhamhotspur.com", "www.fulhamfc.com",
+    "www.psg.fr", "www.aja.fr", "www.rclens.fr", "www.asmonaco.com",
     "football-data.co.uk", "www.knvb.nl", "www.om.fr", "www.tff.org", "www.ligaportugal.pt", "www.proleague.be", "www.eliteserien.no", "ligue1.com",
 })
 MAX_BYTES = 5_000_000

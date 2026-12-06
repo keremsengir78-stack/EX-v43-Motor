@@ -386,7 +386,7 @@ def alternate_context(manifest, cache_root):
 OFFICIAL_RESULT_HOSTS = {**{league: {"www.uefa.com"} for league in UEFA_NEW_CUPS},
     "de.1": {"www.bundesliga.com", "www.dfb.de"}, "de.2": {"www.bundesliga.com", "www.dfb.de"},
     "en.1": {"www.premierleague.com", "fantasy.premierleague.com"}, "en.2": {"www.efl.com"},
-    "es.1": {"www.laliga.com"}, "it.1": {"www.legaseriea.it", "en.legaseriea.it"}, "fr.1": {"ligue1.com", "www.ligue1.com", "www.om.fr"},
+    "es.1": {"www.laliga.com"}, "it.1": {"www.legaseriea.it", "en.legaseriea.it"}, "fr.1": {"ligue1.com", "www.ligue1.com", "www.om.fr", "www.psg.fr", "www.aja.fr", "www.rclens.fr", "www.asmonaco.com"},
     "nl.1": {"eredivisie.nl", "www.eredivisie.nl", "www.knvb.nl"},
     "nl.2": {"keukenkampioendivisie.nl", "www.keukenkampioendivisie.nl", "www.knvb.nl"}, "pt.1": {"www.ligaportugal.pt", "ligaportugal.pt"},
     "be.1": {"www.proleague.be", "proleague.be"}, "tr.1": {"www.tff.org", "tff.org"},
