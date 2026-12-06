@@ -1,0 +1,474 @@
+{
+  "cutoff_trt": "2026-12-06T11:16:20.145897+03:00",
+  "prior_candidates": 7,
+  "strict_over_70": 6,
+  "exactly_70": 1,
+  "missing_price": 6,
+  "missing_calibration": 6,
+  "other_open": 6,
+  "candidates": [
+    {
+      "event": "401915290",
+      "TRT": "2026-12-08T20:45:00+03:00",
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam",
+      "market": "2.5_UST",
+      "model": "PERFORMANCE-V1",
+      "probability": "0.8508357249237972",
+      "decision": "BLOCKED",
+      "scope": "BASELINE_CANDIDATE_RECHECK",
+      "new_probability": 0.8508357249237972,
+      "exact_seventy": false,
+      "intended_direction": "OVER",
+      "intended_line": 2.5,
+      "fixture_status": "SCHEDULED_VERIFIED_ESPN",
+      "in_live_price_window": false,
+      "verified_odds": [],
+      "issues": [
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "price_checks": [
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+          "observed_at": "2026-12-06T08:15:40.107036+00:00",
+          "payload": "board",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915290",
+          "observed_at": "2026-12-06T08:15:40.879801+00:00",
+          "payload": "summary.odds",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915290",
+          "observed_at": "2026-12-06T08:15:40.879801+00:00",
+          "payload": "summary.pickcenter",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        }
+      ],
+      "first_open_condition": "verified_exact_price_missing"
+    },
+    {
+      "event": "401915290",
+      "TRT": "2026-12-08T20:45:00+03:00",
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam",
+      "market": "KG_VAR",
+      "model": "PERFORMANCE-V1",
+      "probability": "0.8138377737000403",
+      "decision": "BLOCKED",
+      "scope": "BASELINE_CANDIDATE_RECHECK",
+      "new_probability": 0.8138377737000403,
+      "exact_seventy": false,
+      "intended_direction": "YES",
+      "intended_line": null,
+      "fixture_status": "SCHEDULED_VERIFIED_ESPN",
+      "in_live_price_window": false,
+      "verified_odds": [],
+      "issues": [
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "price_checks": [
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+          "observed_at": "2026-12-06T08:15:40.107036+00:00",
+          "payload": "board",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "NO_VALID_EXACT_MARKET"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915290",
+          "observed_at": "2026-12-06T08:15:40.879801+00:00",
+          "payload": "summary.odds",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "NO_VALID_EXACT_MARKET"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915290",
+          "observed_at": "2026-12-06T08:15:40.879801+00:00",
+          "payload": "summary.pickcenter",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "NO_VALID_EXACT_MARKET"
+        }
+      ],
+      "first_open_condition": "verified_exact_price_missing"
+    },
+    {
+      "event": "401915371",
+      "TRT": "2026-12-08T23:00:00+03:00",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "market": "2.5_UST",
+      "model": "PERFORMANCE-V1",
+      "probability": "0.7616086990445486",
+      "decision": "BLOCKED",
+      "scope": "BASELINE_CANDIDATE_RECHECK",
+      "new_probability": 0.7616086990445486,
+      "exact_seventy": false,
+      "intended_direction": "OVER",
+      "intended_line": 2.5,
+      "fixture_status": "SCHEDULED_VERIFIED_ESPN",
+      "in_live_price_window": false,
+      "verified_odds": [],
+      "issues": [
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "price_checks": [
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+          "observed_at": "2026-12-06T08:15:40.107036+00:00",
+          "payload": "board",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915371",
+          "observed_at": "2026-12-06T08:15:46.198583+00:00",
+          "payload": "summary.odds",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915371",
+          "observed_at": "2026-12-06T08:15:46.198583+00:00",
+          "payload": "summary.pickcenter",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        }
+      ],
+      "first_open_condition": "verified_exact_price_missing"
+    },
+    {
+      "event": "401915285",
+      "TRT": "2026-12-08T23:00:00+03:00",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "market": "2.5_UST",
+      "model": "PERFORMANCE-V1",
+      "probability": "0.7568357890222632",
+      "decision": "BLOCKED",
+      "scope": "BASELINE_CANDIDATE_RECHECK",
+      "new_probability": 0.7568357890222632,
+      "exact_seventy": false,
+      "intended_direction": "OVER",
+      "intended_line": 2.5,
+      "fixture_status": "SCHEDULED_VERIFIED_ESPN",
+      "in_live_price_window": false,
+      "verified_odds": [],
+      "issues": [
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "price_checks": [
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+          "observed_at": "2026-12-06T08:15:40.107036+00:00",
+          "payload": "board",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915285",
+          "observed_at": "2026-12-06T08:15:44.600363+00:00",
+          "payload": "summary.odds",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915285",
+          "observed_at": "2026-12-06T08:15:44.600363+00:00",
+          "payload": "summary.pickcenter",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        }
+      ],
+      "first_open_condition": "verified_exact_price_missing"
+    },
+    {
+      "event": "401915371",
+      "TRT": "2026-12-08T23:00:00+03:00",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "market": "KG_VAR",
+      "model": "PERFORMANCE-V1",
+      "probability": "0.7474148798197513",
+      "decision": "BLOCKED",
+      "scope": "BASELINE_CANDIDATE_RECHECK",
+      "new_probability": 0.7474148798197513,
+      "exact_seventy": false,
+      "intended_direction": "YES",
+      "intended_line": null,
+      "fixture_status": "SCHEDULED_VERIFIED_ESPN",
+      "in_live_price_window": false,
+      "verified_odds": [],
+      "issues": [
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "price_checks": [
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+          "observed_at": "2026-12-06T08:15:40.107036+00:00",
+          "payload": "board",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "NO_VALID_EXACT_MARKET"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915371",
+          "observed_at": "2026-12-06T08:15:46.198583+00:00",
+          "payload": "summary.odds",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "NO_VALID_EXACT_MARKET"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915371",
+          "observed_at": "2026-12-06T08:15:46.198583+00:00",
+          "payload": "summary.pickcenter",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "NO_VALID_EXACT_MARKET"
+        }
+      ],
+      "first_open_condition": "verified_exact_price_missing"
+    },
+    {
+      "event": "401915285",
+      "TRT": "2026-12-08T23:00:00+03:00",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "market": "KG_VAR",
+      "model": "PERFORMANCE-V1",
+      "probability": "0.713957916256585",
+      "decision": "BLOCKED",
+      "scope": "BASELINE_CANDIDATE_RECHECK",
+      "new_probability": 0.713957916256585,
+      "exact_seventy": false,
+      "intended_direction": "YES",
+      "intended_line": null,
+      "fixture_status": "SCHEDULED_VERIFIED_ESPN",
+      "in_live_price_window": false,
+      "verified_odds": [],
+      "issues": [
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "price_checks": [
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+          "observed_at": "2026-12-06T08:15:40.107036+00:00",
+          "payload": "board",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "NO_VALID_EXACT_MARKET"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915285",
+          "observed_at": "2026-12-06T08:15:44.600363+00:00",
+          "payload": "summary.odds",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "NO_VALID_EXACT_MARKET"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915285",
+          "observed_at": "2026-12-06T08:15:44.600363+00:00",
+          "payload": "summary.pickcenter",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o3.5"
+          ],
+          "status": "NO_VALID_EXACT_MARKET"
+        }
+      ],
+      "first_open_condition": "verified_exact_price_missing"
+    },
+    {
+      "event": "401915284",
+      "TRT": "2026-12-08T23:00:00+03:00",
+      "home": "Bayern Munich",
+      "away": "Slavia Prague",
+      "market": "2.5_UST",
+      "model": "Saha-5",
+      "probability": "0.7",
+      "decision": "BLOCKED",
+      "scope": "BASELINE_CANDIDATE_RECHECK",
+      "new_probability": 0.7,
+      "exact_seventy": true,
+      "intended_direction": "OVER",
+      "intended_line": 2.5,
+      "fixture_status": "SCHEDULED_VERIFIED_ESPN",
+      "in_live_price_window": false,
+      "verified_odds": [],
+      "issues": [
+        "historical_samples:incomplete",
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "price_checks": [
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+          "observed_at": "2026-12-06T08:15:40.107036+00:00",
+          "payload": "board",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o4.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915284",
+          "observed_at": "2026-12-06T08:15:45.320552+00:00",
+          "payload": "summary.odds",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o4.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        },
+        {
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915284",
+          "observed_at": "2026-12-06T08:15:45.320552+00:00",
+          "payload": "summary.pickcenter",
+          "lines": [
+            "o3.5"
+          ],
+          "opening_lines": [
+            "o4.5"
+          ],
+          "status": "WRONG_TOTAL_LINE"
+        }
+      ],
+      "first_open_condition": "verified_exact_price_missing"
+    }
+  ]
+}
