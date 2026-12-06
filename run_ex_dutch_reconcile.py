@@ -16,6 +16,7 @@ VI = "https://www.vi.nl/competities/eerste-divisie/2025-2026/wedstrijden"
 KNVB = "https://www.knvb.nl/competities/keuken-kampioen-divisie/uitslagen"
 MONTHS = "januari februari maart april mei juni juli augustus september oktober november december".split()
 ALIASES = {
+    "azalkmaar": "az", "psveindhoven": "psv", "necnijmegen": "nec",
     "ajaxamsterdamii": "jongajax", "azalkmaarii": "jongaz", "psveindhovenii": "jongpsv",
     "jongfcutrecht": "jongutrecht", "utrechtii": "jongutrecht", "psvii": "jongpsv",
     "ajaxii": "jongajax", "azii": "jongaz", "roda": "rodajc", "rodajckerkrade": "rodajc",
