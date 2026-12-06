@@ -4,6 +4,9 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **8–9 Aralık fiyat ve sonuç farkı.** 6 Aralık 11.16 TRT, 45 pano, 20 fikstür, dört pazarı tamamlanan 16 maç. Sekiz yeni V1 mühür ve sekiz özgün mühür korundu. İlk adaylardan tam %70 olan bir Saha-5 satırı dışarıda. Üç 2.5 ÜST ve üç KG VAR eski adayının geçerli fiyatı yok. Güncel kesin >%70 sayısı yedi. V1 ve EX FINAL 0. [Fiyat, maç ve seçim tabloları](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/c934cfdba0d799be46bbf9c372b9a5753da2d755/records/batch-analysis/v1-dec08-09-price-result-update-20261206)
+- **Sonuç.** 42 normal süre kaydı birer kez alındı, resmî hatlar 403 döndürdüğü için geçici. V1 resmî doğrulanmış toplam 1, pazar başına eğitim 1/30, bağımsız test 0. 985 test geçti. Sıradaki iş yalnız yeni geçerli fiyat, form veya resmî sonuç kanıtını kabul etmek.
+
 - **Tek canlı tarih sorgusu.** `ebc940c8` ile `daily-v1` varsayılan bugün ve yarın TRT tarihlerini tarar. `--from-trt YYYY-MM-DD --through-trt YYYY-MM-DD` aralığı dahildir. İlk gerçek 8–9 Aralık koşusunda 7 V1 ve 1 Saha-5 mühürlendi, tekrar koşusunda 8 mühür yeniden kullanıldı ve yeni mühür 0. 45 pano okundu. Tam tabloda 20 fikstür, pencere içinde 10, dört pazarı tamamlanan 8. V1 ortak eğitim 1/30, FINAL ve V1 onayı 0. 985 test geçti. [Arşiv ve üç çıktı](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/46524c7227940f64ffa68b48450a8b8b8b295b2e/records/batch-analysis/v1-live-date-query-20261205)
 - **Sonraki işlem.** Önceki koşuyu `--addition` ile ver. Tekrar için aynı panolar `--use-capture` ile kullanılabilir. Yeni ham resmî skor belgeleri veya bağımsız form paketi gelirse mevcut kabulden geçir. Zamanlama etkinleştirilmedi.
 
