@@ -1,0 +1,1482 @@
+[
+  {
+    "fixture": {
+      "event_id": "401885024",
+      "date": "2026-12-11",
+      "league": "de.2",
+      "kickoff_at": "2026-12-11T17:30:00+00:00",
+      "home": "1. FC Magdeburg",
+      "away": "1. FC N\u00fcrnberg",
+      "team_ids": {
+        "home": "10382",
+        "away": "269"
+      },
+      "season": 2026,
+      "season_basis": "PROVIDER_SEASON",
+      "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+      "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+    },
+    "as_of": "2026-12-08T06:19:59.557583+00:00",
+    "production_score_model_version": "EX-v4.3-50-30-20",
+    "venue5_research": null,
+    "production_scores": {
+      "2.5_UST": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "KG_VAR": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "MS1": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "MS2": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      }
+    },
+    "domestic_research": null,
+    "domestic_diagnostics": {
+      "home": {
+        "team_id": "10382",
+        "eligible_rows": 0,
+        "current_competitions": [],
+        "archived_competitions": [],
+        "reason": "NO_CURRENT_DOMESTIC_RECORDS"
+      },
+      "away": {
+        "team_id": "269",
+        "eligible_rows": 0,
+        "current_competitions": [],
+        "archived_competitions": [],
+        "reason": "NO_CURRENT_DOMESTIC_RECORDS"
+      }
+    },
+    "markets": {
+      "markets": {
+        "2.5_UST": {
+          "status": "BLOCKED",
+          "weighted_score": null,
+          "contributions": {},
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing"
+          ],
+          "weights": {
+            "team_strength": 0.5,
+            "match_conditions": 0.3,
+            "external_factors": 0.2
+          },
+          "calibrated_probability": null,
+          "ex_final_allowed": false,
+          "ex_g": {
+            "status": "BLOCKED",
+            "market": "2.5_UST",
+            "probability": null,
+            "issues": [
+              "team_strength:missing",
+              "match_conditions:missing",
+              "external_factors:missing",
+              "calibration:uncertified"
+            ],
+            "calibrator_id": null
+          }
+        },
+        "KG_VAR": {
+          "status": "BLOCKED",
+          "weighted_score": null,
+          "contributions": {},
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing"
+          ],
+          "weights": {
+            "team_strength": 0.5,
+            "match_conditions": 0.3,
+            "external_factors": 0.2
+          },
+          "calibrated_probability": null,
+          "ex_final_allowed": false,
+          "ex_g": {
+            "status": "BLOCKED",
+            "market": "KG_VAR",
+            "probability": null,
+            "issues": [
+              "team_strength:missing",
+              "match_conditions:missing",
+              "external_factors:missing",
+              "calibration:uncertified"
+            ],
+            "calibrator_id": null
+          }
+        },
+        "MS1": {
+          "status": "BLOCKED",
+          "weighted_score": null,
+          "contributions": {},
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing"
+          ],
+          "weights": {
+            "team_strength": 0.5,
+            "match_conditions": 0.3,
+            "external_factors": 0.2
+          },
+          "calibrated_probability": null,
+          "ex_final_allowed": false,
+          "ex_g": {
+            "status": "BLOCKED",
+            "market": "MS1",
+            "probability": null,
+            "issues": [
+              "team_strength:missing",
+              "match_conditions:missing",
+              "external_factors:missing",
+              "calibration:uncertified"
+            ],
+            "calibrator_id": null
+          }
+        },
+        "MS2": {
+          "status": "BLOCKED",
+          "weighted_score": null,
+          "contributions": {},
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing"
+          ],
+          "weights": {
+            "team_strength": 0.5,
+            "match_conditions": 0.3,
+            "external_factors": 0.2
+          },
+          "calibrated_probability": null,
+          "ex_final_allowed": false,
+          "ex_g": {
+            "status": "BLOCKED",
+            "market": "MS2",
+            "probability": null,
+            "issues": [
+              "team_strength:missing",
+              "match_conditions:missing",
+              "external_factors:missing",
+              "calibration:uncertified"
+            ],
+            "calibrator_id": null
+          }
+        }
+      },
+      "pup": {
+        "status": "NOT_REQUESTED",
+        "issues": [
+          "2.5_UST:calibrated_probability_missing",
+          "KG_VAR:calibrated_probability_missing",
+          "MS1:calibrated_probability_missing",
+          "MS2:calibrated_probability_missing"
+        ],
+        "markets_checked": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "pup_allowed": false,
+        "ex_final_allowed": false
+      },
+      "evidence_complete": false,
+      "pup_allowed": false,
+      "ex_final_allowed": false,
+      "reason": "PUP requires independently calibrated market probabilities; evidence weights alone are not probabilities"
+    },
+    "market_values": {
+      "2.5_UST": {
+        "odds_lock": {
+          "status": "BLOCKED",
+          "issues": [
+            "odds:missing"
+          ],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": null,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability",
+          "verified_market_quote"
+        ],
+        "ex_d": null,
+        "observed_quotes": []
+      },
+      "KG_VAR": {
+        "odds_lock": {
+          "status": "BLOCKED",
+          "issues": [
+            "odds:missing"
+          ],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": null,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability",
+          "verified_market_quote"
+        ],
+        "ex_d": null,
+        "observed_quotes": []
+      },
+      "MS1": {
+        "odds_lock": {
+          "status": "VERIFIED_INPUT",
+          "issues": [],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": 0.5121951219512195,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability"
+        ],
+        "ex_d": null,
+        "observed_quotes": [
+          {
+            "market": "MS1",
+            "bookmaker": "DraftKings",
+            "american_odds": "-105",
+            "decimal_odds": 1.9523809523809523,
+            "observed_at": "2026-12-08T06:10:14.918185+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "sha256": "2400874799767c56c57ef157f2ff5dc6f1af9a482ca5880a54ddfe84acee76dc",
+            "odds_gate": "NO_FINAL"
+          }
+        ]
+      },
+      "MS2": {
+        "odds_lock": {
+          "status": "VERIFIED_INPUT",
+          "issues": [],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": 0.29850746268656714,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability"
+        ],
+        "ex_d": null,
+        "observed_quotes": [
+          {
+            "market": "MS2",
+            "bookmaker": "DraftKings",
+            "american_odds": "+235",
+            "decimal_odds": 3.35,
+            "observed_at": "2026-12-08T06:10:14.918185+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "sha256": "2400874799767c56c57ef157f2ff5dc6f1af9a482ca5880a54ddfe84acee76dc",
+            "odds_gate": "NO_FINAL"
+          }
+        ]
+      }
+    },
+    "observed_inputs": {
+      "venue_observed": true,
+      "quote_payload_observed": true,
+      "roster_payload_observed": true,
+      "workload": {
+        "home": {
+          "completed_match_count_14d_archived": null,
+          "rest_hours_since_archived_full_time_capped_at_336": null,
+          "validated_minutes_proxy_available": false,
+          "source_recent_schedule": {
+            "matches_shown": [
+              {
+                "event_id": "401885038",
+                "kickoff_at": "2026-12-06T12:30Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "138",
+                  "away": "10382"
+                }
+              },
+              {
+                "event_id": "401885042",
+                "kickoff_at": "2026-11-29T12:30Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "10382",
+                  "away": "123"
+                }
+              },
+              {
+                "event_id": "401885049",
+                "kickoff_at": "2026-11-20T17:30Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "2506",
+                  "away": "10382"
+                }
+              },
+              {
+                "event_id": "401885059",
+                "kickoff_at": "2026-11-08T12:30Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "10382",
+                  "away": "270"
+                }
+              },
+              {
+                "event_id": "401885071",
+                "kickoff_at": "2026-10-31T12:00Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "3812",
+                  "away": "10382"
+                }
+              }
+            ],
+            "observed_matches_previous_14_days": 2,
+            "hours_since_last_observed_kickoff": 125.0
+          },
+          "completion_observations": [],
+          "observed_european_matches_14d": 0,
+          "important_absences": "NO_REVIEWED_EVIDENCE",
+          "rotation": "NO_REVIEWED_EVIDENCE"
+        },
+        "away": {
+          "completed_match_count_14d_archived": null,
+          "rest_hours_since_archived_full_time_capped_at_336": null,
+          "validated_minutes_proxy_available": false,
+          "source_recent_schedule": {
+            "matches_shown": [
+              {
+                "event_id": "401885033",
+                "kickoff_at": "2026-12-05T12:00Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "269",
+                  "away": "121"
+                }
+              },
+              {
+                "event_id": "401885047",
+                "kickoff_at": "2026-11-27T17:30Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "6418",
+                  "away": "269"
+                }
+              },
+              {
+                "event_id": "401885051",
+                "kickoff_at": "2026-11-21T12:00Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "269",
+                  "away": "3067"
+                }
+              },
+              {
+                "event_id": "401885063",
+                "kickoff_at": "2026-11-07T12:00Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "269",
+                  "away": "3812"
+                }
+              },
+              {
+                "event_id": "401885073",
+                "kickoff_at": "2026-11-01T12:30Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "270",
+                  "away": "269"
+                }
+              }
+            ],
+            "observed_matches_previous_14_days": 2,
+            "hours_since_last_observed_kickoff": 149.5
+          },
+          "completion_observations": [],
+          "observed_european_matches_14d": 0,
+          "important_absences": "NO_REVIEWED_EVIDENCE",
+          "rotation": "NO_REVIEWED_EVIDENCE"
+        }
+      },
+      "summary_source": {
+        "retrieved_at": "2026-12-08T06:10:15.869913+00:00",
+        "sha256": "b59d5e30e1a7bb9684f49667ff6ac4a6cf73e6518eb463a66d91a8fa7bf82f92",
+        "size": 154496,
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885024"
+      },
+      "provider_weather_observed": false,
+      "confirmed_lineup_required": false,
+      "individual_international_break_required": false,
+      "recent_schedule_issue": null,
+      "odds_source_attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+          "observed_at": "2026-12-08T06:10:14.918185+00:00"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885024",
+          "observed_at": "2026-12-08T06:10:15.869913+00:00"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "2.5_UST": "WRONG_TOTAL_LINE",
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o3.5"
+          ],
+          "observed_opening_total_lines": [
+            "o3.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885024",
+          "observed_at": "2026-12-08T06:10:15.869913+00:00"
+        }
+      ],
+      "prematch_weather_forecast": null,
+      "dated_domestic_scores": {}
+    },
+    "component_research": {
+      "2.5_UST": {
+        "components": {
+          "team_strength": {
+            "score": null,
+            "weight": 0.5,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "match_conditions": {
+            "score": null,
+            "weight": 0.3,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "external_factors": {
+            "score": null,
+            "weight": 0.2,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          }
+        },
+        "weighted_research_score": null
+      },
+      "KG_VAR": {
+        "components": {
+          "team_strength": {
+            "score": null,
+            "weight": 0.5,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "match_conditions": {
+            "score": null,
+            "weight": 0.3,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "external_factors": {
+            "score": null,
+            "weight": 0.2,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          }
+        },
+        "weighted_research_score": null
+      },
+      "MS1": {
+        "components": {
+          "team_strength": {
+            "score": null,
+            "weight": 0.5,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "match_conditions": {
+            "score": null,
+            "weight": 0.3,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "external_factors": {
+            "score": null,
+            "weight": 0.2,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          }
+        },
+        "weighted_research_score": null
+      },
+      "MS2": {
+        "components": {
+          "team_strength": {
+            "score": null,
+            "weight": 0.5,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "match_conditions": {
+            "score": null,
+            "weight": 0.3,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "external_factors": {
+            "score": null,
+            "weight": 0.2,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          }
+        },
+        "weighted_research_score": null
+      }
+    },
+    "ex_final_status": "BLOCKED_PENDING_REQUIRED_EVIDENCE",
+    "final_markets": [],
+    "live_evidence_window": false,
+    "live_evidence_starts_at": "2026-12-09T17:30:00+00:00",
+    "tur2": null,
+    "auto_control": {
+      "status": "BLOCKED",
+      "issues": [
+        "tur2:recompute_mismatch",
+        "historical_samples:incomplete",
+        "market_baselines:missing",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "snapshot_sha256": "f543e1e50d4002f2e0a845997f1330b1d189bf86f10aa6cdf750e5ad0e41ee98",
+      "ex_g": {
+        "status": "BLOCKED",
+        "market": null,
+        "probability": null,
+        "issues": [
+          "team_strength:missing",
+          "match_conditions:missing",
+          "external_factors:missing",
+          "calibration:uncertified"
+        ],
+        "calibrator_id": null
+      },
+      "ex_final_allowed": false
+    },
+    "auto_control_by_market": {
+      "2.5_UST": {
+        "status": "BLOCKED",
+        "issues": [
+          "tur2:recompute_mismatch",
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "fixture_sources:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "0cdde1a8e45a13b574c719d4716bc09689fb3b579ef1413f35bd3139aaae7eb5",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "2.5_UST",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "KG_VAR": {
+        "status": "BLOCKED",
+        "issues": [
+          "tur2:recompute_mismatch",
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "fixture_sources:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "1bdc05f6590cc50b71e99d5b301d5b55d81b296fc43f9234ac35f9923e36e6a3",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "KG_VAR",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "MS1": {
+        "status": "BLOCKED",
+        "issues": [
+          "tur2:recompute_mismatch",
+          "historical_samples:incomplete",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "fixture_sources:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "2c7f359074b293f07c1f9c4d80342a0dab33a0a53a037a5fed449ee1793b127b",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS1",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "MS2": {
+        "status": "BLOCKED",
+        "issues": [
+          "tur2:recompute_mismatch",
+          "historical_samples:incomplete",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "fixture_sources:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "b4b2b1a209380cd2599a4619e3d2c1dc37ef624fc5f01c0978298b03c9f29f82",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS2",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      }
+    },
+    "fixture_evidence": {
+      "status": "UNVERIFIED",
+      "scope": "FIXTURE_IDENTITY_ONLY",
+      "sources": []
+    },
+    "ingestion_acceptance": null,
+    "context_acceptance": null,
+    "calibration_cohort": null,
+    "ex_final_allowed": false
+  },
+  {
+    "fixture": {
+      "event_id": "401885025",
+      "date": "2026-12-11",
+      "league": "de.2",
+      "kickoff_at": "2026-12-11T17:30:00+00:00",
+      "home": "Arminia Bielefeld",
+      "away": "Kaiserslautern",
+      "team_ids": {
+        "home": "2506",
+        "away": "130"
+      },
+      "season": 2026,
+      "season_basis": "PROVIDER_SEASON",
+      "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+      "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+    },
+    "as_of": "2026-12-08T06:19:59.557583+00:00",
+    "production_score_model_version": "EX-v4.3-50-30-20",
+    "venue5_research": null,
+    "production_scores": {
+      "2.5_UST": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "KG_VAR": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "MS1": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "MS2": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      }
+    },
+    "domestic_research": null,
+    "domestic_diagnostics": {
+      "home": {
+        "team_id": "2506",
+        "eligible_rows": 0,
+        "current_competitions": [],
+        "archived_competitions": [],
+        "reason": "NO_CURRENT_DOMESTIC_RECORDS"
+      },
+      "away": {
+        "team_id": "130",
+        "eligible_rows": 0,
+        "current_competitions": [],
+        "archived_competitions": [],
+        "reason": "NO_CURRENT_DOMESTIC_RECORDS"
+      }
+    },
+    "markets": {
+      "markets": {
+        "2.5_UST": {
+          "status": "BLOCKED",
+          "weighted_score": null,
+          "contributions": {},
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing"
+          ],
+          "weights": {
+            "team_strength": 0.5,
+            "match_conditions": 0.3,
+            "external_factors": 0.2
+          },
+          "calibrated_probability": null,
+          "ex_final_allowed": false,
+          "ex_g": {
+            "status": "BLOCKED",
+            "market": "2.5_UST",
+            "probability": null,
+            "issues": [
+              "team_strength:missing",
+              "match_conditions:missing",
+              "external_factors:missing",
+              "calibration:uncertified"
+            ],
+            "calibrator_id": null
+          }
+        },
+        "KG_VAR": {
+          "status": "BLOCKED",
+          "weighted_score": null,
+          "contributions": {},
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing"
+          ],
+          "weights": {
+            "team_strength": 0.5,
+            "match_conditions": 0.3,
+            "external_factors": 0.2
+          },
+          "calibrated_probability": null,
+          "ex_final_allowed": false,
+          "ex_g": {
+            "status": "BLOCKED",
+            "market": "KG_VAR",
+            "probability": null,
+            "issues": [
+              "team_strength:missing",
+              "match_conditions:missing",
+              "external_factors:missing",
+              "calibration:uncertified"
+            ],
+            "calibrator_id": null
+          }
+        },
+        "MS1": {
+          "status": "BLOCKED",
+          "weighted_score": null,
+          "contributions": {},
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing"
+          ],
+          "weights": {
+            "team_strength": 0.5,
+            "match_conditions": 0.3,
+            "external_factors": 0.2
+          },
+          "calibrated_probability": null,
+          "ex_final_allowed": false,
+          "ex_g": {
+            "status": "BLOCKED",
+            "market": "MS1",
+            "probability": null,
+            "issues": [
+              "team_strength:missing",
+              "match_conditions:missing",
+              "external_factors:missing",
+              "calibration:uncertified"
+            ],
+            "calibrator_id": null
+          }
+        },
+        "MS2": {
+          "status": "BLOCKED",
+          "weighted_score": null,
+          "contributions": {},
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing"
+          ],
+          "weights": {
+            "team_strength": 0.5,
+            "match_conditions": 0.3,
+            "external_factors": 0.2
+          },
+          "calibrated_probability": null,
+          "ex_final_allowed": false,
+          "ex_g": {
+            "status": "BLOCKED",
+            "market": "MS2",
+            "probability": null,
+            "issues": [
+              "team_strength:missing",
+              "match_conditions:missing",
+              "external_factors:missing",
+              "calibration:uncertified"
+            ],
+            "calibrator_id": null
+          }
+        }
+      },
+      "pup": {
+        "status": "NOT_REQUESTED",
+        "issues": [
+          "2.5_UST:calibrated_probability_missing",
+          "KG_VAR:calibrated_probability_missing",
+          "MS1:calibrated_probability_missing",
+          "MS2:calibrated_probability_missing"
+        ],
+        "markets_checked": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "pup_allowed": false,
+        "ex_final_allowed": false
+      },
+      "evidence_complete": false,
+      "pup_allowed": false,
+      "ex_final_allowed": false,
+      "reason": "PUP requires independently calibrated market probabilities; evidence weights alone are not probabilities"
+    },
+    "market_values": {
+      "2.5_UST": {
+        "odds_lock": {
+          "status": "VERIFIED_INPUT",
+          "issues": [],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": 0.5454545454545454,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability"
+        ],
+        "ex_d": null,
+        "observed_quotes": [
+          {
+            "market": "2.5_UST",
+            "bookmaker": "DraftKings",
+            "american_odds": "-120",
+            "decimal_odds": 1.8333333333333335,
+            "observed_at": "2026-12-08T06:10:14.918185+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "sha256": "2400874799767c56c57ef157f2ff5dc6f1af9a482ca5880a54ddfe84acee76dc",
+            "odds_gate": "NO_FINAL"
+          }
+        ]
+      },
+      "KG_VAR": {
+        "odds_lock": {
+          "status": "BLOCKED",
+          "issues": [
+            "odds:missing"
+          ],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": null,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability",
+          "verified_market_quote"
+        ],
+        "ex_d": null,
+        "observed_quotes": []
+      },
+      "MS1": {
+        "odds_lock": {
+          "status": "VERIFIED_INPUT",
+          "issues": [],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": 0.5121951219512195,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability"
+        ],
+        "ex_d": null,
+        "observed_quotes": [
+          {
+            "market": "MS1",
+            "bookmaker": "DraftKings",
+            "american_odds": "-105",
+            "decimal_odds": 1.9523809523809523,
+            "observed_at": "2026-12-08T06:10:14.918185+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "sha256": "2400874799767c56c57ef157f2ff5dc6f1af9a482ca5880a54ddfe84acee76dc",
+            "odds_gate": "NO_FINAL"
+          }
+        ]
+      },
+      "MS2": {
+        "odds_lock": {
+          "status": "VERIFIED_INPUT",
+          "issues": [],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": 0.273972602739726,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability"
+        ],
+        "ex_d": null,
+        "observed_quotes": [
+          {
+            "market": "MS2",
+            "bookmaker": "DraftKings",
+            "american_odds": "+265",
+            "decimal_odds": 3.65,
+            "observed_at": "2026-12-08T06:10:14.918185+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "sha256": "2400874799767c56c57ef157f2ff5dc6f1af9a482ca5880a54ddfe84acee76dc",
+            "odds_gate": "NO_FINAL"
+          }
+        ]
+      }
+    },
+    "observed_inputs": {
+      "venue_observed": true,
+      "quote_payload_observed": true,
+      "roster_payload_observed": true,
+      "workload": {
+        "home": {
+          "completed_match_count_14d_archived": null,
+          "rest_hours_since_archived_full_time_capped_at_336": null,
+          "validated_minutes_proxy_available": false,
+          "source_recent_schedule": {
+            "matches_shown": [
+              {
+                "event_id": "401885031",
+                "kickoff_at": "2026-12-04T17:30Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "2506",
+                  "away": "7017"
+                }
+              },
+              {
+                "event_id": "401885040",
+                "kickoff_at": "2026-11-29T12:30Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "3070",
+                  "away": "2506"
+                }
+              },
+              {
+                "event_id": "401885049",
+                "kickoff_at": "2026-11-20T17:30Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "2506",
+                  "away": "10382"
+                }
+              },
+              {
+                "event_id": "401933782",
+                "kickoff_at": "2026-11-12T12:00Z",
+                "competition": "2026 Club Friendly",
+                "teams": {
+                  "home": "2506",
+                  "away": "6302"
+                }
+              },
+              {
+                "event_id": "401885060",
+                "kickoff_at": "2026-11-07T12:00Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "7884",
+                  "away": "2506"
+                }
+              }
+            ],
+            "observed_matches_previous_14_days": 2,
+            "hours_since_last_observed_kickoff": 168.0
+          },
+          "completion_observations": [],
+          "observed_european_matches_14d": 0,
+          "important_absences": "NO_REVIEWED_EVIDENCE",
+          "rotation": "NO_REVIEWED_EVIDENCE"
+        },
+        "away": {
+          "completed_match_count_14d_archived": null,
+          "rest_hours_since_archived_full_time_capped_at_336": null,
+          "validated_minutes_proxy_available": false,
+          "source_recent_schedule": {
+            "matches_shown": [
+              {
+                "event_id": "401885034",
+                "kickoff_at": "2026-12-05T12:00Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "130",
+                  "away": "3070"
+                }
+              },
+              {
+                "event_id": "401932917",
+                "kickoff_at": "2026-12-02T17:00Z",
+                "competition": "2026-27 German Cup",
+                "teams": {
+                  "home": "130",
+                  "away": "126"
+                }
+              },
+              {
+                "event_id": "401885043",
+                "kickoff_at": "2026-11-28T12:00Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "7884",
+                  "away": "130"
+                }
+              },
+              {
+                "event_id": "401885052",
+                "kickoff_at": "2026-11-22T12:30Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "130",
+                  "away": "7017"
+                }
+              },
+              {
+                "event_id": "401885057",
+                "kickoff_at": "2026-11-07T12:00Z",
+                "competition": "2026-27 German 2. Bundesliga",
+                "teams": {
+                  "home": "7013",
+                  "away": "130"
+                }
+              }
+            ],
+            "observed_matches_previous_14_days": 3,
+            "hours_since_last_observed_kickoff": 149.5
+          },
+          "completion_observations": [],
+          "observed_european_matches_14d": 0,
+          "important_absences": "NO_REVIEWED_EVIDENCE",
+          "rotation": "NO_REVIEWED_EVIDENCE"
+        }
+      },
+      "summary_source": {
+        "retrieved_at": "2026-12-08T06:10:16.408651+00:00",
+        "sha256": "4c92daf436cb3c8f59ae5353b9fbd029664421f15eee53f2e7d5756e9536ad52",
+        "size": 154743,
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885025"
+      },
+      "provider_weather_observed": false,
+      "confirmed_lineup_required": false,
+      "individual_international_break_required": false,
+      "recent_schedule_issue": null,
+      "odds_source_attempts": [
+        {
+          "payload": "board",
+          "requested_markets": [
+            "2.5_UST",
+            "KG_VAR",
+            "MS1",
+            "MS2"
+          ],
+          "found_markets": [
+            "2.5_UST",
+            "MS1",
+            "MS2"
+          ],
+          "unresolved": {
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o2.5"
+          ],
+          "observed_opening_total_lines": [
+            "o2.5"
+          ],
+          "exact_catalog_markets": [
+            "2.5_UST",
+            "MS1",
+            "MS2"
+          ],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+          "observed_at": "2026-12-08T06:10:14.918185+00:00"
+        },
+        {
+          "payload": "summary.odds",
+          "requested_markets": [
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o2.5"
+          ],
+          "observed_opening_total_lines": [
+            "o2.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885025",
+          "observed_at": "2026-12-08T06:10:16.408651+00:00"
+        },
+        {
+          "payload": "summary.pickcenter",
+          "requested_markets": [
+            "KG_VAR"
+          ],
+          "found_markets": [],
+          "unresolved": {
+            "KG_VAR": "NO_VALID_EXACT_MARKET"
+          },
+          "observed_total_lines": [
+            "o2.5"
+          ],
+          "observed_opening_total_lines": [
+            "o2.5"
+          ],
+          "exact_catalog_markets": [],
+          "research_only_quotes": [],
+          "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885025",
+          "observed_at": "2026-12-08T06:10:16.408651+00:00"
+        }
+      ],
+      "prematch_weather_forecast": null,
+      "dated_domestic_scores": {}
+    },
+    "component_research": {
+      "2.5_UST": {
+        "components": {
+          "team_strength": {
+            "score": null,
+            "weight": 0.5,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "match_conditions": {
+            "score": null,
+            "weight": 0.3,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "external_factors": {
+            "score": null,
+            "weight": 0.2,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          }
+        },
+        "weighted_research_score": null
+      },
+      "KG_VAR": {
+        "components": {
+          "team_strength": {
+            "score": null,
+            "weight": 0.5,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "match_conditions": {
+            "score": null,
+            "weight": 0.3,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "external_factors": {
+            "score": null,
+            "weight": 0.2,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          }
+        },
+        "weighted_research_score": null
+      },
+      "MS1": {
+        "components": {
+          "team_strength": {
+            "score": null,
+            "weight": 0.5,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "match_conditions": {
+            "score": null,
+            "weight": 0.3,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "external_factors": {
+            "score": null,
+            "weight": 0.2,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          }
+        },
+        "weighted_research_score": null
+      },
+      "MS2": {
+        "components": {
+          "team_strength": {
+            "score": null,
+            "weight": 0.5,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "match_conditions": {
+            "score": null,
+            "weight": 0.3,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          },
+          "external_factors": {
+            "score": null,
+            "weight": 0.2,
+            "status": "MISSING_INPUTS_OR_MODEL"
+          }
+        },
+        "weighted_research_score": null
+      }
+    },
+    "ex_final_status": "BLOCKED_PENDING_REQUIRED_EVIDENCE",
+    "final_markets": [],
+    "live_evidence_window": false,
+    "live_evidence_starts_at": "2026-12-09T17:30:00+00:00",
+    "tur2": null,
+    "auto_control": {
+      "status": "BLOCKED",
+      "issues": [
+        "tur2:recompute_mismatch",
+        "historical_samples:incomplete",
+        "market_baselines:missing",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "snapshot_sha256": "f543e1e50d4002f2e0a845997f1330b1d189bf86f10aa6cdf750e5ad0e41ee98",
+      "ex_g": {
+        "status": "BLOCKED",
+        "market": null,
+        "probability": null,
+        "issues": [
+          "team_strength:missing",
+          "match_conditions:missing",
+          "external_factors:missing",
+          "calibration:uncertified"
+        ],
+        "calibrator_id": null
+      },
+      "ex_final_allowed": false
+    },
+    "auto_control_by_market": {
+      "2.5_UST": {
+        "status": "BLOCKED",
+        "issues": [
+          "tur2:recompute_mismatch",
+          "historical_samples:incomplete",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "fixture_sources:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "43687b8ad0c2904b9707277c19ef41c48b38c65eb15046f08a76be685853ce0d",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "2.5_UST",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "KG_VAR": {
+        "status": "BLOCKED",
+        "issues": [
+          "tur2:recompute_mismatch",
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "fixture_sources:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "1bdc05f6590cc50b71e99d5b301d5b55d81b296fc43f9234ac35f9923e36e6a3",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "KG_VAR",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "MS1": {
+        "status": "BLOCKED",
+        "issues": [
+          "tur2:recompute_mismatch",
+          "historical_samples:incomplete",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "fixture_sources:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "2c7f359074b293f07c1f9c4d80342a0dab33a0a53a037a5fed449ee1793b127b",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS1",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      },
+      "MS2": {
+        "status": "BLOCKED",
+        "issues": [
+          "tur2:recompute_mismatch",
+          "historical_samples:incomplete",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "fixture_sources:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "snapshot_sha256": "b4b2b1a209380cd2599a4619e3d2c1dc37ef624fc5f01c0978298b03c9f29f82",
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS2",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        },
+        "ex_final_allowed": false
+      }
+    },
+    "fixture_evidence": {
+      "status": "UNVERIFIED",
+      "scope": "FIXTURE_IDENTITY_ONLY",
+      "sources": []
+    },
+    "ingestion_acceptance": null,
+    "context_acceptance": null,
+    "calibration_cohort": null,
+    "ex_final_allowed": false
+  }
+]

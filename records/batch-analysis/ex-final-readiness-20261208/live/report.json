@@ -1,0 +1,1987 @@
+{
+  "mode": "run",
+  "audit_started_trt": "2026-12-08T09:19:58.162302+03:00",
+  "leagues": [
+    "de.2"
+  ],
+  "trt_dates": [
+    "2026-12-08",
+    "2026-12-12"
+  ],
+  "fixtures": 2,
+  "markets": 8,
+  "decisions": {
+    "BLOCKED": 8
+  },
+  "blockers": {
+    "tur2:recompute_mismatch": 8,
+    "historical_samples:incomplete": 8,
+    "odds_lock:blocked": 3,
+    "market_baselines:missing": 8,
+    "ingestion:blocked": 8,
+    "second_source:unverified": 8,
+    "fixture_sources:unverified": 8,
+    "live_evidence:48h_pending": 8,
+    "exg:uncalibrated": 8,
+    "context:unverified": 8
+  },
+  "archive_form_queue": {},
+  "daily_form_evidence": [
+    {
+      "incremental_review_counts": {
+        "reused": 0,
+        "newly_accepted": 0,
+        "reexamined": 0,
+        "awaiting_external": 0
+      },
+      "research_form_admission_B": {
+        "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+        "protocol": "88b6c7d8",
+        "common_matches": 0,
+        "B_only_matches": 0
+      },
+      "unique_form_events": 0,
+      "form_window_uses": 0,
+      "accepted_independent_events": 0,
+      "missing_bilateral_context_by_league": {},
+      "context_gaps_by_fixture": {},
+      "events": [],
+      "reviewed_source_failures": []
+    },
+    {
+      "incremental_review_counts": {
+        "reused": 0,
+        "newly_accepted": 0,
+        "reexamined": 0,
+        "awaiting_external": 0
+      },
+      "research_form_admission_B": {
+        "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+        "protocol": "88b6c7d8",
+        "common_matches": 0,
+        "B_only_matches": 0
+      },
+      "unique_form_events": 0,
+      "form_window_uses": 0,
+      "accepted_independent_events": 0,
+      "missing_bilateral_context_by_league": {},
+      "context_gaps_by_fixture": {},
+      "events": [],
+      "reviewed_source_failures": []
+    },
+    {
+      "incremental_review_counts": {
+        "reused": 0,
+        "newly_accepted": 0,
+        "reexamined": 0,
+        "awaiting_external": 0
+      },
+      "research_form_admission_B": {
+        "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+        "protocol": "88b6c7d8",
+        "common_matches": 0,
+        "B_only_matches": 0
+      },
+      "unique_form_events": 0,
+      "form_window_uses": 0,
+      "accepted_independent_events": 0,
+      "missing_bilateral_context_by_league": {},
+      "context_gaps_by_fixture": {},
+      "events": [],
+      "reviewed_source_failures": []
+    },
+    {
+      "incremental_review_counts": {
+        "reused": 0,
+        "newly_accepted": 0,
+        "reexamined": 0,
+        "awaiting_external": 0
+      },
+      "research_form_admission_B": {
+        "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+        "protocol": "88b6c7d8",
+        "common_matches": 0,
+        "B_only_matches": 0
+      },
+      "unique_form_events": 0,
+      "form_window_uses": 0,
+      "accepted_independent_events": 0,
+      "missing_bilateral_context_by_league": {},
+      "context_gaps_by_fixture": {},
+      "events": [],
+      "reviewed_source_failures": []
+    },
+    {
+      "incremental_review_counts": {
+        "reused": 0,
+        "newly_accepted": 0,
+        "reexamined": 0,
+        "awaiting_external": 0
+      },
+      "research_form_admission_B": {
+        "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+        "protocol": "88b6c7d8",
+        "common_matches": 0,
+        "B_only_matches": 0
+      },
+      "unique_form_events": 0,
+      "form_window_uses": 0,
+      "accepted_independent_events": 0,
+      "missing_bilateral_context_by_league": {
+        "de.2": 2
+      },
+      "context_gaps_by_fixture": {
+        "401885024": {
+          "status": "BLOCKED",
+          "required_review": [
+            "important_absences",
+            "rotation",
+            "published_at",
+            "retrieved_at"
+          ],
+          "teams": {
+            "home": "10382",
+            "away": "269"
+          },
+          "missing_timed_workload_sides": [
+            "home",
+            "away"
+          ]
+        },
+        "401885025": {
+          "status": "BLOCKED",
+          "required_review": [
+            "important_absences",
+            "rotation",
+            "published_at",
+            "retrieved_at"
+          ],
+          "teams": {
+            "home": "2506",
+            "away": "130"
+          },
+          "missing_timed_workload_sides": [
+            "home",
+            "away"
+          ]
+        }
+      },
+      "events": [],
+      "reviewed_source_failures": []
+    },
+    {
+      "incremental_review_counts": {
+        "reused": 0,
+        "newly_accepted": 0,
+        "reexamined": 0,
+        "awaiting_external": 0
+      },
+      "research_form_admission_B": {
+        "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+        "protocol": "88b6c7d8",
+        "common_matches": 0,
+        "B_only_matches": 0
+      },
+      "unique_form_events": 0,
+      "form_window_uses": 0,
+      "accepted_independent_events": 0,
+      "missing_bilateral_context_by_league": {},
+      "context_gaps_by_fixture": {},
+      "events": [],
+      "reviewed_source_failures": []
+    }
+  ],
+  "market_rows": [
+    {
+      "event": "401885024",
+      "league": "de.2",
+      "fixture": {
+        "event_id": "401885024",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "1. FC Magdeburg",
+        "away": "1. FC Nürnberg",
+        "team_ids": {
+          "home": "10382",
+          "away": "269"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+      },
+      "market": "2.5_UST",
+      "cutoff_trt": "2026-12-08T09:19:59.557583+03:00",
+      "kickoff_trt": "2026-12-11T20:30:00+03:00",
+      "live_opens_trt": "2026-12-09T20:30:00+03:00",
+      "official_fixture_gate": "UNVERIFIED",
+      "production_decision": "BLOCKED",
+      "production_score": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "production_issues": [
+        "tur2:recompute_mismatch",
+        "historical_samples:incomplete",
+        "odds_lock:blocked",
+        "market_baselines:missing",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "decision": {
+        "status": "BLOCKED",
+        "weighted_score": null,
+        "contributions": {},
+        "issues": [
+          "team_strength:missing",
+          "match_conditions:missing",
+          "external_factors:missing"
+        ],
+        "weights": {
+          "team_strength": 0.5,
+          "match_conditions": 0.3,
+          "external_factors": 0.2
+        },
+        "calibrated_probability": null,
+        "ex_final_allowed": false,
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "2.5_UST",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        }
+      },
+      "market_values": {
+        "odds_lock": {
+          "status": "BLOCKED",
+          "issues": [
+            "odds:missing"
+          ],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": null,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability",
+          "verified_market_quote"
+        ],
+        "ex_d": null,
+        "observed_quotes": []
+      },
+      "performance_v1": null,
+      "saha5": null
+    },
+    {
+      "event": "401885024",
+      "league": "de.2",
+      "fixture": {
+        "event_id": "401885024",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "1. FC Magdeburg",
+        "away": "1. FC Nürnberg",
+        "team_ids": {
+          "home": "10382",
+          "away": "269"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+      },
+      "market": "KG_VAR",
+      "cutoff_trt": "2026-12-08T09:19:59.557583+03:00",
+      "kickoff_trt": "2026-12-11T20:30:00+03:00",
+      "live_opens_trt": "2026-12-09T20:30:00+03:00",
+      "official_fixture_gate": "UNVERIFIED",
+      "production_decision": "BLOCKED",
+      "production_score": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "production_issues": [
+        "tur2:recompute_mismatch",
+        "historical_samples:incomplete",
+        "odds_lock:blocked",
+        "market_baselines:missing",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "decision": {
+        "status": "BLOCKED",
+        "weighted_score": null,
+        "contributions": {},
+        "issues": [
+          "team_strength:missing",
+          "match_conditions:missing",
+          "external_factors:missing"
+        ],
+        "weights": {
+          "team_strength": 0.5,
+          "match_conditions": 0.3,
+          "external_factors": 0.2
+        },
+        "calibrated_probability": null,
+        "ex_final_allowed": false,
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "KG_VAR",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        }
+      },
+      "market_values": {
+        "odds_lock": {
+          "status": "BLOCKED",
+          "issues": [
+            "odds:missing"
+          ],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": null,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability",
+          "verified_market_quote"
+        ],
+        "ex_d": null,
+        "observed_quotes": []
+      },
+      "performance_v1": null,
+      "saha5": null
+    },
+    {
+      "event": "401885024",
+      "league": "de.2",
+      "fixture": {
+        "event_id": "401885024",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "1. FC Magdeburg",
+        "away": "1. FC Nürnberg",
+        "team_ids": {
+          "home": "10382",
+          "away": "269"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+      },
+      "market": "MS1",
+      "cutoff_trt": "2026-12-08T09:19:59.557583+03:00",
+      "kickoff_trt": "2026-12-11T20:30:00+03:00",
+      "live_opens_trt": "2026-12-09T20:30:00+03:00",
+      "official_fixture_gate": "UNVERIFIED",
+      "production_decision": "BLOCKED",
+      "production_score": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "production_issues": [
+        "tur2:recompute_mismatch",
+        "historical_samples:incomplete",
+        "market_baselines:missing",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "decision": {
+        "status": "BLOCKED",
+        "weighted_score": null,
+        "contributions": {},
+        "issues": [
+          "team_strength:missing",
+          "match_conditions:missing",
+          "external_factors:missing"
+        ],
+        "weights": {
+          "team_strength": 0.5,
+          "match_conditions": 0.3,
+          "external_factors": 0.2
+        },
+        "calibrated_probability": null,
+        "ex_final_allowed": false,
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS1",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        }
+      },
+      "market_values": {
+        "odds_lock": {
+          "status": "VERIFIED_INPUT",
+          "issues": [],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": 0.5121951219512195,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability"
+        ],
+        "ex_d": null,
+        "observed_quotes": [
+          {
+            "market": "MS1",
+            "bookmaker": "DraftKings",
+            "american_odds": "-105",
+            "decimal_odds": 1.9523809523809523,
+            "observed_at": "2026-12-08T06:10:14.918185+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "sha256": "2400874799767c56c57ef157f2ff5dc6f1af9a482ca5880a54ddfe84acee76dc",
+            "odds_gate": "NO_FINAL"
+          }
+        ]
+      },
+      "performance_v1": null,
+      "saha5": null
+    },
+    {
+      "event": "401885024",
+      "league": "de.2",
+      "fixture": {
+        "event_id": "401885024",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "1. FC Magdeburg",
+        "away": "1. FC Nürnberg",
+        "team_ids": {
+          "home": "10382",
+          "away": "269"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+      },
+      "market": "MS2",
+      "cutoff_trt": "2026-12-08T09:19:59.557583+03:00",
+      "kickoff_trt": "2026-12-11T20:30:00+03:00",
+      "live_opens_trt": "2026-12-09T20:30:00+03:00",
+      "official_fixture_gate": "UNVERIFIED",
+      "production_decision": "BLOCKED",
+      "production_score": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "production_issues": [
+        "tur2:recompute_mismatch",
+        "historical_samples:incomplete",
+        "market_baselines:missing",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "decision": {
+        "status": "BLOCKED",
+        "weighted_score": null,
+        "contributions": {},
+        "issues": [
+          "team_strength:missing",
+          "match_conditions:missing",
+          "external_factors:missing"
+        ],
+        "weights": {
+          "team_strength": 0.5,
+          "match_conditions": 0.3,
+          "external_factors": 0.2
+        },
+        "calibrated_probability": null,
+        "ex_final_allowed": false,
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS2",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        }
+      },
+      "market_values": {
+        "odds_lock": {
+          "status": "VERIFIED_INPUT",
+          "issues": [],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": 0.29850746268656714,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability"
+        ],
+        "ex_d": null,
+        "observed_quotes": [
+          {
+            "market": "MS2",
+            "bookmaker": "DraftKings",
+            "american_odds": "+235",
+            "decimal_odds": 3.35,
+            "observed_at": "2026-12-08T06:10:14.918185+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "sha256": "2400874799767c56c57ef157f2ff5dc6f1af9a482ca5880a54ddfe84acee76dc",
+            "odds_gate": "NO_FINAL"
+          }
+        ]
+      },
+      "performance_v1": null,
+      "saha5": null
+    },
+    {
+      "event": "401885025",
+      "league": "de.2",
+      "fixture": {
+        "event_id": "401885025",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "Arminia Bielefeld",
+        "away": "Kaiserslautern",
+        "team_ids": {
+          "home": "2506",
+          "away": "130"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+      },
+      "market": "2.5_UST",
+      "cutoff_trt": "2026-12-08T09:19:59.557583+03:00",
+      "kickoff_trt": "2026-12-11T20:30:00+03:00",
+      "live_opens_trt": "2026-12-09T20:30:00+03:00",
+      "official_fixture_gate": "UNVERIFIED",
+      "production_decision": "BLOCKED",
+      "production_score": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "production_issues": [
+        "tur2:recompute_mismatch",
+        "historical_samples:incomplete",
+        "market_baselines:missing",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "decision": {
+        "status": "BLOCKED",
+        "weighted_score": null,
+        "contributions": {},
+        "issues": [
+          "team_strength:missing",
+          "match_conditions:missing",
+          "external_factors:missing"
+        ],
+        "weights": {
+          "team_strength": 0.5,
+          "match_conditions": 0.3,
+          "external_factors": 0.2
+        },
+        "calibrated_probability": null,
+        "ex_final_allowed": false,
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "2.5_UST",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        }
+      },
+      "market_values": {
+        "odds_lock": {
+          "status": "VERIFIED_INPUT",
+          "issues": [],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": 0.5454545454545454,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability"
+        ],
+        "ex_d": null,
+        "observed_quotes": [
+          {
+            "market": "2.5_UST",
+            "bookmaker": "DraftKings",
+            "american_odds": "-120",
+            "decimal_odds": 1.8333333333333335,
+            "observed_at": "2026-12-08T06:10:14.918185+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "sha256": "2400874799767c56c57ef157f2ff5dc6f1af9a482ca5880a54ddfe84acee76dc",
+            "odds_gate": "NO_FINAL"
+          }
+        ]
+      },
+      "performance_v1": null,
+      "saha5": null
+    },
+    {
+      "event": "401885025",
+      "league": "de.2",
+      "fixture": {
+        "event_id": "401885025",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "Arminia Bielefeld",
+        "away": "Kaiserslautern",
+        "team_ids": {
+          "home": "2506",
+          "away": "130"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+      },
+      "market": "KG_VAR",
+      "cutoff_trt": "2026-12-08T09:19:59.557583+03:00",
+      "kickoff_trt": "2026-12-11T20:30:00+03:00",
+      "live_opens_trt": "2026-12-09T20:30:00+03:00",
+      "official_fixture_gate": "UNVERIFIED",
+      "production_decision": "BLOCKED",
+      "production_score": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "production_issues": [
+        "tur2:recompute_mismatch",
+        "historical_samples:incomplete",
+        "odds_lock:blocked",
+        "market_baselines:missing",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "decision": {
+        "status": "BLOCKED",
+        "weighted_score": null,
+        "contributions": {},
+        "issues": [
+          "team_strength:missing",
+          "match_conditions:missing",
+          "external_factors:missing"
+        ],
+        "weights": {
+          "team_strength": 0.5,
+          "match_conditions": 0.3,
+          "external_factors": 0.2
+        },
+        "calibrated_probability": null,
+        "ex_final_allowed": false,
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "KG_VAR",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        }
+      },
+      "market_values": {
+        "odds_lock": {
+          "status": "BLOCKED",
+          "issues": [
+            "odds:missing"
+          ],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": null,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability",
+          "verified_market_quote"
+        ],
+        "ex_d": null,
+        "observed_quotes": []
+      },
+      "performance_v1": null,
+      "saha5": null
+    },
+    {
+      "event": "401885025",
+      "league": "de.2",
+      "fixture": {
+        "event_id": "401885025",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "Arminia Bielefeld",
+        "away": "Kaiserslautern",
+        "team_ids": {
+          "home": "2506",
+          "away": "130"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+      },
+      "market": "MS1",
+      "cutoff_trt": "2026-12-08T09:19:59.557583+03:00",
+      "kickoff_trt": "2026-12-11T20:30:00+03:00",
+      "live_opens_trt": "2026-12-09T20:30:00+03:00",
+      "official_fixture_gate": "UNVERIFIED",
+      "production_decision": "BLOCKED",
+      "production_score": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "production_issues": [
+        "tur2:recompute_mismatch",
+        "historical_samples:incomplete",
+        "market_baselines:missing",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "decision": {
+        "status": "BLOCKED",
+        "weighted_score": null,
+        "contributions": {},
+        "issues": [
+          "team_strength:missing",
+          "match_conditions:missing",
+          "external_factors:missing"
+        ],
+        "weights": {
+          "team_strength": 0.5,
+          "match_conditions": 0.3,
+          "external_factors": 0.2
+        },
+        "calibrated_probability": null,
+        "ex_final_allowed": false,
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS1",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        }
+      },
+      "market_values": {
+        "odds_lock": {
+          "status": "VERIFIED_INPUT",
+          "issues": [],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": 0.5121951219512195,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability"
+        ],
+        "ex_d": null,
+        "observed_quotes": [
+          {
+            "market": "MS1",
+            "bookmaker": "DraftKings",
+            "american_odds": "-105",
+            "decimal_odds": 1.9523809523809523,
+            "observed_at": "2026-12-08T06:10:14.918185+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "sha256": "2400874799767c56c57ef157f2ff5dc6f1af9a482ca5880a54ddfe84acee76dc",
+            "odds_gate": "NO_FINAL"
+          }
+        ]
+      },
+      "performance_v1": null,
+      "saha5": null
+    },
+    {
+      "event": "401885025",
+      "league": "de.2",
+      "fixture": {
+        "event_id": "401885025",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "Arminia Bielefeld",
+        "away": "Kaiserslautern",
+        "team_ids": {
+          "home": "2506",
+          "away": "130"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+      },
+      "market": "MS2",
+      "cutoff_trt": "2026-12-08T09:19:59.557583+03:00",
+      "kickoff_trt": "2026-12-11T20:30:00+03:00",
+      "live_opens_trt": "2026-12-09T20:30:00+03:00",
+      "official_fixture_gate": "UNVERIFIED",
+      "production_decision": "BLOCKED",
+      "production_score": {
+        "status": "BLOCKED",
+        "weighted_score": null
+      },
+      "production_issues": [
+        "tur2:recompute_mismatch",
+        "historical_samples:incomplete",
+        "market_baselines:missing",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "fixture_sources:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "decision": {
+        "status": "BLOCKED",
+        "weighted_score": null,
+        "contributions": {},
+        "issues": [
+          "team_strength:missing",
+          "match_conditions:missing",
+          "external_factors:missing"
+        ],
+        "weights": {
+          "team_strength": 0.5,
+          "match_conditions": 0.3,
+          "external_factors": 0.2
+        },
+        "calibrated_probability": null,
+        "ex_final_allowed": false,
+        "ex_g": {
+          "status": "BLOCKED",
+          "market": "MS2",
+          "probability": null,
+          "issues": [
+            "team_strength:missing",
+            "match_conditions:missing",
+            "external_factors:missing",
+            "calibration:uncertified"
+          ],
+          "calibrator_id": null
+        }
+      },
+      "market_values": {
+        "odds_lock": {
+          "status": "VERIFIED_INPUT",
+          "issues": [],
+          "decision": "NO_FINAL",
+          "ex_final_allowed": false
+        },
+        "bookmaker_implied_probability": 0.273972602739726,
+        "ex_d_required_inputs": [
+          "certified_ex_g_probability"
+        ],
+        "ex_d": null,
+        "observed_quotes": [
+          {
+            "market": "MS2",
+            "bookmaker": "DraftKings",
+            "american_odds": "+265",
+            "decimal_odds": 3.65,
+            "observed_at": "2026-12-08T06:10:14.918185+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "sha256": "2400874799767c56c57ef157f2ff5dc6f1af9a482ca5880a54ddfe84acee76dc",
+            "odds_gate": "NO_FINAL"
+          }
+        ]
+      },
+      "performance_v1": null,
+      "saha5": null
+    }
+  ],
+  "errors": [],
+  "daily_runs": [
+    {
+      "forecasts": 0,
+      "historical_matches": 6820,
+      "supplemental_scoreboard_records": 0,
+      "reused_verified_outcomes": 0,
+      "rolling_scoreboard_matches": 0,
+      "skipped": [],
+      "daily_fixture_records": 0,
+      "historical_sample_gaps": [],
+      "paired_model_gaps": [],
+      "archived_independent_results": 0,
+      "form_evidence_batch": {
+        "incremental_review_counts": {
+          "reused": 0,
+          "newly_accepted": 0,
+          "reexamined": 0,
+          "awaiting_external": 0
+        },
+        "research_form_admission_B": {
+          "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+          "protocol": "88b6c7d8",
+          "common_matches": 0,
+          "B_only_matches": 0
+        },
+        "unique_form_events": 0,
+        "form_window_uses": 0,
+        "accepted_independent_events": 0,
+        "missing_bilateral_context_by_league": {},
+        "reviewed_source_failures": []
+      },
+      "fixtures_with_independent_performance_samples": 0,
+      "fixtures_with_timed_workload_both_sides": 0,
+      "domestic_source_coverage": [],
+      "domestic_baselines": 0,
+      "daily_research_covered": 0,
+      "final_markets": 0,
+      "market_blockers": {},
+      "historical_events_quarantined": [],
+      "weather_sources_observed": 0,
+      "weather_errors": {},
+      "capture_source_errors": [],
+      "cup_source_errors": {},
+      "cup_team_history_sources": [],
+      "cup_team_history_errors": [],
+      "capture_cache_hits": 1,
+      "capture_network_requests": 0,
+      "alternate_fixtures": {},
+      "alternate_calendar_issues": {},
+      "generated_at": "2026-12-08T06:19:58.261710+00:00",
+      "production_allowed": false,
+      "ex_final_allowed": false,
+      "utc_date": "2026-12-07",
+      "official_calendar_intake": {
+        "sources": {
+          "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f": {
+            "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "final_url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "captured_at": "2026-12-04T14:23:32.748761+00:00",
+            "sha256": "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f",
+            "league": "de.2",
+            "parsed_rows": 9
+          }
+        },
+        "errors": [],
+        "pending_candidates": {},
+        "leagues": {
+          "tr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.2": "PACKAGE_LOADED",
+          "es.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "it.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "fr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "pt.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "be.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "no.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UCL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UEL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UECL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "at.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "gr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "sk.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "cz.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "ua.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "az.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED"
+        }
+      }
+    },
+    {
+      "forecasts": 0,
+      "historical_matches": 6820,
+      "supplemental_scoreboard_records": 0,
+      "reused_verified_outcomes": 0,
+      "rolling_scoreboard_matches": 0,
+      "skipped": [],
+      "daily_fixture_records": 0,
+      "historical_sample_gaps": [],
+      "paired_model_gaps": [],
+      "archived_independent_results": 0,
+      "form_evidence_batch": {
+        "incremental_review_counts": {
+          "reused": 0,
+          "newly_accepted": 0,
+          "reexamined": 0,
+          "awaiting_external": 0
+        },
+        "research_form_admission_B": {
+          "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+          "protocol": "88b6c7d8",
+          "common_matches": 0,
+          "B_only_matches": 0
+        },
+        "unique_form_events": 0,
+        "form_window_uses": 0,
+        "accepted_independent_events": 0,
+        "missing_bilateral_context_by_league": {},
+        "reviewed_source_failures": []
+      },
+      "fixtures_with_independent_performance_samples": 0,
+      "fixtures_with_timed_workload_both_sides": 0,
+      "domestic_source_coverage": [],
+      "domestic_baselines": 0,
+      "daily_research_covered": 0,
+      "final_markets": 0,
+      "market_blockers": {},
+      "historical_events_quarantined": [],
+      "weather_sources_observed": 0,
+      "weather_errors": {},
+      "capture_source_errors": [],
+      "cup_source_errors": {},
+      "cup_team_history_sources": [],
+      "cup_team_history_errors": [],
+      "capture_cache_hits": 1,
+      "capture_network_requests": 0,
+      "alternate_fixtures": {},
+      "alternate_calendar_issues": {},
+      "generated_at": "2026-12-08T06:19:58.669786+00:00",
+      "production_allowed": false,
+      "ex_final_allowed": false,
+      "utc_date": "2026-12-08",
+      "official_calendar_intake": {
+        "sources": {
+          "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f": {
+            "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "final_url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "captured_at": "2026-12-04T14:23:32.748761+00:00",
+            "sha256": "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f",
+            "league": "de.2",
+            "parsed_rows": 9
+          }
+        },
+        "errors": [],
+        "pending_candidates": {},
+        "leagues": {
+          "tr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.2": "PACKAGE_LOADED",
+          "es.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "it.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "fr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "pt.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "be.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "no.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UCL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UEL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UECL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "at.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "gr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "sk.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "cz.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "ua.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "az.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED"
+        }
+      }
+    },
+    {
+      "forecasts": 0,
+      "historical_matches": 6820,
+      "supplemental_scoreboard_records": 0,
+      "reused_verified_outcomes": 0,
+      "rolling_scoreboard_matches": 0,
+      "skipped": [],
+      "daily_fixture_records": 0,
+      "historical_sample_gaps": [],
+      "paired_model_gaps": [],
+      "archived_independent_results": 0,
+      "form_evidence_batch": {
+        "incremental_review_counts": {
+          "reused": 0,
+          "newly_accepted": 0,
+          "reexamined": 0,
+          "awaiting_external": 0
+        },
+        "research_form_admission_B": {
+          "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+          "protocol": "88b6c7d8",
+          "common_matches": 0,
+          "B_only_matches": 0
+        },
+        "unique_form_events": 0,
+        "form_window_uses": 0,
+        "accepted_independent_events": 0,
+        "missing_bilateral_context_by_league": {},
+        "reviewed_source_failures": []
+      },
+      "fixtures_with_independent_performance_samples": 0,
+      "fixtures_with_timed_workload_both_sides": 0,
+      "domestic_source_coverage": [],
+      "domestic_baselines": 0,
+      "daily_research_covered": 0,
+      "final_markets": 0,
+      "market_blockers": {},
+      "historical_events_quarantined": [],
+      "weather_sources_observed": 0,
+      "weather_errors": {},
+      "capture_source_errors": [],
+      "cup_source_errors": {},
+      "cup_team_history_sources": [],
+      "cup_team_history_errors": [],
+      "capture_cache_hits": 1,
+      "capture_network_requests": 0,
+      "alternate_fixtures": {},
+      "alternate_calendar_issues": {},
+      "generated_at": "2026-12-08T06:19:59.014929+00:00",
+      "production_allowed": false,
+      "ex_final_allowed": false,
+      "utc_date": "2026-12-09",
+      "official_calendar_intake": {
+        "sources": {
+          "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f": {
+            "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "final_url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "captured_at": "2026-12-04T14:23:32.748761+00:00",
+            "sha256": "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f",
+            "league": "de.2",
+            "parsed_rows": 9
+          }
+        },
+        "errors": [],
+        "pending_candidates": {},
+        "leagues": {
+          "tr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.2": "PACKAGE_LOADED",
+          "es.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "it.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "fr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "pt.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "be.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "no.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UCL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UEL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UECL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "at.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "gr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "sk.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "cz.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "ua.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "az.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED"
+        }
+      }
+    },
+    {
+      "forecasts": 0,
+      "historical_matches": 6820,
+      "supplemental_scoreboard_records": 0,
+      "reused_verified_outcomes": 0,
+      "rolling_scoreboard_matches": 0,
+      "skipped": [],
+      "daily_fixture_records": 0,
+      "historical_sample_gaps": [],
+      "paired_model_gaps": [],
+      "archived_independent_results": 0,
+      "form_evidence_batch": {
+        "incremental_review_counts": {
+          "reused": 0,
+          "newly_accepted": 0,
+          "reexamined": 0,
+          "awaiting_external": 0
+        },
+        "research_form_admission_B": {
+          "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+          "protocol": "88b6c7d8",
+          "common_matches": 0,
+          "B_only_matches": 0
+        },
+        "unique_form_events": 0,
+        "form_window_uses": 0,
+        "accepted_independent_events": 0,
+        "missing_bilateral_context_by_league": {},
+        "reviewed_source_failures": []
+      },
+      "fixtures_with_independent_performance_samples": 0,
+      "fixtures_with_timed_workload_both_sides": 0,
+      "domestic_source_coverage": [],
+      "domestic_baselines": 0,
+      "daily_research_covered": 0,
+      "final_markets": 0,
+      "market_blockers": {},
+      "historical_events_quarantined": [],
+      "weather_sources_observed": 0,
+      "weather_errors": {},
+      "capture_source_errors": [],
+      "cup_source_errors": {},
+      "cup_team_history_sources": [],
+      "cup_team_history_errors": [],
+      "capture_cache_hits": 1,
+      "capture_network_requests": 0,
+      "alternate_fixtures": {},
+      "alternate_calendar_issues": {},
+      "generated_at": "2026-12-08T06:19:59.243406+00:00",
+      "production_allowed": false,
+      "ex_final_allowed": false,
+      "utc_date": "2026-12-10",
+      "official_calendar_intake": {
+        "sources": {
+          "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f": {
+            "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "final_url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "captured_at": "2026-12-04T14:23:32.748761+00:00",
+            "sha256": "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f",
+            "league": "de.2",
+            "parsed_rows": 9
+          }
+        },
+        "errors": [],
+        "pending_candidates": {},
+        "leagues": {
+          "tr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.2": "PACKAGE_LOADED",
+          "es.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "it.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "fr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "pt.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "be.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "no.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UCL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UEL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UECL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "at.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "gr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "sk.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "cz.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "ua.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "az.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED"
+        }
+      }
+    },
+    {
+      "forecasts": 0,
+      "historical_matches": 6820,
+      "supplemental_scoreboard_records": 0,
+      "reused_verified_outcomes": 0,
+      "rolling_scoreboard_matches": 0,
+      "skipped": [],
+      "daily_fixture_records": 2,
+      "historical_sample_gaps": [
+        {
+          "fixture": {
+            "event_id": "401885024",
+            "date": "2026-12-11",
+            "league": "de.2",
+            "kickoff_at": "2026-12-11T17:30:00+00:00",
+            "home": "1. FC Magdeburg",
+            "away": "1. FC Nürnberg",
+            "team_ids": {
+              "home": "10382",
+              "away": "269"
+            },
+            "season": 2026,
+            "season_basis": "PROVIDER_SEASON",
+            "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+          },
+          "teams": {
+            "home": {
+              "team_id": "10382",
+              "eligible_rows": 0,
+              "current_competitions": [],
+              "archived_competitions": [],
+              "reason": "NO_CURRENT_DOMESTIC_RECORDS",
+              "team": "1. FC Magdeburg",
+              "source_errors": [],
+              "schedule_source_state": "NO_REVIEWED_BINDING"
+            },
+            "away": {
+              "team_id": "269",
+              "eligible_rows": 0,
+              "current_competitions": [],
+              "archived_competitions": [],
+              "reason": "NO_CURRENT_DOMESTIC_RECORDS",
+              "team": "1. FC Nürnberg",
+              "source_errors": [],
+              "schedule_source_state": "NO_REVIEWED_BINDING"
+            }
+          }
+        },
+        {
+          "fixture": {
+            "event_id": "401885025",
+            "date": "2026-12-11",
+            "league": "de.2",
+            "kickoff_at": "2026-12-11T17:30:00+00:00",
+            "home": "Arminia Bielefeld",
+            "away": "Kaiserslautern",
+            "team_ids": {
+              "home": "2506",
+              "away": "130"
+            },
+            "season": 2026,
+            "season_basis": "PROVIDER_SEASON",
+            "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+          },
+          "teams": {
+            "home": {
+              "team_id": "2506",
+              "eligible_rows": 0,
+              "current_competitions": [],
+              "archived_competitions": [],
+              "reason": "NO_CURRENT_DOMESTIC_RECORDS",
+              "team": "Arminia Bielefeld",
+              "source_errors": [],
+              "schedule_source_state": "NO_REVIEWED_BINDING"
+            },
+            "away": {
+              "team_id": "130",
+              "eligible_rows": 0,
+              "current_competitions": [],
+              "archived_competitions": [],
+              "reason": "NO_CURRENT_DOMESTIC_RECORDS",
+              "team": "Kaiserslautern",
+              "source_errors": [],
+              "schedule_source_state": "NO_REVIEWED_BINDING"
+            }
+          }
+        }
+      ],
+      "paired_model_gaps": [
+        {
+          "fixture": {
+            "event_id": "401885024",
+            "date": "2026-12-11",
+            "league": "de.2",
+            "kickoff_at": "2026-12-11T17:30:00+00:00",
+            "home": "1. FC Magdeburg",
+            "away": "1. FC Nürnberg",
+            "team_ids": {
+              "home": "10382",
+              "away": "269"
+            },
+            "season": 2026,
+            "season_basis": "PROVIDER_SEASON",
+            "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+          },
+          "teams": {
+            "home": {
+              "team_id": "10382",
+              "eligible_rows": 0,
+              "current_competitions": [],
+              "archived_competitions": [],
+              "reason": "NO_CURRENT_DOMESTIC_RECORDS",
+              "team": "1. FC Magdeburg",
+              "source_errors": [],
+              "schedule_source_state": "NO_REVIEWED_BINDING"
+            },
+            "away": {
+              "team_id": "269",
+              "eligible_rows": 0,
+              "current_competitions": [],
+              "archived_competitions": [],
+              "reason": "NO_CURRENT_DOMESTIC_RECORDS",
+              "team": "1. FC Nürnberg",
+              "source_errors": [],
+              "schedule_source_state": "NO_REVIEWED_BINDING"
+            }
+          }
+        },
+        {
+          "fixture": {
+            "event_id": "401885025",
+            "date": "2026-12-11",
+            "league": "de.2",
+            "kickoff_at": "2026-12-11T17:30:00+00:00",
+            "home": "Arminia Bielefeld",
+            "away": "Kaiserslautern",
+            "team_ids": {
+              "home": "2506",
+              "away": "130"
+            },
+            "season": 2026,
+            "season_basis": "PROVIDER_SEASON",
+            "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+            "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+          },
+          "teams": {
+            "home": {
+              "team_id": "2506",
+              "eligible_rows": 0,
+              "current_competitions": [],
+              "archived_competitions": [],
+              "reason": "NO_CURRENT_DOMESTIC_RECORDS",
+              "team": "Arminia Bielefeld",
+              "source_errors": [],
+              "schedule_source_state": "NO_REVIEWED_BINDING"
+            },
+            "away": {
+              "team_id": "130",
+              "eligible_rows": 0,
+              "current_competitions": [],
+              "archived_competitions": [],
+              "reason": "NO_CURRENT_DOMESTIC_RECORDS",
+              "team": "Kaiserslautern",
+              "source_errors": [],
+              "schedule_source_state": "NO_REVIEWED_BINDING"
+            }
+          }
+        }
+      ],
+      "archived_independent_results": 0,
+      "form_evidence_batch": {
+        "incremental_review_counts": {
+          "reused": 0,
+          "newly_accepted": 0,
+          "reexamined": 0,
+          "awaiting_external": 0
+        },
+        "research_form_admission_B": {
+          "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+          "protocol": "88b6c7d8",
+          "common_matches": 0,
+          "B_only_matches": 0
+        },
+        "unique_form_events": 0,
+        "form_window_uses": 0,
+        "accepted_independent_events": 0,
+        "missing_bilateral_context_by_league": {
+          "de.2": 2
+        },
+        "reviewed_source_failures": []
+      },
+      "fixtures_with_independent_performance_samples": 0,
+      "fixtures_with_timed_workload_both_sides": 0,
+      "domestic_source_coverage": [],
+      "domestic_baselines": 0,
+      "daily_research_covered": 0,
+      "final_markets": 0,
+      "market_blockers": {
+        "tur2:recompute_mismatch": 8,
+        "historical_samples:incomplete": 8,
+        "odds_lock:blocked": 3,
+        "market_baselines:missing": 8,
+        "ingestion:blocked": 8,
+        "second_source:unverified": 8,
+        "fixture_sources:unverified": 8,
+        "live_evidence:48h_pending": 8,
+        "exg:uncalibrated": 8,
+        "context:unverified": 8
+      },
+      "historical_events_quarantined": [],
+      "weather_sources_observed": 0,
+      "weather_errors": {},
+      "capture_source_errors": [],
+      "cup_source_errors": {},
+      "cup_team_history_sources": [],
+      "cup_team_history_errors": [],
+      "capture_cache_hits": 3,
+      "capture_network_requests": 0,
+      "alternate_fixtures": {},
+      "alternate_calendar_issues": {},
+      "generated_at": "2026-12-08T06:19:59.455780+00:00",
+      "production_allowed": false,
+      "ex_final_allowed": false,
+      "utc_date": "2026-12-11",
+      "official_calendar_intake": {
+        "sources": {
+          "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f": {
+            "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "final_url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "captured_at": "2026-12-04T14:23:32.748761+00:00",
+            "sha256": "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f",
+            "league": "de.2",
+            "parsed_rows": 9
+          }
+        },
+        "errors": [],
+        "pending_candidates": {},
+        "leagues": {
+          "tr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.2": "PACKAGE_LOADED",
+          "es.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "it.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "fr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "pt.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "be.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "no.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UCL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UEL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UECL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "at.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "gr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "sk.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "cz.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "ua.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "az.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED"
+        }
+      }
+    },
+    {
+      "forecasts": 0,
+      "historical_matches": 6820,
+      "supplemental_scoreboard_records": 0,
+      "reused_verified_outcomes": 0,
+      "rolling_scoreboard_matches": 0,
+      "skipped": [],
+      "daily_fixture_records": 0,
+      "historical_sample_gaps": [],
+      "paired_model_gaps": [],
+      "archived_independent_results": 0,
+      "form_evidence_batch": {
+        "incremental_review_counts": {
+          "reused": 0,
+          "newly_accepted": 0,
+          "reexamined": 0,
+          "awaiting_external": 0
+        },
+        "research_form_admission_B": {
+          "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+          "protocol": "88b6c7d8",
+          "common_matches": 0,
+          "B_only_matches": 0
+        },
+        "unique_form_events": 0,
+        "form_window_uses": 0,
+        "accepted_independent_events": 0,
+        "missing_bilateral_context_by_league": {},
+        "reviewed_source_failures": []
+      },
+      "fixtures_with_independent_performance_samples": 0,
+      "fixtures_with_timed_workload_both_sides": 0,
+      "domestic_source_coverage": [],
+      "domestic_baselines": 0,
+      "daily_research_covered": 0,
+      "final_markets": 0,
+      "market_blockers": {},
+      "historical_events_quarantined": [],
+      "weather_sources_observed": 0,
+      "weather_errors": {},
+      "capture_source_errors": [],
+      "cup_source_errors": {},
+      "cup_team_history_sources": [],
+      "cup_team_history_errors": [],
+      "capture_cache_hits": 0,
+      "capture_network_requests": 1,
+      "alternate_fixtures": {},
+      "alternate_calendar_issues": {},
+      "generated_at": "2026-12-08T06:19:59.716591+00:00",
+      "production_allowed": false,
+      "ex_final_allowed": false,
+      "utc_date": "2026-12-12",
+      "official_calendar_intake": {
+        "sources": {
+          "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f": {
+            "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "final_url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+            "captured_at": "2026-12-04T14:23:32.748761+00:00",
+            "sha256": "96408cb61b55bad8509a9d43e52fe16bce317ed879fbeee128cf9f60c7757f2f",
+            "league": "de.2",
+            "parsed_rows": 9
+          }
+        },
+        "errors": [],
+        "pending_candidates": {},
+        "leagues": {
+          "tr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "de.2": "PACKAGE_LOADED",
+          "es.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "it.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "fr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "nl.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "pt.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "be.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "no.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UCL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UEL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "UECL": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "en.2": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "at.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "gr.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "sk.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "cz.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "ua.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED",
+          "az.1": "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED"
+        }
+      }
+    }
+  ],
+  "verified_fixture_count": 0,
+  "execution_status": "COMPLETED",
+  "readiness_by_league_market": {
+    "de.2": {
+      "2.5_UST": {
+        "status": "BEKLIYOR",
+        "covered_markets": 2,
+        "decision_counts": {
+          "BLOCKED": 2
+        },
+        "fixture_verified": 0,
+        "eligible_precalibration_observations": 0,
+        "blockers": {
+          "tur2:recompute_mismatch": 2,
+          "historical_samples:incomplete": 2,
+          "odds_lock:blocked": 1,
+          "market_baselines:missing": 2,
+          "ingestion:blocked": 2,
+          "second_source:unverified": 2,
+          "fixture_sources:unverified": 2,
+          "live_evidence:48h_pending": 2,
+          "exg:uncalibrated": 2,
+          "context:unverified": 2
+        },
+        "next_live_evidence_window_trt": "2026-12-09T20:30:00+03:00",
+        "settled_joint_samples": 0,
+        "training_target": 30,
+        "independent_test_target": 100,
+        "completed_trt_weeks_target": 8,
+        "frozen_test_status": "NOT_EVALUATED",
+        "scheduled_daily_verification": "NOT_EVALUATED",
+        "scheduled_weekly_verification": "NOT_EVALUATED",
+        "approved_registry_rehearsal": "NOT_EVALUATED"
+      },
+      "KG_VAR": {
+        "status": "BEKLIYOR",
+        "covered_markets": 2,
+        "decision_counts": {
+          "BLOCKED": 2
+        },
+        "fixture_verified": 0,
+        "eligible_precalibration_observations": 0,
+        "blockers": {
+          "tur2:recompute_mismatch": 2,
+          "historical_samples:incomplete": 2,
+          "odds_lock:blocked": 2,
+          "market_baselines:missing": 2,
+          "ingestion:blocked": 2,
+          "second_source:unverified": 2,
+          "fixture_sources:unverified": 2,
+          "live_evidence:48h_pending": 2,
+          "exg:uncalibrated": 2,
+          "context:unverified": 2
+        },
+        "next_live_evidence_window_trt": "2026-12-09T20:30:00+03:00",
+        "settled_joint_samples": 0,
+        "training_target": 30,
+        "independent_test_target": 100,
+        "completed_trt_weeks_target": 8,
+        "frozen_test_status": "NOT_EVALUATED",
+        "scheduled_daily_verification": "NOT_EVALUATED",
+        "scheduled_weekly_verification": "NOT_EVALUATED",
+        "approved_registry_rehearsal": "NOT_EVALUATED"
+      },
+      "MS1": {
+        "status": "BEKLIYOR",
+        "covered_markets": 2,
+        "decision_counts": {
+          "BLOCKED": 2
+        },
+        "fixture_verified": 0,
+        "eligible_precalibration_observations": 0,
+        "blockers": {
+          "tur2:recompute_mismatch": 2,
+          "historical_samples:incomplete": 2,
+          "market_baselines:missing": 2,
+          "ingestion:blocked": 2,
+          "second_source:unverified": 2,
+          "fixture_sources:unverified": 2,
+          "live_evidence:48h_pending": 2,
+          "exg:uncalibrated": 2,
+          "context:unverified": 2
+        },
+        "next_live_evidence_window_trt": "2026-12-09T20:30:00+03:00",
+        "settled_joint_samples": 0,
+        "training_target": 30,
+        "independent_test_target": 100,
+        "completed_trt_weeks_target": 8,
+        "frozen_test_status": "NOT_EVALUATED",
+        "scheduled_daily_verification": "NOT_EVALUATED",
+        "scheduled_weekly_verification": "NOT_EVALUATED",
+        "approved_registry_rehearsal": "NOT_EVALUATED"
+      },
+      "MS2": {
+        "status": "BEKLIYOR",
+        "covered_markets": 2,
+        "decision_counts": {
+          "BLOCKED": 2
+        },
+        "fixture_verified": 0,
+        "eligible_precalibration_observations": 0,
+        "blockers": {
+          "tur2:recompute_mismatch": 2,
+          "historical_samples:incomplete": 2,
+          "market_baselines:missing": 2,
+          "ingestion:blocked": 2,
+          "second_source:unverified": 2,
+          "fixture_sources:unverified": 2,
+          "live_evidence:48h_pending": 2,
+          "exg:uncalibrated": 2,
+          "context:unverified": 2
+        },
+        "next_live_evidence_window_trt": "2026-12-09T20:30:00+03:00",
+        "settled_joint_samples": 0,
+        "training_target": 30,
+        "independent_test_target": 100,
+        "completed_trt_weeks_target": 8,
+        "frozen_test_status": "NOT_EVALUATED",
+        "scheduled_daily_verification": "NOT_EVALUATED",
+        "scheduled_weekly_verification": "NOT_EVALUATED",
+        "approved_registry_rehearsal": "NOT_EVALUATED"
+      }
+    }
+  },
+  "settlement": {
+    "corroborated": 0,
+    "provisional": 0,
+    "pending": [],
+    "official_source_errors": [],
+    "verified_outcomes_reused": 0,
+    "new_primary_requests": 0,
+    "fixture_result_tracking": {
+      "verified": 0,
+      "provisional": 0,
+      "pending": []
+    },
+    "eligible_evaluation_rows": 0,
+    "components": {
+      "component_coverage": {
+        "2.5_UST": {
+          "team_strength": 0,
+          "match_conditions": 0,
+          "external_factors": 0
+        },
+        "KG_VAR": {
+          "team_strength": 0,
+          "match_conditions": 0,
+          "external_factors": 0
+        },
+        "MS1": {
+          "team_strength": 0,
+          "match_conditions": 0,
+          "external_factors": 0
+        },
+        "MS2": {
+          "team_strength": 0,
+          "match_conditions": 0,
+          "external_factors": 0
+        }
+      },
+      "complete_weighted_rows": {
+        "2.5_UST": 0,
+        "KG_VAR": 0,
+        "MS1": 0,
+        "MS2": 0
+      },
+      "chronological_component_research": {
+        "2.5_UST": {
+          "status": "INSUFFICIENT_SAMPLE",
+          "production_allowed": false
+        },
+        "KG_VAR": {
+          "status": "INSUFFICIENT_SAMPLE",
+          "production_allowed": false
+        },
+        "MS1": {
+          "status": "INSUFFICIENT_SAMPLE",
+          "production_allowed": false
+        },
+        "MS2": {
+          "status": "INSUFFICIENT_SAMPLE",
+          "production_allowed": false
+        }
+      },
+      "production_allowed": false
+    },
+    "evaluation": {
+      "status": "NO_ELIGIBLE_HOLDOUT"
+    },
+    "performance_v1": {
+      "matched": 0,
+      "markets": {
+        "2.5_UST": {
+          "EX-V43-POISSON": {},
+          "EX-V43-PERFORMANCE-V1": {},
+          "paired_weekly_brier_delta_99pct": null
+        },
+        "KG_VAR": {
+          "EX-V43-POISSON": {},
+          "EX-V43-PERFORMANCE-V1": {},
+          "paired_weekly_brier_delta_99pct": null
+        },
+        "MS1": {
+          "EX-V43-POISSON": {},
+          "EX-V43-PERFORMANCE-V1": {},
+          "paired_weekly_brier_delta_99pct": null
+        },
+        "MS2": {
+          "EX-V43-POISSON": {},
+          "EX-V43-PERFORMANCE-V1": {},
+          "paired_weekly_brier_delta_99pct": null
+        }
+      },
+      "production_allowed": false
+    },
+    "production_calibration_progress": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "production_calibration_by_league": {
+      "de.2": {
+        "2.5_UST": {
+          "eligible_samples": 0,
+          "completed_trt_weeks": 0,
+          "minimum_sample_gap": 100,
+          "minimum_week_gap": 8
+        },
+        "KG_VAR": {
+          "eligible_samples": 0,
+          "completed_trt_weeks": 0,
+          "minimum_sample_gap": 100,
+          "minimum_week_gap": 8
+        },
+        "MS1": {
+          "eligible_samples": 0,
+          "completed_trt_weeks": 0,
+          "minimum_sample_gap": 100,
+          "minimum_week_gap": 8
+        },
+        "MS2": {
+          "eligible_samples": 0,
+          "completed_trt_weeks": 0,
+          "minimum_sample_gap": 100,
+          "minimum_week_gap": 8
+        }
+      }
+    },
+    "generated_at": "2026-12-08T06:20:00.132079+00:00",
+    "production_allowed": false,
+    "ex_final_allowed": false
+  },
+  "calibration_progress": {
+    "2.5_UST": {
+      "settled_joint_samples_in_input_scope": 0,
+      "training_target": 30,
+      "training_shortfall_before_freeze": 30,
+      "frozen_candidate_test_samples": null,
+      "test_target": 100,
+      "frozen_candidate_completed_trt_weeks": null,
+      "week_target": 8
+    },
+    "KG_VAR": {
+      "settled_joint_samples_in_input_scope": 0,
+      "training_target": 30,
+      "training_shortfall_before_freeze": 30,
+      "frozen_candidate_test_samples": null,
+      "test_target": 100,
+      "frozen_candidate_completed_trt_weeks": null,
+      "week_target": 8
+    },
+    "MS1": {
+      "settled_joint_samples_in_input_scope": 0,
+      "training_target": 30,
+      "training_shortfall_before_freeze": 30,
+      "frozen_candidate_test_samples": null,
+      "test_target": 100,
+      "frozen_candidate_completed_trt_weeks": null,
+      "week_target": 8
+    },
+    "MS2": {
+      "settled_joint_samples_in_input_scope": 0,
+      "training_target": 30,
+      "training_shortfall_before_freeze": 30,
+      "frozen_candidate_test_samples": null,
+      "test_target": 100,
+      "frozen_candidate_completed_trt_weeks": null,
+      "week_target": 8
+    }
+  },
+  "calibration_status": "NO_FROZEN_TEST_EVALUATED"
+}
