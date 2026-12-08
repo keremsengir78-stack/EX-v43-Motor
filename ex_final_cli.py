@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 from ex_decision import MARKETS
 from ex_leagues import APPROVED_LEAGUES
 
-DFB_PACKAGE = Path("evidence/dfb-2026-27-matchday-14")
+DFB_PACKAGE_PATTERN = "evidence/dfb-*/fixtures.json"
 TRT = ZoneInfo("Europe/Istanbul")
 ROOT = Path(__file__).resolve().parent
 
@@ -203,8 +203,8 @@ def main(mode):
                 if path:
                     command.extend([f"--{flag}", str(path.resolve())])
             calendars = list(args.official_calendar_package)
-            if "de.2" in leagues and (ROOT / DFB_PACKAGE).is_dir():
-                calendars.append(ROOT / DFB_PACKAGE)
+            if "de.2" in leagues:
+                calendars.extend(path.parent for path in sorted(ROOT.glob(DFB_PACKAGE_PATTERN)))
             for package in dict.fromkeys(p.resolve() for p in calendars):
                 command.extend(["--official-calendar-package", str(package.resolve())])
             with (args.output / f"{day}.log").open("w") as log:

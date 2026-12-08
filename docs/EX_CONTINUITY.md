@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **DFB 15. hafta teyidi, 8 Aralık 2026 09.48 TRT.** `8d91fa35` ham HTML ve manifest SHA-256 doğrulandı. Açık paket parametresiyle 96 saat tarandı. Normal giriş de depodaki DFB paketlerini otomatik okuyarak aynı iki maçı doğruladı. Magdeburg–Nürnberg 401885024↔2419473, Arminia Bielefeld–Kaiserslautern 401885025↔2419472. İki eşleşmede takım yönü ve başlama 17.30 UTC. Her iki koşuda 320 benzersiz form olayı, sekiz BLOCKED, 0 yeni üretim mührü, 0 EX-G ve 0 FINAL. 990 test geçti. [Mühürlü koşular](../records/batch-analysis/ex-final-dfb-verified-20261208)
+- **Sonraki kontrol 9 Aralık 20.30 TRT.** Bağımsız form ve iki taraflı bağlam açık. Canlı pencerede MS1/MS2, 2.5 ÜST ve KG VAR fiyatlarını mevcut kabulden geçir. Dört pazarın üretim eğitimi 0/30, aday dondurulmadı. Gerçek otomatik koşu ve sicil onayı açık. `main` yayın onayı bekleniyor.
+
+
 - **DFB aktarım kontrolü, 2026-12-08T09:42:39.826072+03:00.** Normal `ex-final-run` komutu belirtilen paketi `--official-calendar-package` ile aldı. Paket dizininde `fixtures.json` bulunamadı ve arşiv ZIP'i de mevcut değil. Kanıt toplama tamamlandı, koşu PARTIAL ve çıkış kodu 1. Fikstür teyidi 0/2, sekiz BLOCKED, 320 form olayı tekilleştirildi. Dört pazarda eğitim 0/30. Yeni üretim mührü, EX-G ve FINAL 0. Paket hatası artık üst düzey rapora yansıyor. 990 test geçti. [Koşu ve mühür](../records/batch-analysis/ex-final-dfb-transfer-20261208)
 - **Sonraki işlem.** Ham `dfb.html` ve `fixtures.json` dosyalarını yetkili arşivden birlikte aktar. Canlı bağlam ve fiyat kontrolü 9 Aralık 20.30 TRT'de açılır. Otomatik günlük ve haftalık koşu bulunmadı ve `main` yayın onayı açık.
 
