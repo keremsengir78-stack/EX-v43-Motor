@@ -1,0 +1,105 @@
+{
+  "cutoff": "2026-12-08T11:48:29.346440+00:00",
+  "github_distinct_daily_payloads": 28,
+  "all_distinct_daily_payloads": 34,
+  "de2_distinct_fixtures": 20,
+  "production_gate_counts": {
+    "fixture_snapshots": 64
+  },
+  "blockers": {
+    "historical_samples:incomplete": 68,
+    "odds_lock:blocked": 91,
+    "ingestion:blocked": 256,
+    "second_source:unverified": 256,
+    "exg:uncalibrated": 256,
+    "context:unverified": 256,
+    "fixture_sources:unverified": 100,
+    "market_baselines:missing": 36,
+    "live_evidence:48h_pending": 172,
+    "tur2:recompute_mismatch": 16
+  },
+  "archive_sample_payloads": 1,
+  "archive_de2_sample_rows": 0,
+  "historical_facts": 414,
+  "research": {
+    "known_capture": {
+      "eligible": 0,
+      "status": "INSUFFICIENT_TEMPORAL_COVERAGE"
+    },
+    "final_score_kickoff_plus_7d_proxy": {
+      "eligible": 46,
+      "splits": [
+        19,
+        8,
+        10
+      ],
+      "status": "INSUFFICIENT_EARLY_EXAMPLES"
+    },
+    "short_form_known_capture": {
+      "eligible": 0,
+      "status": "INSUFFICIENT_TEMPORAL_COVERAGE"
+    },
+    "short_form_final_score_kickoff_plus_7d_proxy": {
+      "eligible": 277,
+      "splits": [
+        149,
+        72,
+        54
+      ],
+      "test_range": [
+        "2026-08-30",
+        "2026-11-22"
+      ],
+      "markets": {
+        "2.5_UST": {
+          "short_form_poisson": {
+            "brier": 0.24752296000005738,
+            "log_loss": 0.6904163822647245,
+            "ece": 0.12784347051095565
+          },
+          "reference": {
+            "brier": 0.24155735393967906,
+            "log_loss": 0.6761734686029719,
+            "ece": 0.011434253044991316
+          }
+        },
+        "KG_VAR": {
+          "short_form_poisson": {
+            "brier": 0.2529725938726692,
+            "log_loss": 0.7010812343678047,
+            "ece": 0.0987359263916134
+          },
+          "reference": {
+            "brier": 0.27402502723434213,
+            "log_loss": 0.7429768154748342,
+            "ece": 0.15610241113596815
+          }
+        },
+        "MS1": {
+          "short_form_poisson": {
+            "brier": 0.2552625090938205,
+            "log_loss": 0.7030666460857973,
+            "ece": 0.16645305940860575
+          },
+          "reference": {
+            "brier": 0.25999079120560137,
+            "log_loss": 0.7132053080158708,
+            "ece": 0.12440964454387272
+          }
+        },
+        "MS2": {
+          "short_form_poisson": {
+            "brier": 0.1810463389952333,
+            "log_loss": 0.5512948487268341,
+            "ece": 0.19029693987650803
+          },
+          "reference": {
+            "brier": 0.17564273881556888,
+            "log_loss": 0.537050447803442,
+            "ece": 0.05294556301267708
+          }
+        }
+      }
+    }
+  }
+}
