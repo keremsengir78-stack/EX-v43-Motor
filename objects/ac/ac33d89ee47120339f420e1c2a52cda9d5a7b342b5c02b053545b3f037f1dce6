@@ -1,0 +1,864 @@
+{
+  "corroborated": 5,
+  "provisional": 9,
+  "pending": [],
+  "official_source_errors": [
+    {
+      "league": "es.1",
+      "stage": "official_settlement",
+      "url": null,
+      "category": "INVALID_SOURCE_CONTENT",
+      "retry_deferred": false,
+      "error": "No official current-season matchday links"
+    }
+  ],
+  "verified_outcomes_reused": 9,
+  "new_primary_requests": 64,
+  "fixture_result_tracking": {
+    "verified": 20,
+    "provisional": 35,
+    "pending": [
+      {
+        "event_id": "401875834",
+        "stage": "settled_result",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/summary?event=401875834",
+        "category": "INVALID_SOURCE_CONTENT",
+        "retry_deferred": false,
+        "error": "Summary identity differs from schedule"
+      },
+      {
+        "event_id": "401875832",
+        "stage": "settled_result",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/summary?event=401875832",
+        "category": "INVALID_SOURCE_CONTENT",
+        "retry_deferred": false,
+        "error": "Summary identity differs from schedule"
+      },
+      {
+        "event_id": "401875831",
+        "stage": "settled_result",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/summary?event=401875831",
+        "category": "INVALID_SOURCE_CONTENT",
+        "retry_deferred": false,
+        "error": "Summary identity differs from schedule"
+      },
+      {
+        "event_id": "401876061",
+        "stage": "settled_result",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/summary?event=401876061",
+        "category": "INVALID_SOURCE_CONTENT",
+        "retry_deferred": false,
+        "error": "Summary identity differs from schedule"
+      }
+    ]
+  },
+  "eligible_evaluation_rows": 5,
+  "components": {
+    "component_coverage": {
+      "2.5_UST": {
+        "team_strength": 0,
+        "match_conditions": 0,
+        "external_factors": 0
+      },
+      "KG_VAR": {
+        "team_strength": 0,
+        "match_conditions": 0,
+        "external_factors": 0
+      },
+      "MS1": {
+        "team_strength": 0,
+        "match_conditions": 0,
+        "external_factors": 0
+      },
+      "MS2": {
+        "team_strength": 0,
+        "match_conditions": 0,
+        "external_factors": 0
+      }
+    },
+    "complete_weighted_rows": {
+      "2.5_UST": 0,
+      "KG_VAR": 0,
+      "MS1": 0,
+      "MS2": 0
+    },
+    "chronological_component_research": {
+      "2.5_UST": {
+        "status": "INSUFFICIENT_SAMPLE",
+        "production_allowed": false
+      },
+      "KG_VAR": {
+        "status": "INSUFFICIENT_SAMPLE",
+        "production_allowed": false
+      },
+      "MS1": {
+        "status": "INSUFFICIENT_SAMPLE",
+        "production_allowed": false
+      },
+      "MS2": {
+        "status": "INSUFFICIENT_SAMPLE",
+        "production_allowed": false
+      }
+    },
+    "production_allowed": false
+  },
+  "evaluation": {
+    "markets": {
+      "KG_VAR": {
+        "calibration": {
+          "n": 5,
+          "reference_brier": 0.22,
+          "candidate_brier": 0.23984577398767395,
+          "weekly_delta_brier_99pct": null,
+          "design_verdict": {
+            "status": "NO_PREREGISTERED_POWER_DESIGN",
+            "research_supported": false
+          },
+          "supported": false
+        },
+        "fixed_components_research": {
+          "n": 0,
+          "reference_brier": null,
+          "candidate_brier": null,
+          "weekly_delta_brier_99pct": null,
+          "design_verdict": {
+            "status": "NO_PREREGISTERED_POWER_DESIGN",
+            "research_supported": false
+          },
+          "supported": false
+        },
+        "fixed_strength": {
+          "n": 2,
+          "reference_brier": 0.32499999999999996,
+          "candidate_brier": 0.24483301191423282,
+          "weekly_delta_brier_99pct": null,
+          "design_verdict": {
+            "status": "NO_PREREGISTERED_POWER_DESIGN",
+            "research_supported": false
+          },
+          "supported": false
+        }
+      },
+      "2.5_UST": {
+        "calibration": {
+          "n": 5,
+          "reference_brier": 0.41000000000000003,
+          "candidate_brier": 0.27621819933757524,
+          "weekly_delta_brier_99pct": null,
+          "design_verdict": {
+            "status": "NO_PREREGISTERED_POWER_DESIGN",
+            "research_supported": false
+          },
+          "supported": false
+        },
+        "fixed_components_research": {
+          "n": 0,
+          "reference_brier": null,
+          "candidate_brier": null,
+          "weekly_delta_brier_99pct": null,
+          "design_verdict": {
+            "status": "NO_PREREGISTERED_POWER_DESIGN",
+            "research_supported": false
+          },
+          "supported": false
+        },
+        "fixed_strength": {
+          "n": 2,
+          "reference_brier": 0.185,
+          "candidate_brier": 0.17214655680587373,
+          "weekly_delta_brier_99pct": null,
+          "design_verdict": {
+            "status": "NO_PREREGISTERED_POWER_DESIGN",
+            "research_supported": false
+          },
+          "supported": false
+        }
+      },
+      "MS1": {
+        "calibration": "REFERENCE_ONLY",
+        "fixed_components_research": {
+          "n": 0,
+          "reference_brier": null,
+          "candidate_brier": null,
+          "weekly_delta_brier_99pct": null,
+          "design_verdict": {
+            "status": "NO_PREREGISTERED_POWER_DESIGN",
+            "research_supported": false
+          },
+          "supported": false
+        },
+        "fixed_strength": {
+          "n": 2,
+          "reference_brier": 0.5,
+          "candidate_brier": 0.4220645139751402,
+          "weekly_delta_brier_99pct": null,
+          "design_verdict": {
+            "status": "NO_PREREGISTERED_POWER_DESIGN",
+            "research_supported": false
+          },
+          "supported": false
+        }
+      },
+      "MS2": {
+        "calibration": "REFERENCE_ONLY",
+        "fixed_components_research": {
+          "n": 0,
+          "reference_brier": null,
+          "candidate_brier": null,
+          "weekly_delta_brier_99pct": null,
+          "design_verdict": {
+            "status": "NO_PREREGISTERED_POWER_DESIGN",
+            "research_supported": false
+          },
+          "supported": false
+        },
+        "fixed_strength": {
+          "n": 2,
+          "reference_brier": 0.13,
+          "candidate_brier": 0.1068241242847147,
+          "weekly_delta_brier_99pct": null,
+          "design_verdict": {
+            "status": "NO_PREREGISTERED_POWER_DESIGN",
+            "research_supported": false
+          },
+          "supported": false
+        }
+      }
+    },
+    "test_n": 5,
+    "source_independence_certified": false,
+    "production_allowed": false,
+    "ex_final_allowed": false
+  },
+  "performance_v1": {
+    "matched": 6,
+    "markets": {
+      "2.5_UST": {
+        "EX-V43-POISSON": {
+          "brier": 0.23592027957087783,
+          "ece_10_equal_width": 0.4683550889247264,
+          "log_loss": 0.6589002187882474,
+          "accuracy_at_half": 0.3333333333333333,
+          "thresholds": {
+            "0.65": {
+              "n": 2,
+              "hit_rate": 1
+            },
+            "0.7": {
+              "n": 2,
+              "hit_rate": 1
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.235920279570878,
+          "ece_10_equal_width": 0.4683550889247268,
+          "log_loss": 0.6589002187882478,
+          "accuracy_at_half": 0.3333333333333333,
+          "thresholds": {
+            "0.65": {
+              "n": 2,
+              "hit_rate": 1
+            },
+            "0.7": {
+              "n": 2,
+              "hit_rate": 1
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "paired_weekly_brier_delta_99pct": null
+      },
+      "KG_VAR": {
+        "EX-V43-POISSON": {
+          "brier": 0.20651009620882982,
+          "ece_10_equal_width": 0.2850179926381524,
+          "log_loss": 0.6023255699883943,
+          "accuracy_at_half": 0.5,
+          "thresholds": {
+            "0.65": {
+              "n": 1,
+              "hit_rate": 1
+            },
+            "0.7": {
+              "n": 1,
+              "hit_rate": 1
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.2057525276249273,
+          "ece_10_equal_width": 0.28413878600835935,
+          "log_loss": 0.6007156250048321,
+          "accuracy_at_half": 0.5,
+          "thresholds": {
+            "0.65": {
+              "n": 1,
+              "hit_rate": 1
+            },
+            "0.7": {
+              "n": 1,
+              "hit_rate": 1
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "paired_weekly_brier_delta_99pct": null
+      },
+      "MS1": {
+        "EX-V43-POISSON": {
+          "brier": 0.3903973719139877,
+          "ece_10_equal_width": 0.6225573929359703,
+          "log_loss": 0.9845478949647677,
+          "accuracy_at_half": 0,
+          "thresholds": {
+            "0.65": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.7": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.38996692888918405,
+          "ece_10_equal_width": 0.6221332817960185,
+          "log_loss": 0.9831863907578666,
+          "accuracy_at_half": 0,
+          "thresholds": {
+            "0.65": {
+              "n": 1,
+              "hit_rate": 0
+            },
+            "0.7": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "paired_weekly_brier_delta_99pct": null
+      },
+      "MS2": {
+        "EX-V43-POISSON": {
+          "brier": 0.20729614611998784,
+          "ece_10_equal_width": 0.4121083210727301,
+          "log_loss": 0.6112901494919806,
+          "accuracy_at_half": 0.6666666666666666,
+          "thresholds": {
+            "0.65": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.7": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "EX-V43-PERFORMANCE-V1": {
+          "brier": 0.20466080178611096,
+          "ece_10_equal_width": 0.4108570817509649,
+          "log_loss": 0.6041499225196003,
+          "accuracy_at_half": 0.8333333333333334,
+          "thresholds": {
+            "0.65": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.7": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.75": {
+              "n": 0,
+              "hit_rate": null
+            },
+            "0.8": {
+              "n": 0,
+              "hit_rate": null
+            }
+          }
+        },
+        "paired_weekly_brier_delta_99pct": null
+      }
+    },
+    "production_allowed": false
+  },
+  "production_calibration_progress": {
+    "2.5_UST": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "KG_VAR": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "MS1": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "MS2": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    }
+  },
+  "production_calibration_by_league": {
+    "tr.1": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "en.1": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "de.1": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "de.2": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "es.1": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "it.1": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "fr.1": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "nl.1": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "nl.2": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "pt.1": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "be.1": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "no.1": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "UCL": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "UEL": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    },
+    "UECL": {
+      "2.5_UST": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "KG_VAR": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS1": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      },
+      "MS2": {
+        "eligible_samples": 0,
+        "completed_trt_weeks": 0,
+        "minimum_sample_gap": 100,
+        "minimum_week_gap": 8
+      }
+    }
+  },
+  "generated_at": "2026-12-08T06:24:10.623263+00:00",
+  "production_allowed": false,
+  "ex_final_allowed": false
+}

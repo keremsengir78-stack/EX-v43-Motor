@@ -1,0 +1,629 @@
+{
+  "mode": "NORMAL",
+  "verified_fixture_count": 10,
+  "limits": {
+    "per_market": 3,
+    "combined": 6,
+    "evidence": 3
+  },
+  "markets": {
+    "2.5_UST": [
+      {
+        "event_id": "401915290",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.8508357249237972,
+        "EX-V43-PERFORMANCE-V1": 0.8508357249237967,
+        "verified_price": false
+      },
+      {
+        "event_id": "401915371",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.7616086990445485,
+        "EX-V43-PERFORMANCE-V1": 0.7616086990445466,
+        "verified_price": false
+      },
+      {
+        "event_id": "401915285",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.7568357890222631,
+        "EX-V43-PERFORMANCE-V1": 0.7568357890222625,
+        "verified_price": false
+      }
+    ],
+    "KG_VAR": [
+      {
+        "event_id": "401915290",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.8124768490256175,
+        "EX-V43-PERFORMANCE-V1": 0.8138377737000398,
+        "verified_price": false
+      },
+      {
+        "event_id": "401915371",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.7474112848100128,
+        "EX-V43-PERFORMANCE-V1": 0.7474148798197494,
+        "verified_price": false
+      },
+      {
+        "event_id": "401915285",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.7162758664493245,
+        "EX-V43-PERFORMANCE-V1": 0.7139579162565842,
+        "verified_price": false
+      }
+    ],
+    "MS1": [
+      {
+        "event_id": "401915284",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.6,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": true
+      },
+      {
+        "event_id": "401915285",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.5715010990367212,
+        "EX-V43-PERFORMANCE-V1": 0.5786458424390807,
+        "verified_price": true
+      },
+      {
+        "event_id": "401876061",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.525753803305167,
+        "EX-V43-PERFORMANCE-V1": 0.5217590091568697,
+        "verified_price": true
+      }
+    ],
+    "MS2": [
+      {
+        "event_id": "401915286",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.5317275204693537,
+        "EX-V43-PERFORMANCE-V1": 0.5214567860670938,
+        "verified_price": true
+      },
+      {
+        "event_id": "401915287",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.47649786273797845,
+        "EX-V43-PERFORMANCE-V1": 0.45883257305566627,
+        "verified_price": true
+      },
+      {
+        "event_id": "401915371",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.3944282261517862,
+        "EX-V43-PERFORMANCE-V1": 0.39694935559215677,
+        "verified_price": true
+      }
+    ]
+  },
+  "combined": [
+    {
+      "event_id": "401915290",
+      "fixture": {
+        "event_id": "401915290",
+        "date": "2026-12-08",
+        "league": "UCL",
+        "kickoff_at": "2026-12-08T17:45:00+00:00",
+        "home": "Viking FK",
+        "away": "Feyenoord Rotterdam",
+        "team_ids": {
+          "home": "510",
+          "away": "142"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+        "fixture_checked_at": "2026-12-08T06:24:20.610121+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401915290",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.8508357249237972,
+          "EX-V43-PERFORMANCE-V1": 0.8508357249237967,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401915290",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.8124768490256175,
+          "EX-V43-PERFORMANCE-V1": 0.8138377737000398,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401915290",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.5149722447796582,
+          "EX-V43-PERFORMANCE-V1": 0.5058961398920245,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401915290",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.3023324811518716,
+          "EX-V43-PERFORMANCE-V1": 0.3104205368774155,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401915371",
+      "fixture": {
+        "event_id": "401915371",
+        "date": "2026-12-08",
+        "league": "UCL",
+        "kickoff_at": "2026-12-08T20:00:00+00:00",
+        "home": "Manchester United",
+        "away": "RB Leipzig",
+        "team_ids": {
+          "home": "360",
+          "away": "11420"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+        "fixture_checked_at": "2026-12-08T06:24:20.610121+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401915371",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.7616086990445485,
+          "EX-V43-PERFORMANCE-V1": 0.7616086990445466,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401915371",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.7474112848100128,
+          "EX-V43-PERFORMANCE-V1": 0.7474148798197494,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401915371",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.3985168401770507,
+          "EX-V43-PERFORMANCE-V1": 0.39599333734639913,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401915371",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.3944282261517862,
+          "EX-V43-PERFORMANCE-V1": 0.39694935559215677,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401915285",
+      "fixture": {
+        "event_id": "401915285",
+        "date": "2026-12-08",
+        "league": "UCL",
+        "kickoff_at": "2026-12-08T20:00:00+00:00",
+        "home": "Barcelona",
+        "away": "Manchester City",
+        "team_ids": {
+          "home": "83",
+          "away": "382"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+        "fixture_checked_at": "2026-12-08T06:24:20.610121+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401915285",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.7568357890222631,
+          "EX-V43-PERFORMANCE-V1": 0.7568357890222625,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401915285",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.7162758664493245,
+          "EX-V43-PERFORMANCE-V1": 0.7139579162565842,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401915285",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.5715010990367212,
+          "EX-V43-PERFORMANCE-V1": 0.5786458424390807,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401915285",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.23762624502062035,
+          "EX-V43-PERFORMANCE-V1": 0.23185720937087304,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401915284",
+      "fixture": {
+        "event_id": "401915284",
+        "date": "2026-12-08",
+        "league": "UCL",
+        "kickoff_at": "2026-12-08T20:00:00+00:00",
+        "home": "Bayern Munich",
+        "away": "Slavia Prague",
+        "team_ids": {
+          "home": "132",
+          "away": "494"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+        "fixture_checked_at": "2026-12-08T06:24:20.610121+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401915284",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.7,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401915284",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.6000000000000001,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401915284",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.6,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401915284",
+          "market": "MS2",
+          "EX-V43-POISSON": 0,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401876061",
+      "fixture": {
+        "event_id": "401876061",
+        "date": "2026-12-08",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-08T17:45:00+00:00",
+        "home": "VVV-Venlo",
+        "away": "RKC Waalwijk",
+        "team_ids": {
+          "home": "3731",
+          "away": "155"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261208",
+        "fixture_checked_at": "2026-12-08T06:24:16.758510+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401876061",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.6682243995950746,
+          "EX-V43-PERFORMANCE-V1": 0.6682243995950752,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401876061",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.6550581980859093,
+          "EX-V43-PERFORMANCE-V1": 0.6561445939865719,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401876061",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.525753803305167,
+          "EX-V43-PERFORMANCE-V1": 0.5217590091568697,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401876061",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.2607300630218679,
+          "EX-V43-PERFORMANCE-V1": 0.2640947260818858,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401915288",
+      "fixture": {
+        "event_id": "401915288",
+        "date": "2026-12-08",
+        "league": "UCL",
+        "kickoff_at": "2026-12-08T20:00:00+00:00",
+        "home": "AS Roma",
+        "away": "Sporting CP",
+        "team_ids": {
+          "home": "104",
+          "away": "2250"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208",
+        "fixture_checked_at": "2026-12-08T06:24:20.610121+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401915288",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.6451729300022488,
+          "EX-V43-PERFORMANCE-V1": 0.6451729300022482,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401915288",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.6550107150175875,
+          "EX-V43-PERFORMANCE-V1": 0.6540310130122653,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401915288",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.42079045910223356,
+          "EX-V43-PERFORMANCE-V1": 0.4322082269887356,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401915288",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.350657555349717,
+          "EX-V43-PERFORMANCE-V1": 0.3398289547929677,
+          "verified_price": true
+        }
+      }
+    }
+  ],
+  "evidence": [],
+  "pup": [],
+  "research_publications": [
+    {
+      "event_id": "401876061",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.6682243995950752
+    },
+    {
+      "event_id": "401876061",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.6561445939865719
+    },
+    {
+      "event_id": "401876061",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.5217590091568697
+    },
+    {
+      "event_id": "401876061",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.2640947260818858
+    },
+    {
+      "event_id": "401915290",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.8508357249237967
+    },
+    {
+      "event_id": "401915290",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.8138377737000398
+    },
+    {
+      "event_id": "401915290",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.5058961398920245
+    },
+    {
+      "event_id": "401915290",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.3104205368774155
+    },
+    {
+      "event_id": "401915288",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.6451729300022482
+    },
+    {
+      "event_id": "401915288",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.6540310130122653
+    },
+    {
+      "event_id": "401915288",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.4322082269887356
+    },
+    {
+      "event_id": "401915288",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.3398289547929677
+    },
+    {
+      "event_id": "401915286",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.6068670878127808
+    },
+    {
+      "event_id": "401915286",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.6058801608539481
+    },
+    {
+      "event_id": "401915286",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.25371933892492093
+    },
+    {
+      "event_id": "401915286",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.5214567860670938
+    },
+    {
+      "event_id": "401915285",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.7568357890222625
+    },
+    {
+      "event_id": "401915285",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.7139579162565842
+    },
+    {
+      "event_id": "401915285",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.5786458424390807
+    },
+    {
+      "event_id": "401915285",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.23185720937087304
+    },
+    {
+      "event_id": "401915284",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.7
+    },
+    {
+      "event_id": "401915284",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.6000000000000001
+    },
+    {
+      "event_id": "401915284",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.6
+    },
+    {
+      "event_id": "401915284",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0
+    },
+    {
+      "event_id": "401915371",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.7616086990445466
+    },
+    {
+      "event_id": "401915371",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.7474148798197494
+    },
+    {
+      "event_id": "401915371",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.39599333734639913
+    },
+    {
+      "event_id": "401915371",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.39694935559215677
+    },
+    {
+      "event_id": "401915287",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.6282193207321825
+    },
+    {
+      "event_id": "401915287",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.6372671178472873
+    },
+    {
+      "event_id": "401915287",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.31205368229228075
+    },
+    {
+      "event_id": "401915287",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.45883257305566627
+    }
+  ],
+  "production_allowed": false,
+  "ex_final_allowed": false
+}
