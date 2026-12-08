@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **DFB + ESPN form pilotu, 2026-12-08T13:33:53.122787+03:00.** 39 DFB ham belgesi ve 108 ESPN ham maçı olay bazında çözümlendi. Üç ESPN belgesi yeniden kullanıldı, 105 eksik belge alındı. Standart 0/108 ve 0/16 pencere, pilot 108/108 ve 16/16 pencere. İki maçta sekiz pazarın geçmiş form katmanı pilotta tamamlandı. 48 saat penceresi henüz açılmadığından canlı karar provası ve pilot üretim mührü yapılmadı. Ana standart kuyruk 320 olay. Çevrimdışı tekrar aynı çıktıyı verdi. 992 test geçti. [Pilot raporu ve mühür](../records/batch-analysis/de2-dfb-espn-form-pilot-20261208)
+- **Sıradaki adım.** 9 Aralık 20.30 TRT sonrası standart ve pilot maç önü koşusu aynı bağlam, fiyat ve model girdileriyle değerlendirilecek. Pilot araştırma kapsamında. Üretim kabulü değişikliği ayrı onay bekliyor.
+
+
 - **Bağımsız kaynak alternatifleri, 8 Aralık 2026 13.26 TRT.** İki sezondan üç ESPN ham kaydında maç kimliği, takım yönü, UTC saati ve normal süre skoru DFB ile eşleşti. Özgün üretici ve bağımsız dağıtım zinciri belgelenemedi. Standart kabul 0/3. XScores, SV Elversberg ve iki lisanslı sağlayıcının kamu sayfasına bağlantı geçidi 403 döndürdü. OpenLigaDB ve Football-Data önceki denetimden devralındı. Yetkili sağlayıcı talebi taslağı hazırlandı ve gönderilmedi. [Mühürlü rapor, ham arşiv ve talep](../records/batch-analysis/ex-final-source-alternatives-20261208)
 - **Üretim durumu.** İki fikstür teyitli, sekiz pazar BLOCKED. 108 öncelikli olay ve 16 form penceresinde standart kabul tamamlanmadı. Ana kuyruk 320. Yeni üretim mührü, EX-G, resmî eşleşme ve EX FINAL 0. Ortak eğitim dört pazarda ayrı ayrı 0/30. 9 Aralık 20.30 TRT sonrası canlı bağlam ve pazar fiyatları tekrar kontrol edilir. Kaynak kökeni belgesi veya yetkili örnek geldiğinde bu mühürden devam edilir.
 

@@ -14,7 +14,7 @@ from ex_official_calendar_intake import DFB_TEAMS
 RULE_VERSION = "OFFICIAL-REGULATION-RESULT-1"
 
 
-def dfb_results(raw, source, cutoff):
+def dfb_results(raw, source, cutoff, *, team_crosswalk=DFB_TEAMS):
     url = urlsplit(source["url"])
     observed = utc(source["captured_at"])
     if (url.scheme != "https" or url.netloc != "datencenter.dfb.de"
@@ -29,7 +29,7 @@ def dfb_results(raw, source, cutoff):
             continue
         event, date, time, _, slugs, _, _ = extracted[0]
         score = re.findall(r'<div class="c-MatchTable-score">\s*<a\b[^>]*>\s*(\d{1,2})\s*:\s*(\d{1,2})\s*</a>', chunk)
-        sides = dict(zip(("home","away"), (DFB_TEAMS.get(slug) for slug in slugs), strict=True))
+        sides = dict(zip(("home","away"), (team_crosswalk.get(slug) for slug in slugs), strict=True))
         kickoff = datetime.strptime(f"{date} {time}", "%d.%m.%Y %H:%M").replace(
             tzinfo=ZoneInfo("Europe/Berlin")).astimezone(timezone.utc)
         if (len(score) != 1 or None in sides.values() or sides["home"] == sides["away"]
