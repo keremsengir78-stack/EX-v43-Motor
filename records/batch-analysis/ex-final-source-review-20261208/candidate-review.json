@@ -1,0 +1,159 @@
+{
+  "sources": {
+    "openliga-results": {
+      "url": "https://api.openligadb.de/getmatchdata/bl2/2025",
+      "http": [
+        "000",
+        "https://api.openligadb.de/getmatchdata/bl2/2025"
+      ],
+      "observed_at": "2026-12-08T07:06:46.898785+00:00",
+      "sha256": null
+    },
+    "openliga-origin": {
+      "url": "https://www.openligadb.de/",
+      "http": [
+        "000",
+        "https://www.openligadb.de/"
+      ],
+      "observed_at": "2026-12-08T07:06:46.903318+00:00",
+      "sha256": null
+    },
+    "football-data-results": {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/D2.csv",
+      "http": [
+        "200",
+        "https://football-data.co.uk/mmz4281/2526/D2.csv"
+      ],
+      "observed_at": "2026-12-08T07:06:48.469864+00:00",
+      "sha256": "8bfb275286d7d620c20c7fdb164e4447e114be3de94b8372b7ac3773d71581ef"
+    },
+    "football-data-origin": {
+      "url": "https://www.football-data.co.uk/notes.txt",
+      "http": [
+        "200",
+        "https://football-data.co.uk/notes.txt"
+      ],
+      "observed_at": "2026-12-08T07:06:48.357384+00:00",
+      "sha256": "02b5e76154adabd534a302f7a09d4e61d1bae62d24c1bd2bb6ec4c9c2185425b"
+    }
+  },
+  "sample": [
+    {
+      "event": "747030",
+      "dfb": {
+        "official_event_id": "2398288",
+        "league": "de.2",
+        "teams": {
+          "home": "10388",
+          "away": "269"
+        },
+        "kickoff_at": "2025-08-02T11:00:00+00:00",
+        "score": [
+          1,
+          0
+        ],
+        "source": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/1",
+          "captured_at": "2026-12-08T05:56:55.737853+00:00",
+          "sha256": "1d51a872ca9e24b1d91166ba92f985760af227d0c0e9f09f5eb5cbed98737bbd"
+        },
+        "regulation_basis": "DFB league matchday final score"
+      },
+      "football_data_date_time": [
+        "02/08/2025",
+        "12:00"
+      ],
+      "score_matches": true,
+      "standard_gate": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      }
+    },
+    {
+      "event": "747026",
+      "dfb": {
+        "official_event_id": "2398320",
+        "league": "de.2",
+        "teams": {
+          "home": "2506",
+          "away": "9707"
+        },
+        "kickoff_at": "2025-08-02T18:30:00+00:00",
+        "score": [
+          5,
+          1
+        ],
+        "source": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/1",
+          "captured_at": "2026-12-08T05:56:55.737853+00:00",
+          "sha256": "1d51a872ca9e24b1d91166ba92f985760af227d0c0e9f09f5eb5cbed98737bbd"
+        },
+        "regulation_basis": "DFB league matchday final score"
+      },
+      "football_data_date_time": [
+        "02/08/2025",
+        "19:30"
+      ],
+      "score_matches": true,
+      "standard_gate": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      }
+    },
+    {
+      "event": "747025",
+      "dfb": {
+        "official_event_id": "2398298",
+        "league": "de.2",
+        "teams": {
+          "home": "10382",
+          "away": "3067"
+        },
+        "kickoff_at": "2025-08-03T11:30:00+00:00",
+        "score": [
+          0,
+          1
+        ],
+        "source": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/1",
+          "captured_at": "2026-12-08T05:56:55.737853+00:00",
+          "sha256": "1d51a872ca9e24b1d91166ba92f985760af227d0c0e9f09f5eb5cbed98737bbd"
+        },
+        "regulation_basis": "DFB league matchday final score"
+      },
+      "football_data_date_time": [
+        "03/08/2025",
+        "12:30"
+      ],
+      "score_matches": true,
+      "standard_gate": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      }
+    }
+  ],
+  "bulk_production_admissions": 0,
+  "observed_distribution": "XScores -> Football-Data results CSV",
+  "missing": [
+    "XScores original producer and upstream lineage independent of DFB",
+    "stable source match and team IDs with documented crosswalk",
+    "documented UTC kickoff interpretation for the supplied scores"
+  ],
+  "live_next_trt": "2026-12-09T20:30:00+03:00",
+  "sample_export": "Selected original CSV fields through FTAG, serialized with LF. Full source response digest is in sources."
+}

@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **İkinci kaynak denetimi, 8 Aralık 2026 10.06 TRT.** Football-Data CSV örneğinde üç skor DFB ile eşleşti. Football-Data tam zaman skorları için XScores'u gösteriyor. XScores'un asıl üreticisi, DFB'den bağımsız dağıtım zinciri, kaynak maç ve takım kimlikleri ile UTC başlangıç yorumu belgelenemedi. Mevcut kabul hattı üç örneği de BLOCKED döndürdü. OpenLigaDB sonuç ve kaynak açıklaması isteklerinden kullanılabilir belge alınamadı. Toplu üretim form kabulü 0. [Mühürlü koşu ve aday incelemesi](../records/batch-analysis/ex-final-source-review-20261208)
+- **Sonraki kontrol.** İki fikstür teyitli, sekiz pazar BLOCKED ve 320 form olayı açık. Yeni resmî sonuç eşleşmesi, üretim mührü, EX-G ve EX FINAL 0. Ortak eğitim dört pazarın her birinde 0/30. 9 Aralık 20.30 TRT sonrası son raporu devralarak iki takımın bağlamını ve fiyatları kontrol et. Form için ham normal süre skoru, UTC başlangıcı, takım yönü ve üretici zincirini belgeleyen yetkili bağımsız paket gerekiyor. Varsayılan dala yayın onayı ve gerçek otomatik koşular açık.
+
+
 - **Form kökeni incelemesi, 8 Aralık 2026 10.03 TRT.** `--form-research-archive` ile 39 ham DFB belgesi ve araştırma raporu SHA-256 doğrulandı. 108 araştırma kaydı mevcut üretim kabul izine ve form pencerelerine bağlandı. İncelenmiş bağımsız ham kaynak çifti eksik olduğundan 108'i de BLOCKED ve yeni standart form kabulü 0. Toplam 320 olay korundu, iki fikstür teyitli, sekiz BLOCKED, üretim mührü ve EX FINAL 0. Dört pazarda ortak üretim eğitimi 0/30. 991 test geçti. [Mühürlü rapor](../records/batch-analysis/ex-final-form-lineage-20261208)
 - **Sonraki kontrol.** Yetkili ikinci kaynak için özgün üretici ve dağıtım zinciri, ham normal süre sonucu, UTC başlangıç, takım yönü, URL, gözlem zamanı ve belge SHA-256 gerekir. 9 Aralık 20.30 TRT'de canlı pencere açılır. Haftalık arşivdeki dokuz sonuç karşılaştırması araştırma tekrarından geliyor. Yeni üretim sonuç paketi yok. Otomatik koşu ve varsayılan dala yayın onayı açık.
 
