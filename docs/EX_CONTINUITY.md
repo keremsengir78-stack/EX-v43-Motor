@@ -4,6 +4,11 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **EX FINAL toplu komutları, 8 Aralık 2026 09.11 TRT.** `4affb48` ile canlı `./ex-final-run --cache CACHE --historical-facts FACTS --output RUN` ve arşiv `./ex-final-batch SEALED_EXPORT --output RUN` çalışıyor. İlk kapsam `de.2`. TRT tarih aralığı `--from-trt` ve `--through-trt` ile verilir. `--league all` kayıtlı organizasyonları, `--packs` ve `--settlement-archive` mevcut sonuç eşleştirme yolunu açar. Çıkış dizini yeni olmalıdır.
+- **Doğrulama.** 987 yerel test geçti. 8–9 Aralık'ta canlı kapsam 0. 11 Aralık için iki canlı araştırma fikstürü ve sekiz BLOCKED pazar. Arşivde dokuz fikstür, 36 BLOCKED pazar, 287 benzersiz form olayı. Arşiv sonuç eşleştirmesinde pazar başına 0/30 geçerli ortak eğitim örneği. Test adayı dondurulmadı. Yeni üretim mührü, kalibratör ve FINAL 0. [Canlı](../records/batch-analysis/ex-final-20261208/live/report.json) · [Arşiv](../records/batch-analysis/ex-final-20261208/batch/report.json)
+- **Sıradaki işlem.** Magdeburg–Nürnberg ve Arminia–Kaiserslautern için 9 Aralık 20.30 TRT sonrası canlı kanıt penceresi açılır. Aynı maç kimliğine bağlı, üretici kökeni belgeli bağımsız sonuç belgesi ve her iki takımın zaman damgalı bağlam paketi geldiğinde ortak kabulü yeniden çalıştır. Ağırlıklar, %70, 1,19 PASS ve mevcut üretim kuralları geçerli.
+
+
 - **8–9 Aralık fiyat ve sonuç farkı.** 6 Aralık 11.16 TRT, 45 pano, 20 fikstür, dört pazarı tamamlanan 16 maç. Sekiz yeni V1 mühür ve sekiz özgün mühür korundu. İlk adaylardan tam %70 olan bir Saha-5 satırı dışarıda. Üç 2.5 ÜST ve üç KG VAR eski adayının geçerli fiyatı yok. Güncel kesin >%70 sayısı yedi. V1 ve EX FINAL 0. [Fiyat, maç ve seçim tabloları](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/c934cfdba0d799be46bbf9c372b9a5753da2d755/records/batch-analysis/v1-dec08-09-price-result-update-20261206)
 - **Sonuç.** 42 normal süre kaydı birer kez alındı, resmî hatlar 403 döndürdüğü için geçici. V1 resmî doğrulanmış toplam 1, pazar başına eğitim 1/30, bağımsız test 0. 985 test geçti. Sıradaki iş yalnız yeni geçerli fiyat, form veya resmî sonuç kanıtını kabul etmek.
 
