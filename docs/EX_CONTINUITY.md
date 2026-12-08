@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Canlı pilot hazırlığı, 8 Aralık 2026 13.39 TRT.** Pilotun 108/108 olay ve 16/16 form penceresi mührü doğrulandı. Son standart rapor devralındı, canlı ön kontrolde 2/2 resmî fikstür korundu, sekiz pazar BLOCKED ve form kuyruğu 320. Yeni sonuç, pilot veya üretim mührü 0. SICİL boş, dört pazarın her birinde ortak eğitim 0/30. GitHub'da iki iş akışı için zamanlanmış koşu bulunmadı. Önceki elle çalıştırmalar ayrı kaydedildi. [Mühürlü hazırlık raporu](../records/batch-analysis/de2-live-pilot-readiness-20261208)
+- **Sonraki koşu.** 9 Aralık 20.30 TRT sonrası iki maçta aynı güncel bağlam, fiyat ve model girdileriyle standart ve pilotu yan yana değerlendir. Mühürlü hazırlık klasörünü `--resume-report` ile devral. Pilotun üretime alınması ve `main` yayını ayrı onay bekliyor.
+
+
 - **DFB + ESPN form pilotu, 2026-12-08T13:33:53.122787+03:00.** 39 DFB ham belgesi ve 108 ESPN ham maçı olay bazında çözümlendi. Üç ESPN belgesi yeniden kullanıldı, 105 eksik belge alındı. Standart 0/108 ve 0/16 pencere, pilot 108/108 ve 16/16 pencere. İki maçta sekiz pazarın geçmiş form katmanı pilotta tamamlandı. 48 saat penceresi henüz açılmadığından canlı karar provası ve pilot üretim mührü yapılmadı. Ana standart kuyruk 320 olay. Çevrimdışı tekrar aynı çıktıyı verdi. 992 test geçti. [Pilot raporu ve mühür](../records/batch-analysis/de2-dfb-espn-form-pilot-20261208)
 - **Sıradaki adım.** 9 Aralık 20.30 TRT sonrası standart ve pilot maç önü koşusu aynı bağlam, fiyat ve model girdileriyle değerlendirilecek. Pilot araştırma kapsamında. Üretim kabulü değişikliği ayrı onay bekliyor.
 

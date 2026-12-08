@@ -1,0 +1,140 @@
+{
+  "cutoff_trt": "2026-12-08T13:39:23.589401+03:00",
+  "historical_pilot_sha256": "457c5a1e22c962459774f70dc0f67d3a5a6bb330d764d128e1f375dd7d93c84f",
+  "markets": [
+    {
+      "fixture": "401885024",
+      "market": "2.5_UST",
+      "standard": "BLOCKED",
+      "standard_blockers": [
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "historical_pilot_form_complete": true,
+      "pilot_live_status": "WAITING_FOR_48H_WINDOW",
+      "next_control_trt": "2026-12-09T20:30:00+03:00"
+    },
+    {
+      "fixture": "401885024",
+      "market": "KG_VAR",
+      "standard": "BLOCKED",
+      "standard_blockers": [
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "historical_pilot_form_complete": true,
+      "pilot_live_status": "WAITING_FOR_48H_WINDOW",
+      "next_control_trt": "2026-12-09T20:30:00+03:00"
+    },
+    {
+      "fixture": "401885024",
+      "market": "MS1",
+      "standard": "BLOCKED",
+      "standard_blockers": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "historical_pilot_form_complete": true,
+      "pilot_live_status": "WAITING_FOR_48H_WINDOW",
+      "next_control_trt": "2026-12-09T20:30:00+03:00"
+    },
+    {
+      "fixture": "401885024",
+      "market": "MS2",
+      "standard": "BLOCKED",
+      "standard_blockers": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "historical_pilot_form_complete": true,
+      "pilot_live_status": "WAITING_FOR_48H_WINDOW",
+      "next_control_trt": "2026-12-09T20:30:00+03:00"
+    },
+    {
+      "fixture": "401885025",
+      "market": "2.5_UST",
+      "standard": "BLOCKED",
+      "standard_blockers": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "historical_pilot_form_complete": true,
+      "pilot_live_status": "WAITING_FOR_48H_WINDOW",
+      "next_control_trt": "2026-12-09T20:30:00+03:00"
+    },
+    {
+      "fixture": "401885025",
+      "market": "KG_VAR",
+      "standard": "BLOCKED",
+      "standard_blockers": [
+        "odds_lock:blocked",
+        "ingestion:blocked",
+        "second_source:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "historical_pilot_form_complete": true,
+      "pilot_live_status": "WAITING_FOR_48H_WINDOW",
+      "next_control_trt": "2026-12-09T20:30:00+03:00"
+    },
+    {
+      "fixture": "401885025",
+      "market": "MS1",
+      "standard": "BLOCKED",
+      "standard_blockers": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "historical_pilot_form_complete": true,
+      "pilot_live_status": "WAITING_FOR_48H_WINDOW",
+      "next_control_trt": "2026-12-09T20:30:00+03:00"
+    },
+    {
+      "fixture": "401885025",
+      "market": "MS2",
+      "standard": "BLOCKED",
+      "standard_blockers": [
+        "ingestion:blocked",
+        "second_source:unverified",
+        "live_evidence:48h_pending",
+        "exg:uncalibrated",
+        "context:unverified"
+      ],
+      "historical_pilot_form_complete": true,
+      "pilot_live_status": "WAITING_FOR_48H_WINDOW",
+      "next_control_trt": "2026-12-09T20:30:00+03:00"
+    }
+  ],
+  "workflow_evidence": {
+    "scheduled_daily": null,
+    "scheduled_weekly": null,
+    "manual_daily": 48001904712,
+    "manual_weekly": 48001900695,
+    "archive_commit": "61f5955e",
+    "main_approval": "PENDING"
+  },
+  "approved_calibrators": 0,
+  "new_pilot_seals": 0,
+  "pilot_production_approval": "PENDING_SEPARATE_REVIEW"
+}
