@@ -102,6 +102,20 @@ def form_queue(archived, daily):
     }
 
 
+def resume_form_queue(directory, leagues):
+    """Restore pending fixture links. The current pipeline still validates evidence."""
+    seal = json.loads((directory / "seal.json").read_bytes())["sha256"]
+    raw = (directory / "report.json").read_bytes()
+    digest = hashlib.sha256(raw).hexdigest()
+    if seal.get("report.json") != digest:
+        raise ValueError("Previous readiness report failed SHA-256 verification")
+    report = json.loads(raw)
+    if set(report["leagues"]) != set(leagues):
+        raise ValueError("Previous readiness report has a different league scope")
+    return digest, {event: set(map(tuple, row["uses"]))
+                    for event, row in report["form_worklist"].items() if row["pending_review"]}
+
+
 def readiness(markets, leagues, settlement, now):
     """Report only observed gates; a successful collection is not approval."""
     result = {}
@@ -150,6 +164,7 @@ def main(mode):
             parser.add_argument(f"--{flag}", type=Path)
         parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--auto-official", action="store_true")
+    parser.add_argument("--resume-report", type=Path, action="append", default=[])
     parser.add_argument("--form-history-export", type=Path, action="append", default=[])
     for flag in ("packs", "settlement-archive", "official"):
         parser.add_argument(f"--{flag}", type=Path)
@@ -228,7 +243,7 @@ def main(mode):
         else:
             settlement = json.loads((target / "report.json").read_bytes())
     fixtures = {row["event"] for row in rows.values()}
-    queue = {event: sorted(window for window in windows if window[0] in fixtures)
+    queue = {event: {window for window in windows if window[0] in fixtures}
              for event, windows in queue.items() if any(window[0] in fixtures for window in windows)}
     for export in args.form_history_export:
         historical_rows, history = archive_rows(export)
@@ -237,6 +252,12 @@ def main(mode):
             relevant = {link for link in windows if link[0] in selected}
             if relevant:
                 queue.setdefault(event, set()).update(relevant)
+    resumed = []
+    for previous in args.resume_report:
+        digest, pending = resume_form_queue(previous, leagues)
+        resumed.append({"report_sha256": digest, "pending_form_events": len(pending)})
+        for event, links in pending.items():
+            queue.setdefault(event, set()).update(links)
     progress = (settlement or {}).get("production_calibration_progress", {})
     calibration = {}
     for market in MARKETS:
@@ -255,6 +276,7 @@ def main(mode):
         "fixtures": len(fixtures), "markets": len(rows),
         "decisions": Counter(row["production_decision"] for row in rows.values()),
         "blockers": Counter(issue for row in rows.values() for issue in row["production_issues"]),
+        "resumed_reports": resumed,
         "archive_form_queue": {event: sorted(links) for event, links in queue.items()},
         "form_worklist": form_queue(queue, form_batches), "daily_form_evidence": form_batches, "market_rows": list(rows.values()), "errors": errors, "daily_runs": runs,
         "verified_fixture_count": len({row["event"] for row in rows.values()

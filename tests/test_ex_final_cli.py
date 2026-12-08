@@ -54,3 +54,23 @@ class FinalCommandTests(unittest.TestCase):
         queue = form_queue({"past": [("target", "home", "venue5")]}, [{"events": [row]}])
         self.assertEqual(queue["past"]["uses"], [("target", "home", "venue5")])
         self.assertTrue(queue["past"]["pending_review"])
+
+    def test_resume_only_restores_pending_links_from_sealed_matching_scope(self):
+        from ex_final_cli import resume_form_queue
+
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            raw = json.dumps({"leagues": ["de.2"], "form_worklist": {
+                "1": {"uses": [["target", "home", "venue5"]], "pending_review": True},
+                "2": {"uses": [["target", "away", "venue5"]], "pending_review": False},
+            }}).encode()
+            (root / "report.json").write_bytes(raw)
+            digest = hashlib.sha256(raw).hexdigest()
+            (root / "seal.json").write_text(json.dumps({"sha256": {"report.json": digest}}))
+            self.assertEqual(resume_form_queue(root, ["de.2"]),
+                             (digest, {"1": {("target", "home", "venue5")}}))
+            with self.assertRaisesRegex(ValueError, "different league scope"):
+                resume_form_queue(root, ["de.1"])
+            (root / "report.json").write_bytes(raw + b" ")
+            with self.assertRaisesRegex(ValueError, "SHA-256"):
+                resume_form_queue(root, ["de.2"])
