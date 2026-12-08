@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Geçmiş üretim denetimi, 8 Aralık 2026 TRT.** `339c3cce` raporunun üç SHA-256 kaydı doğrulandı. 34 benzersiz günlük dosyada 20 ayrı 2. Bundesliga maçı ve 64 maç kesiti incelendi. Üretim ön kabulünden geçen skor ve yeni geçerli örnek 0. Dört pazarın her birinde eğitim 0/30 ve aday dondurulmadı. Başlama öncesi veri erişimi kanıtlanmış geriye dönük test kümesi oluşmadı. Yedi günlük kullanılabilirlik varsayımıyla yapılan test araştırma kapsamında kalır. [Mühürlü denetim](../records/batch-analysis/de2-historical-production-audit-20261208)
+- **Devam.** Canlı pilot devir paketi korunur. 9 Aralık 20.30 TRT sonrası ilk yetkili koşuda güncel maç önü girdilerini işle. Pilot mühürlerini standart üretim eğitiminden ayrı tut. Eski taramayı yeni güvenilir kanıt olmadan tekrarlama.
+
+
 - **Canlı pilot devir kontrolü, 8 Aralık 2026 TRT.** 42a0bc64 raporu, DFB paketi ve pilot arşivi yeniden doğrulandı. Yeni ağ alımı yapılmadı. Çalıştırma paketi 9 Aralık 20.30 TRT sonrası normal motor komutunu kullanır. İlk çıktı korunur ve tekrar koşusu UTC zaman damgalı yeni dizine yazılır. Pencere engeli ve ayrı tekrar yolu çevrimdışı sınandı. [Mühürlü devir ve yayın kapsamı](../records/batch-analysis/de2-live-pilot-handoff-20261208)
 - **CANLI KOŞU HAZIR, OTOMATİK ÇALIŞTIRMA DOĞRULANMADI.** Görev kimliği ve ilk otomatik kesim teyit edilmedi. Yeni görev kurulmadı. `main` yayın onayı açık. İlk geçerli kontrol 9 Aralık 20.30 TRT. İlk kesimde eksik kalırsa 10 Aralık 20.30 TRT yeniden kontrol için ayrıldı. Bu saatler zamanlanmış görev kaydı değildir.
 
