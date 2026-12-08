@@ -1,0 +1,369 @@
+{
+  "mode": "NORMAL",
+  "verified_fixture_count": 2,
+  "limits": {
+    "per_market": 3,
+    "combined": 6,
+    "evidence": 3
+  },
+  "markets": {
+    "2.5_UST": [
+      {
+        "event_id": "401885024",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.6830518121040042,
+        "EX-V43-PERFORMANCE-V1": 0.6830518121040041,
+        "verified_price": false
+      },
+      {
+        "event_id": "401885025",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.469569117758846,
+        "EX-V43-PERFORMANCE-V1": 0.469569117758846,
+        "verified_price": true
+      }
+    ],
+    "KG_VAR": [
+      {
+        "event_id": "401885024",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.6701474466470202,
+        "EX-V43-PERFORMANCE-V1": 0.6691409778450393,
+        "verified_price": false
+      },
+      {
+        "event_id": "401885025",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.5121474074359592,
+        "EX-V43-PERFORMANCE-V1": 0.5129703798549163,
+        "verified_price": false
+      }
+    ],
+    "MS1": [
+      {
+        "event_id": "401885024",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.5146140595789205,
+        "EX-V43-PERFORMANCE-V1": 0.5186381191220945,
+        "verified_price": true
+      },
+      {
+        "event_id": "401885025",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.44610059345676706,
+        "EX-V43-PERFORMANCE-V1": 0.4415857806780615,
+        "verified_price": true
+      }
+    ],
+    "MS2": [
+      {
+        "event_id": "401885025",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.2914549222652857,
+        "EX-V43-PERFORMANCE-V1": 0.2955016191632545,
+        "verified_price": true
+      },
+      {
+        "event_id": "401885024",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.2727031016642145,
+        "EX-V43-PERFORMANCE-V1": 0.2692716530524838,
+        "verified_price": true
+      }
+    ]
+  },
+  "combined": [
+    {
+      "event_id": "401885024",
+      "fixture": {
+        "event_id": "401885024",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "1. FC Magdeburg",
+        "away": "1. FC Nürnberg",
+        "team_ids": {
+          "home": "10382",
+          "away": "269"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401885024",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.6830518121040042,
+          "EX-V43-PERFORMANCE-V1": 0.6830518121040041,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401885024",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.6701474466470202,
+          "EX-V43-PERFORMANCE-V1": 0.6691409778450393,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401885024",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.5146140595789205,
+          "EX-V43-PERFORMANCE-V1": 0.5186381191220945,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401885024",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.2727031016642145,
+          "EX-V43-PERFORMANCE-V1": 0.2692716530524838,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401885025",
+      "fixture": {
+        "event_id": "401885025",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "Arminia Bielefeld",
+        "away": "Kaiserslautern",
+        "team_ids": {
+          "home": "2506",
+          "away": "130"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-08T06:10:14.918185+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401885025",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.469569117758846,
+          "EX-V43-PERFORMANCE-V1": 0.469569117758846,
+          "verified_price": true
+        },
+        "KG_VAR": {
+          "event_id": "401885025",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.5121474074359592,
+          "EX-V43-PERFORMANCE-V1": 0.5129703798549163,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401885025",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.44610059345676706,
+          "EX-V43-PERFORMANCE-V1": 0.4415857806780615,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401885025",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.2914549222652857,
+          "EX-V43-PERFORMANCE-V1": 0.2955016191632545,
+          "verified_price": true
+        }
+      }
+    }
+  ],
+  "evidence": [],
+  "pup": [
+    {
+      "event_id": "401885024",
+      "status": "BLOCKED",
+      "issues": [
+        "2.5_UST:calibrated_probability_missing",
+        "KG_VAR:calibrated_probability_missing",
+        "MS1:calibrated_probability_missing",
+        "MS2:calibrated_probability_missing",
+        "2.5_UST:verified_price_missing",
+        "KG_VAR:verified_price_missing"
+      ],
+      "markets_checked": [
+        "2.5_UST",
+        "KG_VAR",
+        "MS1",
+        "MS2"
+      ],
+      "pup_allowed": false,
+      "ex_final_allowed": false,
+      "market_reasons": {
+        "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+        "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+        "MS1": "CALIBRATED_EX_G_REQUIRED",
+        "MS2": "CALIBRATED_EX_G_REQUIRED"
+      },
+      "score_scenarios": {
+        "model": "INDEPENDENT_POISSON_RESEARCH",
+        "result_probabilities": {
+          "home_win": 0.5146140595789205,
+          "draw": 0.212682838756865,
+          "away_win": 0.2727031016642145
+        },
+        "exact_scores": {
+          "1-1": 0.08899024030319683,
+          "2-0": 0.06273023783047409,
+          "0-2": 0.031560787680345655,
+          "3-0": 0.04307476331025887,
+          "0-3": 0.015371960117250711,
+          "2-1": 0.09165994751229274,
+          "1-2": 0.06501522262151205,
+          "2-2": 0.06696567930015741
+        },
+        "home_only_three_plus": 0.07876520210295283,
+        "away_only_three_plus": 0.023129403657228025,
+        "over25_only": 0.10189460576018086,
+        "btts_only": 0.08899024030319683,
+        "both": 0.5811572063438234,
+        "neither": 0.22795794759279892,
+        "exclusive_events": {
+          "1-1": {
+            "KG_VAR": true,
+            "2.5_UST": false
+          },
+          "2-0": {
+            "KG_VAR": false,
+            "2.5_UST": false
+          },
+          "3-0": {
+            "KG_VAR": false,
+            "2.5_UST": true
+          }
+        }
+      },
+      "eligible_markets": [],
+      "selection": null
+    },
+    {
+      "event_id": "401885025",
+      "status": "BLOCKED",
+      "issues": [
+        "2.5_UST:calibrated_probability_missing",
+        "KG_VAR:calibrated_probability_missing",
+        "MS1:calibrated_probability_missing",
+        "MS2:calibrated_probability_missing",
+        "KG_VAR:verified_price_missing"
+      ],
+      "markets_checked": [
+        "2.5_UST",
+        "KG_VAR",
+        "MS1",
+        "MS2"
+      ],
+      "pup_allowed": false,
+      "ex_final_allowed": false,
+      "market_reasons": {
+        "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+        "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+        "MS1": "CALIBRATED_EX_G_REQUIRED",
+        "MS2": "CALIBRATED_EX_G_REQUIRED"
+      },
+      "score_scenarios": {
+        "model": "INDEPENDENT_POISSON_RESEARCH",
+        "result_probabilities": {
+          "home_win": 0.44610059345676706,
+          "draw": 0.26244448427794725,
+          "away_win": 0.2914549222652857
+        },
+        "exact_scores": {
+          "1-1": 0.12475757524314932,
+          "2-0": 0.08083388748668782,
+          "0-2": 0.04813715220337914,
+          "3-0": 0.0388187574057803,
+          "0-3": 0.017839062287134624,
+          "2-1": 0.0898682631469647,
+          "1-2": 0.06935053447339772,
+          "2-2": 0.04995618157287155
+        },
+        "home_only_three_plus": 0.05803767967642344,
+        "away_only_three_plus": 0.024141605889612644,
+        "over25_only": 0.08217928556603608,
+        "btts_only": 0.12475757524314932,
+        "both": 0.38738983219280987,
+        "neither": 0.40567330699800475,
+        "exclusive_events": {
+          "1-1": {
+            "KG_VAR": true,
+            "2.5_UST": false
+          },
+          "2-0": {
+            "KG_VAR": false,
+            "2.5_UST": false
+          },
+          "3-0": {
+            "KG_VAR": false,
+            "2.5_UST": true
+          }
+        }
+      },
+      "eligible_markets": [],
+      "selection": null
+    }
+  ],
+  "research_publications": [
+    {
+      "event_id": "401885024",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.6830518121040041
+    },
+    {
+      "event_id": "401885024",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.6691409778450393
+    },
+    {
+      "event_id": "401885024",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.5186381191220945
+    },
+    {
+      "event_id": "401885024",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.2692716530524838
+    },
+    {
+      "event_id": "401885025",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.469569117758846
+    },
+    {
+      "event_id": "401885025",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.5129703798549163
+    },
+    {
+      "event_id": "401885025",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.4415857806780615
+    },
+    {
+      "event_id": "401885025",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-PERFORMANCE-V1",
+      "probability": 0.2955016191632545
+    }
+  ],
+  "production_allowed": false,
+  "ex_final_allowed": false
+}
