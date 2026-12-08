@@ -1,0 +1,163 @@
+{
+  "days": {
+    "8": {
+      "n": 10,
+      "calculated": 8,
+      "markets": 40,
+      "high_p": 6,
+      "high_games": 3,
+      "price": 21,
+      "price_live": 20,
+      "high_price": 0,
+      "live": 10,
+      "issues": {
+        "second_source:unverified": 40,
+        "context:unverified": 40,
+        "fixture_sources:unverified": 40,
+        "exg:uncalibrated": 40,
+        "ingestion:blocked": 40,
+        "odds_lock:blocked": 19,
+        "tur2:recompute_mismatch": 8,
+        "market_baselines:missing": 8,
+        "historical_samples:incomplete": 12,
+        "odds_lock:pass_1_19_or_lower": 1
+      },
+      "decisions": {
+        "BLOCKED": 39,
+        "PASS": 1
+      },
+      "high": [
+        [
+          "Viking FK",
+          "Feyenoord Rotterdam",
+          "2.5_UST",
+          0.8508,
+          true,
+          0
+        ],
+        [
+          "Viking FK",
+          "Feyenoord Rotterdam",
+          "KG_VAR",
+          0.8138,
+          true,
+          0
+        ],
+        [
+          "Barcelona",
+          "Manchester City",
+          "2.5_UST",
+          0.7568,
+          true,
+          0
+        ],
+        [
+          "Barcelona",
+          "Manchester City",
+          "KG_VAR",
+          0.714,
+          true,
+          0
+        ],
+        [
+          "Manchester United",
+          "RB Leipzig",
+          "2.5_UST",
+          0.7616,
+          true,
+          0
+        ],
+        [
+          "Manchester United",
+          "RB Leipzig",
+          "KG_VAR",
+          0.7474,
+          true,
+          0
+        ]
+      ]
+    },
+    "9": {
+      "n": 10,
+      "calculated": 8,
+      "markets": 40,
+      "high_p": 1,
+      "high_games": 1,
+      "price": 23,
+      "price_live": 23,
+      "high_price": 0,
+      "live": 10,
+      "issues": {
+        "second_source:unverified": 40,
+        "context:unverified": 40,
+        "tur2:recompute_mismatch": 8,
+        "market_baselines:missing": 8,
+        "fixture_sources:unverified": 40,
+        "exg:uncalibrated": 40,
+        "historical_samples:incomplete": 8,
+        "ingestion:blocked": 40,
+        "odds_lock:blocked": 17
+      },
+      "decisions": {
+        "BLOCKED": 40
+      },
+      "high": [
+        [
+          "PSV Eindhoven",
+          "Atlético Madrid",
+          "2.5_UST",
+          0.7113,
+          true,
+          0
+        ]
+      ]
+    },
+    "10": {
+      "n": 36,
+      "calculated": 15,
+      "markets": 144,
+      "high_p": 1,
+      "high_games": 1,
+      "price": 91,
+      "price_live": 0,
+      "high_price": 0,
+      "live": 0,
+      "issues": {
+        "second_source:unverified": 144,
+        "context:unverified": 144,
+        "tur2:recompute_mismatch": 84,
+        "market_baselines:missing": 84,
+        "exg:uncalibrated": 144,
+        "historical_samples:incomplete": 84,
+        "ingestion:blocked": 144,
+        "live_evidence:48h_pending": 144,
+        "odds_lock:blocked": 53,
+        "fixture_sources:unverified": 88,
+        "odds_lock:pass_1_19_or_lower": 1
+      },
+      "decisions": {
+        "BLOCKED": 143,
+        "PASS": 1
+      },
+      "high": [
+        [
+          "Bayer Leverkusen",
+          "Besiktas",
+          "2.5_UST",
+          0.7126,
+          false,
+          0
+        ]
+      ]
+    }
+  },
+  "alternative_research_only": {
+    "v1_matches": 30,
+    "over70": {
+      "1.5_UST": 30,
+      "1X": 10,
+      "X2": 3
+    },
+    "unique_any": 30
+  }
+}
