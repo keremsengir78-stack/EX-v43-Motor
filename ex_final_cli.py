@@ -73,6 +73,7 @@ def normal_rows(directory):
                 "kickoff_trt": dt.datetime.fromisoformat(fixture["kickoff_at"]).astimezone(TRT).isoformat(),
                 "live_opens_trt": dt.datetime.fromisoformat(item["live_evidence_starts_at"]).astimezone(TRT).isoformat(),
                 "official_fixture_gate": item["fixture_evidence"]["status"],
+                "fixture_evidence": item["fixture_evidence"],
                 "production_decision": gate["status"],
                 "production_score": item["production_scores"][market],
                 "production_issues": gate["issues"], "decision": item["markets"]["markets"][market],
@@ -217,7 +218,10 @@ def main(mode):
                 errors.extend({"utc_date": str(day), "league": league, **item}
                               for item in board["errors"])
             errors.extend({"utc_date": str(day), **item} for item in capture["errors"])
-            runs[-1]["official_calendar_intake"] = json.loads((output / "calendar-intake.json").read_bytes())
+            intake = json.loads((output / "calendar-intake.json").read_bytes())
+            runs[-1]["official_calendar_intake"] = intake
+            errors.extend({"utc_date": str(day), "stage": "official_calendar_intake", **item}
+                          for item in intake["errors"])
             form_batches.append(json.loads((output / "form-evidence-batch.json").read_bytes()))
             for row in normal_rows(output):
                 if start <= dt.datetime.fromisoformat(row["kickoff_trt"]).date() <= end:

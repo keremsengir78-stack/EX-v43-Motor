@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **DFB aktarım kontrolü, 2026-12-08T09:42:39.826072+03:00.** Normal `ex-final-run` komutu belirtilen paketi `--official-calendar-package` ile aldı. Paket dizininde `fixtures.json` bulunamadı ve arşiv ZIP'i de mevcut değil. Kanıt toplama tamamlandı, koşu PARTIAL ve çıkış kodu 1. Fikstür teyidi 0/2, sekiz BLOCKED, 320 form olayı tekilleştirildi. Dört pazarda eğitim 0/30. Yeni üretim mührü, EX-G ve FINAL 0. Paket hatası artık üst düzey rapora yansıyor. 990 test geçti. [Koşu ve mühür](../records/batch-analysis/ex-final-dfb-transfer-20261208)
+- **Sonraki işlem.** Ham `dfb.html` ve `fixtures.json` dosyalarını yetkili arşivden birlikte aktar. Canlı bağlam ve fiyat kontrolü 9 Aralık 20.30 TRT'de açılır. Otomatik günlük ve haftalık koşu bulunmadı ve `main` yayın onayı açık.
+
+
 - **Toplu koşu, 8 Aralık 2026 09.38 TRT.** Mühürlü önceki rapordan 320 açık form olayı devralındı. 96 saat taramasında iki maç ve sekiz BLOCKED pazar çıktı. Form kuyruğu 320, resmî fikstür kabulü, yeni üretim mührü ve EX FINAL 0. Her pazarda ortak eğitim 0/30. 990 yerel test geçti. [Koşu ve mühür](../records/batch-analysis/ex-final-bulk-20261208T063856Z)
 - **Paket ve zamanlama.** `/workspace/work/de2-pilot` ve `/workspace/work/dfb-15-hafta.zip` bu çalışma alanında yok. DFB ham belgesi tekrar indirilmedi. Bir sonraki canlı kontrol 9 Aralık 20.30 TRT. Mevcut günlük iş akışında zamanlanmış matris bugün ve sonraki iki UTC panosunu, arşivli DFB paketleriyle birlikte işleyecek şekilde uygulama dalında hazır. Haftalık Salı 09.37 TRT ayarı korunuyor. Varsayılan dala yayın ve gerçek otomatik koşular açık.
 
