@@ -198,7 +198,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        day: ${{ fromJSON(inputs.days || '[""]') }}
+        day: ${{ fromJSON(github.event_name == 'schedule' && '["+0","+1","+2"]' || inputs.days || '[""]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -236,7 +236,8 @@ jobs:
           run-id: ${{ inputs.history_run_id || '45469007220' }}
           pattern: history-summary-evidence-1-*
           path: history
-      - env:
+      - id: capture_day
+        env:
           DAY: ${{ matrix.day || inputs.day }}
           FACTS: ${{ steps.archive.outputs.facts }}
           RAW_OVERRIDE: ${{ inputs.history_run_id }}
@@ -248,18 +249,29 @@ jobs:
           fi
           pup=()
           if [ "$PUP" = true ]; then pup=(--pup); fi
-          python run_ex_prospective_pipeline.py "${pup[@]}" --daily-capture "${DAY:-$(date -u +%F)}" \
+          case "$DAY" in
+            +[012]) DAY=$(date -u -d "$DAY days" +%F) ;;
+            "") DAY=$(date -u +%F) ;;
+          esac
+          echo "day=$DAY" >> "$GITHUB_OUTPUT"
+          calendar=()
+          for package in evidence/dfb-*/fixtures.json; do
+            if [ -f "$package" ]; then
+              calendar+=(--official-calendar-package "${package%/*}")
+            fi
+          done
+          python run_ex_prospective_pipeline.py "${pup[@]}" "${calendar[@]}" --daily-capture "$DAY" \
             "${history[@]}" --cache pregame-cache --prior-settlements prior-outcomes \
             --domestic-packs domestic --weekly-scoreboards weekly-boards --prior-pregame prior-pregame --prior-form-reviews prior-form-reviews --component-research --component-archive component-archive --output-dir forecasts
       - uses: actions/upload-artifact@v4
         if: steps.archive.outputs.facts == '' || inputs.history_run_id != ''
         with:
-          name: ex-historical-facts${{ matrix.day && format('-{0}', matrix.day) || '' }}
+          name: ex-historical-facts${{ steps.capture_day.outputs.day && format('-{0}', steps.capture_day.outputs.day) || '' }}
           path: historical-facts.jsonl
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
-          name: ex-prospective-forecasts${{ matrix.day && format('-{0}', matrix.day) || '' }}
+          name: ex-prospective-forecasts${{ steps.capture_day.outputs.day && format('-{0}', steps.capture_day.outputs.day) || '' }}
           path: |
             forecasts/
             pregame-cache/

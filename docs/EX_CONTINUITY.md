@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Toplu koşu, 8 Aralık 2026 09.38 TRT.** Mühürlü önceki rapordan 320 açık form olayı devralındı. 96 saat taramasında iki maç ve sekiz BLOCKED pazar çıktı. Form kuyruğu 320, resmî fikstür kabulü, yeni üretim mührü ve EX FINAL 0. Her pazarda ortak eğitim 0/30. 990 yerel test geçti. [Koşu ve mühür](../records/batch-analysis/ex-final-bulk-20261208T063856Z)
+- **Paket ve zamanlama.** `/workspace/work/de2-pilot` ve `/workspace/work/dfb-15-hafta.zip` bu çalışma alanında yok. DFB ham belgesi tekrar indirilmedi. Bir sonraki canlı kontrol 9 Aralık 20.30 TRT. Mevcut günlük iş akışında zamanlanmış matris bugün ve sonraki iki UTC panosunu, arşivli DFB paketleriyle birlikte işleyecek şekilde uygulama dalında hazır. Haftalık Salı 09.37 TRT ayarı korunuyor. Varsayılan dala yayın ve gerçek otomatik koşular açık.
+
+
 - **Sürdürme provası, 8 Aralık 2026 09.33 TRT.** `ex-final-run --resume-report records/batch-analysis/ex-final-dec11-worklist-20261208` önceki raporun SHA-256 özetini ve lig kapsamını doğruladı. 320 açık form olayı taşındı ve tekrar koşusunda da 320 benzersiz olay kaldı. 11 Aralık iki maçta sekiz BLOCKED, yeni bağımsız form kabulü, üretim mührü, EX-G ve FINAL 0. Dört üretim pazarı 0/30. 990 test geçti. [Sürdürme raporu ve mühür](../records/batch-analysis/ex-final-dec11-resumed-20261208)
 - **Açık işler.** Sağlandığı belirtilen DFB 15. hafta ham belge ve manifesti yerel çalışma alanında bulunamadı. Bilinen DFB olay kimlikleri 2419473 ve 2419472 inceleme girdileridir. 15. hafta sayfası tekrar indirilmedi. İlk canlı pencere 9 Aralık 20.30 TRT, takip koşusu 10 Aralık. Aynı günlük ve haftalık iş akışlarında zamanlanmış koşu bulunmadı. Varsayılan dala yayın onayı bekleniyor ve ikinci görev oluşturulmadı.
 
