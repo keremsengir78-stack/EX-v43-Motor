@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Canlı pilot devir kontrolü, 8 Aralık 2026 TRT.** 42a0bc64 raporu, DFB paketi ve pilot arşivi yeniden doğrulandı. Yeni ağ alımı yapılmadı. Çalıştırma paketi 9 Aralık 20.30 TRT sonrası normal motor komutunu kullanır. İlk çıktı korunur ve tekrar koşusu UTC zaman damgalı yeni dizine yazılır. Pencere engeli ve ayrı tekrar yolu çevrimdışı sınandı. [Mühürlü devir ve yayın kapsamı](../records/batch-analysis/de2-live-pilot-handoff-20261208)
+- **CANLI KOŞU HAZIR, OTOMATİK ÇALIŞTIRMA DOĞRULANMADI.** Görev kimliği ve ilk otomatik kesim teyit edilmedi. Yeni görev kurulmadı. `main` yayın onayı açık. İlk geçerli kontrol 9 Aralık 20.30 TRT. İlk kesimde eksik kalırsa 10 Aralık 20.30 TRT yeniden kontrol için ayrıldı. Bu saatler zamanlanmış görev kaydı değildir.
+
+
 - **8 Aralık günlük tahmin, 14.00 TRT.** Standart akış, 15 organizasyon ve 30 UTC panosu. 10 planlı maç, 40 pazar, 32 araştırma değeri, 8 eski mühür, 0 yeni mühür. Kesin %70 üstü altı V1 pazarı, ilgili fiyat teyidi 0. V1 onayı 0, EX FINAL 0, PASS 1, BLOCKED 39. Kaynak ve karar izleri, ham pano ve özetler, iki takımın saha pencereleri SHA-256 ile arşivlendi. [Günlük rapor](../records/batch-analysis/ex-daily-20261208-trt)
 
 
