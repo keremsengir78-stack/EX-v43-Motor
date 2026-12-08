@@ -1,0 +1,32 @@
+import datetime as dt
+import hashlib
+import json
+
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+
+from ex_final_cli import archive_rows, read_sealed, utc_days
+
+
+class FinalCommandTests(unittest.TestCase):
+    def test_trt_range_queries_previous_utc_board(self):
+        day = dt.date(2026, 12, 8)
+        self.assertEqual(utc_days(day, day), [dt.date(2026, 12, 7), day])
+
+    def test_archive_preserves_decisions_and_rejects_tampering(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            table = root / "markets.csv"
+            table.write_text("event,kickoff_trt,production_decision,form_audit,production_issues\n"
+                             "1,2026-12-09T01:00:00+03:00,PASS,{},[]\n")
+            report = root / "report.json"
+            report.write_text('{"cutoff":"2026-12-08T08:00:00+00:00"}')
+            (root / "seal.json").write_text(json.dumps({"sha256": {
+                path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in (table, report)}}))
+            rows, _ = archive_rows(root)
+            self.assertEqual(rows[0]["live_opens_trt"], "2026-12-07T01:00:00+03:00")
+            self.assertEqual(rows[0]["production_decision"], "PASS")
+            table.write_text("")
+            with self.assertRaisesRegex(ValueError, "Seal mismatch"):
+                read_sealed(root)

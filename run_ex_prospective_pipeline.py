@@ -655,7 +655,9 @@ def main():
     parser.add_argument("--capture", type=Path)
     parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--daily-capture")
+    parser.add_argument("--league", choices=APPROVED_LEAGUES, action="append")
     parser.add_argument("--export-v1-research-inputs", action="store_true")
+    parser.add_argument("--frozen-v1-research", action="store_true")
     parser.add_argument("--component-research", action="store_true")
     parser.add_argument("--pup", action="store_true", help="Run explicit post-analysis PUP checks")
     parser.add_argument("--prior-pregame", type=Path)
@@ -685,10 +687,11 @@ def main():
         if not (current - dt.timedelta(days=1)).date() <= day <= (current + RESEARCH_WINDOW).date():
             parser.error("Choose an upcoming UTC date within the 96-hour research horizon")
         args.capture = args.output_dir / "capture.json"
-        daily_archive = HistoryArchive(args.cache, 26 * len(APPROVED_LEAGUES), fetch=paced_download(.75))
+        leagues = tuple(dict.fromkeys(args.league or APPROVED_LEAGUES))
+        daily_archive = HistoryArchive(args.cache, 26 * len(leagues), fetch=paced_download(.75))
         if args.prior_pregame:
             seed_recent_pregame(args.prior_pregame, daily_archive, day)
-        live = collect_registered(daily_archive, day, 25, APPROVED_LEAGUES, horizon=RESEARCH_WINDOW)
+        live = collect_registered(daily_archive, day, 25, leagues, horizon=RESEARCH_WINDOW)
         live["research_window_hours"] = 96
         live["cache_hits"] = daily_archive.cache_hits
         if live["reports"].get("be.1", {}).get("eligible"):
@@ -713,6 +716,9 @@ def main():
                                    for field in ("kickoff", "captured_at", "finished")}) for row in facts]
             atomic_write(args.export_facts, jsonl(payload))
         manifest = json.loads(args.capture.read_text())
+        if args.league:
+            manifest["reports"] = {key: value for key, value in manifest["reports"].items()
+                                   if key in args.league}
         archive = HistoryArchive(args.cache, 0)
         model, weather, weather_errors = None, {}, {}
         if args.component_research:
@@ -812,6 +818,11 @@ def main():
             atomic_write(args.output_dir / "performance-v1-audit.json",
                          (json.dumps(performance, indent=2) + "\n").encode())
             attach_daily(daily, facts, cutoff, performance)
+        elif args.frozen_v1_research:
+            from ex_performance_v1 import attach_daily
+            from research.performance_v1_approval import SETTINGS
+
+            attach_daily(daily, facts, cutoff, {"settings": SETTINGS})
         if args.export_v1_research_inputs:
             atomic_write(args.output_dir / "v1-research-inputs.jsonl", jsonl([
                 {**row, **{field: row[field].isoformat() if row[field] is not None else None
@@ -908,6 +919,9 @@ def main():
             raw = args.forecast_ledger.read_bytes()
             forecasts, sealed = (read_rows(raw) if raw.strip() else []), utc(args.sealed_at)
         tracked = read_tracked_fixtures(args.packs, {r["event_id"] for r in forecasts}) if args.packs else []
+        if args.league:
+            forecasts = [row for row in forecasts if row["league"] in args.league]
+            tracked = [row for row in tracked if row["league"] in args.league]
         verified_archive, settlement_conflicts = {}, set()
         if args.prior_settlements:
             archive_history(args.prior_settlements, [], current, verified_outcomes=verified_archive,
