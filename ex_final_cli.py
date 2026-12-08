@@ -72,6 +72,7 @@ def normal_rows(directory):
                     item["as_of"]).astimezone(TRT).isoformat(),
                 "kickoff_trt": dt.datetime.fromisoformat(fixture["kickoff_at"]).astimezone(TRT).isoformat(),
                 "live_opens_trt": dt.datetime.fromisoformat(item["live_evidence_starts_at"]).astimezone(TRT).isoformat(),
+                **({"form_pilot": item["form_pilot"]["markets"][market]} if item.get("form_pilot") else {}),
                 "official_fixture_gate": item["fixture_evidence"]["status"],
                 "fixture_evidence": item["fixture_evidence"],
                 "production_decision": gate["status"],
@@ -197,6 +198,7 @@ def main(mode):
             parser.add_argument(f"--{flag}", type=Path, required=True)
         for flag in ("domestic-packs", "weekly-scoreboards", "prior-form-reviews", "prior-settlements", "prior-pregame"):
             parser.add_argument(f"--{flag}", type=Path)
+        parser.add_argument("--de2-form-pilot", type=Path)
         parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--auto-official", action="store_true")
     parser.add_argument("--form-research-archive", type=Path, action="append", default=[])
@@ -237,6 +239,8 @@ def main(mode):
                 path = getattr(args, flag.replace("-", "_"))
                 if path:
                     command.extend([f"--{flag}", str(path.resolve())])
+            if args.de2_form_pilot:
+                command.extend(["--de2-form-pilot", str(args.de2_form_pilot.resolve())])
             calendars = list(args.official_calendar_package)
             if "de.2" in leagues:
                 calendars.extend(path.parent for path in sorted(ROOT.glob(DFB_PACKAGE_PATTERN)))

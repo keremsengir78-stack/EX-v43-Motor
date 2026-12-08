@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Normal girişte pilot kuru prova, 2026-12-08T13:48:00.063928+03:00.** `ex-final-run --de2-form-pilot` mühürlü form arşivini yalnız iki 2. Bundesliga fikstürü için aynı günlük veriye bağladı. 2/2 fikstür, 16/16 pilot penceresi, sekiz standart BLOCKED ve sekiz pilot WAITING_FOR_LIVE_WINDOW. Ana kuyruk 320, yeni üretim/pilot mührü ve sonuç 0. 993 yerel test geçti. [Rapor ve mühür](../records/batch-analysis/de2-pilot-connected-dry-20261208)
+- **Açık kapılar.** 9 Aralık 20.30 TRT sonrası aynı komutla canlı kaynakları yenile. Pilot yalnız geçmiş form penceresini değiştirir. Maç düzeyindeki bağımsız alım/bağlam koşulları ve fiyat kuralları geçerli. Ortak eğitim dört pazarda 0/30, sicil boş. Gerçek otomatik günlük ve haftalık koşuların doğrulanması için `main` yayını ayrı onay bekliyor. Pilot üretim onayı ve kalibratör sicil onayı da ayrı.
+
+
 - **Canlı pilot hazırlığı, 8 Aralık 2026 13.39 TRT.** Pilotun 108/108 olay ve 16/16 form penceresi mührü doğrulandı. Son standart rapor devralındı, canlı ön kontrolde 2/2 resmî fikstür korundu, sekiz pazar BLOCKED ve form kuyruğu 320. Yeni sonuç, pilot veya üretim mührü 0. SICİL boş, dört pazarın her birinde ortak eğitim 0/30. GitHub'da iki iş akışı için zamanlanmış koşu bulunmadı. Önceki elle çalıştırmalar ayrı kaydedildi. [Mühürlü hazırlık raporu](../records/batch-analysis/de2-live-pilot-readiness-20261208)
 - **Sonraki koşu.** 9 Aralık 20.30 TRT sonrası iki maçta aynı güncel bağlam, fiyat ve model girdileriyle standart ve pilotu yan yana değerlendir. Mühürlü hazırlık klasörünü `--resume-report` ile devral. Pilotun üretime alınması ve `main` yayını ayrı onay bekliyor.
 

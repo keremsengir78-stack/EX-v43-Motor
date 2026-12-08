@@ -14,7 +14,9 @@ from ex_history_archive import utc
 from ex_official_calendar_intake import DFB_TEAMS
 from research.official_result_candidate import dfb_results
 
-TARGETS = {"401885024", "401885025"}
+TARGET_DIRECTIONS = {"401885024": {"home": "10382", "away": "269"},
+                     "401885025": {"home": "2506", "away": "130"}}
+TARGETS = set(TARGET_DIRECTIONS)
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event="
 PILOT_TEAMS = {**DFB_TEAMS, "sv-elversberg": "10388", "fortuna-duesseldorf": "9707",
                "preussen-muenster": "9867", "fc-schalke-04": "133", "sc-paderborn-07": "3307"}
@@ -68,6 +70,52 @@ def decide(official, event, raw, source, cutoff):
     except (KeyError, ValueError, TypeError, AttributeError):
         return "ESPN_FIELDS_MISSING_OR_INVALID"
     return "PILOT_ACCEPTED"
+
+
+def load_accepted_pilot(path):
+    """Open the sealed pilot as research input, never as a production review."""
+    report, manifest = sealed_report(path)
+    if report["scope"] != "DFB_ESPN_FORM_PILOT_ONLY":
+        raise ValueError("Incorrect form pilot scope")
+    for name, digest in manifest.items():
+        entry = (path / name).resolve()
+        if not entry.is_relative_to(path.resolve()) or sha(entry.read_bytes()) != digest:
+            raise ValueError("Invalid form pilot package seal")
+    return report, manifest["report.json"]
+
+
+def current_pilot_windows(report, fixture, diagnostics, as_of, by_team):
+    if fixture["league"] != "de.2" or fixture["event_id"] not in TARGETS:
+        return None
+    if (utc(fixture["kickoff_at"]) != utc("2026-12-11T17:30:00Z")
+            or fixture["team_ids"] != TARGET_DIRECTIONS[fixture["event_id"]]):
+        return None
+    by_window = {}
+    for side in ("home", "away"):
+        samples = diagnostics.get(side, {}).get("form_sample_event_ids", {})
+        history = {row["event_id"]: row for row in (by_team or {}).get(fixture["team_ids"][side], ())
+                   if row["competition"] == "ger.2" and row["score"] is not None
+                   and row["finished"] is not None and row["finished"] <= row["captured_at"] < as_of}
+        for name, minimum in MINIMUM.items():
+            ids = set(samples.get(name, []))
+            missing = []
+            for event in ids:
+                row = report["events"].get(event, {})
+                fact = history.get(event)
+                if (row.get("pilot") != "ACCEPTED" or not fact
+                        or fact["teams"] != row["dfb"]["teams"]
+                        or fact["kickoff"] != utc(row["dfb"]["kickoff_at"])
+                        or tuple(fact["score"]) != tuple(row["dfb"]["score"])
+                        or
+                        [fixture["event_id"], side, name] not in row["uses"] or
+                        max(utc(row["dfb"]["source"]["captured_at"]),
+                            utc(row["espn"]["observed_at"])) >= as_of):
+                    missing.append(event)
+            by_window[f"{side}:{name}"] = {
+                "complete": len(ids) >= minimum and not missing,
+                "missing_event_ids": sorted(missing, key=str),
+            }
+    return by_window
 
 
 def main():

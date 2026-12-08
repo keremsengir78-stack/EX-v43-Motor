@@ -255,7 +255,7 @@ def fixture_acceptance(review, fixture, as_of):
 
 
 def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, by_team=None, observations=None, quotes=(), board_evidence=None, component_model=None,
-                   strength=None, workload=None, weather=None, cup_evidence=None, ingestion_review=None, context_review=None, component_review=None, verified_results=None, calendar_intake=None, archived_research_only=False):
+                   strength=None, workload=None, weather=None, cup_evidence=None, ingestion_review=None, context_review=None, component_review=None, verified_results=None, calendar_intake=None, archived_research_only=False, form_pilot=None):
     """Join the two models for display while leaving their evaluation cohorts separate."""
     baseline = None
     recomputed = False
@@ -343,8 +343,31 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
                                    **gate_inputs, market_evidence=certified.get(market),
                                    quote=selected_quotes[market])
               for market, value in values_by_market.items()}
+    pilot = None
+    if form_pilot:
+        from research.de2_form_pilot import current_pilot_windows
+
+        report, digest = form_pilot
+        windows = current_pilot_windows(report, fixture, domestic_diagnostics, as_of, by_team)
+        if windows is not None:
+            complete = all(window["complete"] for window in windows.values())
+            comparisons = {}
+            for market, value in values_by_market.items():
+                pilot_gate = {**gate, "market": market, "odds_lock": value["odds_lock"],
+                              "full_historical_windows": complete}
+                result = auto_control(pilot_gate, **gate_inputs, market_evidence=certified.get(market),
+                                      quote=selected_quotes[market])
+                comparisons[market] = {"standard_decision": checks[market]["status"],
+                                       "standard_issues": checks[market]["issues"],
+                                       "pilot_status": ("WAITING_FOR_LIVE_WINDOW" if not live_window else
+                                                        "PILOT_GATES_PASSED" if result["ex_final_allowed"] else result["status"]),
+                                       "pilot_issues": result["issues"],
+                                       "pilot_score": production_score_status(decisions["markets"][market], result)}
+            pilot = {"scope": "RESEARCH_ONLY_DE2_FORM_PILOT", "input_report_sha256": digest,
+                     "windows": windows, "markets": comparisons}
     finals = [market for market, result in checks.items() if result["ex_final_allowed"]]
     return {"fixture": fixture, "as_of": time, "production_score_model_version": MODEL_VERSION,
+            **({"form_pilot": pilot} if pilot is not None else {}),
             "venue5_research": window,
             "production_scores": {
                 market: production_score_status(decisions["markets"][market], checks[market])
