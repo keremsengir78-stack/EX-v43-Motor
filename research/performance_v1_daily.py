@@ -61,6 +61,7 @@ def main(argv=None):
     parser.add_argument("--weekly-scoreboards", type=Path)
     parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--auto-official", action="store_true")
+    parser.add_argument("--price-edge-pilot", action="store_true")
     args = parser.parse_args(argv)
     now = datetime.now(timezone.utc)
     try:
@@ -335,3 +336,8 @@ def main(argv=None):
     audit = dict(funnel=funnel,completed_at=observed.isoformat(),
                  sha256={name:hashlib.sha256((args.output/name).read_bytes()).hexdigest() for name in files})
     atomic_write(args.output/"decision-audit.json",(json.dumps(audit,indent=2)+"\n").encode())
+
+    if args.price_edge_pilot:
+        from research.price_edge_pilot import capture, write_report
+
+        write_report(args.output / "price-edge-pilot", capture(args.output, datetime.now(timezone.utc)))
