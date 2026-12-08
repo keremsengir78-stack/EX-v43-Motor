@@ -30,3 +30,18 @@ class FinalCommandTests(unittest.TestCase):
             table.write_text("")
             with self.assertRaisesRegex(ValueError, "Seal mismatch"):
                 read_sealed(root)
+
+    def test_pending_window_cannot_make_market_ready(self):
+        from ex_final_cli import readiness
+
+        row = {
+            "league": "de.2", "market": "KG_VAR", "production_score": "BLOCKED",
+            "production_decision": "BLOCKED", "production_issues": ["context:unverified"],
+            "official_fixture_gate": "FIXTURE_CROSS_VERIFIED",
+            "live_opens_trt": "2026-12-09T20:30:00+03:00",
+        }
+        now = dt.datetime.fromisoformat("2026-12-08T09:00:00+03:00")
+        market = readiness([row], ["de.2"], None, now)["de.2"]["KG_VAR"]
+        self.assertEqual(market["status"], "BEKLIYOR")
+        self.assertEqual(market["fixture_verified"], 1)
+        self.assertIsNone(market["settled_joint_samples"])

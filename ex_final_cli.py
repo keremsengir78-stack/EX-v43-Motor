@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 from ex_decision import MARKETS
 from ex_leagues import APPROVED_LEAGUES
 
+DFB_PACKAGE = Path("evidence/dfb-2026-27-matchday-14")
 TRT = ZoneInfo("Europe/Istanbul")
 ROOT = Path(__file__).resolve().parent
 
@@ -82,6 +83,39 @@ def normal_rows(directory):
     return rows
 
 
+def readiness(markets, leagues, settlement, now):
+    """Report only observed gates; a successful collection is not approval."""
+    result = {}
+    progress = (settlement or {}).get("production_calibration_by_league", {})
+    for league in leagues:
+        result[league] = {}
+        for market in MARKETS:
+            rows = [row for row in markets if (row["league"], row["market"]) == (league, market)]
+            eligible = [row for row in rows if row["production_score"] == "ELIGIBLE_PRECALIBRATION"
+                        or (isinstance(row["production_score"], dict)
+                            and row["production_score"]["status"] == "ELIGIBLE_PRECALIBRATION")]
+            issues = Counter(issue for row in rows for issue in row["production_issues"])
+            pending = sorted({row["live_opens_trt"] for row in rows
+                              if dt.datetime.fromisoformat(row["live_opens_trt"]) > now})
+            samples = progress.get(league, {}).get(market, {}).get("eligible_samples")
+            result[league][market] = {
+                "status": "BEKLIYOR" if not rows or pending else "ENGELLI",
+                "covered_markets": len(rows), "decision_counts": Counter(
+                    row["production_decision"] for row in rows),
+                "fixture_verified": sum(row["official_fixture_gate"] == "FIXTURE_CROSS_VERIFIED"
+                                        for row in rows),
+                "eligible_precalibration_observations": len(eligible),
+                "blockers": issues, "next_live_evidence_window_trt": pending[0] if pending else None,
+                "settled_joint_samples": samples, "training_target": 30,
+                "independent_test_target": 100, "completed_trt_weeks_target": 8,
+                "frozen_test_status": "NOT_EVALUATED",
+                "scheduled_daily_verification": "NOT_EVALUATED",
+                "scheduled_weekly_verification": "NOT_EVALUATED",
+                "approved_registry_rehearsal": "NOT_EVALUATED",
+            }
+    return result
+
+
 def main(mode):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
@@ -93,15 +127,16 @@ def main(mode):
     else:
         for flag in ("cache", "historical-facts"):
             parser.add_argument(f"--{flag}", type=Path, required=True)
-        for flag in ("domestic-packs", "weekly-scoreboards", "prior-form-reviews", "prior-settlements"):
+        for flag in ("domestic-packs", "weekly-scoreboards", "prior-form-reviews", "prior-settlements", "prior-pregame"):
             parser.add_argument(f"--{flag}", type=Path)
         parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
+    parser.add_argument("--auto-official", action="store_true")
     for flag in ("packs", "settlement-archive", "official"):
         parser.add_argument(f"--{flag}", type=Path)
     args = parser.parse_args()
     now = dt.datetime.now(TRT)
     start = args.from_trt or (now.date() if mode == "run" else dt.date.min)
-    end = args.through_trt or (start + dt.timedelta(days=1) if mode == "run" else dt.date.max)
+    end = args.through_trt or ((now + dt.timedelta(hours=96)).date() if mode == "run" else dt.date.max)
     if end < start or (mode == "run" and (start < now.date() or end > (now + dt.timedelta(hours=96)).date())):
         parser.error("Choose a valid date range within the live research horizon")
     leagues = tuple(APPROVED_LEAGUES) if "all" in (args.league or []) else tuple(args.league or ["de.2"])
@@ -127,11 +162,14 @@ def main(mode):
             for league in leagues:
                 command.extend(["--league", league])
             for flag in ("cache", "historical-facts", "domestic-packs", "weekly-scoreboards",
-                         "prior-form-reviews", "prior-settlements"):
+                         "prior-form-reviews", "prior-settlements", "prior-pregame"):
                 path = getattr(args, flag.replace("-", "_"))
                 if path:
                     command.extend([f"--{flag}", str(path.resolve())])
-            for package in args.official_calendar_package:
+            calendars = list(args.official_calendar_package)
+            if "de.2" in leagues and (ROOT / DFB_PACKAGE).is_dir():
+                calendars.append(ROOT / DFB_PACKAGE)
+            for package in dict.fromkeys(p.resolve() for p in calendars):
                 command.extend(["--official-calendar-package", str(package.resolve())])
             with (args.output / f"{day}.log").open("w") as log:
                 result = subprocess.run(command, cwd=ROOT, stdout=log, stderr=log)
@@ -139,6 +177,12 @@ def main(mode):
                 errors.append({"utc_date": str(day), "returncode": result.returncode, "log": log.name})
                 continue
             runs.append({**json.loads((output / "report.json").read_bytes()), "utc_date": str(day)})
+            capture = json.loads((output / "capture.json").read_bytes())
+            for league, board in capture["reports"].items():
+                errors.extend({"utc_date": str(day), "league": league, **item}
+                              for item in board["errors"])
+            errors.extend({"utc_date": str(day), **item} for item in capture["errors"])
+            runs[-1]["official_calendar_intake"] = json.loads((output / "calendar-intake.json").read_bytes())
             form_batches.append(json.loads((output / "form-evidence-batch.json").read_bytes()))
             for row in normal_rows(output):
                 if start <= dt.datetime.fromisoformat(row["kickoff_trt"]).date() <= end:
@@ -153,6 +197,8 @@ def main(mode):
             command.extend(["--league", league])
         if args.settlement_archive:
             command.extend(["--prior-settlements", str(args.settlement_archive.resolve())])
+        if args.auto_official:
+            command.append("--auto-official")
         if args.official:
             command.extend(["--official", str(args.official.resolve())])
         with (args.output / "settlement.log").open("w") as log:
@@ -185,6 +231,9 @@ def main(mode):
         "archive_form_queue": queue, "daily_form_evidence": form_batches, "market_rows": list(rows.values()), "errors": errors, "daily_runs": runs,
         "verified_fixture_count": len({row["event"] for row in rows.values()
                                        if row["official_fixture_gate"] == "FIXTURE_CROSS_VERIFIED"}),
+        "execution_status": ("PARTIAL" if errors and (runs or rows or settlement)
+                             else "FAILED" if errors else "COMPLETED"),
+        "readiness_by_league_market": readiness(list(rows.values()), leagues, settlement, now),
         "settlement": settlement, "calibration_progress": calibration,
         "calibration_status": "NO_FROZEN_TEST_EVALUATED",
     }

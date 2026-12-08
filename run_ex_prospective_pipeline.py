@@ -997,6 +997,11 @@ def main():
             production_samples = settled_production_samples(args.packs, corroborated + verified_tracking, current)
             atomic_write(args.output_dir / "production-calibration-samples.jsonl", jsonl(production_samples))
             report["production_calibration_progress"] = sample_progress(production_samples, current)
+            report["production_calibration_by_league"] = {
+                league: sample_progress([row for row in production_samples
+                                         if row["competition"] == league], current)
+                for league in (args.league or APPROVED_LEAGUES)
+            }
     has_final = report.get("final_markets", 0) > 0
     report.update({"generated_at": current.isoformat(), "production_allowed": has_final,
                    "ex_final_allowed": has_final})
