@@ -1,0 +1,170 @@
+{
+  "observed/UCL": {
+    "coverage": 11,
+    "status": "NO_CHRONOLOGICAL_SPLIT"
+  },
+  "observed/DOMESTIC": {
+    "coverage": 17,
+    "status": "NO_CHRONOLOGICAL_SPLIT"
+  },
+  "kickoff_plus_7d_proxy/UCL": {
+    "coverage": 64,
+    "split": [
+      14,
+      12,
+      18
+    ],
+    "test_dates": [
+      "2026-11-04",
+      "2026-11-25"
+    ],
+    "2.5_UST": {
+      "raw": {
+        "n": 18,
+        "above70": 5,
+        "hits": 4,
+        "brier": 0.2129038448815822,
+        "logloss": 0.6170975159913907
+      },
+      "calibrated": {
+        "n": 18,
+        "above70": 7,
+        "hits": 5,
+        "brier": 0.20325860421270048,
+        "logloss": 0.5982294911553105
+      },
+      "intercept": 0.29613862634572186
+    },
+    "KG_VAR": {
+      "raw": {
+        "n": 18,
+        "above70": 3,
+        "hits": 2,
+        "brier": 0.22709375995604075,
+        "logloss": 0.6456890811228068
+      },
+      "calibrated": {
+        "n": 18,
+        "above70": 10,
+        "hits": 7,
+        "brier": 0.21640455068979492,
+        "logloss": 0.6252127426100806
+      },
+      "intercept": 0.32681034925076546
+    },
+    "MS1": {
+      "raw": {
+        "n": 18,
+        "above70": 0,
+        "hits": 0,
+        "brier": 0.22972164404304474,
+        "logloss": 0.6523292228846258
+      },
+      "calibrated": {
+        "n": 18,
+        "above70": 1,
+        "hits": 1,
+        "brier": 0.23389835879694798,
+        "logloss": 0.6588423858925265
+      },
+      "intercept": 0.337952292206899
+    },
+    "MS2": {
+      "raw": {
+        "n": 18,
+        "above70": 0,
+        "hits": 0,
+        "brier": 0.19152180264294952,
+        "logloss": 0.5661168436282288
+      },
+      "calibrated": {
+        "n": 18,
+        "above70": 0,
+        "hits": 0,
+        "brier": 0.19372692136346634,
+        "logloss": 0.5720802624555604
+      },
+      "intercept": 0.16103702391028812
+    }
+  },
+  "kickoff_plus_7d_proxy/DOMESTIC": {
+    "coverage": 884,
+    "split": [
+      151,
+      232,
+      371
+    ],
+    "test_dates": [
+      "2026-10-18",
+      "2026-12-05"
+    ],
+    "2.5_UST": {
+      "raw": {
+        "n": 371,
+        "above70": 61,
+        "hits": 41,
+        "brier": 0.24013339769922254,
+        "logloss": 0.673948178276249
+      },
+      "calibrated": {
+        "n": 371,
+        "above70": 109,
+        "hits": 75,
+        "brier": 0.24085005074289811,
+        "logloss": 0.6766739843087928
+      },
+      "intercept": 0.22412877582089832
+    },
+    "KG_VAR": {
+      "raw": {
+        "n": 371,
+        "above70": 37,
+        "hits": 25,
+        "brier": 0.2405809000816668,
+        "logloss": 0.6740959779750925
+      },
+      "calibrated": {
+        "n": 371,
+        "above70": 30,
+        "hits": 20,
+        "brier": 0.24017031670321914,
+        "logloss": 0.6731992084460638
+      },
+      "intercept": -0.030632483303883677
+    },
+    "MS1": {
+      "raw": {
+        "n": 371,
+        "above70": 5,
+        "hits": 2,
+        "brier": 0.2246178461093102,
+        "logloss": 0.6400333359027538
+      },
+      "calibrated": {
+        "n": 371,
+        "above70": 10,
+        "hits": 6,
+        "brier": 0.22452137711935338,
+        "logloss": 0.6399600756008291
+      },
+      "intercept": 0.050313056963558825
+    },
+    "MS2": {
+      "raw": {
+        "n": 371,
+        "above70": 1,
+        "hits": 1,
+        "brier": 0.21340405362221157,
+        "logloss": 0.6153693410328058
+      },
+      "calibrated": {
+        "n": 371,
+        "above70": 1,
+        "hits": 1,
+        "brier": 0.21206312055389648,
+        "logloss": 0.6124828378965603
+      },
+      "intercept": 0.16061479303002188
+    }
+  }
+}
