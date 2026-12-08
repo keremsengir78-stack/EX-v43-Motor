@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Canlı pilot çalıştırma paketi, 8 Aralık 2026 TRT.** 73a1115d kuru prova mührü, 108 pilot olay, 16 pencere, 320 açık standart olay, DFB 15. hafta ve yerel motor yolları çevrimdışı doğrulandı. `run-live.sh --check` ön denetimi ağ isteği açmaz. Komut 9 Aralık 20.30 TRT ile 11 Aralık 20.30 TRT arasında normal `ex-final-run` girişini kullanır. Yeni çıktı `/workspace/scratch/ex-de2-live-20261211`. [Çalıştırma paketi](../records/batch-analysis/de2-live-pilot-launch-20261208)
+- **CANLI KOŞU HAZIR, OTOMATİK ÇALIŞTIRMA DOĞRULANMADI.** Yetkili görev kimliği ve ilk otomatik kesim bulunamadı. Yeni zamanlama ve main yayını açık. Canlı mühür ve karar karşılaştırması pencere içinde yapılacak.
+
+
 - **Normal girişte pilot kuru prova, 2026-12-08T13:48:00.063928+03:00.** `ex-final-run --de2-form-pilot` mühürlü form arşivini yalnız iki 2. Bundesliga fikstürü için aynı günlük veriye bağladı. 2/2 fikstür, 16/16 pilot penceresi, sekiz standart BLOCKED ve sekiz pilot WAITING_FOR_LIVE_WINDOW. Ana kuyruk 320, yeni üretim/pilot mührü ve sonuç 0. 993 yerel test geçti. [Rapor ve mühür](../records/batch-analysis/de2-pilot-connected-dry-20261208)
 - **Açık kapılar.** 9 Aralık 20.30 TRT sonrası aynı komutla canlı kaynakları yenile. Pilot yalnız geçmiş form penceresini değiştirir. Maç düzeyindeki bağımsız alım/bağlam koşulları ve fiyat kuralları geçerli. Ortak eğitim dört pazarda 0/30, sicil boş. Gerçek otomatik günlük ve haftalık koşuların doğrulanması için `main` yayını ayrı onay bekliyor. Pilot üretim onayı ve kalibratör sicil onayı da ayrı.
 
