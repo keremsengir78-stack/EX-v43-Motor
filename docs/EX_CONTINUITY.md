@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **V1 kapsam ve model kalitesi, 8 Aralık 2026 TRT.** 9 Aralık mühürlü tabloda UCL 7/9, La Liga 1/1, tek kesin %70 üstü PSV–Atlético ÜST %71,32. Araştırma amaçlı destek ligi düzeltmesi LASK ile UCL kapsamını 8/9'a çıkardı. 8 Aralık AEK ayrı doğrulandı. Slovan–Shakhtar yerel formu ve iki takım veri erişimi açık. Dokuz araştırma karşılaştırması maç önünde mühürlendi. Kanıtlı tarihsel test örneği 0. Yedi günlük varsayımlı UCL testinde 9 eş maç ve sonuçlar araştırma düzeyinde. 994 test geçti. Üretime geçiş yok. [Rapor ve SHA-256](../records/batch-analysis/v1-coverage-quality-20261208)
+- **Sonraki adım.** 9 Aralık maçlarının doğrulanmış normal süre sonuçlarını araştırma mührüne bağla. Ortak maçlarda model kollarını ve fiyat kanıtı yeterliyse getiriyi ölç. Üretim kuralı ve eşik aynı.
+
+
 - **Geçmiş üretim denetimi, 8 Aralık 2026 TRT.** `339c3cce` raporunun üç SHA-256 kaydı doğrulandı. 34 benzersiz günlük dosyada 20 ayrı 2. Bundesliga maçı ve 64 maç kesiti incelendi. Üretim ön kabulünden geçen skor ve yeni geçerli örnek 0. Dört pazarın her birinde eğitim 0/30 ve aday dondurulmadı. Başlama öncesi veri erişimi kanıtlanmış geriye dönük test kümesi oluşmadı. Yedi günlük kullanılabilirlik varsayımıyla yapılan test araştırma kapsamında kalır. [Mühürlü denetim](../records/batch-analysis/de2-historical-production-audit-20261208)
 - **Devam.** Canlı pilot devir paketi korunur. 9 Aralık 20.30 TRT sonrası ilk yetkili koşuda güncel maç önü girdilerini işle. Pilot mühürlerini standart üretim eğitiminden ayrı tut. Eski taramayı yeni güvenilir kanıt olmadan tekrarlama.
 
