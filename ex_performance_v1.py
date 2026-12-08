@@ -115,11 +115,11 @@ class History:
         form = tuple(sum(w * rates[i] for w, rates in zip(W, adjusted, strict=True)) for i in range(2))
         return raw, form, quality
 
-    def features(self, fact, exclusions=None):
+    def features(self, fact, exclusions=None, *, allow_ucl_support=False):
         home, away = (fact["teams"][side] for side in ("home", "away"))
         day = fact["kickoff"].date()
         if fact["competition"] in EUROPE:
-            support = fact["competition"] != "uefa.champions"
+            support = allow_ucl_support or fact["competition"] != "uefa.champions"
             hl, al = self.league(home, day, allow_support=support), self.league(away, day, allow_support=support)
         elif fact["competition"] in DOMESTIC:
             hl = al = DOMESTIC[fact["competition"]]
@@ -141,17 +141,21 @@ class History:
         return h, a, margin
 
 
-def replay(facts, targets, *, exclusions=None):
+def replay(facts, targets, *, exclusions=None, allow_ucl_support=False, require_observed=False):
     history = History()
-    settled = iter(sorted((r for r in facts if r["score"] is not None and r["finished"] is not None),
-                          key=lambda row: (row["finished"], row["kickoff"], row["event_id"])))
+    def availability(row):
+        return max(row["finished"], row["captured_at"]) if require_observed else row["finished"]
+
+    settled = iter(sorted((r for r in facts if r["score"] is not None and r["finished"] is not None
+                           and (not require_observed or r.get("captured_at"))),
+                          key=lambda row: (availability(row), row["kickoff"], row["event_id"])))
     prior = next(settled, None)
     for row in sorted(targets, key=lambda row: (row.get("as_of", row["kickoff"]), row["event_id"])):
         cutoff = row.get("as_of", row["kickoff"])
-        while prior and prior["finished"] < cutoff:
+        while prior and availability(prior) < cutoff:
             history.update(prior)
             prior = next(settled, None)
-        features = history.features(row, exclusions)
+        features = history.features(row, exclusions, allow_ucl_support=allow_ucl_support)
         if features:
             yield row, features
 
