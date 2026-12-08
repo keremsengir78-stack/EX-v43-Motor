@@ -45,3 +45,12 @@ class FinalCommandTests(unittest.TestCase):
         self.assertEqual(market["status"], "BEKLIYOR")
         self.assertEqual(market["fixture_verified"], 1)
         self.assertIsNone(market["settled_joint_samples"])
+
+    def test_form_worklist_deduplicates_archive_and_live_links(self):
+        from ex_final_cli import form_queue
+
+        linked = {"fixture": "target", "side": "home", "window": "venue5"}
+        row = {"event_id": "past", "status": "BLOCKED", "uses": [linked]}
+        queue = form_queue({"past": [("target", "home", "venue5")]}, [{"events": [row]}])
+        self.assertEqual(queue["past"]["uses"], [("target", "home", "venue5")])
+        self.assertTrue(queue["past"]["pending_review"])

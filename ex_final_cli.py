@@ -83,6 +83,25 @@ def normal_rows(directory):
     return rows
 
 
+def form_queue(archived, daily):
+    """Combine work by event, without granting archive-only links acceptance."""
+    uses = {event: set(map(tuple, windows)) for event, windows in archived.items()}
+    reviewed = {}
+    for batch in daily:
+        for row in batch["events"]:
+            event = row["event_id"]
+            uses.setdefault(event, set()).update(
+                (link["fixture"], link["side"], link["window"]) for link in row["uses"])
+            # Preserve the source review on each dated batch; this index is a worklist.
+            reviewed.setdefault(event, set()).add(row["status"])
+    return {
+        event: {"uses": sorted(windows), "review_statuses": sorted(reviewed.get(event, set())),
+                "pending_review": not reviewed.get(event)
+                or reviewed[event] != {"CROSS_VERIFIED_INPUT"}}
+        for event, windows in sorted(uses.items())
+    }
+
+
 def readiness(markets, leagues, settlement, now):
     """Report only observed gates; a successful collection is not approval."""
     result = {}
@@ -131,6 +150,7 @@ def main(mode):
             parser.add_argument(f"--{flag}", type=Path)
         parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--auto-official", action="store_true")
+    parser.add_argument("--form-history-export", type=Path, action="append", default=[])
     for flag in ("packs", "settlement-archive", "official"):
         parser.add_argument(f"--{flag}", type=Path)
     args = parser.parse_args()
@@ -210,6 +230,13 @@ def main(mode):
     fixtures = {row["event"] for row in rows.values()}
     queue = {event: sorted(window for window in windows if window[0] in fixtures)
              for event, windows in queue.items() if any(window[0] in fixtures for window in windows)}
+    for export in args.form_history_export:
+        historical_rows, history = archive_rows(export)
+        selected = {row["event"] for row in historical_rows if row["league"] in leagues}
+        for event, windows in history.items():
+            relevant = {link for link in windows if link[0] in selected}
+            if relevant:
+                queue.setdefault(event, set()).update(relevant)
     progress = (settlement or {}).get("production_calibration_progress", {})
     calibration = {}
     for market in MARKETS:
@@ -228,7 +255,8 @@ def main(mode):
         "fixtures": len(fixtures), "markets": len(rows),
         "decisions": Counter(row["production_decision"] for row in rows.values()),
         "blockers": Counter(issue for row in rows.values() for issue in row["production_issues"]),
-        "archive_form_queue": queue, "daily_form_evidence": form_batches, "market_rows": list(rows.values()), "errors": errors, "daily_runs": runs,
+        "archive_form_queue": {event: sorted(links) for event, links in queue.items()},
+        "form_worklist": form_queue(queue, form_batches), "daily_form_evidence": form_batches, "market_rows": list(rows.values()), "errors": errors, "daily_runs": runs,
         "verified_fixture_count": len({row["event"] for row in rows.values()
                                        if row["official_fixture_gate"] == "FIXTURE_CROSS_VERIFIED"}),
         "execution_status": ("PARTIAL" if errors and (runs or rows or settlement)
