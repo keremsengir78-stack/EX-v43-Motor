@@ -117,6 +117,40 @@ def resume_form_queue(directory, leagues):
                     for event, row in report["form_worklist"].items() if row["pending_review"]}
 
 
+def audit_form_research(directory, worklist):
+    """Attach sealed research locators without admitting them as production evidence."""
+    manifest = json.loads((directory / "seal.json").read_bytes())["sha256"]
+    raw = (directory / "report.json").read_bytes()
+    digest = hashlib.sha256(raw).hexdigest()
+    if manifest.get("report.json") != digest:
+        raise ValueError("Form research report failed SHA-256 verification")
+    documents = {}
+    for name, expected in manifest.items():
+        if name == "report.json":
+            continue
+        if name != f"raw/{expected}.html" or not (directory / name).resolve().is_relative_to(directory.resolve()):
+            raise ValueError("Invalid form research raw document locator")
+        if hashlib.sha256((directory / name).read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Form research raw document failed SHA-256 verification: {name}")
+        documents[expected] = name
+    records = {}
+    for item in json.loads(raw)["form_records"]:
+        event = item["event"]
+        if event not in worklist:
+            continue
+        if event in records or item["official"]["source"]["sha256"] not in documents:
+            raise ValueError(f"Duplicate or unsealed form research record: {event}")
+        records[event] = {
+            "official": item["official"],
+            "research_status": item["status"],
+            "evidence_gap": "VERIFIABLE_INDEPENDENT_PRODUCER_LINEAGE_AND_REVIEWED_RAW_PAIR_REQUIRED",
+            "uses": worklist[event]["uses"],
+            "standard_review_statuses": worklist[event]["review_statuses"],
+        }
+    return {"report_sha256": digest, "verified_raw_documents": len(documents),
+            "matched_worklist_events": len(records), "records": records}
+
+
 def readiness(markets, leagues, settlement, now):
     """Report only observed gates; a successful collection is not approval."""
     result = {}
@@ -165,6 +199,7 @@ def main(mode):
             parser.add_argument(f"--{flag}", type=Path)
         parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--auto-official", action="store_true")
+    parser.add_argument("--form-research-archive", type=Path, action="append", default=[])
     parser.add_argument("--resume-report", type=Path, action="append", default=[])
     parser.add_argument("--form-history-export", type=Path, action="append", default=[])
     for flag in ("packs", "settlement-archive", "official"):
@@ -273,6 +308,13 @@ def main(mode):
             "frozen_candidate_test_samples": None, "test_target": 100,
             "frozen_candidate_completed_trt_weeks": None, "week_target": 8,
         }
+    worklist = form_queue(queue, form_batches)
+    research_audits = []
+    for archive in args.form_research_archive:
+        try:
+            research_audits.append(audit_form_research(archive, worklist))
+        except (OSError, ValueError, KeyError) as error:
+            errors.append({"stage": "form_research_archive", "archive": str(archive), "error": str(error)})
     report = {
         "mode": mode, "audit_started_trt": now.isoformat(), "leagues": leagues,
         "trt_dates": [args.from_trt.isoformat() if args.from_trt else (str(start) if mode == "run" else None),
@@ -282,7 +324,7 @@ def main(mode):
         "blockers": Counter(issue for row in rows.values() for issue in row["production_issues"]),
         "resumed_reports": resumed,
         "archive_form_queue": {event: sorted(links) for event, links in queue.items()},
-        "form_worklist": form_queue(queue, form_batches), "daily_form_evidence": form_batches, "market_rows": list(rows.values()), "errors": errors, "daily_runs": runs,
+        "form_worklist": worklist, "form_research_audits": research_audits, "daily_form_evidence": form_batches, "market_rows": list(rows.values()), "errors": errors, "daily_runs": runs,
         "verified_fixture_count": len({row["event"] for row in rows.values()
                                        if row["official_fixture_gate"] == "FIXTURE_CROSS_VERIFIED"}),
         "execution_status": ("PARTIAL" if errors and (runs or rows or settlement)

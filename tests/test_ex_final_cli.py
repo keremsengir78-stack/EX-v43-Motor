@@ -74,3 +74,26 @@ class FinalCommandTests(unittest.TestCase):
             (root / "report.json").write_bytes(raw + b" ")
             with self.assertRaisesRegex(ValueError, "SHA-256"):
                 resume_form_queue(root, ["de.2"])
+
+    def test_research_audit_preserves_blocked_review_and_verifies_documents(self):
+        from ex_final_cli import audit_form_research
+
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "raw").mkdir()
+            document = b"DFB research source"
+            sha = hashlib.sha256(document).hexdigest()
+            name = f"raw/{sha}.html"
+            (root / name).write_bytes(document)
+            raw = json.dumps({"form_records": [{"event": "past", "status": "RESEARCH_ONLY",
+                              "official": {"source": {"sha256": sha}}}]}).encode()
+            (root / "report.json").write_bytes(raw)
+            (root / "seal.json").write_text(json.dumps({"sha256": {
+                "report.json": hashlib.sha256(raw).hexdigest(), name: sha}}))
+            queue = {"past": {"uses": [("target", "home", "venue5")], "review_statuses": ["BLOCKED"]}}
+            audit = audit_form_research(root, queue)
+            self.assertEqual(audit["matched_worklist_events"], 1)
+            self.assertEqual(audit["records"]["past"]["standard_review_statuses"], ["BLOCKED"])
+            (root / name).write_bytes(document + b" ")
+            with self.assertRaisesRegex(ValueError, "raw document failed SHA-256"):
+                audit_form_research(root, queue)

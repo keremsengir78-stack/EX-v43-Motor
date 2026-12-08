@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Form kökeni incelemesi, 8 Aralık 2026 10.03 TRT.** `--form-research-archive` ile 39 ham DFB belgesi ve araştırma raporu SHA-256 doğrulandı. 108 araştırma kaydı mevcut üretim kabul izine ve form pencerelerine bağlandı. İncelenmiş bağımsız ham kaynak çifti eksik olduğundan 108'i de BLOCKED ve yeni standart form kabulü 0. Toplam 320 olay korundu, iki fikstür teyitli, sekiz BLOCKED, üretim mührü ve EX FINAL 0. Dört pazarda ortak üretim eğitimi 0/30. 991 test geçti. [Mühürlü rapor](../records/batch-analysis/ex-final-form-lineage-20261208)
+- **Sonraki kontrol.** Yetkili ikinci kaynak için özgün üretici ve dağıtım zinciri, ham normal süre sonucu, UTC başlangıç, takım yönü, URL, gözlem zamanı ve belge SHA-256 gerekir. 9 Aralık 20.30 TRT'de canlı pencere açılır. Haftalık arşivdeki dokuz sonuç karşılaştırması araştırma tekrarından geliyor. Yeni üretim sonuç paketi yok. Otomatik koşu ve varsayılan dala yayın onayı açık.
+
+
 - **DFB 15. hafta teyidi, 8 Aralık 2026 09.48 TRT.** `8d91fa35` ham HTML ve manifest SHA-256 doğrulandı. Açık paket parametresiyle 96 saat tarandı. Normal giriş de depodaki DFB paketlerini otomatik okuyarak aynı iki maçı doğruladı. Magdeburg–Nürnberg 401885024↔2419473, Arminia Bielefeld–Kaiserslautern 401885025↔2419472. İki eşleşmede takım yönü ve başlama 17.30 UTC. Her iki koşuda 320 benzersiz form olayı, sekiz BLOCKED, 0 yeni üretim mührü, 0 EX-G ve 0 FINAL. 990 test geçti. [Mühürlü koşular](../records/batch-analysis/ex-final-dfb-verified-20261208)
 - **Sonraki kontrol 9 Aralık 20.30 TRT.** Bağımsız form ve iki taraflı bağlam açık. Canlı pencerede MS1/MS2, 2.5 ÜST ve KG VAR fiyatlarını mevcut kabulden geçir. Dört pazarın üretim eğitimi 0/30, aday dondurulmadı. Gerçek otomatik koşu ve sicil onayı açık. `main` yayın onayı bekleniyor.
 
