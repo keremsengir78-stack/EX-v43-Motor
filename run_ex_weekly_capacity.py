@@ -15,6 +15,7 @@ from ex_performance_v1 import CANDIDATE, KEYS, REFERENCE, measure
 from ex_history_archive import HistoryArchive, atomic_write, paced_download, source_error, utc
 from ex_history_sources import ESPN, identifier, teams
 from ex_leagues import APPROVED_LEAGUES
+from ex_retrospective import observed_season
 from run_ex_production_coverage import calibration_sensitivity
 from run_ex_prospective_pipeline import combine_forecasts, read_forecast_pack
 from run_ex_prospective_validation import join_holdout
@@ -34,7 +35,9 @@ def board(raw, slug, day):
         match, = event["competitions"]
         if match["id"] != event_id or utc(match["date"]) != kickoff or event_id in rows:
             raise ValueError("Invalid or duplicate fixture identity")
+        season, season_basis = observed_season(slug, kickoff, (event.get("season") or {}).get("year"))
         rows[event_id] = {"kickoff": kickoff.isoformat(), "teams": teams(match), "status": state,
+                          "season": season, "season_basis": season_basis,
                           "names": {side["homeAway"]: side["team"]["displayName"] for side in match["competitors"]}}
     return rows
 
