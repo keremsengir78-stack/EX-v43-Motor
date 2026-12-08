@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Bağımsız kaynak alternatifleri, 8 Aralık 2026 13.26 TRT.** İki sezondan üç ESPN ham kaydında maç kimliği, takım yönü, UTC saati ve normal süre skoru DFB ile eşleşti. Özgün üretici ve bağımsız dağıtım zinciri belgelenemedi. Standart kabul 0/3. XScores, SV Elversberg ve iki lisanslı sağlayıcının kamu sayfasına bağlantı geçidi 403 döndürdü. OpenLigaDB ve Football-Data önceki denetimden devralındı. Yetkili sağlayıcı talebi taslağı hazırlandı ve gönderilmedi. [Mühürlü rapor, ham arşiv ve talep](../records/batch-analysis/ex-final-source-alternatives-20261208)
+- **Üretim durumu.** İki fikstür teyitli, sekiz pazar BLOCKED. 108 öncelikli olay ve 16 form penceresinde standart kabul tamamlanmadı. Ana kuyruk 320. Yeni üretim mührü, EX-G, resmî eşleşme ve EX FINAL 0. Ortak eğitim dört pazarda ayrı ayrı 0/30. 9 Aralık 20.30 TRT sonrası canlı bağlam ve pazar fiyatları tekrar kontrol edilir. Kaynak kökeni belgesi veya yetkili örnek geldiğinde bu mühürden devam edilir.
+
+
 - **İkinci kaynak denetimi, 8 Aralık 2026 10.06 TRT.** Football-Data CSV örneğinde üç skor DFB ile eşleşti. Football-Data tam zaman skorları için XScores'u gösteriyor. XScores'un asıl üreticisi, DFB'den bağımsız dağıtım zinciri, kaynak maç ve takım kimlikleri ile UTC başlangıç yorumu belgelenemedi. Mevcut kabul hattı üç örneği de BLOCKED döndürdü. OpenLigaDB sonuç ve kaynak açıklaması isteklerinden kullanılabilir belge alınamadı. Toplu üretim form kabulü 0. [Mühürlü koşu ve aday incelemesi](../records/batch-analysis/ex-final-source-review-20261208)
 - **Sonraki kontrol.** İki fikstür teyitli, sekiz pazar BLOCKED ve 320 form olayı açık. Yeni resmî sonuç eşleşmesi, üretim mührü, EX-G ve EX FINAL 0. Ortak eğitim dört pazarın her birinde 0/30. 9 Aralık 20.30 TRT sonrası son raporu devralarak iki takımın bağlamını ve fiyatları kontrol et. Form için ham normal süre skoru, UTC başlangıcı, takım yönü ve üretici zincirini belgeleyen yetkili bağımsız paket gerekiyor. Varsayılan dala yayın onayı ve gerçek otomatik koşular açık.
 

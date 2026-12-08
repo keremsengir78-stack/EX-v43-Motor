@@ -1,0 +1,401 @@
+{
+  "source_attempts": {
+    "espn": {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747030",
+      "response": [
+        "200",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747030"
+      ],
+      "error": "",
+      "observed_at": "2026-12-08T10:26:38.953355+00:00",
+      "sha256": "d410ed672c2eed89b3da519159e9a2a2db01ffe698a5ee4816679dc11caccd19"
+    },
+    "xscores": {
+      "url": "https://www.xscores.com/",
+      "response": [
+        "000",
+        "https://www.xscores.com/"
+      ],
+      "error": "curl: (56) CONNECT tunnel failed, response 403",
+      "observed_at": "2026-12-08T10:26:38.722418+00:00",
+      "sha256": null
+    },
+    "club": {
+      "url": "https://sv07elversberg.de/",
+      "response": [
+        "000",
+        "https://sv07elversberg.de/"
+      ],
+      "error": "curl: (56) CONNECT tunnel failed, response 403",
+      "observed_at": "2026-12-08T10:26:38.713735+00:00",
+      "sha256": null
+    },
+    "sportradar": {
+      "url": "https://developer.sportradar.com/soccer/reference/soccer-sport-event-summary",
+      "response": [
+        "000",
+        "https://developer.sportradar.com/soccer/reference/soccer-sport-event-summary"
+      ],
+      "error": "curl: (56) CONNECT tunnel failed, response 403",
+      "observed_at": "2026-12-08T10:26:38.719951+00:00",
+      "sha256": null
+    },
+    "stats-perform": {
+      "url": "https://www.statsperform.com/opta/",
+      "response": [
+        "000",
+        "https://www.statsperform.com/opta/"
+      ],
+      "error": "curl: (56) CONNECT tunnel failed, response 403",
+      "observed_at": "2026-12-08T10:26:38.718917+00:00",
+      "sha256": null
+    }
+  },
+  "sample": [
+    {
+      "event": "747030",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747030",
+        "sha256": "d410ed672c2eed89b3da519159e9a2a2db01ffe698a5ee4816679dc11caccd19",
+        "observed_at": "2026-12-08T10:26:38.953355+00:00"
+      },
+      "fields_match": true,
+      "dfb": {
+        "official_event_id": "2398288",
+        "league": "de.2",
+        "teams": {
+          "home": "10388",
+          "away": "269"
+        },
+        "kickoff_at": "2025-08-02T11:00:00+00:00",
+        "score": [
+          1,
+          0
+        ],
+        "source": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/1",
+          "captured_at": "2026-12-08T05:56:55.737853+00:00",
+          "sha256": "1d51a872ca9e24b1d91166ba92f985760af227d0c0e9f09f5eb5cbed98737bbd"
+        },
+        "regulation_basis": "DFB league matchday final score"
+      },
+      "standard_gate": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      },
+      "gap": "missing documented original publisher and independent distribution chain"
+    },
+    {
+      "event": "401885049",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885049",
+        "sha256": "8fdfe5a44823aaaef13a1802983318393c1d61fa565eddb5f092915ad96889c2",
+        "observed_at": "2026-12-08T10:26:57Z"
+      },
+      "fields_match": true,
+      "dfb": {
+        "official_event_id": "2419416",
+        "league": "de.2",
+        "teams": {
+          "home": "2506",
+          "away": "10382"
+        },
+        "kickoff_at": "2026-11-20T17:30:00+00:00",
+        "score": [
+          1,
+          2
+        ],
+        "source": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/12",
+          "captured_at": "2026-12-08T05:57:17.283024+00:00",
+          "sha256": "6e6c88983d3de141437edf162c21528c39949d51a9ea359b97dbe11050497b68"
+        },
+        "regulation_basis": "DFB league matchday final score"
+      },
+      "standard_gate": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      },
+      "gap": "missing documented original publisher and independent distribution chain"
+    },
+    {
+      "event": "401885051",
+      "source": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885051",
+        "sha256": "1a6f1c0adf81ac2c4637f95f7626f45daeb52db36b8f613ba0c260307646f532",
+        "observed_at": "2026-12-08T10:26:57Z"
+      },
+      "fields_match": true,
+      "dfb": {
+        "official_event_id": "2419412",
+        "league": "de.2",
+        "teams": {
+          "home": "269",
+          "away": "3067"
+        },
+        "kickoff_at": "2026-11-21T12:00:00+00:00",
+        "score": [
+          1,
+          2
+        ],
+        "source": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/12",
+          "captured_at": "2026-12-08T05:57:17.283024+00:00",
+          "sha256": "6e6c88983d3de141437edf162c21528c39949d51a9ea359b97dbe11050497b68"
+        },
+        "regulation_basis": "DFB league matchday final score"
+      },
+      "standard_gate": {
+        "status": "BLOCKED",
+        "issues": [
+          "sources:archived_lineage_or_identity_unverified"
+        ],
+        "independent_sources_confirmed": 0,
+        "agreed_fixture": null,
+        "ex_final_allowed": false
+      },
+      "gap": "missing documented original publisher and independent distribution chain"
+    }
+  ],
+  "windows": [
+    {
+      "event": "401885024",
+      "side": "away",
+      "window": "current_season",
+      "research_events": 12,
+      "production_events": 0
+    },
+    {
+      "event": "401885024",
+      "side": "away",
+      "window": "previous_season_venue",
+      "research_events": 17,
+      "production_events": 0
+    },
+    {
+      "event": "401885024",
+      "side": "away",
+      "window": "venue_last10",
+      "research_events": 10,
+      "production_events": 0
+    },
+    {
+      "event": "401885024",
+      "side": "away",
+      "window": "venue_last5",
+      "research_events": 5,
+      "production_events": 0
+    },
+    {
+      "event": "401885024",
+      "side": "home",
+      "window": "current_season",
+      "research_events": 12,
+      "production_events": 0
+    },
+    {
+      "event": "401885024",
+      "side": "home",
+      "window": "previous_season_venue",
+      "research_events": 17,
+      "production_events": 0
+    },
+    {
+      "event": "401885024",
+      "side": "home",
+      "window": "venue_last10",
+      "research_events": 10,
+      "production_events": 0
+    },
+    {
+      "event": "401885024",
+      "side": "home",
+      "window": "venue_last5",
+      "research_events": 5,
+      "production_events": 0
+    },
+    {
+      "event": "401885025",
+      "side": "away",
+      "window": "current_season",
+      "research_events": 12,
+      "production_events": 0
+    },
+    {
+      "event": "401885025",
+      "side": "away",
+      "window": "previous_season_venue",
+      "research_events": 17,
+      "production_events": 0
+    },
+    {
+      "event": "401885025",
+      "side": "away",
+      "window": "venue_last10",
+      "research_events": 10,
+      "production_events": 0
+    },
+    {
+      "event": "401885025",
+      "side": "away",
+      "window": "venue_last5",
+      "research_events": 5,
+      "production_events": 0
+    },
+    {
+      "event": "401885025",
+      "side": "home",
+      "window": "current_season",
+      "research_events": 12,
+      "production_events": 0
+    },
+    {
+      "event": "401885025",
+      "side": "home",
+      "window": "previous_season_venue",
+      "research_events": 17,
+      "production_events": 0
+    },
+    {
+      "event": "401885025",
+      "side": "home",
+      "window": "venue_last10",
+      "research_events": 10,
+      "production_events": 0
+    },
+    {
+      "event": "401885025",
+      "side": "home",
+      "window": "venue_last5",
+      "research_events": 5,
+      "production_events": 0
+    }
+  ],
+  "all_108_pending": [
+    "401885049",
+    "401885051",
+    "401885052",
+    "401885057",
+    "401885059",
+    "401885060",
+    "401885063",
+    "401885068",
+    "401885070",
+    "401885071",
+    "401885073",
+    "401885077",
+    "401885080",
+    "401885081",
+    "401885084",
+    "401885086",
+    "401885088",
+    "401885090",
+    "401885095",
+    "401885096",
+    "401885097",
+    "401885100",
+    "401885103",
+    "401885104",
+    "401885107",
+    "401885108",
+    "401885113",
+    "401885116",
+    "401885117",
+    "401885122",
+    "401885123",
+    "401885125",
+    "401885126",
+    "401885131",
+    "401885134",
+    "401885137",
+    "401885138",
+    "401885139",
+    "401885141",
+    "401885145",
+    "401885148",
+    "401885149",
+    "401885150",
+    "401885154",
+    "747025",
+    "747026",
+    "747028",
+    "747030",
+    "747042",
+    "747047",
+    "747048",
+    "747052",
+    "747060",
+    "747063",
+    "747068",
+    "747070",
+    "747072",
+    "747086",
+    "747087",
+    "747089",
+    "747090",
+    "747096",
+    "747105",
+    "747106",
+    "747107",
+    "747118",
+    "747123",
+    "747125",
+    "747126",
+    "747141",
+    "747142",
+    "747148",
+    "747159",
+    "747160",
+    "747161",
+    "747186",
+    "747188",
+    "747189",
+    "747191",
+    "747203",
+    "747204",
+    "747211",
+    "747212",
+    "747214",
+    "747226",
+    "747230",
+    "747232",
+    "747233",
+    "747236",
+    "747243",
+    "747250",
+    "747251",
+    "747256",
+    "747258",
+    "747268",
+    "747269",
+    "747271",
+    "747278",
+    "747285",
+    "747286",
+    "747290",
+    "747303",
+    "747305",
+    "747307",
+    "747310",
+    "747322",
+    "747325",
+    "747328"
+  ],
+  "provider_requests_sent": 0,
+  "additional_attempts": [
+    {
+      "url": "https://www.espn.com/soccer/standings/_/league/ger.2",
+      "finding": "CONNECT tunnel returned 403"
+    }
+  ]
+}
