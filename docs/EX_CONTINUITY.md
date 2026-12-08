@@ -4,6 +4,9 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **8 Aralık günlük tahmin, 14.00 TRT.** Standart akış, 15 organizasyon ve 30 UTC panosu. 10 planlı maç, 40 pazar, 32 araştırma değeri, 8 eski mühür, 0 yeni mühür. Kesin %70 üstü altı V1 pazarı, ilgili fiyat teyidi 0. V1 onayı 0, EX FINAL 0, PASS 1, BLOCKED 39. Kaynak ve karar izleri, ham pano ve özetler, iki takımın saha pencereleri SHA-256 ile arşivlendi. [Günlük rapor](../records/batch-analysis/ex-daily-20261208-trt)
+
+
 - **Canlı pilot çalıştırma paketi, 8 Aralık 2026 TRT.** 73a1115d kuru prova mührü, 108 pilot olay, 16 pencere, 320 açık standart olay, DFB 15. hafta ve yerel motor yolları çevrimdışı doğrulandı. `run-live.sh --check` ön denetimi ağ isteği açmaz. Komut 9 Aralık 20.30 TRT ile 11 Aralık 20.30 TRT arasında normal `ex-final-run` girişini kullanır. Yeni çıktı `/workspace/scratch/ex-de2-live-20261211`. [Çalıştırma paketi](../records/batch-analysis/de2-live-pilot-launch-20261208)
 - **CANLI KOŞU HAZIR, OTOMATİK ÇALIŞTIRMA DOĞRULANMADI.** Yetkili görev kimliği ve ilk otomatik kesim bulunamadı. Yeni zamanlama ve main yayını açık. Canlı mühür ve karar karşılaştırması pencere içinde yapılacak.
 
