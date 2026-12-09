@@ -27,8 +27,8 @@ Kesim 9 Aralık 16.34.15 TRT. Motor mührü 16.35.40 TRT. Motor sürümü 31f7cb
 | 23:00 | UEL | Lech Poznan–Ferencvaros | Form eksik | — | — | — | — | BLOCKED |
 | 23:00 | UEL | AFC Bournemouth–Viktoria Plzen | Form eksik | — | — | — | — | BLOCKED |
 | 23:00 | UEL | RB Salzburg–Sparta Prague | Form eksik | — | — | — | — | BLOCKED |
-| 23:00 | UEL | Real Sociedad–Torreense | Form eksik | — | — | — | — | BLOCKED |
-| 23:00 | UEL | Benfica–OFI Crete | PERFORMANCE-V1 | %57,52 | %55,40 | %58,78 | %19,57 | BLOCKED |
+| 23:00 | UEL | Real Sociedad–Torreense | Form eksik | — | — | — | — | MS1 PASS, diğerleri BLOCKED |
+| 23:00 | UEL | Benfica–OFI Crete | PERFORMANCE-V1 | %57,52 | %55,40 | %58,78 | %19,57 | MS1 PASS, diğerleri BLOCKED |
 | 23:00 | UEL | Bayer Leverkusen–Besiktas | PERFORMANCE-V1 | %71,75 | %70,24 | %49,64 | %29,45 | BLOCKED |
 | 23:00 | UEL | AC Milan–Sunderland | PERFORMANCE-V1 | %66,34 | %63,05 | %58,56 | %21,16 | BLOCKED |
 | 23:00 | UEL | Levski Sofia–Lillestrom | Form eksik | — | — | — | — | BLOCKED |
