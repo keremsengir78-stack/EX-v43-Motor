@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/work/ex-de2-live-20261209.oMZ0Fl/motor/run_ex_prospective_pipeline.py", line 1049, in <module>
+    main()
+  File "/workspace/work/ex-de2-live-20261209.oMZ0Fl/motor/run_ex_prospective_pipeline.py", line 957, in main
+    tracked = read_tracked_fixtures(args.packs, {r["event_id"] for r in forecasts}) if args.packs else []
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/ex-de2-live-20261209.oMZ0Fl/motor/run_ex_prospective_pipeline.py", line 483, in read_tracked_fixtures
+    raise ValueError("Tracked fixture identity changed across archived packs")
+ValueError: Tracked fixture identity changed across archived packs

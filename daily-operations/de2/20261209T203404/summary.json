@@ -1,0 +1,101 @@
+{
+  "cutoff_trt": "2026-12-09T20:34:04.346303+03:00",
+  "engine_commit": "c8f9f6bbcb60b5647e890316977d82535f3a5c46",
+  "first_run_report_sha256": "933dff7c806d6efcc2f3ab5fcc06857e5928cd624827f1b886db2063c7ebafb5",
+  "intake_accepted_fixtures": 2,
+  "weekly_reader_verification": {
+    "coverage": {
+      "prematch_archived": 2,
+      "sealed_research_forecasts": 0,
+      "domestic_research_baselines": 2,
+      "full_strength_window": 0,
+      "independently_settled_venue5": 0,
+      "independently_settled_domestic": 0,
+      "full_model_verified": 0
+    },
+    "fixture_phases": {
+      "prematch_archived": [
+        "401885024",
+        "401885025"
+      ],
+      "domestic_research_baselines": [
+        "401885024",
+        "401885025"
+      ]
+    },
+    "status": "NO_INDEPENDENT_OUTCOMES"
+  },
+  "calibration_markets": {
+    "2.5_UST": {
+      "new_eligible_seals": 0,
+      "newly_settled_production_samples": 0,
+      "training": 0,
+      "training_target": 30,
+      "independent_test": null,
+      "test_target": 100,
+      "completed_test_weeks": null,
+      "week_target": 8,
+      "approved": false
+    },
+    "KG_VAR": {
+      "new_eligible_seals": 0,
+      "newly_settled_production_samples": 0,
+      "training": 0,
+      "training_target": 30,
+      "independent_test": null,
+      "test_target": 100,
+      "completed_test_weeks": null,
+      "week_target": 8,
+      "approved": false
+    },
+    "MS1": {
+      "new_eligible_seals": 0,
+      "newly_settled_production_samples": 0,
+      "training": 0,
+      "training_target": 30,
+      "independent_test": null,
+      "test_target": 100,
+      "completed_test_weeks": null,
+      "week_target": 8,
+      "approved": false
+    },
+    "MS2": {
+      "new_eligible_seals": 0,
+      "newly_settled_production_samples": 0,
+      "training": 0,
+      "training_target": 30,
+      "independent_test": null,
+      "test_target": 100,
+      "completed_test_weeks": null,
+      "week_target": 8,
+      "approved": false
+    }
+  },
+  "verified_result_archive_events": 25,
+  "conflicted_result_archive_events": 0,
+  "settlement_wrapper_error": [
+    {
+      "stage": "settlement",
+      "returncode": 1,
+      "log": "settlement.log"
+    }
+  ],
+  "settlement_fallback": "Raw official outcomes replayed with archive_history and joined via settled_production_samples.",
+  "pilot_missing_events": {
+    "401885024": [
+      "401885033",
+      "401885038"
+    ],
+    "401885025": [
+      "401885031",
+      "401885034"
+    ]
+  },
+  "alternative_context": {
+    "DFL": "HTTP 403",
+    "DFB": "HTTP 200 and live ingestion",
+    "club_sites": "4 HTTP 200",
+    "Magdeburg": "Press-conference announcement located; no accepted two-sided context review.",
+    "Arminia": "Matchday logistics article published 9 December at 10.17 local; no accepted two-sided context review."
+  }
+}
