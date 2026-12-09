@@ -1,0 +1,309 @@
+{
+  "UCL": {
+    "fixtures": 9,
+    "alternate_markets": {
+      "KG_VAR": 9
+    },
+    "different_source_comparisons": 0,
+    "samples": [
+      {
+        "fixture": {
+          "event_id": "401915283",
+          "date": "2026-12-09",
+          "league": "UCL",
+          "kickoff_at": "2026-12-09T17:45:00+00:00",
+          "home": "Real Betis",
+          "away": "Como",
+          "team_ids": {
+            "home": "244",
+            "away": "2572"
+          },
+          "season": 2026,
+          "season_basis": "PROVIDER_SEASON",
+          "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209",
+          "fixture_checked_at": "2026-12-09T08:32:23.780659+00:00"
+        },
+        "cutoff": "2026-12-09T08:34:37.872225+00:00",
+        "market": "KG_VAR",
+        "offers": [
+          {
+            "market": "KG_VAR",
+            "bookmaker": "20Bet",
+            "decimal_odds": 1.45,
+            "observed_at": "2026-12-09T08:34:24+00:00",
+            "source": "https://oddspedia.com/football/calcio-como-real-betis-1516662",
+            "sha256": "3c9ff49870d6bb2d73f6766b9236eecd568e5f5814f7e1930860e9fec99a7e69"
+          }
+        ],
+        "selected": {
+          "market": "KG_VAR",
+          "bookmaker": "20Bet",
+          "decimal_odds": 1.45,
+          "observed_at": "2026-12-09T08:34:24+00:00",
+          "source": "https://oddspedia.com/football/calcio-como-real-betis-1516662",
+          "sha256": "3c9ff49870d6bb2d73f6766b9236eecd568e5f5814f7e1930860e9fec99a7e69"
+        },
+        "selection_rule": "HIGHEST_CURRENT_ELIGIBLE_BOOKMAKER_QUOTE",
+        "alternate_evidence": [
+          {
+            "source": "https://oddspedia.com/football/calcio-como-real-betis-1516662",
+            "status": "CAPTURED",
+            "adapter": "oddspedia",
+            "league": "UCL",
+            "kickoff_at": "2026-12-09T17:45:00Z",
+            "retrieved_at": "2026-12-09T08:34:24.403640+00:00",
+            "observed_at": "2026-12-09T08:34:24+00:00",
+            "file": "oddspedia-1516662.html",
+            "sha256": "3c9ff49870d6bb2d73f6766b9236eecd568e5f5814f7e1930860e9fec99a7e69",
+            "archived_gzip": "raw/3c9ff49870d6bb2d73f6766b9236eecd568e5f5814f7e1930860e9fec99a7e69.html.gz"
+          }
+        ]
+      }
+    ]
+  },
+  "UEL": {
+    "fixtures": 18,
+    "alternate_markets": {
+      "KG_VAR": 8,
+      "2.5_UST": 2
+    },
+    "different_source_comparisons": 2,
+    "samples": [
+      {
+        "fixture": {
+          "event_id": "401915500",
+          "date": "2026-12-10",
+          "league": "UEL",
+          "kickoff_at": "2026-12-10T17:45:00+00:00",
+          "home": "Ararat-Armenia",
+          "away": "NEC Nijmegen",
+          "team_ids": {
+            "home": "20024",
+            "away": "147"
+          },
+          "season": 2026,
+          "season_basis": "PROVIDER_SEASON",
+          "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+          "fixture_checked_at": "2026-12-09T08:35:46.842762+00:00"
+        },
+        "cutoff": "2026-12-09T08:36:53.103236+00:00",
+        "market": "KG_VAR",
+        "offers": [
+          {
+            "market": "KG_VAR",
+            "bookmaker": "DraftKings",
+            "decimal_odds": 1.61,
+            "observed_at": "2026-12-09T08:36:11+00:00",
+            "source": "https://oddspedia.com/football/nec-nijmegen-ararat-armenia-2118999",
+            "sha256": "97a43866a75145c1394489df41c12022191ba49b81ddee8fd07f9b12d688c3c4"
+          }
+        ],
+        "selected": {
+          "market": "KG_VAR",
+          "bookmaker": "DraftKings",
+          "decimal_odds": 1.61,
+          "observed_at": "2026-12-09T08:36:11+00:00",
+          "source": "https://oddspedia.com/football/nec-nijmegen-ararat-armenia-2118999",
+          "sha256": "97a43866a75145c1394489df41c12022191ba49b81ddee8fd07f9b12d688c3c4"
+        },
+        "selection_rule": "HIGHEST_CURRENT_ELIGIBLE_BOOKMAKER_QUOTE",
+        "alternate_evidence": [
+          {
+            "source": "https://oddspedia.com/football/nec-nijmegen-ararat-armenia-2118999",
+            "status": "CAPTURED",
+            "adapter": "oddspedia",
+            "league": "UEL",
+            "kickoff_at": "2026-12-10T17:45:00Z",
+            "retrieved_at": "2026-12-09T08:36:11.558866+00:00",
+            "observed_at": "2026-12-09T08:36:11+00:00",
+            "file": "oddspedia-2118999.html",
+            "sha256": "97a43866a75145c1394489df41c12022191ba49b81ddee8fd07f9b12d688c3c4",
+            "archived_gzip": "raw/97a43866a75145c1394489df41c12022191ba49b81ddee8fd07f9b12d688c3c4.html.gz"
+          }
+        ]
+      },
+      {
+        "fixture": {
+          "event_id": "401915495",
+          "date": "2026-12-10",
+          "league": "UEL",
+          "kickoff_at": "2026-12-10T17:45:00+00:00",
+          "home": "Marseille",
+          "away": "Celta Vigo",
+          "team_ids": {
+            "home": "176",
+            "away": "85"
+          },
+          "season": 2026,
+          "season_basis": "PROVIDER_SEASON",
+          "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+          "fixture_checked_at": "2026-12-09T08:35:46.842762+00:00"
+        },
+        "cutoff": "2026-12-09T08:36:53.103236+00:00",
+        "market": "2.5_UST",
+        "offers": [
+          {
+            "market": "2.5_UST",
+            "bookmaker": "DraftKings",
+            "american_odds": "-125",
+            "decimal_odds": 1.8,
+            "observed_at": "2026-12-09T08:35:46.842762+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+            "sha256": "9a99e2e61e6882b8c0d7ccd5ed8fc5b2f653111871dc89b6405583bddab8c148",
+            "odds_gate": "NO_FINAL"
+          },
+          {
+            "market": "2.5_UST",
+            "bookmaker": "LeoVegas Sport",
+            "decimal_odds": 1.87,
+            "observed_at": "2026-12-09T08:36:25+00:00",
+            "source": "https://oddspedia.com/football/olympique-marseille-celta-de-vigo-2119002",
+            "sha256": "e8a921772968f9bf4c052d854da73ac10a0eac0a2a84c9f444a8fd1cec6c2606"
+          }
+        ],
+        "selected": {
+          "market": "2.5_UST",
+          "bookmaker": "LeoVegas Sport",
+          "decimal_odds": 1.87,
+          "observed_at": "2026-12-09T08:36:25+00:00",
+          "source": "https://oddspedia.com/football/olympique-marseille-celta-de-vigo-2119002",
+          "sha256": "e8a921772968f9bf4c052d854da73ac10a0eac0a2a84c9f444a8fd1cec6c2606"
+        },
+        "selection_rule": "HIGHEST_CURRENT_ELIGIBLE_BOOKMAKER_QUOTE",
+        "alternate_evidence": [
+          {
+            "source": "https://oddspedia.com/football/olympique-marseille-celta-de-vigo-2119002",
+            "status": "CAPTURED",
+            "adapter": "oddspedia",
+            "league": "UEL",
+            "kickoff_at": "2026-12-10T17:45:00Z",
+            "retrieved_at": "2026-12-09T08:36:25.977488+00:00",
+            "observed_at": "2026-12-09T08:36:25+00:00",
+            "file": "oddspedia-2119002.html",
+            "sha256": "e8a921772968f9bf4c052d854da73ac10a0eac0a2a84c9f444a8fd1cec6c2606",
+            "archived_gzip": "raw/e8a921772968f9bf4c052d854da73ac10a0eac0a2a84c9f444a8fd1cec6c2606.html.gz"
+          }
+        ]
+      },
+      {
+        "fixture": {
+          "event_id": "401915493",
+          "date": "2026-12-10",
+          "league": "UEL",
+          "kickoff_at": "2026-12-10T20:00:00+00:00",
+          "home": "AC Milan",
+          "away": "Sunderland",
+          "team_ids": {
+            "home": "103",
+            "away": "366"
+          },
+          "season": 2026,
+          "season_basis": "PROVIDER_SEASON",
+          "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+          "fixture_checked_at": "2026-12-09T08:35:46.842762+00:00"
+        },
+        "cutoff": "2026-12-09T08:36:53.103236+00:00",
+        "market": "2.5_UST",
+        "offers": [
+          {
+            "market": "2.5_UST",
+            "bookmaker": "DraftKings",
+            "american_odds": "-115",
+            "decimal_odds": 1.8695652173913042,
+            "observed_at": "2026-12-09T08:35:46.842762+00:00",
+            "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+            "sha256": "9a99e2e61e6882b8c0d7ccd5ed8fc5b2f653111871dc89b6405583bddab8c148",
+            "odds_gate": "NO_FINAL"
+          },
+          {
+            "market": "2.5_UST",
+            "bookmaker": "bet365",
+            "decimal_odds": 1.91,
+            "observed_at": "2026-12-09T08:36:29+00:00",
+            "source": "https://oddspedia.com/football/sunderland-ac-milan-2119006",
+            "sha256": "a0f1dc139f4e4d6d8b44b3d8747e855ca4e6fb573d7d41e205a3262c8536adbc"
+          }
+        ],
+        "selected": {
+          "market": "2.5_UST",
+          "bookmaker": "bet365",
+          "decimal_odds": 1.91,
+          "observed_at": "2026-12-09T08:36:29+00:00",
+          "source": "https://oddspedia.com/football/sunderland-ac-milan-2119006",
+          "sha256": "a0f1dc139f4e4d6d8b44b3d8747e855ca4e6fb573d7d41e205a3262c8536adbc"
+        },
+        "selection_rule": "HIGHEST_CURRENT_ELIGIBLE_BOOKMAKER_QUOTE",
+        "alternate_evidence": [
+          {
+            "source": "https://oddspedia.com/football/sunderland-ac-milan-2119006",
+            "status": "CAPTURED",
+            "adapter": "oddspedia",
+            "league": "UEL",
+            "kickoff_at": "2026-12-10T20:00:00Z",
+            "retrieved_at": "2026-12-09T08:36:30.498277+00:00",
+            "observed_at": "2026-12-09T08:36:29+00:00",
+            "file": "oddspedia-2119006.html",
+            "sha256": "a0f1dc139f4e4d6d8b44b3d8747e855ca4e6fb573d7d41e205a3262c8536adbc",
+            "archived_gzip": "raw/a0f1dc139f4e4d6d8b44b3d8747e855ca4e6fb573d7d41e205a3262c8536adbc.html.gz"
+          }
+        ]
+      }
+    ]
+  },
+  "de2_observed_before_live_window": [
+    {
+      "fixture": {
+        "event_id": "401885024",
+        "league": "de.2",
+        "home": "1. FC Magdeburg",
+        "away": "1. FC Nürnberg",
+        "kickoff_at": "2026-12-11T17:30:00Z"
+      },
+      "observed_outside_live_window": [],
+      "eligible_offers": []
+    },
+    {
+      "fixture": {
+        "event_id": "401885025",
+        "league": "de.2",
+        "home": "Arminia Bielefeld",
+        "away": "Kaiserslautern",
+        "kickoff_at": "2026-12-11T17:30:00Z"
+      },
+      "observed_outside_live_window": [
+        {
+          "event_id": "401885025",
+          "league": "de.2",
+          "home": "Arminia Bielefeld",
+          "away": "Kaiserslautern",
+          "kickoff_at": "2026-12-11T17:30:00Z",
+          "market": "2.5_UST",
+          "selection": "OVER",
+          "line": 2.5,
+          "status": "OPEN",
+          "period": "FULL_TIME",
+          "bookmaker": "bet365",
+          "decimal_odds": 1.95,
+          "observed_at": "2026-12-09T08:36:28+00:00"
+        },
+        {
+          "event_id": "401885025",
+          "league": "de.2",
+          "home": "Arminia Bielefeld",
+          "away": "Kaiserslautern",
+          "kickoff_at": "2026-12-11T17:30:00Z",
+          "market": "KG_VAR",
+          "selection": "YES",
+          "line": null,
+          "status": "OPEN",
+          "period": "FULL_TIME",
+          "bookmaker": "bet365",
+          "decimal_odds": 1.8,
+          "observed_at": "2026-12-09T08:36:28+00:00"
+        }
+      ],
+      "eligible_offers": []
+    }
+  ],
+  "engine_commit": "c365599966e46f4b1f803be878b316aad81ff447"
+}
