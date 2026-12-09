@@ -76,7 +76,7 @@ class De2FormAcceptanceTests(unittest.TestCase):
             return raw.get(url, b"<html></html>")
 
         with TemporaryDirectory() as tmp, patch("ex_de2_form_acceptance.approved_results", return_value=seed):
-            archive = HistoryArchive(Path(tmp), 40, fetch=fetch, clock=lambda: cutoff)
+            archive = HistoryArchive(Path(tmp), 0, fetch=fetch, clock=lambda: cutoff)
             _, first = collect_missing_form(fixtures, facts, archive, cutoff, live=True)
             self.assertEqual((1, 1, {}), (first["needed"], first["new"], first["pending"]))
             self.assertEqual(1, requested.count(proof["espn"]["url"]))

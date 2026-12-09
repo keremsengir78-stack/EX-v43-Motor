@@ -154,6 +154,9 @@ def collect_missing_form(fixtures, facts, archive, cutoff, *, live, prior_pregam
             fact = by_event[event]
             season = season_bounds("de.2", fact["kickoff"].date())[0].year
             planned[season][event] = (fact["kickoff"], fact["teams"]["home"], fact["teams"]["away"])
+    # At most one ESPN summary per unique event and one DFB page per round.
+    if live:
+        archive.budget = max(archive.budget, len(pending) + 34 * len(planned))
     for season, targets in sorted(planned.items(), reverse=True):
         base = f"https://datencenter.dfb.de/datencenter/2-bundesliga/{season}-{season + 1}/"
         anchors = [(utc(proof["kickoff"]), int(proof["dfb"]["url"].rsplit("/", 1)[1]))

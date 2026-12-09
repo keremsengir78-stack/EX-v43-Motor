@@ -820,7 +820,7 @@ def main():
         if "de.2" in manifest["reports"]:
             from ex_de2_form_acceptance import collect_missing_form
 
-            form_archive = HistoryArchive(args.cache, 80 if args.daily_capture else 0, fetch=paced_download(.75))
+            form_archive = HistoryArchive(args.cache, 0, fetch=paced_download(.75))
             de2_form_results, de2_form_collection = collect_missing_form(
                 manifest["reports"]["de.2"]["records"], facts, form_archive, cutoff,
                 live=bool(args.daily_capture), prior_pregame=args.prior_pregame,
