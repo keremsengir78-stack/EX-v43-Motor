@@ -99,7 +99,7 @@ def form_queue(archived, daily):
     return {
         event: {"uses": sorted(windows), "review_statuses": sorted(reviewed.get(event, set())),
                 "pending_review": not reviewed.get(event)
-                or reviewed[event] != {"CROSS_VERIFIED_INPUT"}}
+                or not reviewed[event] <= {"CROSS_VERIFIED_INPUT", "DE2_DFB_ESPN_FORM_ACCEPTED"}}
         for event, windows in sorted(uses.items())
     }
 

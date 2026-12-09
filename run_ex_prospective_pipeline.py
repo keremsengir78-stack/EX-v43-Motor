@@ -129,7 +129,7 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
     return quotes, attempts
 
 
-def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, component_model=None, weather=None, cup_sources=None, accepted_reviews=None, verified_results=None, reviewed_source_loader=None, calendar_intake=None, form_pilot=None):
+def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, component_model=None, weather=None, cup_sources=None, accepted_reviews=None, verified_results=None, reviewed_source_loader=None, calendar_intake=None, form_pilot=None, de2_form_results=None):
     if accepted_reviews is None:
         accepted_reviews = APPROVED_PREMATCH_REVIEWS
     available = [fact for fact in facts if fact["score"] is not None and fact["finished"]
@@ -270,7 +270,7 @@ def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, com
                                             context_review=reviewed_context(reviews.get("context", APPROVED_CONTEXT_REVIEWS.get((league, event_id))),
                                                                             identity, side_load, now, load_reviewed_source),
                                             component_review=reviews.get("components"), verified_results=verified_results,
-                                            form_pilot=form_pilot,
+                                            form_pilot=form_pilot, de2_form_results=de2_form_results,
                                             calendar_intake=calendar_intake if calendar_intake and
                                             calendar_intake.unique_provider_event(identity, events.values()) else None))
             if kickoff - LIVE_WINDOW > min(captured, board_at):
@@ -816,10 +816,16 @@ def main():
             from research.de2_form_pilot import load_accepted_pilot
 
             form_pilot = load_accepted_pilot(args.de2_form_pilot)
+        de2_form_results = None
+        if "de.2" in manifest["reports"]:
+            from ex_de2_form_acceptance import approved_results
+
+            de2_form_results = approved_results()
         forecasts, skipped = forecast_rows(manifest, archive, facts, cutoff, daily=daily, domestic=domestic,
                                            component_model=model, weather=weather, cup_sources=cup_sources,
                                            verified_results=verified_results,
-                                           reviewed_source_loader=load_reviewed_source, calendar_intake=calendar_intake, form_pilot=form_pilot)
+                                           reviewed_source_loader=load_reviewed_source, calendar_intake=calendar_intake, form_pilot=form_pilot,
+                                           de2_form_results=de2_form_results)
         if args.component_research:
             performance = experiment([r for r in facts if r["captured_at"] < cutoff])
             atomic_write(args.output_dir / "performance-v1-audit.json",
@@ -845,7 +851,8 @@ def main():
             daily = [row for row in daily if row["fixture"]["event_id"] not in elapsed]
             forecasts = [row for row in forecasts if row["event_id"] not in elapsed]
         evidence_batch = form_evidence_batch(daily, facts, cutoff, load_reviewed_source,
-                                             previous_reviews=prior_form_reviews(args.prior_form_reviews))
+                                             previous_reviews=prior_form_reviews(args.prior_form_reviews),
+                                             de2_form_results=de2_form_results)
         evidence_batch["reviewed_source_failures"] = list(load_reviewed_source.failures.values())
         atomic_write(args.output_dir / "form-evidence-batch.json",
                      (json.dumps(evidence_batch, ensure_ascii=False, indent=2) + "\n").encode())

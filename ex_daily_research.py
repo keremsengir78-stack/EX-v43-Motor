@@ -41,7 +41,7 @@ def domestic_snapshot(root):
 DOMESTIC_BY_SLUG = {data[1]: league for league, data in APPROVED_LEAGUES.items() if league not in UEFA_CUPS}
 
 
-def rolling_domestic(fixture, by_team, as_of, *, retrospective=False, archive_leagues=None, diagnostics=None, verified_results=None):
+def rolling_domestic(fixture, by_team, as_of, *, retrospective=False, archive_leagues=None, diagnostics=None, verified_results=None, de2_form_results=None):
     """Join current domestic membership by ESPN club ID; never infer from a name."""
     catalog = DOMESTIC_BY_SLUG | (archive_leagues or {}) if retrospective else DOMESTIC_BY_SLUG
     if fixture["league"] in UEFA_CUPS - {"UCL"}:
@@ -87,11 +87,14 @@ def rolling_domestic(fixture, by_team, as_of, *, retrospective=False, archive_le
                                            club, side, cutoff, league, current_start, previous_start)
             diagnostic["form_sample_event_ids"] = {name: [row["event_id"] for row in chunk]
                                                    for name, chunk in zip(names, samples, strict=True)}
-            if verified_results is not None:
-                diagnostic["independent_results"] = {
+            for label, reviewed in (("independent_results", verified_results),
+                                    ("dfb_espn_form_results", de2_form_results if league == "de.2" else None)):
+                if reviewed is None:
+                    continue
+                diagnostic[label] = {
                     name: {"sample_count": len(chunk), "confirmed_event_ids": [
                         row["event_id"] for row in chunk
-                        if (item := verified_results.get(row["event_id"]))
+                        if (item := reviewed.get(row["event_id"]))
                         and item[0] < as_of and utc(item[1]["kickoff"]) == row["kickoff"]
                         and tuple(item[1]["score"]) == (row["hg"], row["ag"])
                         and item[1]["teams"] == {"home": row["home"], "away": row["away"]}
@@ -255,13 +258,14 @@ def fixture_acceptance(review, fixture, as_of):
 
 
 def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, by_team=None, observations=None, quotes=(), board_evidence=None, component_model=None,
-                   strength=None, workload=None, weather=None, cup_evidence=None, ingestion_review=None, context_review=None, component_review=None, verified_results=None, calendar_intake=None, archived_research_only=False, form_pilot=None):
+                   strength=None, workload=None, weather=None, cup_evidence=None, ingestion_review=None, context_review=None, component_review=None, verified_results=None, calendar_intake=None, archived_research_only=False, form_pilot=None, de2_form_results=None):
     """Join the two models for display while leaving their evaluation cohorts separate."""
     baseline = None
     recomputed = False
     domestic_diagnostics = {}
     if fixture["league"] in APPROVED_LEAGUES and by_team:
-        inputs = rolling_domestic(fixture, by_team, as_of, diagnostics=domestic_diagnostics, verified_results=verified_results)
+        inputs = rolling_domestic(fixture, by_team, as_of, diagnostics=domestic_diagnostics,
+                                  verified_results=verified_results, de2_form_results=de2_form_results)
         if inputs:
             kwargs = {"cutoff_date": as_of.date().isoformat()}
             baseline = cross_league_baseline(*inputs, **kwargs)
@@ -328,12 +332,23 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
         ingestion = None
     if not live_window or (context and utc(context["accepted_at"]) < live_start):
         context = None
+    full_windows = bool(values)
+    if fixture["league"] == "de.2" and de2_form_results is not None:
+        full_windows = full_windows and set(domestic_diagnostics) == {"home", "away"}
+        for diagnostic in domestic_diagnostics.values():
+            windows = diagnostic.get("form_sample_event_ids", {})
+            full_windows = full_windows and len(windows) == 4 and not diagnostic.get("missing_samples")
+            for name, events in windows.items():
+                confirmed = set()
+                for label in ("independent_results", "dfb_espn_form_results"):
+                    confirmed.update(diagnostic.get(label, {}).get(name, {}).get("confirmed_event_ids", []))
+                full_windows = full_windows and set(events) <= confirmed
     gate = {"status": "BASELINE_ONLY" if values or window is not None else "INCOMPLETE",
             "fixture_lock": check_fixture(fixture, time),
             "market_baselines_pct": market_percentages,
             "recompute_consistent": recomputed,
             "league": fixture["league"], "as_of": time,
-            "full_historical_windows": bool(values),
+            "full_historical_windows": full_windows,
             "live_evidence_window": live_window, "live_evidence_starts_at": live_start.isoformat()}
     if archived_research_only and not values:
         gate["production_recompute_available"] = False

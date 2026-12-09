@@ -79,7 +79,7 @@ def form_review_key(expected, pair, lineages):
     return hashlib.sha256(data).hexdigest()
 
 
-def form_evidence_batch(daily, facts, cutoff, load_source, *, previous_reviews=None):
+def form_evidence_batch(daily, facts, cutoff, load_source, *, previous_reviews=None, de2_form_results=None):
     uses = {}
     context_missing = Counter()
     context_by_fixture = {}
@@ -145,12 +145,20 @@ def form_evidence_batch(daily, facts, cutoff, load_source, *, previous_reviews=N
                                    "observations": pair}
             status, issues = review["status"], review["issues"]
             independent_sources = review["independent_sources_confirmed"]
-        if status != "CROSS_VERIFIED_INPUT":
+        accepted = (de2_form_results or {}).get(event) if league == "de.2" else None
+        form_proof = None
+        if status != "CROSS_VERIFIED_INPUT" and accepted:
+            observed, proof = accepted
+            if (observed < cutoff and proof["league"] == league
+                    and utc(proof["kickoff"]) == fact["kickoff"] and proof["teams"] == fact["teams"]
+                    and tuple(proof["score"]) == tuple(fact["score"])):
+                status, issues, form_proof = "DE2_DFB_ESPN_FORM_ACCEPTED", [], proof
+        if status not in {"CROSS_VERIFIED_INPUT", "DE2_DFB_ESPN_FORM_ACCEPTED"}:
             counts["awaiting_external"] += 1
         evidence.append({"event_id": event, "league": league, "status": status, "issues": issues,
                          "independent_sources_confirmed": independent_sources, "uses": linked,
-                         "review_receipt": receipt,
-                         "awaiting": None if status == "CROSS_VERIFIED_INPUT" else {
+                         "review_receipt": receipt, "de2_form_proof": form_proof,
+                         "awaiting": None if status in {"CROSS_VERIFIED_INPUT", "DE2_DFB_ESPN_FORM_ACCEPTED"} else {
                              "required": "reviewed independent raw score pair with kickoff and producer lineage",
                              "sources": [row["source"]["url"] for row in APPROVED_FORM_OBSERVATIONS.get(event, [])],
                          }})
@@ -159,5 +167,6 @@ def form_evidence_batch(daily, facts, cutoff, load_source, *, previous_reviews=N
                                           "protocol": "88b6c7d8", "common_matches": 0, "B_only_matches": 0},
             "unique_form_events": len(evidence), "form_window_uses": sum(map(len, uses.values())),
             "accepted_independent_events": sum(r["status"] == "CROSS_VERIFIED_INPUT" for r in evidence),
+            "accepted_de2_dfb_espn_events": sum(r["status"] == "DE2_DFB_ESPN_FORM_ACCEPTED" for r in evidence),
             "missing_bilateral_context_by_league": dict(context_missing),
             "context_gaps_by_fixture": context_by_fixture, "events": evidence}
