@@ -15,7 +15,7 @@ from research.prematch_evidence_review import sealed_file
 from run_ex_prospective_pipeline import archive_history, jsonl, settle
 
 
-def main(argv=None):
+def main(argv=None, *, research_fixtures=()):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("original", type=Path)
     parser.add_argument("settlement_packs", type=Path)
@@ -35,6 +35,12 @@ def main(argv=None):
         old = by_event.get(event)
         if old is None or utc(pred["sealed_at"]) < utc(old["sealed_at"]):
             by_event[event] = pred
+    for row in research_fixtures:
+        event = row["event_id"]
+        if event not in by_event:
+            by_event[event] = dict(kickoff_at=row["kickoff_at"], teams=row["teams"],
+                                   competition=row["league"], sealed_at=row["sealed_at"])
+            metadata[event] = row["names"]
     verified, conflicts = {}, set()
     archive_history(args.settlement_packs, [], now, verified_outcomes=verified, conflicts=conflicts)
     pending = []

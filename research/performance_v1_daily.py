@@ -18,6 +18,7 @@ from ex_performance_v1 import CANDIDATE, KEYS, forecast, replay
 from research.performance_v1_approval import SETTINGS, run as approve_v1, sealed_predictions
 from research.performance_v1_settlement import main as settle
 from research.research_directions import write_directions
+from research.short_form_challenger import (evaluate_challenger, forecast_short, prior_challengers, seal_challenger)
 from research.prematch_evidence_review import TRT, sealed_file, write_final_selections
 from run_ex_prospective_pipeline import portable_facts
 
@@ -88,6 +89,9 @@ def main(argv=None):
     refs = {row["league"]: row["league_reference"]
             for row in sealed_file(args.original, "report.json")["fixtures"] if row.get("league_reference")}
     live_references = {}
+    short_form = {}
+    short_targets = {}
+    previous_challengers = prior_challengers((args.original, *args.addition))
     direction_references = {}
     direction_issues = {}
     last_day = (end - timedelta(seconds=1)).date()
@@ -144,6 +148,7 @@ def main(argv=None):
                                "names":names,"error":("OUTSIDE_96_HOUR_WINDOW" if kickoff > now+timedelta(hours=96)
                                                        else "PREMATCH_SUMMARY_OR_DAILY_INPUT_UNAVAILABLE")})
         targets = []
+        comparison_targets = []
         for row in daily:
             f=row["fixture"]
             event=f["event_id"]
@@ -172,6 +177,10 @@ def main(argv=None):
                     "facts_sha256":facts_sha256, "facts_path":f"{utc_day}/{facts_path.name}",
                 }
             live[event] = (row, old, None)
+            if event not in previous_challengers:
+                comparison_targets.append(target)
+                short_targets[event] = (facts_sha256, f"{utc_day}/{facts_path.name}")
+        short_form.update((target["event_id"], sample) for target, sample in forecast_short(facts, comparison_targets))
         for target, features in replay(facts, targets):
             event=target["event_id"]
             row,old,_=live[event]
@@ -199,6 +208,7 @@ def main(argv=None):
     production = []
     table = []
     decisions = {}
+    challenger_rows = []
     for event,(daily,old,v1) in sorted(live.items(),key=lambda pair:pair[1][0]["fixture"]["kickoff_at"]):
         f=daily["fixture"]
         kickoff=utc(f["kickoff_at"])
@@ -222,6 +232,15 @@ def main(argv=None):
                     source_evidence=sources_by_event[event],
                     input_fingerprint=input_fingerprints.get(event),
                     displayed_model=model, displayed_markets=values))
+        if event in short_form and utc(daily["as_of"]) <= seal < kickoff:
+            digest, facts_path = short_targets[event]
+            challenger_rows.append(dict(event_id=event, kickoff_at=kickoff.isoformat(), league=f["league"],
+                teams=f["team_ids"], names={side:f[side] for side in ("home", "away")},
+                observed_at=daily["as_of"], sealed_at=seal.isoformat(), facts_sha256=digest,
+                facts_path=facts_path, current_model=values, current_model_name=model,
+                current_model_original_reused=bool(old),
+                league_reference=direction_references.get(event, (None, None))[0],
+                **short_form[event]))
         if seal < kickoff and any(
                 q["status"] == "ELIGIBLE_PRECALIBRATION" for q in daily["production_scores"].values()):
             production.append(daily)
@@ -288,13 +307,52 @@ def main(argv=None):
             name:hashlib.sha256((args.output/name).read_bytes()).hexdigest()
             for name in ("report.json","live-markets.csv",*sorted(facts_paths))}},handle,indent=2)
 
+    seal_challenger(args.output, challenger_rows, seal)
+    cumulative_challengers = {**previous_challengers, **prior_challengers((args.output,))}
     with (args.output / "settlement-progress.json").open("w") as handle, redirect_stdout(handle):
         settlement_args = [str(args.original), str(args.settlements)]
         for path in (*args.addition, args.output):
             settlement_args.extend(["--addition", str(path)])
-        settle(settlement_args + (["--auto-official"] if args.auto_official else []))
+        settle(settlement_args + (["--auto-official"] if args.auto_official else []),
+               research_fixtures=cumulative_challengers.values())
 
     observed = datetime.now(timezone.utc)
+    challenger_quality = evaluate_challenger(cumulative_challengers.values(), args.settlements, observed)
+    challenger_quality["current_run"] = {
+        "fixtures": len(decisions), "new_predictions": sum(bool(r.get("markets")) for r in challenger_rows),
+        "reused_predictions": sum(event in previous_challengers for event in decisions),
+        "paired": sum(bool(r.get("markets") and r["current_model"]) for r in challenger_rows),
+        "extra": sum(bool(r.get("markets") and not r["current_model"]) for r in challenger_rows),
+        "high_by_market": {market: sum((r.get("markets") or {}).get(market, 0) >= .7
+                                      for r in challenger_rows) for market in KEYS},
+    }
+    price_funnel = {market: Counter(high=0, verified_price=0, nonpass=0, raw_above_break_even=0)
+                    for market in KEYS}
+    high_events = set()
+    for event, fixture in decisions.items():
+        if fixture["fixture_status"] != "ESPN_IDENTITY_RECHECKED":
+            continue
+        candidate = cumulative_challengers.get(event)
+        if not candidate:
+            continue
+        for market, value in candidate["markets"].items():
+            if value < .70:
+                continue
+            high_events.add(event)
+            item = fixture["markets"][market]
+            price = (item["selected_quote"] or {}).get("decimal_odds")
+            counts = price_funnel[market]
+            counts["high"] += 1
+            if price:
+                counts["verified_price"] += 1
+                if price > 1.19 and item["decision"]["status"] != "PASS":
+                    counts["nonpass"] += 1
+                    counts["raw_above_break_even"] += value > 1 / price
+    challenger_quality["price_research_only"] = {
+        "high_fixtures": len(high_events), "markets": price_funnel,
+        "status": "RAW_PROBABILITIES_NO_APPROVAL",
+    }
+    atomic_write(args.output/"short-form-quality.json", (json.dumps(challenger_quality, indent=2)+"\n").encode())
     approval = approve_v1(args.original, [*args.addition,args.output], args.settlements, decisions, observed)
     atomic_write(args.output/"v1-approval.json", (json.dumps(approval, indent=2)+"\n").encode())
     write_final_selections(args.output/"final-selections.csv", decisions)
@@ -348,7 +406,8 @@ def main(argv=None):
                     writer.writerow([event,row["kickoff_trt"],row["names"]["home"],row["names"]["away"],
                                      market,gate["ex_g"]["probability"],item["selected_quote"]["decimal_odds"],"EX FINAL"])
     files = ("report.json","live-markets.csv","research-directions.csv","seal.json","settlement-progress.json","v1-approval.json",
-             "final-selections.csv","v1-approved-selections.csv","research-candidates.csv","playable-selections.csv")
+             "final-selections.csv","v1-approved-selections.csv","research-candidates.csv","playable-selections.csv",
+             "short-form-challenger.json","short-form-seal.json","short-form-quality.json")
     audit = dict(funnel=funnel,completed_at=observed.isoformat(),
                  sha256={name:hashlib.sha256((args.output/name).read_bytes()).hexdigest() for name in files})
     atomic_write(args.output/"decision-audit.json",(json.dumps(audit,indent=2)+"\n").encode())
