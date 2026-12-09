@@ -41,10 +41,14 @@ def auto_control(match, ingestion=None, *, pup_requested=None, fixture_evidence=
             issues.append("match_result_probabilities:sum_mismatch")
     if not isinstance(ingestion,dict) or ingestion.get("status") != "INGESTED_CROSS_VERIFIED":
         issues.append("ingestion:blocked")
-    if (not isinstance(ingestion,dict) or
-            isinstance(ingestion.get("independent_sources_confirmed"),bool) or
-            not isinstance(ingestion.get("independent_sources_confirmed"),int) or
-            ingestion.get("independent_sources_confirmed",0)<2):
+    source_count = (ingestion or {}).get("independent_sources_confirmed") if isinstance(ingestion, dict) else None
+    de2_fixture_pair = (isinstance(ingestion, dict) and match.get("league") == "de.2"
+                        and ingestion.get("status") == "INGESTED_CROSS_VERIFIED"
+                        and ingestion.get("scope") == "DE2_DFB_ESPN_LIVE_FIXTURE"
+                        and match.get("live_evidence_window") is True
+                        and isinstance(fixture_evidence, dict)
+                        and fixture_evidence.get("status") == "FIXTURE_CROSS_VERIFIED")
+    if not de2_fixture_pair and (type(source_count) is not int or source_count < 2):
         issues.append("second_source:unverified")
     if fixture_evidence is not None and fixture_evidence.get("status") != "FIXTURE_CROSS_VERIFIED":
         issues.append("fixture_sources:unverified")

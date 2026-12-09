@@ -812,9 +812,17 @@ def main():
             model = audit(facts, as_of=cutoff, external_observations=archived_weather)
             atomic_write(args.output_dir / "component-research-audit.json",
                          (json.dumps(model, indent=2) + "\n").encode())
-        from ex_official_calendar_intake import CalendarIntake
+        from ex_official_calendar_intake import CalendarIntake, refresh_de2_calendar
 
-        calendar_intake = CalendarIntake(args.official_calendar_package)
+        refreshed, refresh_errors = [], []
+        if args.daily_capture and "de.2" in manifest["reports"] and args.official_calendar_package:
+            calendars = HistoryArchive(args.cache, len(args.official_calendar_package), fetch=paced_download(.75))
+            refreshed, refresh_errors = refresh_de2_calendar(
+                args.official_calendar_package, manifest["reports"]["de.2"]["records"],
+                calendars, args.output_dir, cutoff)
+            cutoff = archive.clock()
+        calendar_intake = CalendarIntake([*refreshed, *args.official_calendar_package])
+        calendar_intake.errors.extend(refresh_errors)
         load_reviewed_source = batch_source_loader(archive._load)
         form_pilot = None
         if args.de2_form_pilot:

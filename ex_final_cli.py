@@ -87,6 +87,7 @@ def normal_rows(directory):
                 "market_values": item["market_values"].get(market),
                 "performance_v1": item.get("performance_v1"),
                 "saha5": item["venue5_research"],
+                "club_form_research": item.get("club_form_research"),
             })
     return rows
 

@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 
 from ex_auto_control import auto_control
 from ex_cross_verify import norm
+from ex_club_form_research import club_form_research
 from ex_calibrator_registry import MODEL_VERSION
 from ex_decision import MARKETS, assess_market_value, assess_markets
 from ex_research_components import score_components, weather_vector
@@ -333,6 +334,26 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
         }
     evidence = corroborated_fixture(fixture, board_evidence, as_of, cup_evidence, calendar_intake=calendar_intake)
     ingestion = fixture_acceptance(ingestion_review, fixture, as_of)
+    if (ingestion is None and live_window and fixture["league"] == "de.2" and summary_source
+            and evidence["status"] == "FIXTURE_CROSS_VERIFIED"):
+        official = next((source for source in evidence["sources"]
+                         if source.get("kind") == "REVIEWED_OFFICIAL_FIXTURE_CALENDAR"
+                         and source.get("url", "").startswith("https://datencenter.dfb.de/")
+                         and source.get("espn_event_id") == fixture["event_id"]
+                         and source.get("espn_team_ids") == fixture["team_ids"]
+                         and live_start <= utc(source["reviewed_at"]) < as_of), None)
+        summary_stamp = utc(summary_source["retrieved_at"])
+        expected_summary = ("https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/"
+                            f"summary?event={fixture['event_id']}")
+        if (official and live_start <= summary_stamp < as_of
+                and summary_source.get("url") == expected_summary
+                and re.fullmatch(r"[0-9a-f]{64}", summary_source.get("sha256") or "")):
+            accepted_at = max(summary_stamp, utc(board_evidence["retrieved_at"]), utc(official["reviewed_at"]))
+            if accepted_at < as_of:
+                ingestion = {"status": "INGESTED_CROSS_VERIFIED", "scope": "DE2_DFB_ESPN_LIVE_FIXTURE",
+                             "accepted_at": accepted_at.isoformat(), "fixture": fixture,
+                             "independent_sources_confirmed": 0,
+                             "sources": [board_evidence, summary_source, official]}
     context = fixture_acceptance(context_review, fixture, as_of)
     if not live_window or evidence["status"] != "FIXTURE_CROSS_VERIFIED" or (
             ingestion and utc(ingestion["accepted_at"]) < live_start):
@@ -411,6 +432,7 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
             "observed_inputs": {**(observations or {}), "prematch_weather_forecast": weather,
                                 "dated_domestic_scores": recent_domestic_scores(fixture, snapshot, as_of)},
             "component_research": components,
+            "club_form_research": club_form_research(fixture, as_of) if not values else None,
             "production_replay": production_replay,
             "production_evidence_status": {
                 "components": {market: {

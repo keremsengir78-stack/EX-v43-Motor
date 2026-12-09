@@ -5,10 +5,10 @@ import shutil
 from tempfile import TemporaryDirectory
 import unittest
 
-from ex_daily_research import corroborated_fixture
-from ex_history_archive import utc
+from ex_daily_research import corroborated_fixture, daily_analysis
+from ex_history_archive import HistoryArchive, utc
 from ex_history_sources import ESPN
-from ex_official_calendar_intake import CalendarIntake
+from ex_official_calendar_intake import CalendarIntake, refresh_de2_calendar
 
 
 class CalendarIntakeTests(unittest.TestCase):
@@ -43,6 +43,34 @@ class CalendarIntakeTests(unittest.TestCase):
         self.assertIsNone(intake.match({**fixture,'team_ids':{'home':'7884','away':'4471'}},board,cutoff))
         self.assertIsNone(intake.match(fixture, board, utc(stamp)))
         self.assertIsNone(intake.match(fixture, board, utc('2026-12-04T14:10:00Z')))
+
+    def test_de2_live_calendar_accepts_only_a_fresh_exact_match(self):
+        cutoff = utc("2026-12-04T14:30:00Z")
+        board = {"url": f"{ESPN}/ger.2/scoreboard?dates=20261205",
+                 "sha256": "1" * 64, "retrieved_at": "2026-12-04T14:00:00Z"}
+        fixture = {"league": "de.2", "date": "2026-12-05", "event_id": "401885032",
+                   "home": "Karlsruher SC", "away": "Holstein Kiel",
+                   "team_ids": {"home": "4471", "away": "7884"},
+                   "kickoff_at": "2026-12-05T12:00:00Z", "fixture_source": board["url"],
+                   "fixture_checked_at": board["retrieved_at"]}
+        summary = {"url": f"{ESPN}/ger.2/summary?event=401885032",
+                   "retrieved_at": board["retrieved_at"], "sha256": "2" * 64}
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            archive = HistoryArchive(root / "cache", 1, fetch=lambda _: (self.package/"dfb.html").read_bytes(),
+                                     clock=lambda: utc("2026-12-04T14:15:00Z"))
+            paths, issues = refresh_de2_calendar([self.package], [fixture], archive, root, cutoff)
+            self.assertEqual([], issues)
+            self.assertEqual(1, len(paths))
+            intake = CalendarIntake([*paths, self.package])
+            valid = daily_analysis(fixture, None, None, cutoff, board_evidence=board,
+                                   observations={"summary_source": summary}, calendar_intake=intake)
+            self.assertEqual("DE2_DFB_ESPN_LIVE_FIXTURE", valid["ingestion_acceptance"]["scope"])
+            self.assertNotIn("second_source:unverified", valid["auto_control_by_market"]["MS1"]["issues"])
+            wrong = daily_analysis(fixture, None, None, cutoff, board_evidence=board,
+                                   observations={"summary_source": {**summary, "url": summary["url"] + "0"}},
+                                   calendar_intake=intake)
+            self.assertIsNone(wrong["ingestion_acceptance"])
 
     def test_changed_raw_or_extracted_identity_is_rejected_without_stopping_other_packages(self):
         with TemporaryDirectory() as temp:

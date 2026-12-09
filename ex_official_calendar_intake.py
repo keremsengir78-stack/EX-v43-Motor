@@ -159,3 +159,39 @@ class CalendarIntake:
                 "leagues": {league: ("PACKAGE_LOADED" if any(s["league"] == league for s in self.sources.values())
                                      else "NO_ARCHIVED_PACKAGE_OR_EXISTING_REVIEW_REQUIRED")
                             for league in ESPN_LEAGUES}}
+
+
+def refresh_de2_calendar(packages, fixtures, archive, output, as_of):
+    """Refresh known DFB calendars only for fixtures inside their live window."""
+    from datetime import timedelta
+    from ex_history_archive import BudgetExhausted, atomic_write
+
+    starts = {utc(fixture["kickoff_at"]) for fixture in fixtures}
+    days = {kickoff.date() for kickoff in starts if kickoff - timedelta(hours=48) <= as_of < kickoff}
+    if not days:
+        return [], []
+    packages = CalendarIntake(packages)
+    paths, errors = [], []
+    for original in packages.sources.values():
+        if original["league"] != "de.2":
+            continue
+        url = original["url"]
+        try:
+            live_start = max(kickoff - timedelta(hours=48) for kickoff in starts
+                             if kickoff.date() in days and kickoff - timedelta(hours=48) <= as_of < kickoff)
+            (raw, _), meta = archive.get(url, lambda raw, stamp: (raw, stamp),
+                                         max_age=timedelta(minutes=30),
+                                         reusable=lambda capture: capture[1] >= live_start)
+            source = {"url": url, "final_url": url, "sha256": meta["sha256"],
+                      "captured_at": meta["retrieved_at"]}
+            rows = [row for day in sorted(days) for row in calendar_fixtures("de.2", raw.decode(), source, day)]
+            if not rows:
+                continue
+            target = output / ("dfb-live-" + archive.digest(url.encode())[:12])
+            atomic_write(target / "dfb.html", raw)
+            atomic_write(target / "fixtures.json",
+                         json.dumps({"source": source, "fixtures": rows}, ensure_ascii=False).encode())
+            paths.append(target)
+        except (OSError, ValueError, BudgetExhausted) as exc:
+            errors.append({"source": url, "error": str(exc)})
+    return paths, errors
