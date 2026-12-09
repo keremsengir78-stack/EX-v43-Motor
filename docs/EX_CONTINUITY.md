@@ -4,6 +4,9 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Tek EX-G otomatik akış, 9 Aralık 2026.** Mevcut `Automation_475e1448427081919e3fb3be8c769d6d` günlük 20.30 TRT kesiminde canlı pilot, günlük toplama, sonuç eşleme ve pazar bazlı takip için güncellendi. İlk tetik 9 Aralık 20.30 TRT. Ayrı pilot görevi duraklatıldı. Haftalık okuyucu gerçek günlük artefakt 14994407440 içindeki iki UCL araştırma kaydını 15002106794 haftalık fikstürüyle eşledi. de.2 üretim örneği henüz yok. [Mühürlü devir](../records/batch-analysis/de2-unified-automation-20261209)
+
+
 - **V1 kapsam ve model kalitesi, 8 Aralık 2026 TRT.** 9 Aralık mühürlü tabloda UCL 7/9, La Liga 1/1, tek kesin %70 üstü PSV–Atlético ÜST %71,32. Araştırma amaçlı destek ligi düzeltmesi LASK ile UCL kapsamını 8/9'a çıkardı. 8 Aralık AEK ayrı doğrulandı. Slovan–Shakhtar yerel formu ve iki takım veri erişimi açık. Dokuz araştırma karşılaştırması maç önünde mühürlendi. Kanıtlı tarihsel test örneği 0. Yedi günlük varsayımlı UCL testinde 9 eş maç ve sonuçlar araştırma düzeyinde. 994 test geçti. Üretime geçiş yok. [Rapor ve SHA-256](../records/batch-analysis/v1-coverage-quality-20261208)
 - **Sonraki adım.** 9 Aralık maçlarının doğrulanmış normal süre sonuçlarını araştırma mührüne bağla. Ortak maçlarda model kollarını ve fiyat kanıtı yeterliyse getiriyi ölç. Üretim kuralı ve eşik aynı.
 
