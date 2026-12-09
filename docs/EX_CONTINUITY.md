@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Araştırma yönleri, 10 Aralık fikstürü.** Normal günlük komut artık her maç için ALT/ÜST, KG YOK/VAR ve 1X2 yönünü ve ilk iki seçenek arasındaki farkı ayrı dışa aktarır. Mevcut mühürle tekrarda 15 V1 ve 21 genel lig referansı görüldü. 144 özgün pazar yüzdesi ve kararı korundu. 1001 test geçti. Kalan kapsam işi eksik takım form belgeleridir. [Karşılaştırma](../records/batch-analysis/ex-research-directions-20261210)
+
 - **10 Aralık TRT günlük tahmini, 9 Aralık 16.34 kesimi.** 36 maç ve 144 pazar işlendi. 15 maçta 60 V1 olasılığı, bir maçta iki %70 üstü araştırma sinyali. Bu iki pazarın fiyatı ve üretim kanıtları açık. V1 onayı 0, EX FINAL 0. Sonraki geçerli kesimde yalnız değişen maç önü kanıtını işle. [Mühürlü rapor](../records/batch-analysis/ex-daily-recompute-20261210/RAPOR.md)
 
 - **Tek EX-G otomatik akış, 9 Aralık 2026.** Mevcut `Automation_475e1448427081919e3fb3be8c769d6d` günlük 20.30 TRT kesiminde canlı pilot, günlük toplama, sonuç eşleme ve pazar bazlı takip için güncellendi. İlk tetik 9 Aralık 20.30 TRT. Ayrı pilot görevi duraklatıldı. Haftalık okuyucu gerçek günlük artefakt 14994407440 içindeki iki UCL araştırma kaydını 15002106794 haftalık fikstürüyle eşledi. de.2 üretim örneği henüz yok. [Mühürlü devir](../records/batch-analysis/de2-unified-automation-20261209)

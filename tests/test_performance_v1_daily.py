@@ -1,4 +1,5 @@
 import contextlib
+import csv
 import io
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -6,9 +7,33 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from research.performance_v1_daily import main, observed_league_reference
+from research.research_directions import write_directions
 
 
 class DailyV1Tests(unittest.TestCase):
+    def test_directions_show_complements_draw_ties_and_separate_reference(self):
+        markets = ("2.5_UST", "KG_VAR", "MS1", "MS2")
+        table = [(event, "23:00", "UCL", "Home", "Away", market, model, value)
+                 for event, model, values in (
+                     ("match", "PERFORMANCE-V1", (.4, .5, .3, .25)),
+                     ("reference", None, (None,) * 4),
+                     ("missing", None, (None,) * 4))
+                 for market, value in zip(markets, values, strict=True)]
+        references = {"reference": (dict(zip(markets, (.7, .2, .6, .15), strict=True)), 50)}
+        with TemporaryDirectory() as work:
+            path = Path(work) / "directions.csv"
+            write_directions(path, table, references, {"reference": "away:form"})
+            with path.open(newline="") as source:
+                rows = {(row["event"], row["group"]): row for row in csv.DictReader(source)}
+        self.assertEqual("ALT", rows["match", "2.5 GOL"]["direction"])
+        self.assertEqual("VAR / YOK", rows["match", "KG"]["direction"])
+        self.assertEqual("X", rows["match", "1X2"]["direction"])
+        self.assertAlmostEqual(15, float(rows["match", "1X2"]["margin_pp"]))
+        self.assertEqual("LIG_REFERANSI_MACA_OZEL_DEGIL", rows["reference", "1X2"]["basis"])
+        self.assertEqual("50", rows["reference", "1X2"]["reference_sample"])
+        self.assertEqual("away:form", rows["reference", "1X2"]["missing_form"])
+        self.assertEqual("", rows["missing", "1X2"]["probability"])
+
     def test_existing_seal_is_preserved(self):
         with TemporaryDirectory() as work:
             output = Path(work)

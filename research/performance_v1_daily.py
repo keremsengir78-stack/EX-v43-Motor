@@ -17,6 +17,7 @@ from ex_espn_provider import ESPN_LEAGUES
 from ex_performance_v1 import CANDIDATE, KEYS, forecast, replay
 from research.performance_v1_approval import SETTINGS, run as approve_v1, sealed_predictions
 from research.performance_v1_settlement import main as settle
+from research.research_directions import write_directions
 from research.prematch_evidence_review import TRT, sealed_file, write_final_selections
 from run_ex_prospective_pipeline import portable_facts
 
@@ -87,6 +88,8 @@ def main(argv=None):
     refs = {row["league"]: row["league_reference"]
             for row in sealed_file(args.original, "report.json")["fixtures"] if row.get("league_reference")}
     live_references = {}
+    direction_references = {}
+    direction_issues = {}
     last_day = (end - timedelta(seconds=1)).date()
     for offset in range((last_day - start.date()).days + 1):
         utc_day = (start.date() + timedelta(days=offset)).isoformat()
@@ -146,6 +149,16 @@ def main(argv=None):
             event=f["event_id"]
             target=dict(event_id=event, competition=APPROVED_LEAGUES[f["league"]][1],
                         teams=f["team_ids"], kickoff=utc(f["kickoff_at"]), as_of=utc(row["as_of"]))
+            key = f["league"], target["as_of"]
+            if key not in day_references:
+                day_references[key] = observed_league_reference(facts, ESPN_LEAGUES[f["league"]], key[1])
+            reference, sample = day_references[key]
+            if reference is not None:
+                direction_references[event] = reference, sample
+            direction_issues[event] = ",".join(
+                f"{side}:{details['reason']}"
+                for side, details in (row.get("domestic_diagnostics") or {}).items()
+                if details.get("reason"))
             old = previous.get(event)
             if old and (old["league"], old["teams"], utc(old["kickoff"])) != (
                     f["league"],f["team_ids"],target["kickoff"]):
@@ -246,6 +259,7 @@ def main(argv=None):
         writer=csv.writer(f,lineterminator="\n")
         writer.writerow(fields)
         writer.writerows(table)
+    write_directions(args.output/"research-directions.csv", table, direction_references, direction_issues)
     if production:
         pack = args.output / "production" / seal.strftime("%Y%m%dT%H%M%S%fZ")
         publication = datetime.now(timezone.utc)
@@ -333,7 +347,7 @@ def main(argv=None):
                 if gate["status"] == "FINAL" and gate["ex_final_allowed"] is True and item["selected_quote"]:
                     writer.writerow([event,row["kickoff_trt"],row["names"]["home"],row["names"]["away"],
                                      market,gate["ex_g"]["probability"],item["selected_quote"]["decimal_odds"],"EX FINAL"])
-    files = ("report.json","live-markets.csv","seal.json","settlement-progress.json","v1-approval.json",
+    files = ("report.json","live-markets.csv","research-directions.csv","seal.json","settlement-progress.json","v1-approval.json",
              "final-selections.csv","v1-approved-selections.csv","research-candidates.csv","playable-selections.csv")
     audit = dict(funnel=funnel,completed_at=observed.isoformat(),
                  sha256={name:hashlib.sha256((args.output/name).read_bytes()).hexdigest() for name in files})
