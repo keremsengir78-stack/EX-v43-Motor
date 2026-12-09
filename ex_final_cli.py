@@ -78,6 +78,12 @@ def normal_rows(directory):
                 "production_decision": gate["status"],
                 "production_score": item["production_scores"][market],
                 "production_issues": gate["issues"], "decision": item["markets"]["markets"][market],
+                "production_evidence_status": item.get("production_evidence_status"),
+                "production_replay": {
+                    **{key: value for key, value in item.get("production_replay", {}).items()
+                       if key not in {"inputs", "markets"}},
+                    "market": item.get("production_replay", {}).get("markets", {}).get(market),
+                },
                 "market_values": item["market_values"].get(market),
                 "performance_v1": item.get("performance_v1"),
                 "saha5": item["venue5_research"],

@@ -12,6 +12,7 @@ from ex_daily_research import daily_analysis
 from ex_decision import MARKETS
 from ex_history_archive import HistoryArchive, utc
 from ex_production_calibration_samples import sample_progress, settled_production_samples
+from ex_production_replay import replay_production_score
 from run_ex_prospective_pipeline import settle
 from ex_out_of_sample_audit import audit_out_of_sample
 
@@ -97,6 +98,17 @@ class ProductionFinalTests(unittest.TestCase):
             self.assertIsNone(score["ex_g"]["probability"])
             self.assertIn("exg:uncalibrated", daily["auto_control_by_market"][market]["issues"])
         self.assertEqual([], daily["final_markets"])
+        replay = daily["production_replay"]
+        self.assertEqual("PASSED", replay["status"])
+        self.assertEqual({market: .66 for market in MARKETS},
+                         {market: check["score"] for market, check in replay["markets"].items()})
+        self.assertLessEqual(abs(100 - replay["result_probability_sum_pct"]), .1)
+        self.assertEqual("PASSED", replay_production_score(json.loads(json.dumps(replay)),
+                                                          daily["markets"]["markets"])["status"])
+        modified = deepcopy(replay)
+        modified["inputs"]["components"]["MS1"]["team_strength"]["score"] = .3
+        self.assertEqual("tur2:production_snapshot_mismatch",
+                         replay_production_score(modified, daily["markets"]["markets"])["issue"])
 
         with TemporaryDirectory() as temp:
             root = Path(temp)

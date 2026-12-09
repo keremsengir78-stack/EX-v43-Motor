@@ -18,6 +18,7 @@ from ex_price_feeds import best_quote
 from ex_engine import form_sample_rows, weighted_form
 from ex_team_identity import team_identities
 from ex_production_calibration_samples import production_score_status
+from ex_production_replay import seal_production_inputs
 from ex_leagues import APPROVED_LEAGUES, CUP_HISTORY_SLUGS, UEFA_CUPS, season_bounds
 from ex_ucl_baseline import cross_league_baseline
 from run_ucl_baselines import CUTOFF, FIXTURE_CONFIG, captured_rows, select_rows, team_index, verified_bytes
@@ -316,6 +317,8 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
         decisions = assess_markets(certified, time, competition=fixture["league"])
     else:
         certified = {}
+    production_replay = (seal_production_inputs(fixture, time, certified, market_percentages, decisions["markets"])
+                         if certified else {"status": "WAITING_FOR_ACCEPTED_COMPONENTS"})
     values_by_market, selected_quotes = {}, {}
     for market in MARKETS:
         offers = [quote for quote in quotes if quote["market"] == market
@@ -358,7 +361,19 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
         gate["production_recompute_available"] = False
     gate_inputs = {"ingestion": ingestion, "context_evidence": context, "fixture_evidence": evidence,
                    "pup_requested": False}
-    checks = {market: auto_control({**gate, "market": market, "odds_lock": value["odds_lock"]},
+    market_gates = {
+        market: {
+            **gate,
+            "market": market,
+            "odds_lock": value["odds_lock"],
+            "recompute_consistent": recomputed and (
+                market not in certified or
+                production_replay.get("result_probability_sum_valid") is True
+                and production_replay.get("markets", {}).get(market, {}).get("status") == "PASSED"),
+        }
+        for market, value in values_by_market.items()
+    }
+    checks = {market: auto_control(market_gates[market],
                                    **gate_inputs, market_evidence=certified.get(market),
                                    quote=selected_quotes[market])
               for market, value in values_by_market.items()}
@@ -372,7 +387,7 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
             complete = all(window["complete"] for window in windows.values())
             comparisons = {}
             for market, value in values_by_market.items():
-                pilot_gate = {**gate, "market": market, "odds_lock": value["odds_lock"],
+                pilot_gate = {**market_gates[market],
                               "full_historical_windows": complete}
                 result = auto_control(pilot_gate, **gate_inputs, market_evidence=certified.get(market),
                                       quote=selected_quotes[market])
@@ -396,6 +411,16 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
             "observed_inputs": {**(observations or {}), "prematch_weather_forecast": weather,
                                 "dated_domestic_scores": recent_domestic_scores(fixture, snapshot, as_of)},
             "component_research": components,
+            "production_replay": production_replay,
+            "production_evidence_status": {
+                "components": {market: {
+                    "status": decisions["markets"][market]["status"] if market in certified else "AWAITING_REVIEW",
+                    "issues": decisions["markets"][market]["issues"] if market in certified else [],
+                } for market in MARKETS},
+                "context": (context or {}).get("status", "AWAITING_REVIEW"),
+                "ingestion": (ingestion or {}).get("status", "AWAITING_REVIEW"),
+                "live_window": "OPEN" if live_window else "WAITING_FOR_LIVE_EVIDENCE",
+            },
             "ex_final_status": "FINAL" if finals else "BLOCKED_PENDING_REQUIRED_EVIDENCE",
             "final_markets": finals,
             "live_evidence_window": live_window, "live_evidence_starts_at": live_start.isoformat(),
