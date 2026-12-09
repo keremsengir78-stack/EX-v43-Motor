@@ -14,6 +14,7 @@ from ex_decision import MARKETS, assess_market_value, assess_markets
 from ex_research_components import score_components, weather_vector
 from ex_fixture_odds import check_fixture, check_odds
 from ex_history_archive import utc
+from ex_price_feeds import best_quote
 from ex_engine import form_sample_rows, weighted_form
 from ex_team_identity import team_identities
 from ex_production_calibration_samples import production_score_status
@@ -319,11 +320,14 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
     for market in MARKETS:
         offers = [quote for quote in quotes if quote["market"] == market
                   and check_odds(quote, time)["status"] == "VERIFIED_INPUT"]
-        unique = {(q["bookmaker"], q["decimal_odds"]): q for q in offers}
-        selected = next(iter(unique.values())) if len(unique) == 1 else None
+        selected = best_quote(offers, market, time, starts_at=live_start if live_window else None)
         selected_quotes[market] = selected
         value = assess_market_value(market, decisions["markets"][market]["ex_g"], selected, time)
-        values_by_market[market] = {**value, "observed_quotes": offers}
+        values_by_market[market] = {
+            **value, "observed_quotes": offers, "selected_quote": selected,
+            "price_status": "VERIFIED_PRICE" if selected else "PRICE_PENDING",
+            "price_selection_rule": "HIGHEST_CURRENT_ELIGIBLE_BOOKMAKER_QUOTE" if selected else None,
+        }
     evidence = corroborated_fixture(fixture, board_evidence, as_of, cup_evidence, calendar_intake=calendar_intake)
     ingestion = fixture_acceptance(ingestion_review, fixture, as_of)
     context = fixture_acceptance(context_review, fixture, as_of)

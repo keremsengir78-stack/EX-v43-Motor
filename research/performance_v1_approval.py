@@ -10,6 +10,7 @@ from ex_calibration_audit import audit_predictions
 from ex_calibrator_registry import mapping, probability, validate_registration
 from ex_decision import assess_market_value
 from ex_history_archive import utc
+from ex_price_feeds import best_quote
 from ex_historical_features import market_labels
 from ex_model_challengers import fit_offset
 from ex_out_of_sample_audit import audit_out_of_sample
@@ -199,20 +200,12 @@ def selection(fixture, market, item, prediction, approval, as_of):
     p = mapping(prediction["weighted_score"],*approval["coefficients"])
     if p < .70:
         return None
-    quotes = {}
-    for quote in item["odds"]:
-        if (quote.get("market") != market or
-                not kickoff-timedelta(hours=48) <= utc(quote["observed_at"]) < as_of):
-            continue
-        # These quotes come from the exact market parser in daily_analysis.
-        value = assess_market_value(market, {"status":"EX_G_AVAILABLE","market":market,"probability":p},
-                                    quote,as_of.isoformat())
-        if (value["odds_lock"]["status"] == "VERIFIED_INPUT"
-                and value["odds_lock"]["decision"] != "PASS_ODDS_1_19_OR_LOWER"):
-            quotes[(quote["bookmaker"],quote["decimal_odds"])] = value
-    if len(quotes) != 1:
+    quote = best_quote(item["odds"], market, as_of.isoformat(), starts_at=kickoff-timedelta(hours=48))
+    if quote is None or quote["decimal_odds"] <= 1.19:
         return None
-    (book,price), value = next(iter(quotes.items()))
+    book, price = quote["bookmaker"], quote["decimal_odds"]
+    value = assess_market_value(market, {"status":"EX_G_AVAILABLE","market":market,"probability":p},
+                                quote, as_of.isoformat())
     if value["ex_d"] is None or value["ex_d"] <= 0:
         return None
     return dict(event_id=row["event_id"],match=row["names"], kickoff_trt=row["kickoff_trt"],

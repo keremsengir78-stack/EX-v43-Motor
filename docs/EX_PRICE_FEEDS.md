@@ -1,0 +1,50 @@
+# EX maç önü fiyat beslemeleri
+
+Canlı günlük koşu 2. Bundesliga ve üç UEFA kupası için ESPN'e ek olarak
+Oddspedia'nın açık maç sayfalarını okur. Bu bağlantı için `curl` bulunmalıdır.
+Motor 2.5 ÜST ve KG VAR Evet kartlarında yalnız bahis şirketi açıkça
+görünen fiyatları kullanır. Gözlem zamanı HTTP yanıt zamanı ve önbellek
+yaşından türetilen sayfa zamanı olarak kaydedilir. Bahis şirketinin
+kendi güncelleme zamanı ayrıca varsayılmaz.
+
+Canlı günlük koşu ayrıca `EX_PRICE_FEED_URLS` içinde
+boşlukla ayrılmış HTTPS adreslerini okur. Adresteki `{date}` ilgili panonun
+UTC gününe çevrilir. Her adres doğrudan aşağıdaki JSON dizisini veya bir
+sağlayıcıya ait bu biçime dönüştürülmüş diziyi sunabilir. Sağlayıcının özgün
+gözlem saati korunmalıdır.
+
+```json
+[
+  {
+    "league": "de.2",
+    "event_id": "401885024",
+    "kickoff_at": "2026-12-11T17:30:00Z",
+    "home": "1. FC Magdeburg",
+    "away": "1. FC Nürnberg",
+    "status": "OPEN",
+    "period": "FULL_TIME",
+    "market": "KG_VAR",
+    "selection": "YES",
+    "line": null,
+    "bookmaker": "Example Book",
+    "decimal_odds": 1.75,
+    "observed_at": "2026-12-11T16:55:00Z"
+  }
+]
+```
+
+`event_id` motorun kullandığı ESPN kimliğidir. Kaynağa ait diğer kimlikler
+besleme tarafından ESPN kimliğine eşlenmelidir. Kabul edilen
+pazar/yön/çizgi birleşimleri `2.5_UST/OVER/2.5`, `KG_VAR/YES/null`,
+`MS1/HOME/null` ve `MS2/AWAY/null`.
+
+Kullanılabilir bahis şirketlerini `EX_PRICE_BOOKMAKERS` ile virgülle ayırarak
+belirleyin. Boşsa mevcut kaynaklardan doğrulanabilen tüm şirketler değerlendirilir.
+Tek şirketin farklı zamanlı fiyatlarında en yeni kayıt kullanılır. Aynı zamanlı
+çelişkide düşük oran esas alınır. Ardından uygun şirketlerde en yüksek oran
+seçilir.
+
+Canlı koşu başarılı kaynakların ham yanıtını ve SHA-256 özetini yakalar.
+Çevrimdışı tekrar için `capture.json` ve yanındaki `price-feed-*.json` ve `oddspedia-*.html`
+dosyalarını birlikte taşıyın. Bir kaynak erişilemediğinde öbür kaynaklar
+işlenir. Bir sonraki maç önü koşu fiyatı tekrar sorgular.

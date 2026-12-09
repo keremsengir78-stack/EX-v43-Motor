@@ -226,6 +226,8 @@ def main(argv=None):
             odds = daily["market_values"][market]["observed_quotes"]
             decisions[event]["markets"][market] = {
                 "model": model, "probability": (values or {}).get(market), "decision": gate, "odds": odds,
+                "selected_quote": daily["market_values"][market].get("selected_quote"),
+                "price_status": daily["market_values"][market].get("price_status"),
                 "research_publication": {"status": "PUBLISHABLE_RESEARCH" if values and seal < kickoff else "BLOCKED"},
             }
             table.append([event,timestamp,f["league"],f["home"],f["away"],market,model,
@@ -328,9 +330,9 @@ def main(argv=None):
             row = fixture["row"]
             for market, item in fixture["markets"].items():
                 gate = item["decision"]
-                if gate["status"] == "FINAL" and gate["ex_final_allowed"] is True and len(item["odds"]) == 1:
+                if gate["status"] == "FINAL" and gate["ex_final_allowed"] is True and item["selected_quote"]:
                     writer.writerow([event,row["kickoff_trt"],row["names"]["home"],row["names"]["away"],
-                                     market,gate["ex_g"]["probability"],item["odds"][0]["decimal_odds"],"EX FINAL"])
+                                     market,gate["ex_g"]["probability"],item["selected_quote"]["decimal_odds"],"EX FINAL"])
     files = ("report.json","live-markets.csv","seal.json","settlement-progress.json","v1-approval.json",
              "final-selections.csv","v1-approved-selections.csv","research-candidates.csv","playable-selections.csv")
     audit = dict(funnel=funnel,completed_at=observed.isoformat(),

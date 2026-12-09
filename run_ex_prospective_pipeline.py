@@ -9,6 +9,7 @@ from statistics import mean
 import sys
 from urllib.parse import urlsplit
 
+from ex_price_feeds import capture_price_feeds, fixture_quotes, load_price_feeds
 from ex_evidence_store import artifact_base_name
 from ex_cup_team_history import collect_cup_history, reviewed_schedule_plan
 from ex_daily_official import BELGIUM_CALENDAR, belgian_links, belgian_match_hint, league_reviews, UEFA_NEW_CUPS, UEFA_BRIEFINGS, cup_fixture_index, cup_briefing_index
@@ -129,7 +130,7 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
     return quotes, attempts
 
 
-def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, component_model=None, weather=None, cup_sources=None, accepted_reviews=None, verified_results=None, reviewed_source_loader=None, calendar_intake=None, form_pilot=None, de2_form_results=None):
+def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, component_model=None, weather=None, cup_sources=None, accepted_reviews=None, verified_results=None, reviewed_source_loader=None, calendar_intake=None, form_pilot=None, de2_form_results=None, price_feeds=()):
     if accepted_reviews is None:
         accepted_reviews = APPROVED_PREMATCH_REVIEWS
     available = [fact for fact in facts if fact["score"] is not None and fact["finished"]
@@ -259,6 +260,9 @@ def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, com
                 quotes, observations["odds_source_attempts"] = market_quote_chain(
                     match.get("odds") or event.get("odds"), board_source, payload, source, kickoff.isoformat(),
                     as_of=now)
+                extra_quotes, attempts = fixture_quotes(price_feeds, identity, now.isoformat())
+                quotes.extend(extra_quotes)
+                observations["odds_source_attempts"].extend(attempts)
                 reviews = accepted_reviews.get((league, event_id), {})
                 daily.append(daily_analysis(identity, short, domestic, now, venue_recomputed=consistent,
                                             by_team=domestic_teams, observations=observations, quotes=quotes,
@@ -703,6 +707,7 @@ def main():
                     BELGIUM_CALENDAR, belgian_links, max_age=dt.timedelta(hours=6))
             except (OSError, ValueError, TypeError, KeyError) as exc:
                 live["errors"].append({"league": "be.1", **source_error("official_fixture_links", BELGIUM_CALENDAR, exc)})
+        live["price_feeds"] = capture_price_feeds(args.output_dir, day, live["reports"])
         atomic_write(args.capture, json.dumps(live).encode())
     if args.capture:
         if args.forecast_ledger or (not args.historical_facts and (not args.plan or not args.history)):
@@ -826,11 +831,13 @@ def main():
                 live=bool(args.daily_capture), prior_pregame=args.prior_pregame,
                 independent=verified_results)
             cutoff = archive.clock()
+        price_feeds = load_price_feeds(args.capture.parent, manifest.get("price_feeds", []))
+
         forecasts, skipped = forecast_rows(manifest, archive, facts, cutoff, daily=daily, domestic=domestic,
                                            component_model=model, weather=weather, cup_sources=cup_sources,
                                            verified_results=verified_results,
                                            reviewed_source_loader=load_reviewed_source, calendar_intake=calendar_intake, form_pilot=form_pilot,
-                                           de2_form_results=de2_form_results)
+                                           de2_form_results=de2_form_results, price_feeds=price_feeds)
         if args.component_research:
             performance = experiment([r for r in facts if r["captured_at"] < cutoff])
             atomic_write(args.output_dir / "performance-v1-audit.json",
