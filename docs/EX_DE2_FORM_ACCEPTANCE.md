@@ -12,7 +12,12 @@ Doğrulanmış bağımsız üretici sayacı ayrı tutulur. Eksik veya uyuşmayan
 bir olay kendi form penceresini açık bırakır. İnceleme sırasında resmî maç
 raporu veya üçüncü üretici kaydıyla farkın kaynağı araştırılır.
 
-İlk paket 108 geçmiş olayı kapsar. Gelecek maçların form pencerelerine yeni
-olaylar girdikçe aynı ham doğrulama ile yeni paket hazırlanıp onaylı arşive
-eklenmelidir. Güncel maçın alım onayı, bağlamı, ağırlıklı bileşenleri,
+İlk paket 108 geçmiş olayı kapsar. Günlük canlı koşu form pencerelerinin
+olaylarını tekilleştirir, hazır eşleşmeleri yeniden doğrular ve yalnız açık
+olaylar için gerekli DFB maç günüyle ESPN maç özetini toplar. Doğrulanmış
+kanıtlar ham belge özetleriyle önbelleğe yazılır. Sonraki koşu yerel
+önbellekten veya geri yüklenen maç önü arşivinden bu kayıtları tekrar
+kullanabilir. Çevrimdışı yakalama tekrarında yalnız mevcut kanıtlar kullanılır.
+Eksik veya çelişkili olaylar gerekçeleriyle toplu raporda görünür.
+Güncel maçın alım onayı, bağlamı, ağırlıklı bileşenleri,
 kalibrasyonu ve fiyatı ayrı üretim kontrollerinden geçer.

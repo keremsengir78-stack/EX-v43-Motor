@@ -816,11 +816,16 @@ def main():
             from research.de2_form_pilot import load_accepted_pilot
 
             form_pilot = load_accepted_pilot(args.de2_form_pilot)
-        de2_form_results = None
+        de2_form_results, de2_form_collection = None, None
         if "de.2" in manifest["reports"]:
-            from ex_de2_form_acceptance import approved_results
+            from ex_de2_form_acceptance import collect_missing_form
 
-            de2_form_results = approved_results()
+            form_archive = HistoryArchive(args.cache, 80 if args.daily_capture else 0, fetch=paced_download(.75))
+            de2_form_results, de2_form_collection = collect_missing_form(
+                manifest["reports"]["de.2"]["records"], facts, form_archive, cutoff,
+                live=bool(args.daily_capture), prior_pregame=args.prior_pregame,
+                independent=verified_results)
+            cutoff = archive.clock()
         forecasts, skipped = forecast_rows(manifest, archive, facts, cutoff, daily=daily, domestic=domestic,
                                            component_model=model, weather=weather, cup_sources=cup_sources,
                                            verified_results=verified_results,
@@ -853,6 +858,8 @@ def main():
         evidence_batch = form_evidence_batch(daily, facts, cutoff, load_reviewed_source,
                                              previous_reviews=prior_form_reviews(args.prior_form_reviews),
                                              de2_form_results=de2_form_results)
+        if de2_form_collection is not None:
+            evidence_batch["de2_form_collection"] = de2_form_collection
         evidence_batch["reviewed_source_failures"] = list(load_reviewed_source.failures.values())
         atomic_write(args.output_dir / "form-evidence-batch.json",
                      (json.dumps(evidence_batch, ensure_ascii=False, indent=2) + "\n").encode())
