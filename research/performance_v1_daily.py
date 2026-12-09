@@ -58,6 +58,7 @@ def main(argv=None):
     parser.add_argument("--from-trt", type=date.fromisoformat)
     parser.add_argument("--through-trt", type=date.fromisoformat)
     parser.add_argument("--addition", type=Path, action="append", default=[])
+    parser.add_argument("--short-form-addition", type=Path, action="append", default=[])
     parser.add_argument("--use-capture", type=Path, action="append", default=[])
     parser.add_argument("--domestic-packs", type=Path)
     parser.add_argument("--weekly-scoreboards", type=Path)
@@ -91,7 +92,7 @@ def main(argv=None):
     live_references = {}
     short_form = {}
     short_targets = {}
-    previous_challengers = prior_challengers((args.original, *args.addition))
+    previous_challengers = prior_challengers((args.original, *args.addition, *args.short_form_addition))
     direction_references = {}
     direction_issues = {}
     last_day = (end - timedelta(seconds=1)).date()

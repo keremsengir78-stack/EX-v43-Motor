@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **9–10 Aralık kısa form listeleri.** Normal günlük komutta 46 fikstür işlendi. 9 Aralık 9 yeni kısa form tahmini, 10 Aralık 15 yeniden kullanılan mühür. Ham ≥%70 sinyali sırasıyla 0 ve 6. Onaylı seçim 0. Ayrı araştırma paketini `--short-form-addition` ile taşı. 1003 test geçti. [Listeler ve mühür](../records/batch-analysis/ex-short-form-20261209-10)
+
 - **Kısa form ileri testi.** Günlük V1 akışına ayrı SHORT-FORM-POISSON-V1 kolu eklendi. 10 Aralıkta 15 ortak maç, yeni kapsam 0, dört farklı maçta altı ham ≥%70 sinyali. Çevrimde 15 mühür tekrar kullanıldı. Doğrulanmış örnek ve onay 0. Sonraki çağrıda arşivi --addition ile taşı. [Protokol ve ilk mühür](../records/batch-analysis/ex-short-form-prospective-20261210)
 
 - **10 Aralık form ek kaynağı.** OpenFootball Çekya 2026/27 arşivinde 71 skor satırı var ve son skor tarihi 20 Eylül. Üç hedef deplasman takımı için Sparta 5, Plzeň ve Jablonec dörder kaynak satırı bulundu. Güncel son maç dizisi, kesin kimlik bağlantısı ve önceki sezon kanıtı tamamlanmadığı için motor kabulü yok. Tahmin 15/36. [Ek denetim](../records/batch-analysis/ex-dec10-form-extra-20261209)
