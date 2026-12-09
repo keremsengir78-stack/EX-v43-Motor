@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **10 Aralık form açığı.** 21 maç ve 23 eksik takım toplu kontrol edildi. Omonia ve Pafos için 68 benzersiz önceki sezon olayı arşivlendi. Güncel yerel lig kaydı bulunmadı. Tam tahmin 15 → 15 ve EX FINAL 0. İlk girdi kimlikli Kıbrıs 2026/27 yerel normal süre sonuç paketi. [Denetim ve SHA-256](../records/batch-analysis/ex-dec10-form-recovery-20261209)
+
 - **Araştırma yönleri, 10 Aralık fikstürü.** Normal günlük komut artık her maç için ALT/ÜST, KG YOK/VAR ve 1X2 yönünü ve ilk iki seçenek arasındaki farkı ayrı dışa aktarır. Mevcut mühürle tekrarda 15 V1 ve 21 genel lig referansı görüldü. 144 özgün pazar yüzdesi ve kararı korundu. 1001 test geçti. Kalan kapsam işi eksik takım form belgeleridir. [Karşılaştırma](../records/batch-analysis/ex-research-directions-20261210)
 
 - **10 Aralık TRT günlük tahmini, 9 Aralık 16.34 kesimi.** 36 maç ve 144 pazar işlendi. 15 maçta 60 V1 olasılığı, bir maçta iki %70 üstü araştırma sinyali. Bu iki pazarın fiyatı ve üretim kanıtları açık. V1 onayı 0, EX FINAL 0. Sonraki geçerli kesimde yalnız değişen maç önü kanıtını işle. [Mühürlü rapor](../records/batch-analysis/ex-daily-recompute-20261210/RAPOR.md)
