@@ -197,7 +197,7 @@ def selection(fixture, market, item, prediction, approval, as_of):
             or item["research_publication"]["status"] != "PUBLISHABLE_RESEARCH"):
         return None
     p = mapping(prediction["weighted_score"],*approval["coefficients"])
-    if p <= .70:
+    if p < .70:
         return None
     quotes = {}
     for quote in item["odds"]:
@@ -248,7 +248,7 @@ def run(primary, additions, settlement_packs, fixtures, as_of):
                     and approval and p["competition"] in approval["competitions"]
                     and as_of < utc(p["kickoff_at"])]
         statuses[market]["selection_funnel"] = {
-            "calibrated_high": sum(mapping(p["weighted_score"], *approval["coefficients"]) > .70
+            "calibrated_high": sum(mapping(p["weighted_score"], *approval["coefficients"]) >= .70
                                    for p in eligible)
         }
         chosen = [s for event, f in fixtures.items()

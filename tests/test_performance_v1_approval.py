@@ -58,6 +58,10 @@ class ApprovalTests(unittest.TestCase):
         approved = selection(fixture,self.market,item,pred,approval,now)
         self.assertEqual("V1_APPROVED_SELECTION", approved["status"])
         self.assertGreater(approved["calibrated_probability"],approved["break_even"])
+        for probability, passes in ((.69999, False), (.70, True), (.70001, True)):
+            with self.subTest(probability=probability), patch(
+                    "research.performance_v1_approval.mapping", return_value=probability):
+                self.assertEqual(passes, selection(fixture, self.market, item, pred, approval, now) is not None)
         self.assertIsNone(selection(fixture,self.market,item,pred,None,now))
         self.assertIsNone(selection(fixture,self.market,{**item,"odds":[]},pred,approval,now))
         self.assertIsNone(selection(fixture,self.market,{**item,"odds":[{**item["odds"][0],
