@@ -62,6 +62,10 @@ class ApprovalTests(unittest.TestCase):
             with self.subTest(probability=probability), patch(
                     "research.performance_v1_approval.mapping", return_value=probability):
                 self.assertEqual(passes, selection(fixture, self.market, item, pred, approval, now) is not None)
+        for price, passes in ((1.24, False), (1.25, False), (1.26, True)):
+            with self.subTest(price=price), patch("research.performance_v1_approval.mapping", return_value=.8):
+                priced = {**item, "odds": [{**item["odds"][0], "decimal_odds": price}]}
+                self.assertEqual(passes, selection(fixture, self.market, priced, pred, approval, now) is not None)
         self.assertIsNone(selection(fixture,self.market,item,pred,None,now))
         self.assertIsNone(selection(fixture,self.market,{**item,"odds":[]},pred,approval,now))
         self.assertIsNone(selection(fixture,self.market,{**item,"odds":[{**item["odds"][0],

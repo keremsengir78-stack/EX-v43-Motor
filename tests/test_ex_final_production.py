@@ -131,6 +131,15 @@ class ProductionFinalTests(unittest.TestCase):
                                 for v in sample_progress(samples, audit_at).values()))
         with patch.dict("ex_decision._APPROVED_CALIBRATORS", {"MS1": registration()}, clear=True):
             self.assertEqual(["MS1"], run()["final_markets"])
+            exact_probability = {"status": "EX_G_AVAILABLE", "market": "MS1", "probability": .8}
+            for price, expected in ((1.24, "BLOCKED"), (1.25, "BLOCKED"), (1.26, "FINAL")):
+                with self.subTest(price=price), patch(
+                        "ex_auto_control.ex_g_from_evidence", side_effect=lambda market, *_args, **_kwargs:
+                        exact_probability if market == "MS1" else {"status": "EX_G_UNAVAILABLE"}):
+                    result = run(quotes=[{**quote, "decimal_odds": price}])["auto_control_by_market"]["MS1"]
+                    self.assertEqual(expected, result["status"])
+                    self.assertEqual(.8 - 1 / price, result["ex_d"])
+                    self.assertEqual(expected == "BLOCKED", "odds_lock:non_positive_ex_d" in result["issues"])
             early_quote = {**quote, "observed_at": (kickoff - timedelta(hours=49)).isoformat()}
             self.assertIn("odds_lock:blocked",
                           run(quotes=[early_quote])["auto_control_by_market"]["MS1"]["issues"])

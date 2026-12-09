@@ -6,8 +6,7 @@ import hashlib
 import json
 import math
 
-from ex_decision import ex_g_from_evidence, weighted_evidence
-from ex_fixture_odds import check_odds
+from ex_decision import assess_market_value, ex_g_from_evidence, weighted_evidence
 from ex_history_archive import utc
 
 MARKET_KEYS=("2.5_UST","KG_VAR","MS1","MSX","MS2")
@@ -55,6 +54,7 @@ def auto_control(match, ingestion=None, *, pup_requested=None, fixture_evidence=
     selection = match.get("market")
     ex_g = ex_g_from_evidence(selection, weighted_evidence(market_evidence, as_of),
                               competition=match.get("league"), as_of=as_of)
+    ex_d = None
     if ex_g["status"] != "EX_G_AVAILABLE":
         issues.append("exg:uncalibrated")
     else:
@@ -65,12 +65,16 @@ def auto_control(match, ingestion=None, *, pup_requested=None, fixture_evidence=
         if (not isinstance(fixture_evidence, dict)
                 or fixture_evidence.get("status") != "FIXTURE_CROSS_VERIFIED"):
             issues.append("fixture_sources:unverified")
-        if (not require_odds or not isinstance(quote, dict) or quote.get("market") != selection
-                or check_odds(quote, as_of)["status"] != "VERIFIED_INPUT"
-                or check_odds(quote, as_of) != match.get("odds_lock")
+        value = assess_market_value(selection, ex_g, quote, as_of)
+        if (not require_odds or value["odds_lock"]["status"] != "VERIFIED_INPUT"
+                or value["odds_lock"] != match.get("odds_lock")
                 or ("live_evidence_starts_at" in match
                     and utc(quote["observed_at"]) < utc(match["live_evidence_starts_at"]))):
             issues.append("odds_lock:blocked")
+        else:
+            ex_d = value["ex_d"]
+            if ex_d is None or ex_d <= 0:
+                issues.append("odds_lock:non_positive_ex_d")
     if not isinstance(context_evidence, dict) or context_evidence.get("status") != "CONTEXT_CROSS_VERIFIED":
         issues.append("context:unverified")
     if pup_requested is not False:
@@ -84,4 +88,4 @@ def auto_control(match, ingestion=None, *, pup_requested=None, fixture_evidence=
     allowed = not issues
     return {"status": "PASS" if passed_price else "FINAL" if allowed else "BLOCKED",
             "issues": list(dict.fromkeys(issues)), "snapshot_sha256": digest,
-            "ex_g": ex_g, "ex_final_allowed": allowed}
+            "ex_g": ex_g, "ex_d": ex_d, "ex_final_allowed": allowed}
