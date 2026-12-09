@@ -1,0 +1,580 @@
+{
+  "as_of": "2026-12-09T08:58:22.931276+00:00",
+  "verified_result_events": 65,
+  "quarantined_result_events": [
+    "401876378",
+    "401876382",
+    "401876384",
+    "401876385"
+  ],
+  "forecast_artifacts": 71,
+  "v1_inputs": [
+    {
+      "archive": "batch-analysis/performance-v1-forward-20261204T134810Z",
+      "sha256": "d8fc02ec3cd29c7fb2d2983ad04bdcd5e9107820e5332bc3098d0a748160aae0"
+    },
+    {
+      "archive": "work/ex-final-live-dec11-12",
+      "sha256": "f05bf817c229da30442365a6a9f8d4af89d5775560dedc6ac29c5338b4bd4c1c"
+    },
+    {
+      "archive": "work/ex-daily-dec07",
+      "sha256": "645a2f8e2ccdc63c8aa2855ccd17e7c0782a4824e370b05d95ec34e24b092eec"
+    },
+    {
+      "archive": "work/ex-final-live-dec11-12-verified",
+      "sha256": "657e6f728ebee4252a094225a04b934e5f2d4f751f450a3e7a6a6e726826f693"
+    },
+    {
+      "archive": "work/ex-dec08-09-refresh-user",
+      "sha256": "90f73992f96cedbad4c4de112b5a362b2f91d57fa48ec64afeff88b6037f4923"
+    },
+    {
+      "archive": "work/ex-dec09-user-run",
+      "sha256": "11f04367ce6f603e05bfa740eec44ea3c0454d7dc5ee88f92c7997a35153bd48"
+    },
+    {
+      "archive": "work/ex-final-live-dec11-12-final",
+      "sha256": "8e9fdcb0b659446a3ec90724a424722a3aa0d51ea1a3020f4c4753acb6ce6fcd"
+    },
+    {
+      "archive": "work/ex-dec10-user-run",
+      "sha256": "58c45be4e6b67aa207b468d84186507659bd3926ca0931e68eb09c82bb393e41"
+    },
+    {
+      "archive": "batch-analysis/v1-daily-rollout-20261205",
+      "sha256": "ecd69b22d8edc5e34d2530cee116efb87bbc2b34e5858d647de16f31db490a46"
+    },
+    {
+      "archive": "batch-analysis/performance-v1-form-delta-20261204T135409Z",
+      "sha256": "b10aeec9e88a054480c82b24c5ca0634dde5bd356c96c6e01d6ed17855c0e30d"
+    },
+    {
+      "archive": "v1-live-date-query-20261205/replay",
+      "sha256": "a4c14776c5ed44092331e1236ea4acbe407d249bc32228be0bcb8c0ccf931483"
+    },
+    {
+      "archive": "v1-live-date-query-20261205/first",
+      "sha256": "89101d6ca9a5ecfa5794dfa99c406066f388786bac7251385279ace52eab0a57"
+    },
+    {
+      "archive": "v1-dec08-09-price-result-update-20261206/daily",
+      "sha256": "28e2490d3169804c14d7e34ea0b08e5eaa15e3da5d66076e9ff30f3f6abb1f5b"
+    },
+    {
+      "archive": "v1-daily-application-20261205/live",
+      "sha256": "3ea17e810de2c9a7b8a8142d226c5cfe77fcdb6d8aaad773e5f47c2c1259daa8"
+    }
+  ],
+  "ex_g_approved_markets": [],
+  "production_samples_all": {
+    "2.5_UST": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "KG_VAR": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "MS1": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "MS2": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    }
+  },
+  "production_samples_de2": {
+    "2.5_UST": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "KG_VAR": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "MS1": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    },
+    "MS2": {
+      "eligible_samples": 0,
+      "completed_trt_weeks": 0,
+      "minimum_sample_gap": 100,
+      "minimum_week_gap": 8
+    }
+  },
+  "v1_approved_markets": [],
+  "v1_verified_events": 40,
+  "v1_paired_events": 30,
+  "v1": {
+    "markets": {
+      "2.5_UST": {
+        "verified_examples": 40,
+        "paired_examples": 30,
+        "paired_training_gap": 0,
+        "independent_examples": 0,
+        "completed_test_weeks": 0,
+        "test_example_gap": 100,
+        "test_week_gap": 8,
+        "status": "INDEPENDENT_SAMPLE_INSUFFICIENT",
+        "comparison": null,
+        "frozen_training_examples": 30,
+        "selection_funnel": {
+          "calibrated_high": 0
+        },
+        "eligible_prematch_examples": 108,
+        "approved_selections": 0,
+        "raw_high_candidates": 17,
+        "verified_raw_high_group": {
+          "candidates": 9,
+          "hits": 7,
+          "rate": 0.7777777777777778,
+          "wilson_95": [
+            0.45258896910698887,
+            0.9367748928821533
+          ]
+        }
+      },
+      "KG_VAR": {
+        "verified_examples": 40,
+        "paired_examples": 30,
+        "paired_training_gap": 0,
+        "independent_examples": 0,
+        "completed_test_weeks": 0,
+        "test_example_gap": 100,
+        "test_week_gap": 8,
+        "status": "INDEPENDENT_SAMPLE_INSUFFICIENT",
+        "comparison": null,
+        "frozen_training_examples": 30,
+        "selection_funnel": {
+          "calibrated_high": 0
+        },
+        "eligible_prematch_examples": 108,
+        "approved_selections": 0,
+        "raw_high_candidates": 12,
+        "verified_raw_high_group": {
+          "candidates": 7,
+          "hits": 7,
+          "rate": 1.0,
+          "wilson_95": [
+            0.6456695649333126,
+            1.0
+          ]
+        }
+      },
+      "MS1": {
+        "verified_examples": 40,
+        "paired_examples": 30,
+        "paired_training_gap": 0,
+        "independent_examples": 0,
+        "completed_test_weeks": 0,
+        "test_example_gap": 100,
+        "test_week_gap": 8,
+        "status": "INDEPENDENT_SAMPLE_INSUFFICIENT",
+        "comparison": null,
+        "frozen_training_examples": 30,
+        "selection_funnel": {
+          "calibrated_high": 0
+        },
+        "eligible_prematch_examples": 108,
+        "approved_selections": 0,
+        "raw_high_candidates": 3,
+        "verified_raw_high_group": {
+          "candidates": 1,
+          "hits": 1,
+          "rate": 1.0,
+          "wilson_95": [
+            0.20654931437723745,
+            1.0
+          ]
+        }
+      },
+      "MS2": {
+        "verified_examples": 40,
+        "paired_examples": 30,
+        "paired_training_gap": 0,
+        "independent_examples": 0,
+        "completed_test_weeks": 0,
+        "test_example_gap": 100,
+        "test_week_gap": 8,
+        "status": "NO_FROZEN_CANDIDATE",
+        "comparison": null,
+        "selection_funnel": {
+          "calibrated_high": 0
+        },
+        "eligible_prematch_examples": 108,
+        "approved_selections": 0,
+        "raw_high_candidates": 0,
+        "verified_raw_high_group": {
+          "candidates": 0,
+          "hits": 0,
+          "rate": null,
+          "wilson_95": null
+        }
+      }
+    },
+    "selections": [],
+    "sealed_match_count": 108,
+    "settlement_by_league": {
+      "tr.1": {
+        "sealed_markets": 24,
+        "official_result_not_verified_markets": 24
+      },
+      "no.1": {
+        "sealed_markets": 20,
+        "official_result_not_verified_markets": 20
+      },
+      "nl.1": {
+        "sealed_markets": 24,
+        "verified_markets": 20,
+        "official_result_not_verified_markets": 4
+      },
+      "it.1": {
+        "sealed_markets": 28,
+        "verified_markets": 8,
+        "official_result_not_verified_markets": 20
+      },
+      "fr.1": {
+        "sealed_markets": 28,
+        "official_result_not_verified_markets": 24,
+        "verified_markets": 4
+      },
+      "es.1": {
+        "sealed_markets": 36,
+        "verified_markets": 24,
+        "official_result_not_verified_markets": 8,
+        "awaiting_full_time_markets": 4
+      },
+      "en.1": {
+        "sealed_markets": 28,
+        "verified_markets": 28
+      },
+      "de.1": {
+        "sealed_markets": 24,
+        "official_result_not_verified_markets": 8,
+        "verified_markets": 16
+      },
+      "pt.1": {
+        "sealed_markets": 28,
+        "verified_markets": 12,
+        "official_result_not_verified_markets": 16
+      },
+      "de.2": {
+        "sealed_markets": 32,
+        "awaiting_full_time_markets": 8,
+        "verified_markets": 24
+      },
+      "UCL": {
+        "sealed_markets": 52,
+        "awaiting_full_time_markets": 28,
+        "verified_markets": 24
+      },
+      "UEL": {
+        "sealed_markets": 32,
+        "awaiting_full_time_markets": 32
+      },
+      "UECL": {
+        "sealed_markets": 28,
+        "awaiting_full_time_markets": 28
+      },
+      "nl.2": {
+        "sealed_markets": 48,
+        "official_result_not_verified_markets": 48
+      }
+    }
+  },
+  "official_intake": {
+    "cutoff": "2026-12-09T08:53:16.270299+00:00",
+    "sealed_fixtures": 108,
+    "due_for_score_review": 62,
+    "verified_fixtures": 32,
+    "paired_markets": 128,
+    "primary_requests": 62,
+    "new_verified": 15,
+    "provisional": 47,
+    "official_errors": [
+      {
+        "league": "es.1",
+        "stage": "official_settlement",
+        "url": null,
+        "category": "INVALID_SOURCE_CONTENT",
+        "retry_deferred": false,
+        "error": "No official current-season matchday links"
+      }
+    ],
+    "pending": [
+      {
+        "event_id": "401876378",
+        "reason": "ARCHIVED_RESULT_IDENTITY_CONFLICT"
+      },
+      {
+        "event_id": "401876384",
+        "reason": "ARCHIVED_RESULT_IDENTITY_CONFLICT"
+      },
+      {
+        "event_id": "401876382",
+        "reason": "ARCHIVED_RESULT_IDENTITY_CONFLICT"
+      },
+      {
+        "event_id": "401876385",
+        "reason": "ARCHIVED_RESULT_IDENTITY_CONFLICT"
+      },
+      {
+        "event_id": "401915283",
+        "kickoff": "2026-12-09T17:45:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401882849",
+        "kickoff": "2026-12-09T19:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915365",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915366",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915367",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915368",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915369",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915370",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915494",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915495",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915496",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915511",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915733",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915797",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915800",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915485",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915491",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915492",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915493",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915630",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915732",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915794",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401915795",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401885024",
+        "kickoff": "2026-12-11T17:30:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      },
+      {
+        "event_id": "401885025",
+        "kickoff": "2026-12-11T17:30:00+00:00",
+        "reason": "AWAITING_FULL_TIME"
+      }
+    ]
+  },
+  "initial_counts": {
+    "v1_paired_events": 17,
+    "ex_g_production_events_de2": 0
+  },
+  "training_details": {
+    "2.5_UST": {
+      "examples": 30,
+      "fitted_coefficients": [
+        0.15511703100716834,
+        0.1549411458823827
+      ],
+      "positive_outcomes": 17
+    },
+    "KG_VAR": {
+      "examples": 30,
+      "fitted_coefficients": [
+        0.1790567715412013,
+        0.3356666542780901
+      ],
+      "positive_outcomes": 18
+    },
+    "MS1": {
+      "examples": 30,
+      "fitted_coefficients": [
+        -0.4004127769888535,
+        0.1282056267392891
+      ],
+      "positive_outcomes": 12
+    },
+    "MS2": {
+      "examples": 30,
+      "fitted_coefficients": [
+        -1.0996697770052002,
+        -0.19037456157132635
+      ],
+      "positive_outcomes": 6
+    }
+  },
+  "targeted_review": {
+    "fallback": {
+      "targets": 6,
+      "official_verified": 0,
+      "pending": [],
+      "events": []
+    },
+    "fresh-de2": {
+      "targets": 6,
+      "new_verified": 6,
+      "pending": [],
+      "events": [
+        "401885031",
+        "401885032",
+        "401885033",
+        "401885034",
+        "401885036",
+        "401885035"
+      ]
+    },
+    "fresh-laliga": {
+      "targets": 2,
+      "new_verified": 2,
+      "pending": [],
+      "events": [
+        "401882781",
+        "401882782"
+      ]
+    }
+  },
+  "new_persisted_results": 23,
+  "settlement_packages": [
+    "evidence/v1-settlement-2026-12-09/v1-20261209T085316270299Z",
+    "evidence/v1-settlement-2026-12-09/de2-fresh-20261209T085617Z",
+    "evidence/v1-settlement-2026-12-09/laliga-fresh-20261209T085706Z"
+  ],
+  "frozen_candidates": {
+    "2.5_UST": {
+      "frozen_at": "2026-12-09T08:57:16Z",
+      "scope": [
+        "UCL",
+        "en.1",
+        "es.1",
+        "fr.1",
+        "it.1",
+        "nl.1",
+        "pt.1"
+      ],
+      "maximum_probability": 0.5768994613873423
+    },
+    "KG_VAR": {
+      "frozen_at": "2026-12-09T08:57:16Z",
+      "scope": [
+        "UCL",
+        "en.1",
+        "es.1",
+        "fr.1",
+        "it.1",
+        "nl.1",
+        "pt.1"
+      ],
+      "maximum_probability": 0.6259131013141688
+    },
+    "MS1": {
+      "frozen_at": "2026-12-09T08:57:16Z",
+      "scope": [
+        "UCL",
+        "en.1",
+        "es.1",
+        "fr.1",
+        "it.1",
+        "nl.1",
+        "pt.1"
+      ],
+      "maximum_probability": 0.4323653233138015
+    }
+  }
+}

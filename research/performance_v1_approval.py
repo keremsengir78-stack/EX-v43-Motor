@@ -22,6 +22,8 @@ SETTINGS = (0.0, 0.5, 0.0, 1.0)
 TRT = ZoneInfo("Europe/Istanbul")
 # Code-reviewed and market-scoped. Runtime inputs cannot approve a calibration.
 APPROVED = {}
+FROZEN = json.loads((Path(__file__).resolve().parents[1] / "config" /
+                     "ex_v1_frozen_calibration.json").read_bytes())
 
 
 def sealed_predictions(primary, additions, as_of):
@@ -146,7 +148,16 @@ def calibrate_market(rows, market, entry, as_of):
     scope = set(entry["competitions"])
     ordered = sorted((r for r in paired if r["competition"] in scope),
                      key=lambda r:(r["kickoff_at"],r["fixture_id"]))
-    train = [r for r in ordered if utc(r["settled_at"]) < frozen]
+    stored_training = entry.get("training_rows")
+    train = ([r for r in ordered if utc(r["settled_at"]) < frozen]
+             if stored_training is None else stored_training)
+    if (len({r["fixture_id"] for r in train}) != len(train)
+            or any(r["market"] != market or r["competition"] not in scope
+                   or not probability(r["reference_probability"])
+                   or not utc(r["predicted_at"]) < utc(r["kickoff_at"]) < utc(r["settled_at"]) < frozen
+                   for r in train)):
+        return {**report, "status": "FROZEN_TRAINING_MISMATCH_OR_INSUFFICIENT"}, None
+    report["frozen_training_examples"] = len(train)
     params = training_coefficients(train)
     report["paired_training_gap"] = max(0, 30-len(train))
     if (params is None or tuple(entry.get("settings") or ()) != SETTINGS
@@ -154,8 +165,9 @@ def calibrate_market(rows, market, entry, as_of):
         return {**report, "status":"FROZEN_TRAINING_MISMATCH_OR_INSUFFICIENT"}, None
     approved_at = utc(entry["approved_at"]) if entry.get("approved_at") else as_of
     evaluation_cutoff = min(approved_at, as_of)
-    test = [r for r in ordered if utc(r["predicted_at"]) > frozen
-            and utc(r["settled_at"]) < evaluation_cutoff]
+    training_ids = {r["fixture_id"] for r in train}
+    test = [r for r in ordered if r["fixture_id"] not in training_ids
+            and utc(r["predicted_at"]) > frozen and utc(r["settled_at"]) < evaluation_cutoff]
     n, weeks = len(test), completed_weeks(test,evaluation_cutoff)
     report.update(independent_examples=n, completed_test_weeks=weeks,
                   test_example_gap=max(0,100-n),test_week_gap=max(0,8-weeks))
@@ -236,7 +248,8 @@ def run(primary, additions, settlement_packs, fixtures, as_of):
     counts = Counter(m for _,m in predictions)
     selections, statuses = [], {}
     for market in KEYS:
-        statuses[market], approval = calibrate_market(by_market[market], market, APPROVED.get(market), as_of)
+        statuses[market], approval = calibrate_market(
+            by_market[market], market, APPROVED.get(market) or FROZEN.get(market), as_of)
         eligible = [p for (event, m), p in predictions.items() if m == market and event in fixtures
                     and approval and p["competition"] in approval["competitions"]
                     and as_of < utc(p["kickoff_at"])]

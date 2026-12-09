@@ -1,3 +1,4 @@
+from datetime import timedelta
 import datetime as dt
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -95,3 +96,15 @@ class ApprovalTests(unittest.TestCase):
                    labels={self.market:1},settled_at=settled.isoformat())
         self.assertEqual(1,len(paired_outcomes(preds,{"1":(settled,res,None)},now)))
         self.assertEqual([],paired_outcomes(preds,{"1":(settled,{**res,"teams":{"home":"3","away":"2"}},None)},now))
+
+    def test_frozen_training_can_be_replayed_without_the_original_feed(self):
+        from research.performance_v1_approval import FROZEN, calibrate_market
+
+        for market, entry in FROZEN.items():
+            with self.subTest(market=market):
+                cutoff = utc(entry["frozen_at"]) + timedelta(minutes=1)
+                result, approved = calibrate_market([], market, entry, cutoff)
+                self.assertEqual("INDEPENDENT_SAMPLE_INSUFFICIENT", result["status"])
+                self.assertEqual(30, result["frozen_training_examples"])
+                self.assertEqual(0, result["independent_examples"])
+                self.assertIsNone(approved)
