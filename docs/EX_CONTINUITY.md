@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **10 Aralık bağımsız canlı tekrar, 09.53 TRT.** 36 maç ve 144 pazar, 14 resmî çapraz fikstür teyidi. 15 maçta dört pazar; 21 maçta form açık. Önceki V1 araştırma yüzdeleri aynı. Kısa formda dört maç ve altı ≥%70 ham sinyal. 72 takım sorgusu, kabul edilmiş iki taraflı bağlam 0, fiyat kaydı 93. PASS 2, BLOCKED 142, V1 onayı ve EX FINAL 0. [Rapor ve mühür](../records/batch-analysis/ex-dec10-fresh-20261210)
+
 - **🔵 24. madde, sonuç komutunda arşiv kimliği çelişkisi.** Lig kapsamı arşiv okumadan uygulanır. Çelişkili takip olayı dışarıda tutulur ve kalan maçlar işlenir. Gerçek 9 Aralık pilot paketi normal komuttan geçti ve iki maç bekliyor olarak gösterildi. 1009 test geçti. Cuma otomasyonunun ilk çıktısı ayrı doğrulanacak. [Mühürlü tekrar](../records/batch-analysis/ex-settlement-identity-repair-20261210)
 
 - **Cuma planı ve üç aylık arşiv, 10 Aralık.** Mevcut haftalık görev Cuma yaklaşık 08.00 TRT ve günlük 2. Bundesliga EX-G görevi 20.30 TRT. 10 Eylül–9 Aralık arşivinde 89 benzersiz günlük dosya, 262 maç ve 25 resmî sonuç eşleşmesi. Uygun üretim skoru ve yeni eğitim örneği 0. İlk Cuma tetik kaydı bekleniyor. [Mühürlü denetim](../records/batch-analysis/ex-production-training-3months-20261210)

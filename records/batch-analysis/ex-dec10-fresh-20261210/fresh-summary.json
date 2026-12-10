@@ -1,0 +1,3829 @@
+{
+  "cutoff": "2026-12-10T06:53:37.719306+00:00",
+  "sealed_at": "2026-12-10T06:55:04.279355+00:00",
+  "fixtures": 36,
+  "market_rows": 144,
+  "standard_research_probabilities": 60,
+  "short_form_fixtures": 15,
+  "observed_price_markets": 93,
+  "context_observed_queries": 72,
+  "accepted_context": 0,
+  "decisions": {
+    "BLOCKED": 142,
+    "PASS": 2
+  },
+  "changes_vs_previous": [],
+  "errors": [],
+  "prices": {
+    "401915511": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915511",
+        "observed_at": "2026-12-10T06:54:02.896596+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915511",
+        "observed_at": "2026-12-10T06:54:02.896596+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915500": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915500",
+        "observed_at": "2026-12-10T06:54:03.692553+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915500",
+        "observed_at": "2026-12-10T06:54:03.692553+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915494": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915494",
+        "observed_at": "2026-12-10T06:54:04.403442+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915494",
+        "observed_at": "2026-12-10T06:54:04.403442+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915499": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915499",
+        "observed_at": "2026-12-10T06:54:05.209556+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915499",
+        "observed_at": "2026-12-10T06:54:05.209556+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915496": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915496",
+        "observed_at": "2026-12-10T06:54:05.885483+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915496",
+        "observed_at": "2026-12-10T06:54:05.885483+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915495": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915495",
+        "observed_at": "2026-12-10T06:54:06.822575+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915495",
+        "observed_at": "2026-12-10T06:54:06.822575+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915487": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915487",
+        "observed_at": "2026-12-10T06:54:07.504467+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915487",
+        "observed_at": "2026-12-10T06:54:07.504467+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915498": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915498",
+        "observed_at": "2026-12-10T06:54:08.141200+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915498",
+        "observed_at": "2026-12-10T06:54:08.141200+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915497": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915497",
+        "observed_at": "2026-12-10T06:54:08.889282+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915497",
+        "observed_at": "2026-12-10T06:54:08.889282+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915493": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915493",
+        "observed_at": "2026-12-10T06:54:09.633273+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915493",
+        "observed_at": "2026-12-10T06:54:09.633273+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915488": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915488",
+        "observed_at": "2026-12-10T06:54:10.430342+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915488",
+        "observed_at": "2026-12-10T06:54:10.430342+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915492": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915492",
+        "observed_at": "2026-12-10T06:54:11.234453+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915492",
+        "observed_at": "2026-12-10T06:54:11.234453+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915491": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915491",
+        "observed_at": "2026-12-10T06:54:11.889345+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915491",
+        "observed_at": "2026-12-10T06:54:11.889345+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915486": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915486",
+        "observed_at": "2026-12-10T06:54:12.642417+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915486",
+        "observed_at": "2026-12-10T06:54:12.642417+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915510": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915510",
+        "observed_at": "2026-12-10T06:54:13.609643+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915510",
+        "observed_at": "2026-12-10T06:54:13.609643+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915485": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915485",
+        "observed_at": "2026-12-10T06:54:14.153624+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915485",
+        "observed_at": "2026-12-10T06:54:14.153624+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915489": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915489",
+        "observed_at": "2026-12-10T06:54:14.896252+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915489",
+        "observed_at": "2026-12-10T06:54:14.896252+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915490": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:02.148566+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915490",
+        "observed_at": "2026-12-10T06:54:15.658561+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915490",
+        "observed_at": "2026-12-10T06:54:15.658561+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915737": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915737",
+        "observed_at": "2026-12-10T06:54:17.133793+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915737",
+        "observed_at": "2026-12-10T06:54:17.133793+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915800": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915800",
+        "observed_at": "2026-12-10T06:54:17.901420+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915800",
+        "observed_at": "2026-12-10T06:54:17.901420+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915736": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915736",
+        "observed_at": "2026-12-10T06:54:18.675730+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915736",
+        "observed_at": "2026-12-10T06:54:18.675730+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915799": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915799",
+        "observed_at": "2026-12-10T06:54:19.400752+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915799",
+        "observed_at": "2026-12-10T06:54:19.400752+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915735": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915735",
+        "observed_at": "2026-12-10T06:54:20.201052+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915735",
+        "observed_at": "2026-12-10T06:54:20.201052+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915798": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "NO_VALID_EXACT_MARKET",
+          "KG_VAR": "NO_VALID_EXACT_MARKET",
+          "MS1": "NO_VALID_EXACT_MARKET",
+          "MS2": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [],
+        "observed_opening_total_lines": [],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "EMPTY_PAYLOAD",
+          "KG_VAR": "EMPTY_PAYLOAD",
+          "MS1": "EMPTY_PAYLOAD",
+          "MS2": "EMPTY_PAYLOAD"
+        },
+        "observed_total_lines": [],
+        "observed_opening_total_lines": [],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915798",
+        "observed_at": "2026-12-10T06:54:21.059540+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "EMPTY_PAYLOAD",
+          "KG_VAR": "EMPTY_PAYLOAD",
+          "MS1": "EMPTY_PAYLOAD",
+          "MS2": "EMPTY_PAYLOAD"
+        },
+        "observed_total_lines": [],
+        "observed_opening_total_lines": [],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915798",
+        "observed_at": "2026-12-10T06:54:21.059540+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED",
+          "MS1": "CREDENTIAL_REQUIRED",
+          "MS2": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915734": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915734",
+        "observed_at": "2026-12-10T06:54:21.637921+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915734",
+        "observed_at": "2026-12-10T06:54:21.637921+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915733": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915733",
+        "observed_at": "2026-12-10T06:54:22.439808+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915733",
+        "observed_at": "2026-12-10T06:54:22.439808+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915797": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915797",
+        "observed_at": "2026-12-10T06:54:23.201236+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915797",
+        "observed_at": "2026-12-10T06:54:23.201236+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915796": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915796",
+        "observed_at": "2026-12-10T06:54:23.943095+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915796",
+        "observed_at": "2026-12-10T06:54:23.943095+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915795": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915795",
+        "observed_at": "2026-12-10T06:54:24.714819+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915795",
+        "observed_at": "2026-12-10T06:54:24.714819+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915732": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915732",
+        "observed_at": "2026-12-10T06:54:25.448723+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915732",
+        "observed_at": "2026-12-10T06:54:25.448723+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915629": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915629",
+        "observed_at": "2026-12-10T06:54:26.155371+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915629",
+        "observed_at": "2026-12-10T06:54:26.155371+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915794": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915794",
+        "observed_at": "2026-12-10T06:54:26.866599+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915794",
+        "observed_at": "2026-12-10T06:54:26.866599+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915792": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915792",
+        "observed_at": "2026-12-10T06:54:27.619769+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915792",
+        "observed_at": "2026-12-10T06:54:27.619769+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915793": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915793",
+        "observed_at": "2026-12-10T06:54:28.422499+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915793",
+        "observed_at": "2026-12-10T06:54:28.422499+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915628": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [
+          "2.5_UST",
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915628",
+        "observed_at": "2026-12-10T06:54:29.292858+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o2.5"
+        ],
+        "observed_opening_total_lines": [
+          "o2.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915628",
+        "observed_at": "2026-12-10T06:54:29.292858+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ],
+    "401915630": [
+      {
+        "payload": "board",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR",
+          "MS1",
+          "MS2"
+        ],
+        "found_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [
+          "MS1",
+          "MS2"
+        ],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "observed_at": "2026-12-10T06:54:16.491208+00:00"
+      },
+      {
+        "payload": "summary.odds",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915630",
+        "observed_at": "2026-12-10T06:54:29.870715+00:00"
+      },
+      {
+        "payload": "summary.pickcenter",
+        "requested_markets": [
+          "2.5_UST",
+          "KG_VAR"
+        ],
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "WRONG_TOTAL_LINE",
+          "KG_VAR": "NO_VALID_EXACT_MARKET"
+        },
+        "observed_total_lines": [
+          "o3.5"
+        ],
+        "observed_opening_total_lines": [
+          "o3.5"
+        ],
+        "exact_catalog_markets": [],
+        "research_only_quotes": [],
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915630",
+        "observed_at": "2026-12-10T06:54:29.870715+00:00"
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://oddspedia.com/football/europe/europa-conference-league",
+        "status": "UNAVAILABLE",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "UNAVAILABLE",
+          "KG_VAR": "UNAVAILABLE",
+          "MS1": "UNAVAILABLE",
+          "MS2": "UNAVAILABLE"
+        }
+      },
+      {
+        "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+        "status": "CREDENTIAL_REQUIRED",
+        "found_markets": [],
+        "unresolved": {
+          "2.5_UST": "CREDENTIAL_REQUIRED",
+          "KG_VAR": "CREDENTIAL_REQUIRED"
+        }
+      }
+    ]
+  },
+  "high": [
+    [
+      0.7468748973702161,
+      "Bayer Leverkusen–Besiktas",
+      "2.5 ÜST",
+      "%71,75",
+      "%74,69",
+      "Doğrulanmadı",
+      "BLOCKED"
+    ],
+    [
+      0.7180865497283453,
+      "Bayer Leverkusen–Besiktas",
+      "KG VAR",
+      "%70,24",
+      "%71,81",
+      "Doğrulanmadı",
+      "BLOCKED"
+    ],
+    [
+      0.7468748973702162,
+      "AC Milan–Sunderland",
+      "2.5 ÜST",
+      "%66,34",
+      "%74,69",
+      "1.9523809523809523 DraftKings",
+      "BLOCKED"
+    ],
+    [
+      0.7468748973702161,
+      "Sint-Truidense–Ajax Amsterdam",
+      "2.5 ÜST",
+      "%69,00",
+      "%74,69",
+      "Doğrulanmadı",
+      "BLOCKED"
+    ],
+    [
+      0.7180865497283453,
+      "Sint-Truidense–Ajax Amsterdam",
+      "KG VAR",
+      "%67,50",
+      "%71,81",
+      "Doğrulanmadı",
+      "BLOCKED"
+    ],
+    [
+      0.7415969427324438,
+      "Brighton & Hove Albion–AS Monaco",
+      "MS1",
+      "%63,90",
+      "%74,16",
+      "1.4878048780487805 DraftKings",
+      "BLOCKED"
+    ]
+  ]
+}
