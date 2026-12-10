@@ -9,7 +9,8 @@ from statistics import mean
 import sys
 from urllib.parse import urlsplit
 
-from ex_price_feeds import capture_price_feeds, fixture_quotes, load_price_feeds
+from ex_price_feeds import best_quote, capture_price_feeds, fixture_quotes, load_price_feeds
+from ex_odds_api_prices import capture as capture_backup_prices
 from ex_evidence_store import artifact_base_name
 from ex_cup_form_crosscheck import collect_crosschecked, review_cup_pairs
 from ex_cup_team_history import collect_cup_history, reviewed_schedule_plan
@@ -91,7 +92,9 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
         ("summary.odds", payload.get("odds"), summary_source),
         ("summary.pickcenter", payload.get("pickcenter"), summary_source),
     ):
-        missing = set(MARKETS) - {quote["market"] for quote in quotes}
+        missing = set(MARKETS) - ({market for market in MARKETS
+                                   if best_quote(quotes, market, as_of.isoformat())}
+                                  if as_of is not None else {quote["market"] for quote in quotes})
         if not missing:
             break
         lines, opening_lines, catalog = set(), set(), set()
@@ -102,6 +105,7 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
                     and (as_of is None or utc(offer["observed_at"]) < as_of)]
         research_markets = {offer["market"] for offer in research}
         found = [quote for quote in parsed if quote["market"] in missing
+                 and utc(kickoff) - LIVE_WINDOW <= utc(quote["observed_at"])
                  and (as_of is None or utc(quote["observed_at"]) < as_of)]
         reasons = {}
         for market in sorted(missing - {quote["market"] for quote in found}):
@@ -131,6 +135,39 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
                          "research_only_quotes": research,
                          "source": source["url"], "observed_at": source["retrieved_at"]})
     return quotes, attempts
+
+
+def missing_live_prices(manifest, archive, feeds, cutoff):
+    pending = []
+    for league, report in manifest["reports"].items():
+        if not report["records"]:
+            continue
+        try:
+            raw, _ = archive._load(report["board"], report["board"]["url"])
+            events = {event["id"]: event for event in json.loads(raw)["events"]}
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+        for item in report["records"]:
+            kickoff = utc(item["kickoff_at"])
+            if not kickoff - LIVE_WINDOW <= cutoff < kickoff:
+                continue
+            try:
+                event = events[item["event_id"]]
+                match, = event["competitions"]
+                raw, _ = archive._load(item["source"], item["source"]["url"])
+                payload = json.loads(raw)
+                fixture = {"event_id": item["event_id"], "league": league, "kickoff_at": item["kickoff_at"],
+                           **{r["homeAway"]: r["team"]["displayName"] for r in match["competitors"]}}
+                initial, _ = market_quote_chain(match.get("odds") or event.get("odds"), report["board"],
+                                               payload, item["source"], item["kickoff_at"], as_of=cutoff)
+                additional, _ = fixture_quotes(feeds, fixture, cutoff.isoformat())
+                missing = {market for market in MARKETS if not best_quote(initial + additional, market,
+                                                                          cutoff.isoformat())}
+                if missing:
+                    pending.append((fixture, missing))
+            except (OSError, ValueError, KeyError, TypeError, StopIteration):
+                continue
+    return pending
 
 
 def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, component_model=None, weather=None, cup_sources=None, accepted_reviews=None, verified_results=None, reviewed_source_loader=None, calendar_intake=None, form_pilot=None, de2_form_results=None, price_feeds=()):
@@ -714,6 +751,9 @@ def main():
             except (OSError, ValueError, TypeError, KeyError) as exc:
                 live["errors"].append({"league": "be.1", **source_error("official_fixture_links", BELGIUM_CALENDAR, exc)})
         live["price_feeds"] = capture_price_feeds(args.output_dir, day, live["reports"])
+        initial_feeds = load_price_feeds(args.output_dir, live["price_feeds"])
+        pending_prices = missing_live_prices(live, daily_archive, initial_feeds, daily_archive.clock())
+        live["price_feeds"].extend(capture_backup_prices(args.output_dir, pending_prices))
         team_budget = 2 * sum(len(report["records"]) for report in live["reports"].values())
         live["team_context_discovery"] = collect_live_team_context(
             HistoryArchive(args.cache, team_budget, fetch=paced_download(.15)), live)

@@ -91,3 +91,36 @@ class PriceFeedsTest(unittest.TestCase):
         self.assertEqual([("2.5_UST", 1.82), ("KG_VAR", 1.67)],
                          [(offer["market"], offer["decimal_odds"]) for offer in offers])
         self.assertEqual([], list(rows(html, source, {**fixture, "home": "Beta", "away": "Alpha"})))
+
+    def test_backup_batches_event_catalogue_and_checks_exact_prices(self):
+        from ex_odds_api_prices import capture
+
+        now = dt.datetime.fromisoformat("2026-12-10T16:00:00+00:00")
+        fixture = {"event_id": "123", "league": "UEL", "home": "Alpha", "away": "Beta",
+                   "kickoff_at": "2026-12-10T20:00:00Z"}
+        event = {"id": "provider_123", "sport_key": "soccer_uefa_europa_league",
+                 "home_team": "Alpha", "away_team": "Beta", "commence_time": fixture["kickoff_at"]}
+        result = {**event, "bookmakers": [{"title": "Test Book", "markets": [
+            {"key": "alternate_totals", "last_update": "2026-12-10T15:59:00Z", "outcomes": [
+                {"name": "Over", "point": 2.5, "price": 1.19}, {"name": "Over", "point": 3.5, "price": 2.42}]},
+            {"key": "btts", "last_update": "2026-12-10T15:59:00Z", "outcomes": [
+                {"name": "No", "price": 2.1}, {"name": "Yes", "price": 1.77}]},
+            {"key": "btts", "last_update": "2026-12-08T19:59:00Z", "outcomes": [
+                {"name": "Yes", "price": 9.9}]},
+        ]}]}
+        with TemporaryDirectory() as tmp, patch.dict("os.environ", {"EX_ODDS_API_KEY": "fixture-key"}), \
+                patch("ex_odds_api_prices.download", side_effect=[json.dumps([event]).encode(),
+                                                                json.dumps(result).encode()]) as fetch:
+            directory = Path(tmp)
+            other = {**fixture, "event_id": "124", "home": "Other"}
+            manifest = capture(directory, [(fixture, {"2.5_UST", "KG_VAR"}), (other, {"KG_VAR"})],
+                               clock=lambda: now)
+            self.assertEqual(2, fetch.call_count)
+            self.assertNotIn("fixture-key", repr(manifest))
+            self.assertEqual("FIXTURE_NOT_UNIQUELY_MATCHED", manifest[1]["status"])
+            quotes, _ = fixture_quotes(load_price_feeds(directory, manifest), fixture,
+                                       (now + dt.timedelta(seconds=1)).isoformat())
+            self.assertEqual({"2.5_UST": 1.19, "KG_VAR": 1.77},
+                             {q["market"]: q["decimal_odds"] for q in quotes})
+            from ex_fixture_odds import check_odds
+            self.assertEqual("PASS_ODDS_1_19_OR_LOWER", check_odds(quotes[0], fixture["kickoff_at"])["decision"])

@@ -129,6 +129,17 @@ def fixture_quotes(feeds, fixture, as_of):
     quotes, attempts = [], []
     cutoff, kickoff = utc(as_of), utc(fixture["kickoff_at"])
     for source, rows in feeds:
+        if (source.get("fixture_id") is not None and str(source["fixture_id"]) != str(fixture["event_id"])
+                or source.get("league") is not None and source["league"] != fixture["league"]):
+            continue
+        if source.get("adapter") == "the_odds_api" and source["status"] == "CAPTURED":
+            from ex_odds_api_prices import rows as odds_api_rows
+
+            try:
+                rows = list(odds_api_rows(rows, source, fixture))
+            except (ValueError, TypeError, KeyError, AttributeError):
+                source = {**source, "status": "INVALID_SOURCE_CONTENT"}
+                rows = []
         found = set()
         if source.get("adapter") == "oddspedia":
             from ex_oddspedia_prices import rows as oddspedia_rows
@@ -162,5 +173,6 @@ def fixture_quotes(feeds, fixture, as_of):
         attempts.append({"source": source["source"], "status": source["status"],
                          "found_markets": sorted(found),
                          "unresolved": {market: "NO_VALID_EXACT_MARKET" if source["status"] == "CAPTURED"
-                                        else source["status"] for market in MARKET_LINES if market not in found}})
+                                        else source["status"] for market in source.get("requested_markets", MARKET_LINES)
+                                        if market not in found}})
     return quotes, attempts

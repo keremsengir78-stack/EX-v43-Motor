@@ -1,0 +1,193 @@
+{
+  "reports": {
+    "UEL": {
+      "records": [
+        {
+          "event_id": "401915493",
+          "kickoff_at": "2026-12-10T20:00:00+00:00",
+          "teams": {
+            "home": "103",
+            "away": "366"
+          },
+          "source": {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915493",
+            "retrieved_at": "2026-12-10T06:29:36.412851+00:00",
+            "sha256": "c7ada2f3bb11131920d7ad0470ac0b39d99622820569df34fb12fab6b47bbb8c",
+            "size": 148145
+          }
+        },
+        {
+          "event_id": "401915492",
+          "kickoff_at": "2026-12-10T20:00:00+00:00",
+          "teams": {
+            "home": "131",
+            "away": "1895"
+          },
+          "source": {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915492",
+            "retrieved_at": "2026-12-10T06:29:36.666480+00:00",
+            "sha256": "8ebd4561d7b9a86d8799d19059bdb2317d823b6ed05d7664ffac5f17d5fafc98",
+            "size": 207723
+          }
+        }
+      ],
+      "board": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210",
+        "retrieved_at": "2026-12-10T06:29:36.127831+00:00",
+        "sha256": "63dd2ed38cb874f634904e40d2b6feb7076f7687653f0693b8f2fb67ed41e5fc",
+        "size": 221146
+      }
+    },
+    "UECL": {
+      "records": [
+        {
+          "event_id": "401915732",
+          "kickoff_at": "2026-12-10T20:00:00+00:00",
+          "teams": {
+            "home": "331",
+            "away": "174"
+          },
+          "source": {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915732",
+            "retrieved_at": "2026-12-10T06:29:37.128683+00:00",
+            "sha256": "29b0fe0ef67d30622833fdb51ffd858fb3cb923489a630896b59ed0044ca04fb",
+            "size": 108012
+          }
+        },
+        {
+          "event_id": "401915630",
+          "kickoff_at": "2026-12-10T20:00:00+00:00",
+          "teams": {
+            "home": "936",
+            "away": "139"
+          },
+          "source": {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915630",
+            "retrieved_at": "2026-12-10T06:29:37.476545+00:00",
+            "sha256": "e2728d807be2f0b9947fbd0906d994eb4544f97b80f4cb66629ac60738e39b0c",
+            "size": 110491
+          }
+        }
+      ],
+      "board": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210",
+        "retrieved_at": "2026-12-10T06:29:36.968806+00:00",
+        "sha256": "89ea78b92ef1685de6c4ce46fae79fc9c0b0ea7b7e90a6ea0da45a3876076106",
+        "size": 217051
+      }
+    }
+  },
+  "cutoff": "2026-12-10T06:29:37.544668+00:00",
+  "existing_feeds": [
+    {
+      "source": "https://oddspedia.com/football/europe/europa-league",
+      "status": "UNAVAILABLE",
+      "error": "OSError"
+    },
+    {
+      "source": "https://oddspedia.com/football/europe/europa-conference-league",
+      "status": "UNAVAILABLE",
+      "error": "OSError"
+    }
+  ],
+  "pending": [
+    {
+      "fixture": {
+        "event_id": "401915493",
+        "league": "UEL",
+        "kickoff_at": "2026-12-10T20:00:00+00:00",
+        "home": "AC Milan",
+        "away": "Sunderland"
+      },
+      "markets": [
+        "KG_VAR"
+      ]
+    },
+    {
+      "fixture": {
+        "event_id": "401915492",
+        "league": "UEL",
+        "kickoff_at": "2026-12-10T20:00:00+00:00",
+        "home": "Bayer Leverkusen",
+        "away": "Besiktas"
+      },
+      "markets": [
+        "2.5_UST",
+        "KG_VAR"
+      ]
+    },
+    {
+      "fixture": {
+        "event_id": "401915732",
+        "league": "UECL",
+        "kickoff_at": "2026-12-10T20:00:00+00:00",
+        "home": "Brighton & Hove Albion",
+        "away": "AS Monaco"
+      },
+      "markets": [
+        "KG_VAR"
+      ]
+    },
+    {
+      "fixture": {
+        "event_id": "401915630",
+        "league": "UECL",
+        "kickoff_at": "2026-12-10T20:00:00+00:00",
+        "home": "Sint-Truidense",
+        "away": "Ajax Amsterdam"
+      },
+      "markets": [
+        "2.5_UST",
+        "KG_VAR"
+      ]
+    }
+  ],
+  "backup": [
+    {
+      "adapter": "the_odds_api",
+      "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+      "league": "UEL",
+      "kickoff_at": "2026-12-10T20:00:00+00:00",
+      "fixture_id": "401915493",
+      "requested_markets": [
+        "KG_VAR"
+      ],
+      "status": "CREDENTIAL_REQUIRED"
+    },
+    {
+      "adapter": "the_odds_api",
+      "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_league/events",
+      "league": "UEL",
+      "kickoff_at": "2026-12-10T20:00:00+00:00",
+      "fixture_id": "401915492",
+      "requested_markets": [
+        "2.5_UST",
+        "KG_VAR"
+      ],
+      "status": "CREDENTIAL_REQUIRED"
+    },
+    {
+      "adapter": "the_odds_api",
+      "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+      "league": "UECL",
+      "kickoff_at": "2026-12-10T20:00:00+00:00",
+      "fixture_id": "401915732",
+      "requested_markets": [
+        "KG_VAR"
+      ],
+      "status": "CREDENTIAL_REQUIRED"
+    },
+    {
+      "adapter": "the_odds_api",
+      "source": "https://api.the-odds-api.com/v4/sports/soccer_uefa_europa_conference_league/events",
+      "league": "UECL",
+      "kickoff_at": "2026-12-10T20:00:00+00:00",
+      "fixture_id": "401915630",
+      "requested_markets": [
+        "2.5_UST",
+        "KG_VAR"
+      ],
+      "status": "CREDENTIAL_REQUIRED"
+    }
+  ]
+}

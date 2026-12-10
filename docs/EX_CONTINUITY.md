@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Çoklu fiyat alımı.** Açık pazarlar mevcut kaynaklardan sonra The Odds API üzerinden denenir. 10 Aralık dört aday maçın canlı tekrarında hedef dört eksik fiyat mevcut kaynaklardan doğrulanmadı. Yeni sağlayıcı için EX_ODDS_API_KEY ortam sırrı gerekiyor. [Alım sözleşmesi](EX_PRICE_FEEDS.md)
+
 - **Maç önü bağlam sorgusu.** Canlı koşu maç başlamadan iki takım için eksik, ceza ve rotasyon haberlerini yeniden sorgular. Arşivde yalnız karar kesiminin delil izi tutulur. Haber keşfi onaylı oyuncu durumu sayılmaz. 10 Aralık fikstür kimlikleriyle kaynak denemesinde 36 maç, 72 güncel takım yanıtı, 0 ilgili haber sinyali ve 0 kabul edilmiş iki taraflı bağlam. [Kaynak denetimi](../records/batch-analysis/ex-context-discovery-20261210)
 
 - **Lig geçişi araştırması.** Günlük komut önceki alt veya üst ligin ilgili saha performansını ayrı hesaplar. Son 5, son 10 ve güncel sezon yeni ligden gelir. Önceki sezon bileşeni eski ve yeni ligin gol ortalamalarıyla ölçeklenir. Kapsam Almanya 1–3, İngiltere 1–2 ve Hollanda 1–2. Cottbus’un altı DFB/OpenLigaDB deplasman sonucu arşivden okunur. Çıktı `division-transition-research.json` ve günlük SHA-256 mühründe. Üretim kararı için lig geçişi yöntemi bağımsız yükselme ve düşme örnekleriyle sınanmayı bekliyor.

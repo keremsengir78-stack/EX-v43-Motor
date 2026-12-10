@@ -48,3 +48,16 @@ Canlı koşu başarılı kaynakların ham yanıtını ve SHA-256 özetini yakala
 Çevrimdışı tekrar için `capture.json` ve yanındaki `price-feed-*.json` ve `oddspedia-*.html`
 dosyalarını birlikte taşıyın. Bir kaynak erişilemediğinde öbür kaynaklar
 işlenir. Bir sonraki maç önü koşu fiyatı tekrar sorgular.
+
+## Eksik pazar için The Odds API
+
+Canlı koşu ESPN, Oddspedia ve yapılandırılmış beslemelerden sonra açık
+pazarları The Odds API'ye gönderir. Çalıştırma ortamındaki EX_ODDS_API_KEY
+gizli değişkeni bağlantıyı açar. Varsayılan bölge eu olarak tanımlıdır ve
+EX_ODDS_API_REGIONS ile değiştirilebilir.
+
+Katalog lig başına bir kez okunur. Eşleşme lig, takım yönü ve UTC başlangıcıyla
+benzersiz olmalıdır. Açık pazarlar tek maç isteğinde gruplanır. ÜST için tam
+2.5, karşılıklı gol için Evet aranır. Bahis şirketi ve pazar güncelleme zamanı
+korunur. Anahtar ve anahtarlı URL arşive yazılmaz. Çevrimdışı tekrar için
+odds-api-*.json dosyalarını yakalama manifestiyle saklayın.
