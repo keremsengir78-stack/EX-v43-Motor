@@ -18,6 +18,7 @@ from ex_performance_v1 import CANDIDATE, KEYS, forecast, replay
 from research.performance_v1_approval import SETTINGS, run as approve_v1, sealed_predictions
 from research.performance_v1_settlement import main as settle
 from research.research_directions import write_directions
+from research.division_transition import forecast_transitions
 from research.short_form_challenger import (evaluate_challenger, forecast_short, prior_challengers, seal_challenger)
 from research.prematch_evidence_review import TRT, sealed_file, write_final_selections
 from run_ex_prospective_pipeline import portable_facts
@@ -93,6 +94,7 @@ def main(argv=None):
             for row in sealed_file(args.original, "report.json")["fixtures"] if row.get("league_reference")}
     live_references = {}
     short_form = {}
+    transitions = {}
     short_targets = {}
     previous_challengers = prior_challengers((args.original, *args.addition, *args.short_form_addition))
     direction_references = {}
@@ -156,6 +158,7 @@ def main(argv=None):
                                                        else "PREMATCH_SUMMARY_OR_DAILY_INPUT_UNAVAILABLE")})
         targets = []
         comparison_targets = []
+        transition_targets = []
         for row in daily:
             f=row["fixture"]
             event=f["event_id"]
@@ -184,9 +187,13 @@ def main(argv=None):
                     "facts_sha256":facts_sha256, "facts_path":f"{utc_day}/{facts_path.name}",
                 }
             live[event] = (row, old, None)
+            transition_targets.append(target)
             if event not in previous_challengers:
                 comparison_targets.append(target)
                 short_targets[event] = (facts_sha256, f"{utc_day}/{facts_path.name}")
+        for event, candidate in forecast_transitions(facts, transition_targets):
+            transitions[event] = {**candidate, "facts_sha256": facts_sha256,
+                                  "facts_path": f"{utc_day}/{facts_path.name}"}
         short_form.update((target["event_id"], sample) for target, sample in forecast_short(facts, comparison_targets))
         crosschecked_clubs = {club for fact in facts if fact.get("crosscheck_sha256")
                               for club in fact["teams"].values()}
@@ -220,6 +227,7 @@ def main(argv=None):
                     })
     seal = datetime.now(timezone.utc)
     new = []
+    transition_rows = []
     production = []
     table = []
     decisions = {}
@@ -247,6 +255,9 @@ def main(argv=None):
                     source_evidence=sources_by_event[event],
                     input_fingerprint=input_fingerprints.get(event),
                     displayed_model=model, displayed_markets=values))
+        if event in transitions and utc(daily["as_of"]) <= seal < kickoff:
+            transition_rows.append(dict(event_id=event, home=f["home"], away=f["away"], league=f["league"],
+                kickoff_at=kickoff.isoformat(), observed_at=daily["as_of"], **transitions[event]))
         if event in short_form and utc(daily["as_of"]) <= seal < kickoff:
             digest, facts_path = short_targets[event]
             challenger_rows.append(dict(event_id=event, kickoff_at=kickoff.isoformat(), league=f["league"],
@@ -316,11 +327,14 @@ def main(argv=None):
                 live_matches=len(table)//4, original_sealed_matches=len({event for event,_ in seals}))
     raw=(json.dumps(report,indent=2)+"\n").encode()
     atomic_write(args.output/"report.json",raw)
+    transition_path = args.output / "division-transition-research.json"
+    atomic_write(transition_path, (json.dumps({"sealed_at": seal.isoformat(),
+        "fixtures": transition_rows}, indent=2) + "\n").encode())
     with (args.output/"seal.json").open("w") as handle:
-        facts_paths = {r["source_evidence"]["facts_path"] for r in new}
+        facts_paths = {r["source_evidence"]["facts_path"] for r in new} | {r["facts_path"] for r in transition_rows}
         json.dump({"sealed_at":seal.isoformat(),"sha256":{
             name:hashlib.sha256((args.output/name).read_bytes()).hexdigest()
-            for name in ("report.json","live-markets.csv",*sorted(facts_paths))}},handle,indent=2)
+            for name in ("report.json","live-markets.csv",transition_path.name,*sorted(facts_paths))}},handle,indent=2)
 
     seal_challenger(args.output, challenger_rows, seal)
     cumulative_challengers = {**previous_challengers, **prior_challengers((args.output,))}

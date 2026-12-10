@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Lig geçişi araştırması.** Günlük komut önceki alt veya üst ligin ilgili saha performansını ayrı hesaplar. Son 5, son 10 ve güncel sezon yeni ligden gelir. Önceki sezon bileşeni eski ve yeni ligin gol ortalamalarıyla ölçeklenir. Kapsam Almanya 1–3, İngiltere 1–2 ve Hollanda 1–2. Cottbus’un altı DFB/OpenLigaDB deplasman sonucu arşivden okunur. Çıktı `division-transition-research.json` ve günlük SHA-256 mühründe. Üretim kararı için lig geçişi yöntemi bağımsız yükselme ve düşme örnekleriyle sınanmayı bekliyor.
+
 - **UEFA bağımsız geçmiş form kabulü.** Çapraz eşleşmeler artık yalnız ham dosyaya bağlı güvenilir iki üretici incelemesi geçerse normal form kanıtına iletilir. Tek olayın dört pencere kullanımı, ortak üretici reddi ve makbuzun ikinci koşuda yeniden kullanımı regresyonla doğrulandı. Gerçek kabul 0. Açık koşul, kaynak çiftinin asıl üretici ve upstream incelemesi. [Uygulama ve paket](EX_CUP_FORM.md)
 
 - **UEFA yerel form ek kaynak girişi.** Normal V1 günlük komutu eksik UEFA takımları için ESPN ve OpenFootball ham sezon paketlerini çapraz denetleyebilir. 1004 yerel test geçti. 10 Aralık açık 21 maç için yeni uygun kaynak çifti veya yeni mühür yok. Üretim köken kabulü değişmedi. [Paket biçimi](EX_CUP_FORM.md)
