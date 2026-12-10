@@ -1,0 +1,4560 @@
+{
+  "incremental_review_counts": {
+    "reused": 0,
+    "newly_accepted": 0,
+    "reexamined": 0,
+    "awaiting_external": 2
+  },
+  "research_form_admission_B": {
+    "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+    "protocol": "88b6c7d8",
+    "common_matches": 0,
+    "B_only_matches": 0
+  },
+  "unique_form_events": 100,
+  "form_window_uses": 187,
+  "accepted_independent_events": 0,
+  "accepted_de2_dfb_espn_events": 98,
+  "missing_bilateral_context_by_league": {
+    "de.2": 3
+  },
+  "context_gaps_by_fixture": {
+    "401885022": {
+      "status": "BLOCKED",
+      "required_review": [
+        "important_absences",
+        "rotation",
+        "published_at",
+        "retrieved_at"
+      ],
+      "teams": {
+        "home": "3070",
+        "away": "138"
+      },
+      "missing_timed_workload_sides": [
+        "away"
+      ]
+    },
+    "401885028": {
+      "status": "BLOCKED",
+      "required_review": [
+        "important_absences",
+        "rotation",
+        "published_at",
+        "retrieved_at"
+      ],
+      "teams": {
+        "home": "121",
+        "away": "6418"
+      },
+      "missing_timed_workload_sides": [
+        "away"
+      ]
+    },
+    "401885021": {
+      "status": "BLOCKED",
+      "required_review": [
+        "important_absences",
+        "rotation",
+        "published_at",
+        "retrieved_at"
+      ],
+      "teams": {
+        "home": "7013",
+        "away": "270"
+      },
+      "missing_timed_workload_sides": [
+        "home",
+        "away"
+      ]
+    }
+  },
+  "events": [
+    {
+      "event_id": "401885030",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-12-04T17:30:00+00:00",
+        "teams": {
+          "home": "123",
+          "away": "7013"
+        },
+        "score": [
+          2,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+          "captured_at": "2026-12-10T12:59:18.321952+00:00",
+          "sha256": "4ccf92cefdc761019c90dcd6b327fa6e581813985956e31147cdcf41f17606e0"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885030",
+          "retrieved_at": "2026-12-10T13:01:26.059627+00:00",
+          "sha256": "0c82e5f0c525328574e5fb28f56248042a5254056b2ea7d3fc8f18e30680592b",
+          "size": 292418,
+          "observed_at": "2026-12-10T13:01:26.059627+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885033",
+      "league": "de.2",
+      "status": "BLOCKED",
+      "issues": [
+        "form:reviewed_independent_pair_missing"
+      ],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": null,
+      "awaiting": {
+        "required": "reviewed independent raw score pair with kickoff and producer lineage",
+        "sources": []
+      }
+    },
+    {
+      "event_id": "401885034",
+      "league": "de.2",
+      "status": "BLOCKED",
+      "issues": [
+        "form:reviewed_independent_pair_missing"
+      ],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": null,
+      "awaiting": {
+        "required": "reviewed independent raw score pair with kickoff and producer lineage",
+        "sources": []
+      }
+    },
+    {
+      "event_id": "401885037",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-12-06T12:30:00+00:00",
+        "teams": {
+          "home": "270",
+          "away": "6418"
+        },
+        "score": [
+          2,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+          "captured_at": "2026-12-10T12:59:18.321952+00:00",
+          "sha256": "4ccf92cefdc761019c90dcd6b327fa6e581813985956e31147cdcf41f17606e0"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885037",
+          "retrieved_at": "2026-12-10T13:05:02.485459+00:00",
+          "sha256": "332edcd4eec2abcd3b2b248d09b586e48230c1768a171d0b25131d490f5db501",
+          "size": 303191,
+          "observed_at": "2026-12-10T13:05:02.485459+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885038",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-12-06T12:30:00+00:00",
+        "teams": {
+          "home": "138",
+          "away": "10382"
+        },
+        "score": [
+          0,
+          3
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+          "captured_at": "2026-12-10T12:59:18.321952+00:00",
+          "sha256": "4ccf92cefdc761019c90dcd6b327fa6e581813985956e31147cdcf41f17606e0"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885038",
+          "retrieved_at": "2026-12-10T12:59:25.202047+00:00",
+          "sha256": "f0da1b9a5c8b25c3fbc6718d4d26a25470518e18dc00b284d4449ad2361b065c",
+          "size": 320563,
+          "observed_at": "2026-12-10T12:59:25.202047+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885050",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-22T12:30:00+00:00",
+        "teams": {
+          "home": "4471",
+          "away": "7013"
+        },
+        "score": [
+          0,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/12",
+          "captured_at": "2026-12-10T13:01:22.055056+00:00",
+          "sha256": "e06275e6fca3332216ebafc8ea8c30c8c31f9ee3c59ae10c2e57c7629771a599"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885050",
+          "retrieved_at": "2026-12-10T13:01:23.279156+00:00",
+          "sha256": "c98e97e20fea34c555a7c08665b76a152820ddba3fafc4ce2fac4f8bbe2495e8",
+          "size": 318042,
+          "observed_at": "2026-12-10T13:01:23.279156+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885053",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-20T17:30:00+00:00",
+        "teams": {
+          "home": "3812",
+          "away": "6418"
+        },
+        "score": [
+          3,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/12",
+          "captured_at": "2026-12-10T13:01:22.055056+00:00",
+          "sha256": "e06275e6fca3332216ebafc8ea8c30c8c31f9ee3c59ae10c2e57c7629771a599"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885053",
+          "retrieved_at": "2026-12-10T13:01:23.957521+00:00",
+          "sha256": "47d45c46952fac41cfa2792011a506394227d768d65f965321d2904cb1ca0c8b",
+          "size": 332747,
+          "observed_at": "2026-12-10T13:01:23.957521+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885054",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-21T12:00:00+00:00",
+        "teams": {
+          "home": "2428",
+          "away": "3070"
+        },
+        "score": [
+          2,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/12",
+          "captured_at": "2026-12-10T13:01:22.055056+00:00",
+          "sha256": "e06275e6fca3332216ebafc8ea8c30c8c31f9ee3c59ae10c2e57c7629771a599"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885054",
+          "retrieved_at": "2026-12-10T13:01:24.921328+00:00",
+          "sha256": "7360003e9dfc9ff8fc5c8b7e6918e787815fd8891641ca7d571fef2314153caa",
+          "size": 332938,
+          "observed_at": "2026-12-10T13:01:24.921328+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885055",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-21T19:30:00+00:00",
+        "teams": {
+          "home": "270",
+          "away": "121"
+        },
+        "score": [
+          2,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/12",
+          "captured_at": "2026-12-10T13:01:22.055056+00:00",
+          "sha256": "e06275e6fca3332216ebafc8ea8c30c8c31f9ee3c59ae10c2e57c7629771a599"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885055",
+          "retrieved_at": "2026-12-10T13:05:01.808839+00:00",
+          "sha256": "d9b137da430af4b0ad8fb52f141986dcf49d942bda0c022a70786f3bc6bf557f",
+          "size": 330095,
+          "observed_at": "2026-12-10T13:05:01.808839+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885056",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-21T12:00:00+00:00",
+        "teams": {
+          "home": "138",
+          "away": "7884"
+        },
+        "score": [
+          3,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/12",
+          "captured_at": "2026-12-10T13:01:22.055056+00:00",
+          "sha256": "e06275e6fca3332216ebafc8ea8c30c8c31f9ee3c59ae10c2e57c7629771a599"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885056",
+          "retrieved_at": "2026-12-10T13:01:25.458272+00:00",
+          "sha256": "75640e6459f4316ddef2ac2f8b7b1f4fbfe85c00fed22bff0a1c0c40c84f1ab4",
+          "size": 335164,
+          "observed_at": "2026-12-10T13:01:25.458272+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885057",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-07T12:00:00+00:00",
+        "teams": {
+          "home": "7013",
+          "away": "130"
+        },
+        "score": [
+          0,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/11",
+          "captured_at": "2026-12-08T05:57:16.955043+00:00",
+          "sha256": "248c51e137788da7665af6354b3a7d8b4015cd736a2543124dc49fc5b0147715"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885057",
+          "observed_at": "2026-12-08T10:32:49.672312+00:00",
+          "sha256": "19745b61a24489a86c4e002e235bc172b5a5a3f7a83179dd869db7a2b902b4ea",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885059",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-08T12:30:00+00:00",
+        "teams": {
+          "home": "10382",
+          "away": "270"
+        },
+        "score": [
+          4,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/11",
+          "captured_at": "2026-12-08T05:57:16.955043+00:00",
+          "sha256": "248c51e137788da7665af6354b3a7d8b4015cd736a2543124dc49fc5b0147715"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885059",
+          "observed_at": "2026-12-08T10:32:49.707678+00:00",
+          "sha256": "c2ea69fea2123ffa92a8b7983a8d2e6f8a58b917f402716fd7af1ea944b20151",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885061",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-06T17:30:00+00:00",
+        "teams": {
+          "home": "7017",
+          "away": "3070"
+        },
+        "score": [
+          3,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/11",
+          "captured_at": "2026-12-10T13:01:13.254603+00:00",
+          "sha256": "ae86d8b0a13096aedb8986ad81a95324efb0c399bae4c278fd345443c34192b0"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885061",
+          "retrieved_at": "2026-12-10T13:01:14.664430+00:00",
+          "sha256": "90ef7718993326b57199eb5d88da7e184580ef831e7bbbad4dd9028b304b35e4",
+          "size": 324143,
+          "observed_at": "2026-12-10T13:01:14.664430+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885062",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-08T12:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "4471"
+        },
+        "score": [
+          3,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/11",
+          "captured_at": "2026-12-10T13:01:13.254603+00:00",
+          "sha256": "ae86d8b0a13096aedb8986ad81a95324efb0c399bae4c278fd345443c34192b0"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885062",
+          "retrieved_at": "2026-12-10T13:01:15.072070+00:00",
+          "sha256": "43eee513ba2976a1886768cb72bcdf3365593354ddfac5b44e5541c97ff17ad9",
+          "size": 330492,
+          "observed_at": "2026-12-10T13:01:15.072070+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885064",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-07T19:30:00+00:00",
+        "teams": {
+          "home": "129",
+          "away": "138"
+        },
+        "score": [
+          2,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/11",
+          "captured_at": "2026-12-10T13:01:13.254603+00:00",
+          "sha256": "ae86d8b0a13096aedb8986ad81a95324efb0c399bae4c278fd345443c34192b0"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885064",
+          "retrieved_at": "2026-12-10T13:01:15.750293+00:00",
+          "sha256": "40b367918a9b19b029a9d8d8eb77880abcd46e5e19dc0cb1d22a67876c799281",
+          "size": 332932,
+          "observed_at": "2026-12-10T13:01:15.750293+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885065",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-08T12:30:00+00:00",
+        "teams": {
+          "home": "6418",
+          "away": "2428"
+        },
+        "score": [
+          2,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/11",
+          "captured_at": "2026-12-10T13:01:13.254603+00:00",
+          "sha256": "ae86d8b0a13096aedb8986ad81a95324efb0c399bae4c278fd345443c34192b0"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885065",
+          "retrieved_at": "2026-12-10T13:01:16.470619+00:00",
+          "sha256": "fb5ef3d97cc3e6feaf60ef02aa30c043483f959db8c86b572e91cc2588aeb52f",
+          "size": 331972,
+          "observed_at": "2026-12-10T13:01:16.470619+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885066",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-30T17:30:00+00:00",
+        "teams": {
+          "home": "123",
+          "away": "121"
+        },
+        "score": [
+          1,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/10",
+          "captured_at": "2026-12-10T13:01:03.196485+00:00",
+          "sha256": "412207923ff9c3a79e471779d9404f6e3c5da5dda9931b9561c741ddcc30b3bf"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885066",
+          "retrieved_at": "2026-12-10T13:01:03.398822+00:00",
+          "sha256": "74970b6b165960510e8027d81d0445da0e83ddcefaf23001a9a2c13c41d8f5db",
+          "size": 332179,
+          "observed_at": "2026-12-10T13:01:03.398822+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885067",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-01T12:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "7884"
+        },
+        "score": [
+          1,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/10",
+          "captured_at": "2026-12-10T13:01:03.196485+00:00",
+          "sha256": "412207923ff9c3a79e471779d9404f6e3c5da5dda9931b9561c741ddcc30b3bf"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885067",
+          "retrieved_at": "2026-12-10T13:01:04.280690+00:00",
+          "sha256": "b9eead6a76b2b82b2c70a3f742e368b14ff763feb515324626bba4613b751257",
+          "size": 325024,
+          "observed_at": "2026-12-10T13:01:04.280690+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885069",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-31T19:30:00+00:00",
+        "teams": {
+          "home": "4471",
+          "away": "6418"
+        },
+        "score": [
+          2,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/10",
+          "captured_at": "2026-12-10T13:01:03.196485+00:00",
+          "sha256": "412207923ff9c3a79e471779d9404f6e3c5da5dda9931b9561c741ddcc30b3bf"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885069",
+          "retrieved_at": "2026-12-10T13:01:05.179878+00:00",
+          "sha256": "2def28e67b830a78eb94caa5d111fc378fae5d69fb824871ed7cb85e04674314",
+          "size": 324478,
+          "observed_at": "2026-12-10T13:01:05.179878+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885073",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-11-01T12:30:00+00:00",
+        "teams": {
+          "home": "270",
+          "away": "269"
+        },
+        "score": [
+          1,
+          3
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/10",
+          "captured_at": "2026-12-08T05:57:17.208083+00:00",
+          "sha256": "e5b46a495ddb36d7675eef3c5965b7e9ad9721a48908919eda49747200069e67"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885073",
+          "observed_at": "2026-12-08T10:32:49.586056+00:00",
+          "sha256": "2ed3053110eef710ead869063f76c1d629a7fec20c987ce50571e8648c4affb1",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885074",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-31T12:00:00+00:00",
+        "teams": {
+          "home": "138",
+          "away": "7013"
+        },
+        "score": [
+          2,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/10",
+          "captured_at": "2026-12-10T13:01:03.196485+00:00",
+          "sha256": "412207923ff9c3a79e471779d9404f6e3c5da5dda9931b9561c741ddcc30b3bf"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885074",
+          "retrieved_at": "2026-12-10T13:05:01.005900+00:00",
+          "sha256": "373b855fda51e038154d3f21546197ce58a78ba4f80c067118c2df47da7ca1ed",
+          "size": 279452,
+          "observed_at": "2026-12-10T13:05:01.005900+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885075",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-25T12:30:00+00:00",
+        "teams": {
+          "home": "7013",
+          "away": "3070"
+        },
+        "score": [
+          3,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/9",
+          "captured_at": "2026-12-10T13:00:55.117138+00:00",
+          "sha256": "35d3888636f3a1ff95e7d49a8b8ffc5f58cb79fbac089a188b880e97c7900d0f"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885075",
+          "retrieved_at": "2026-12-10T13:04:59.499036+00:00",
+          "sha256": "065d72211bf6675fec0fd7631cfd46e6b77a014d7132dccc579e45d37cd5ab09",
+          "size": 327698,
+          "observed_at": "2026-12-10T13:04:59.499036+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885079",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-23T16:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "138"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/9",
+          "captured_at": "2026-12-10T13:00:55.117138+00:00",
+          "sha256": "35d3888636f3a1ff95e7d49a8b8ffc5f58cb79fbac089a188b880e97c7900d0f"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885079",
+          "retrieved_at": "2026-12-10T13:05:00.255181+00:00",
+          "sha256": "d22398128a501f3dc290b654cbf7720af8a26b5c3c89ba61e9043d172e49f997",
+          "size": 326248,
+          "observed_at": "2026-12-10T13:05:00.255181+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885082",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-23T16:30:00+00:00",
+        "teams": {
+          "home": "3812",
+          "away": "270"
+        },
+        "score": [
+          0,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/9",
+          "captured_at": "2026-12-10T13:00:55.117138+00:00",
+          "sha256": "35d3888636f3a1ff95e7d49a8b8ffc5f58cb79fbac089a188b880e97c7900d0f"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885082",
+          "retrieved_at": "2026-12-10T13:00:56.965368+00:00",
+          "sha256": "6d2072d7fbd8bb041c7a734c8737f5f9e116f83a9c620c43c8dbed351701723f",
+          "size": 330020,
+          "observed_at": "2026-12-10T13:00:56.965368+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885083",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-24T11:00:00+00:00",
+        "teams": {
+          "home": "6418",
+          "away": "123"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/9",
+          "captured_at": "2026-12-10T13:00:55.117138+00:00",
+          "sha256": "35d3888636f3a1ff95e7d49a8b8ffc5f58cb79fbac089a188b880e97c7900d0f"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885083",
+          "retrieved_at": "2026-12-10T13:00:57.541199+00:00",
+          "sha256": "3aa646e3505c77f82c257fc29a998e9db7eeb1b721195366c228c92f9889ac03",
+          "size": 280104,
+          "observed_at": "2026-12-10T13:00:57.541199+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885085",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-17T11:00:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "3067"
+        },
+        "score": [
+          2,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/8",
+          "captured_at": "2026-12-10T13:00:46.214084+00:00",
+          "sha256": "8a90fd7a249f5f85df9f302539612bc9cf51ff52e0412c69ea0b14c198d8cd42"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885085",
+          "retrieved_at": "2026-12-10T13:00:46.437193+00:00",
+          "sha256": "4b5655270db701dca540a63ee3d780345955dbae7e353950f76df82e99fa5686",
+          "size": 326480,
+          "observed_at": "2026-12-10T13:00:46.437193+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885086",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-18T11:30:00+00:00",
+        "teams": {
+          "home": "2506",
+          "away": "7013"
+        },
+        "score": [
+          2,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/8",
+          "captured_at": "2026-12-08T05:57:16.250713+00:00",
+          "sha256": "609f751180727735648c3ac229037d22e07a1b007ffcccd0bdc4f2abe308f06d"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885086",
+          "observed_at": "2026-12-08T10:32:49.414691+00:00",
+          "sha256": "af22839de1a56fd1274ed1c1be66aa6bf20472fd09721da20ae1e1cc92ecc450",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885090",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-17T11:00:00+00:00",
+        "teams": {
+          "home": "130",
+          "away": "121"
+        },
+        "score": [
+          2,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/8",
+          "captured_at": "2026-12-08T05:57:16.250713+00:00",
+          "sha256": "609f751180727735648c3ac229037d22e07a1b007ffcccd0bdc4f2abe308f06d"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885090",
+          "observed_at": "2026-12-08T10:32:49.392868+00:00",
+          "sha256": "876d82a0f5bef1fe4b362d1dc85d01ccf8682250a3390dc9f709b24514e4d69b",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885091",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-17T18:30:00+00:00",
+        "teams": {
+          "home": "2428",
+          "away": "270"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/8",
+          "captured_at": "2026-12-10T13:00:46.214084+00:00",
+          "sha256": "8a90fd7a249f5f85df9f302539612bc9cf51ff52e0412c69ea0b14c198d8cd42"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885091",
+          "retrieved_at": "2026-12-10T13:00:48.750677+00:00",
+          "sha256": "af2cc2930d04c95fda966e4ea56717a9e6ec4db8606ccc02c1cdf38e5efc024a",
+          "size": 331407,
+          "observed_at": "2026-12-10T13:00:48.750677+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885092",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-17T11:00:00+00:00",
+        "teams": {
+          "home": "138",
+          "away": "6418"
+        },
+        "score": [
+          3,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/8",
+          "captured_at": "2026-12-10T13:00:46.214084+00:00",
+          "sha256": "8a90fd7a249f5f85df9f302539612bc9cf51ff52e0412c69ea0b14c198d8cd42"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885092",
+          "retrieved_at": "2026-12-10T13:04:58.726801+00:00",
+          "sha256": "722860c70549dfb034955a31a9f5f5b8c4abe6a663836346e516ce02fa0515c6",
+          "size": 297465,
+          "observed_at": "2026-12-10T13:04:58.726801+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885093",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-10T11:00:00+00:00",
+        "teams": {
+          "home": "7013",
+          "away": "7017"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/7",
+          "captured_at": "2026-12-10T13:00:36.407687+00:00",
+          "sha256": "7dc7d23d5a6b2c761643a184a30bc50b8ac9265f9c2b58b227f80aa66a9d2de3"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885093",
+          "retrieved_at": "2026-12-10T13:00:36.567082+00:00",
+          "sha256": "a533cf2aa4710c04bc2d9e79d089d2318d994b2c4cf18bbc7ce91197d2a47f37",
+          "size": 327884,
+          "observed_at": "2026-12-10T13:00:36.567082+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885096",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-11T11:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "2506"
+        },
+        "score": [
+          0,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/7",
+          "captured_at": "2026-12-08T05:57:14.638344+00:00",
+          "sha256": "d03e5b3e2226c463415ceafb3a0ce27f1c622c3b09db828838ceb6ae6ce21ef8"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885096",
+          "observed_at": "2026-12-08T10:32:49.377104+00:00",
+          "sha256": "df3a2107ea792e81aae6097557b3f9982700b294c278bc6546b5aa3f3270b638",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885097",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-10T18:30:00+00:00",
+        "teams": {
+          "home": "269",
+          "away": "138"
+        },
+        "score": [
+          4,
+          4
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/7",
+          "captured_at": "2026-12-08T05:57:14.638344+00:00",
+          "sha256": "d03e5b3e2226c463415ceafb3a0ce27f1c622c3b09db828838ceb6ae6ce21ef8"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885097",
+          "observed_at": "2026-12-08T10:32:49.337001+00:00",
+          "sha256": "6bc4f83fdf1d2711336dcff58068e74d99ca81c7f324558051ef911db7fbab8f",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885098",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-11T11:30:00+00:00",
+        "teams": {
+          "home": "129",
+          "away": "3070"
+        },
+        "score": [
+          2,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/7",
+          "captured_at": "2026-12-10T13:00:36.407687+00:00",
+          "sha256": "7dc7d23d5a6b2c761643a184a30bc50b8ac9265f9c2b58b227f80aa66a9d2de3"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885098",
+          "retrieved_at": "2026-12-10T13:00:38.285812+00:00",
+          "sha256": "ecdd10de9b0551e1a070a09aaf80832e57b13e8430749a1c077f1ad621e5fb22",
+          "size": 331699,
+          "observed_at": "2026-12-10T13:00:38.285812+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885100",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-09T16:30:00+00:00",
+        "teams": {
+          "home": "6418",
+          "away": "130"
+        },
+        "score": [
+          0,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/7",
+          "captured_at": "2026-12-08T05:57:14.638344+00:00",
+          "sha256": "d03e5b3e2226c463415ceafb3a0ce27f1c622c3b09db828838ceb6ae6ce21ef8"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885100",
+          "observed_at": "2026-12-08T10:32:49.262625+00:00",
+          "sha256": "b569a00367c521c12081ef1b2aea71e2d1968bb968cfcde9a570f8f6ebfabd2b",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885101",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-10-11T11:30:00+00:00",
+        "teams": {
+          "home": "270",
+          "away": "4471"
+        },
+        "score": [
+          2,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/7",
+          "captured_at": "2026-12-10T13:00:36.407687+00:00",
+          "sha256": "7dc7d23d5a6b2c761643a184a30bc50b8ac9265f9c2b58b227f80aa66a9d2de3"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885101",
+          "retrieved_at": "2026-12-10T13:00:39.770981+00:00",
+          "sha256": "4dc548d4b126f0b53a67becfcfbc5d2a8bf4a305cac8c4881ad916d6d4cc6dfc",
+          "size": 329053,
+          "observed_at": "2026-12-10T13:00:39.770981+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885102",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-20T11:30:00+00:00",
+        "teams": {
+          "home": "123",
+          "away": "270"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/6",
+          "captured_at": "2026-12-10T13:00:27.680328+00:00",
+          "sha256": "5ef0d45be82746f4041c5a2c985c4b675fe47daed21f5bf6011d0582ffd0e3bf"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885102",
+          "retrieved_at": "2026-12-10T13:00:27.838606+00:00",
+          "sha256": "49a11f75a68de313ed4a74264623c39a8fdfab08a563fcb9b0971ce17acddc38",
+          "size": 300784,
+          "observed_at": "2026-12-10T13:00:27.838606+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885103",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-18T16:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "10382"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/6",
+          "captured_at": "2026-12-08T05:57:13.861600+00:00",
+          "sha256": "5228abd4b7c98e53a919d7fad39c95b50d906ce980e5c745f2eace63df1a7139"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885103",
+          "observed_at": "2026-12-08T10:32:49.159361+00:00",
+          "sha256": "d7b9b52d5191c906191344153de901c984ca961e2d0b9f63e5b76525092cf78d",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885104",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-20T11:30:00+00:00",
+        "teams": {
+          "home": "2506",
+          "away": "6418"
+        },
+        "score": [
+          2,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/6",
+          "captured_at": "2026-12-08T05:57:13.861600+00:00",
+          "sha256": "5228abd4b7c98e53a919d7fad39c95b50d906ce980e5c745f2eace63df1a7139"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885104",
+          "observed_at": "2026-12-08T10:32:49.209995+00:00",
+          "sha256": "220982cd4f3b545c612bb6703b7f4effe6a1601c9d5472c3b10b76a6aa8e54af",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885105",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-19T11:00:00+00:00",
+        "teams": {
+          "home": "7884",
+          "away": "7013"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/6",
+          "captured_at": "2026-12-10T13:00:27.680328+00:00",
+          "sha256": "5ef0d45be82746f4041c5a2c985c4b675fe47daed21f5bf6011d0582ffd0e3bf"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885105",
+          "retrieved_at": "2026-12-10T13:00:28.626692+00:00",
+          "sha256": "e7df298a847fd19ef725f5468f78717b60f73d240cf3f37813fba85bbea98158",
+          "size": 332411,
+          "observed_at": "2026-12-10T13:00:28.626692+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885109",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-20T11:30:00+00:00",
+        "teams": {
+          "home": "2428",
+          "away": "121"
+        },
+        "score": [
+          2,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/6",
+          "captured_at": "2026-12-10T13:00:27.680328+00:00",
+          "sha256": "5ef0d45be82746f4041c5a2c985c4b675fe47daed21f5bf6011d0582ffd0e3bf"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885109",
+          "retrieved_at": "2026-12-10T13:00:30.102261+00:00",
+          "sha256": "30b6f6dff4341778db04139eb6b2722c6e8b4ac670180cc327096dbb60a97a75",
+          "size": 331181,
+          "observed_at": "2026-12-10T13:00:30.102261+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885110",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-18T16:30:00+00:00",
+        "teams": {
+          "home": "138",
+          "away": "3812"
+        },
+        "score": [
+          5,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/6",
+          "captured_at": "2026-12-10T13:00:27.680328+00:00",
+          "sha256": "5ef0d45be82746f4041c5a2c985c4b675fe47daed21f5bf6011d0582ffd0e3bf"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885110",
+          "retrieved_at": "2026-12-10T13:00:30.892373+00:00",
+          "sha256": "dc0ed86f901c08b6cff045e0d5c4fd56d6d99b18a58511fbe0e0d8934b9ef62f",
+          "size": 338208,
+          "observed_at": "2026-12-10T13:00:30.892373+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885111",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-13T11:30:00+00:00",
+        "teams": {
+          "home": "7013",
+          "away": "129"
+        },
+        "score": [
+          1,
+          3
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/5",
+          "captured_at": "2026-12-10T13:00:17.060870+00:00",
+          "sha256": "85ae26d5255cce30d97e74429c9c4af5145c955e667b9a6148369398aa433e1d"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885111",
+          "retrieved_at": "2026-12-10T13:00:17.237778+00:00",
+          "sha256": "45fa00b72c576a1ee56f5a8c6afdaa7427657f00e3b7ec1ce0f2437039920daa",
+          "size": 334506,
+          "observed_at": "2026-12-10T13:00:17.237778+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885115",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-12T11:00:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "3070"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/5",
+          "captured_at": "2026-12-10T13:00:17.060870+00:00",
+          "sha256": "85ae26d5255cce30d97e74429c9c4af5145c955e667b9a6148369398aa433e1d"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885115",
+          "retrieved_at": "2026-12-10T13:04:57.210256+00:00",
+          "sha256": "e03d606f4fee91b9510ca84f8312f40a2a7adb7991467ef2648e27bd84c5d4a1",
+          "size": 332369,
+          "observed_at": "2026-12-10T13:04:57.210256+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885118",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-13T11:30:00+00:00",
+        "teams": {
+          "home": "6418",
+          "away": "7884"
+        },
+        "score": [
+          1,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/5",
+          "captured_at": "2026-12-10T13:00:17.060870+00:00",
+          "sha256": "85ae26d5255cce30d97e74429c9c4af5145c955e667b9a6148369398aa433e1d"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885118",
+          "retrieved_at": "2026-12-10T13:00:19.732716+00:00",
+          "sha256": "475730a7d30f4448a33c5b99af7f8fd977fee7d8311be662d0eee21e90e2cc8d",
+          "size": 330056,
+          "observed_at": "2026-12-10T13:00:19.732716+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885119",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-12T18:30:00+00:00",
+        "teams": {
+          "home": "270",
+          "away": "138"
+        },
+        "score": [
+          1,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/5",
+          "captured_at": "2026-12-10T13:00:17.060870+00:00",
+          "sha256": "85ae26d5255cce30d97e74429c9c4af5145c955e667b9a6148369398aa433e1d"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885119",
+          "retrieved_at": "2026-12-10T13:04:58.216717+00:00",
+          "sha256": "2eeb13793f6bf6ff18a024b868da7ced3b31da0d7636a429cef801b11fb2d17c",
+          "size": 296230,
+          "observed_at": "2026-12-10T13:04:58.216717+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885120",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-06T11:30:00+00:00",
+        "teams": {
+          "home": "7013",
+          "away": "3067"
+        },
+        "score": [
+          3,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/4",
+          "captured_at": "2026-12-10T13:00:09.018577+00:00",
+          "sha256": "f471fe7d0722dcef0b42603281df4a67a7ae2a47f37a70aa48b6de0a139bfbc5"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885120",
+          "retrieved_at": "2026-12-10T13:00:09.355047+00:00",
+          "sha256": "367ad9a48f50611792283fff42ffad8c8401676ab27468e2e0b1c7158778aca4",
+          "size": 331571,
+          "observed_at": "2026-12-10T13:00:09.355047+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885121",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-06T11:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "6418"
+        },
+        "score": [
+          0,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/4",
+          "captured_at": "2026-12-10T13:00:09.018577+00:00",
+          "sha256": "f471fe7d0722dcef0b42603281df4a67a7ae2a47f37a70aa48b6de0a139bfbc5"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885121",
+          "retrieved_at": "2026-12-10T13:04:56.511986+00:00",
+          "sha256": "2e930b4c0cc44e7f1bfc90657e5c101db1387d5c25a568340c351cbae720d9f5",
+          "size": 330138,
+          "observed_at": "2026-12-10T13:04:56.511986+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885122",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-04T16:30:00+00:00",
+        "teams": {
+          "home": "2506",
+          "away": "270"
+        },
+        "score": [
+          2,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/4",
+          "captured_at": "2026-12-08T05:57:12.911003+00:00",
+          "sha256": "bac6926bc4d1ab446e717a37a3f00b848bb067e311b065fec7e6f24d20e77971"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885122",
+          "observed_at": "2026-12-08T10:32:49.095515+00:00",
+          "sha256": "3fcf51bf97c27e826a56258f840c8eb104583158431c2bceaa4740a15c2bfc5e",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885124",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-05T18:30:00+00:00",
+        "teams": {
+          "home": "7017",
+          "away": "121"
+        },
+        "score": [
+          1,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/4",
+          "captured_at": "2026-12-10T13:00:09.018577+00:00",
+          "sha256": "f471fe7d0722dcef0b42603281df4a67a7ae2a47f37a70aa48b6de0a139bfbc5"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885124",
+          "retrieved_at": "2026-12-10T13:00:10.126296+00:00",
+          "sha256": "16d59c27c737dbf450c588fb3b04e82fbca53d007543c37026b1531795e80633",
+          "size": 336770,
+          "observed_at": "2026-12-10T13:00:10.126296+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885128",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-09-05T11:00:00+00:00",
+        "teams": {
+          "home": "138",
+          "away": "123"
+        },
+        "score": [
+          4,
+          4
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/4",
+          "captured_at": "2026-12-10T13:00:09.018577+00:00",
+          "sha256": "f471fe7d0722dcef0b42603281df4a67a7ae2a47f37a70aa48b6de0a139bfbc5"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885128",
+          "retrieved_at": "2026-12-10T13:00:11.562534+00:00",
+          "sha256": "4be28c7a7afe05a9700d3e5521547b629244abdb88d583d9cf3dbd00fb89163f",
+          "size": 316825,
+          "observed_at": "2026-12-10T13:00:11.562534+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885129",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-29T11:00:00+00:00",
+        "teams": {
+          "home": "123",
+          "away": "3070"
+        },
+        "score": [
+          3,
+          4
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/3",
+          "captured_at": "2026-12-10T12:59:59.043663+00:00",
+          "sha256": "fe5c6e19370d72578752690dc6bf1c19284c0b78db9da1acc9c8f8d726271468"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885129",
+          "retrieved_at": "2026-12-10T12:59:59.391581+00:00",
+          "sha256": "e3f509662fb2cc2058da7df0a5131b486d5de7cefb50545ae1dbaa6c1641c3c3",
+          "size": 335117,
+          "observed_at": "2026-12-10T12:59:59.391581+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885132",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-29T11:00:00+00:00",
+        "teams": {
+          "home": "4471",
+          "away": "138"
+        },
+        "score": [
+          2,
+          5
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/3",
+          "captured_at": "2026-12-10T12:59:59.043663+00:00",
+          "sha256": "fe5c6e19370d72578752690dc6bf1c19284c0b78db9da1acc9c8f8d726271468"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885132",
+          "retrieved_at": "2026-12-10T13:00:00.733742+00:00",
+          "sha256": "5bcc5861453c32414a16c46941c4a1f7f8cd3e7592414291edba227e7675e18d",
+          "size": 330325,
+          "observed_at": "2026-12-10T13:00:00.733742+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885133",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-28T16:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "7013"
+        },
+        "score": [
+          0,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/3",
+          "captured_at": "2026-12-10T12:59:59.043663+00:00",
+          "sha256": "fe5c6e19370d72578752690dc6bf1c19284c0b78db9da1acc9c8f8d726271468"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885133",
+          "retrieved_at": "2026-12-10T13:05:03.254664+00:00",
+          "sha256": "9a14ff5495338fe990412721ec5c8bac9bad3ec2f0d57eadaffdf060a1b6f5a2",
+          "size": 326346,
+          "observed_at": "2026-12-10T13:05:03.254664+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885136",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-29T11:00:00+00:00",
+        "teams": {
+          "home": "6418",
+          "away": "7017"
+        },
+        "score": [
+          5,
+          3
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/3",
+          "captured_at": "2026-12-10T12:59:59.043663+00:00",
+          "sha256": "fe5c6e19370d72578752690dc6bf1c19284c0b78db9da1acc9c8f8d726271468"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885136",
+          "retrieved_at": "2026-12-10T13:00:02.237956+00:00",
+          "sha256": "611a32fd0ebfdf89b8356b697403e5af89ef8dddaccff70787d410df10106ed5",
+          "size": 341548,
+          "observed_at": "2026-12-10T13:00:02.237956+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885137",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-30T11:30:00+00:00",
+        "teams": {
+          "home": "270",
+          "away": "130"
+        },
+        "score": [
+          1,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/3",
+          "captured_at": "2026-12-08T05:57:11.603754+00:00",
+          "sha256": "87831006ccd0d65acac1ec9996b8f396732767dc2146073e64f0d06c9f611f35"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885137",
+          "observed_at": "2026-12-08T10:32:48.942573+00:00",
+          "sha256": "fa5f69dbf97719fe1912a4195f4ac9ca5df2c737883a36a37da3f17e7c24351c",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885138",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-15T11:00:00+00:00",
+        "teams": {
+          "home": "7013",
+          "away": "10382"
+        },
+        "score": [
+          0,
+          3
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/2",
+          "captured_at": "2026-12-08T05:57:12.153237+00:00",
+          "sha256": "d6f3ac16443882715224bc65144149eb4bad31c13f05a342cd7a1c210d7faf2c"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885138",
+          "observed_at": "2026-12-08T10:32:48.804818+00:00",
+          "sha256": "b890d1487b9d612f46001e13fd37d347e51e86f21b07badf7561dd2291d3dd29",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885139",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-15T11:00:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "269"
+        },
+        "score": [
+          2,
+          4
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/2",
+          "captured_at": "2026-12-08T05:57:12.153237+00:00",
+          "sha256": "d6f3ac16443882715224bc65144149eb4bad31c13f05a342cd7a1c210d7faf2c"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885139",
+          "observed_at": "2026-12-08T10:32:48.754997+00:00",
+          "sha256": "76413c9406b9ba80092674d0f74d7ad23089e19cdc11400d5ca2755a06b97d45",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885140",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-14T16:30:00+00:00",
+        "teams": {
+          "home": "3067",
+          "away": "121"
+        },
+        "score": [
+          0,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/2",
+          "captured_at": "2026-12-10T12:59:50.947352+00:00",
+          "sha256": "eeb2db30d668c571dc0f3ce875421f9181c1b0c6b5135caa586f60d67134bbd2"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885140",
+          "retrieved_at": "2026-12-10T12:59:51.357818+00:00",
+          "sha256": "c3ae35879248bba8e0272a362a11a42c86143158fc6dba5a3105d70e9f353e9f",
+          "size": 329495,
+          "observed_at": "2026-12-10T12:59:51.357818+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885142",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-14T16:30:00+00:00",
+        "teams": {
+          "home": "7884",
+          "away": "270"
+        },
+        "score": [
+          2,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/2",
+          "captured_at": "2026-12-10T12:59:50.947352+00:00",
+          "sha256": "eeb2db30d668c571dc0f3ce875421f9181c1b0c6b5135caa586f60d67134bbd2"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885142",
+          "retrieved_at": "2026-12-10T12:59:52.237835+00:00",
+          "sha256": "227a9cb1a2df92da69b433d44241921b644140effc123380e85f317c69d7e64b",
+          "size": 327727,
+          "observed_at": "2026-12-10T12:59:52.237835+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885144",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-15T11:00:00+00:00",
+        "teams": {
+          "home": "129",
+          "away": "6418"
+        },
+        "score": [
+          4,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/2",
+          "captured_at": "2026-12-10T12:59:50.947352+00:00",
+          "sha256": "eeb2db30d668c571dc0f3ce875421f9181c1b0c6b5135caa586f60d67134bbd2"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885144",
+          "retrieved_at": "2026-12-10T12:59:53.342037+00:00",
+          "sha256": "fd5e79b769878045bc19878fd92fa654647fc9dc924981920478d4346941473e",
+          "size": 326873,
+          "observed_at": "2026-12-10T12:59:53.342037+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885146",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-16T11:30:00+00:00",
+        "teams": {
+          "home": "2428",
+          "away": "138"
+        },
+        "score": [
+          0,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/2",
+          "captured_at": "2026-12-10T12:59:50.947352+00:00",
+          "sha256": "eeb2db30d668c571dc0f3ce875421f9181c1b0c6b5135caa586f60d67134bbd2"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885146",
+          "retrieved_at": "2026-12-10T12:59:54.125988+00:00",
+          "sha256": "dedd771baaab3b806175c3482a1cd164f712bf51972c2732ba4b270030931bab",
+          "size": 328151,
+          "observed_at": "2026-12-10T12:59:54.125988+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885152",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "away",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885021",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-08T11:00:00+00:00",
+        "teams": {
+          "home": "6418",
+          "away": "7013"
+        },
+        "score": [
+          4,
+          3
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/1",
+          "captured_at": "2026-12-10T12:59:44.803275+00:00",
+          "sha256": "af662084abb54942e06286af8344e2723a76b1ba3b79e922fd38668d5eab876c"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885152",
+          "retrieved_at": "2026-12-10T13:04:55.013747+00:00",
+          "sha256": "a8fb0cb4fd15608a6c4b564738d45b4e829cfcbdaa9607618fcbfbfdf1449bda",
+          "size": 306451,
+          "observed_at": "2026-12-10T13:04:55.013747+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885153",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885021",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-09T11:30:00+00:00",
+        "teams": {
+          "home": "270",
+          "away": "3070"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/1",
+          "captured_at": "2026-12-10T12:59:44.803275+00:00",
+          "sha256": "af662084abb54942e06286af8344e2723a76b1ba3b79e922fd38668d5eab876c"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885153",
+          "retrieved_at": "2026-12-10T13:04:56.094508+00:00",
+          "sha256": "144e3eaf8a71725b3b339d0a6d2c98a5cdc7e21cb3efcad0ce4f948953d82cce",
+          "size": 319223,
+          "observed_at": "2026-12-10T13:04:56.094508+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885154",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-08T18:30:00+00:00",
+        "teams": {
+          "home": "138",
+          "away": "130"
+        },
+        "score": [
+          0,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/1",
+          "captured_at": "2026-12-08T05:57:10.886570+00:00",
+          "sha256": "051c6f6cefefc604cd813a2704f4b5d8912613c9cc833d2f655043f54ec2f910"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885154",
+          "observed_at": "2026-12-08T10:32:48.711145+00:00",
+          "sha256": "6377b409e6ab1748170aeb8d1515ca0ed4cd96435f81010dee4924b54cb79b24",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "401885155",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-08-07T18:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "129"
+        },
+        "score": [
+          0,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/1",
+          "captured_at": "2026-12-10T12:59:44.803275+00:00",
+          "sha256": "af662084abb54942e06286af8344e2723a76b1ba3b79e922fd38668d5eab876c"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885155",
+          "retrieved_at": "2026-12-10T12:59:46.548754+00:00",
+          "sha256": "ffcee6a2b420e541a9d5013d2249b71f9019dde7e1a5220f0cbdf0fbb890c786",
+          "size": 329890,
+          "observed_at": "2026-12-10T12:59:46.548754+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747027",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-08-03T11:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "7017"
+        },
+        "score": [
+          3,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/1",
+          "captured_at": "2026-12-10T13:05:09.064708+00:00",
+          "sha256": "1ec00e2a2b0c598013eed228bf06d6fd619cc7d2fdef35daaf2801b0222cef99"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747027",
+          "retrieved_at": "2026-12-10T13:05:09.466756+00:00",
+          "sha256": "8daaac87a7cb6c71e09c70a7f190bb1eefbbbca87ebd06871492d86bc1549f56",
+          "size": 323141,
+          "observed_at": "2026-12-10T13:05:09.466756+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747041",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-08-10T11:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "10388"
+        },
+        "score": [
+          2,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/2",
+          "captured_at": "2026-12-10T13:01:31.527630+00:00",
+          "sha256": "f8a47133ef29d08a64cfbe257b0ef179a52bfca7724390ff41a3bff97b99e9c9"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747041",
+          "retrieved_at": "2026-12-10T13:05:10.169767+00:00",
+          "sha256": "85937b8b160e5992bc86c9111acf2991fc4303e09e63080ed38277c7112adaff",
+          "size": 329769,
+          "observed_at": "2026-12-10T13:05:10.169767+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747050",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-08-24T11:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "7884"
+        },
+        "score": [
+          0,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/3",
+          "captured_at": "2026-12-10T13:05:15.984771+00:00",
+          "sha256": "94522cafc2ac591e9340ce2949c72c6d4abe38633ae1cd920870558ff5028bbf"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747050",
+          "retrieved_at": "2026-12-10T13:05:16.372076+00:00",
+          "sha256": "a4cef10857cc81f8d035434a851703a8c1c1fbddc1a56aa834dce363c37ad561",
+          "size": 341527,
+          "observed_at": "2026-12-10T13:05:16.372076+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747059",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-08-30T11:00:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "9867"
+        },
+        "score": [
+          1,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/4",
+          "captured_at": "2026-12-10T13:01:41.143085+00:00",
+          "sha256": "2c460f12ac0999304ecefc51b3496a0cc1231f804fe233828a1c164e8af8e016"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747059",
+          "retrieved_at": "2026-12-10T13:06:03.404449+00:00",
+          "sha256": "07d98ac35d3d847678bf26bad23fb0ecbe6348d3b339a06c004da90617702c96",
+          "size": 318903,
+          "observed_at": "2026-12-10T13:06:03.404449+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747068",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-09-14T11:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "130"
+        },
+        "score": [
+          0,
+          3
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/5",
+          "captured_at": "2026-12-08T05:56:55.755825+00:00",
+          "sha256": "8dfbe57f2fea1cf492d9ef9d80408a4c7ccc38977548b6a04148aa74adc3de16"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747068",
+          "observed_at": "2026-12-08T10:32:47.229302+00:00",
+          "sha256": "3c6de6c4860ebffcad5c8c5cd4f89baa8e8b077579b556a77e9962ef25d0dfbe",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747085",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-09-27T18:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "9707"
+        },
+        "score": [
+          0,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/7",
+          "captured_at": "2026-12-10T13:05:25.553335+00:00",
+          "sha256": "8c0e51e880288eb83f97a0a37fd043918594bfbfeef1896f6897ff2400889b9e"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747085",
+          "retrieved_at": "2026-12-10T13:05:25.991031+00:00",
+          "sha256": "0ef34030c6cc64c70195c9ec633e323170c50f483c2bc7e534e31c52c357e722",
+          "size": 333911,
+          "observed_at": "2026-12-10T13:05:25.991031+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747094",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-10-05T11:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "2428"
+        },
+        "score": [
+          2,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/8",
+          "captured_at": "2026-12-10T13:01:59.715487+00:00",
+          "sha256": "aef8202c8d6b03f0f6b9d2a0eb4d5ae3bde724ec895d3d8711ea7499a40a2acd"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747094",
+          "retrieved_at": "2026-12-10T13:02:03.256844+00:00",
+          "sha256": "7611cb1f503e70814008fe216cb4b495b115dba5190abf3ed9ce9aae6a325c86",
+          "size": 331168,
+          "observed_at": "2026-12-10T13:02:03.256844+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747101",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-10-18T18:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "129"
+        },
+        "score": [
+          3,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/9",
+          "captured_at": "2026-12-10T13:05:30.033957+00:00",
+          "sha256": "afcf42979de848038b62f5343ca545f51ff0441e6cccf00fc75287f5d175d2aa"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747101",
+          "retrieved_at": "2026-12-10T13:05:30.706082+00:00",
+          "sha256": "999b143c79ac8c28e11c0063d8ab165916dc837b1bac66508fadaf6846aa38cd",
+          "size": 340193,
+          "observed_at": "2026-12-10T13:05:30.706082+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747112",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-10-24T16:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "4471"
+        },
+        "score": [
+          1,
+          4
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/10",
+          "captured_at": "2026-12-10T13:02:09.416371+00:00",
+          "sha256": "f6a4aab835de7a6eef40a393f80e56d38296fd9260fcb929c0059eac75358193"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747112",
+          "retrieved_at": "2026-12-10T13:02:12.607187+00:00",
+          "sha256": "122268abc2b5aa9ed46b950b88e7f41e1a3728cda58f99892e8276e3ca15eb2e",
+          "size": 334221,
+          "observed_at": "2026-12-10T13:02:12.607187+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747120",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-11-02T12:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "10382"
+        },
+        "score": [
+          2,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/11",
+          "captured_at": "2026-12-10T13:04:39.324968+00:00",
+          "sha256": "7272b703ff524fc7a837b28e5d85cb47b9dc58a8c2a1c967a45fdd139e16449f"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747120",
+          "retrieved_at": "2026-12-10T13:05:31.035465+00:00",
+          "sha256": "407249d8ec8b16c9787ac748e5c86db61d1f5d27c1e3e1d3f33de2c036ddd296",
+          "size": 330457,
+          "observed_at": "2026-12-10T13:05:31.035465+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747127",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-11-07T17:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "9867"
+        },
+        "score": [
+          1,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/12",
+          "captured_at": "2026-12-10T13:02:17.957703+00:00",
+          "sha256": "a182c85c3a20742a0eca4d84fde9992a10e896ca2e035202c964116324a52775"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747127",
+          "retrieved_at": "2026-12-10T13:05:31.977750+00:00",
+          "sha256": "b7afd46cbd785b7733885a25eee5333df6975fb739d415c8cc99be8db4556e40",
+          "size": 323410,
+          "observed_at": "2026-12-10T13:05:31.977750+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747132",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-11-21T17:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "7017"
+        },
+        "score": [
+          1,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/13",
+          "captured_at": "2026-12-10T13:02:26.124372+00:00",
+          "sha256": "fa14031b2ca9a68527076b9da7d4d43549bfe67a360264dbaea9dce0f5366fa4"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747132",
+          "retrieved_at": "2026-12-10T13:05:43.234352+00:00",
+          "sha256": "a92f1a71e22bfb6d85022e394c1909c094439a71757d7a5f41a7e08cbc3b63ef",
+          "size": 333023,
+          "observed_at": "2026-12-10T13:05:43.234352+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747144",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-11-29T12:00:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "121"
+        },
+        "score": [
+          0,
+          3
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/14",
+          "captured_at": "2026-12-10T13:02:32.973223+00:00",
+          "sha256": "3de2b88aada5a8412e6f5ce6aacb33e244861d21571e3ac4fa7003c5811dedd9"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747144",
+          "retrieved_at": "2026-12-10T13:05:32.500604+00:00",
+          "sha256": "61304c4d6ecce63c2fc2893715a890577757b2ef4ce35f60cd471023352889d5",
+          "size": 330756,
+          "observed_at": "2026-12-10T13:05:32.500604+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747151",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-12-06T12:00:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "2506"
+        },
+        "score": [
+          1,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/15",
+          "captured_at": "2026-12-10T13:04:27.581044+00:00",
+          "sha256": "014a74b10a0a854a6a5a384c7961dda08a547a70c66ef595b6a7ad5cfb2d17d9"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747151",
+          "retrieved_at": "2026-12-10T13:06:04.141224+00:00",
+          "sha256": "9a40c71c08952a835ce26b1b27c16a00fa15fa8f6507aba4778011caf024d7c9",
+          "size": 324129,
+          "observed_at": "2026-12-10T13:06:04.141224+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747163",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-12-12T17:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "129"
+        },
+        "score": [
+          3,
+          3
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/16",
+          "captured_at": "2026-12-10T13:04:34.523925+00:00",
+          "sha256": "bfc69fb52b6e457feac162c57e20ae7feef9dbd7fe89ca6dfc63953831e6644e"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747163",
+          "retrieved_at": "2026-12-10T13:05:44.125752+00:00",
+          "sha256": "391b249db84fa409baeb6b6efcd6a7d15f880fa153a14a60a49a22468c6a4d39",
+          "size": 334390,
+          "observed_at": "2026-12-10T13:05:44.125752+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747170",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2025-12-20T12:00:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "4471"
+        },
+        "score": [
+          2,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/17",
+          "captured_at": "2026-12-10T13:02:41.297476+00:00",
+          "sha256": "a0864ef7a8b939a28be8b5e04041c3c0c427eb3df1660146d53c4d448bec97ca"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747170",
+          "retrieved_at": "2026-12-10T13:02:43.310388+00:00",
+          "sha256": "c40867a6152b94d2e191938883d368fdf248488b3c67d181bddd6dc5b2f0fc4a",
+          "size": 324073,
+          "observed_at": "2026-12-10T13:02:43.310388+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747181",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-01-18T12:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "3812"
+        },
+        "score": [
+          3,
+          3
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/18",
+          "captured_at": "2026-12-10T13:02:50.952596+00:00",
+          "sha256": "bcb6ecd3b00839324d81aa675f88688521cd7663f90087e7a5273f50aaddb0d7"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747181",
+          "retrieved_at": "2026-12-10T13:02:52.789491+00:00",
+          "sha256": "7fcad1023c5746f5dddbb21b238324db4f6a35d414db05ce9717119ae2caad40",
+          "size": 330752,
+          "observed_at": "2026-12-10T13:02:52.789491+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747187",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-01-24T12:00:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "3067"
+        },
+        "score": [
+          0,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/19",
+          "captured_at": "2026-12-10T13:05:49.665036+00:00",
+          "sha256": "a4aad3757e89ab24a2e691fb5618b71d20147bed4387d548f737b5fa85568866"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747187",
+          "retrieved_at": "2026-12-10T13:05:49.869423+00:00",
+          "sha256": "26995851f52c38874465ed7383909fc7b7f5a6e6c8583dd4f5c1788303d0f15a",
+          "size": 322738,
+          "observed_at": "2026-12-10T13:05:49.869423+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747202",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-01-31T12:00:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "133"
+        },
+        "score": [
+          2,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/20",
+          "captured_at": "2026-12-10T13:03:00.533169+00:00",
+          "sha256": "c6bf837f272a9c78e6b27e59ec18ef65b7612af7c54c52837447f29cac7a283d"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747202",
+          "retrieved_at": "2026-12-10T13:05:33.318231+00:00",
+          "sha256": "0ac7150ff10fa8bc50c09b753f4b88886f543aa9ab3c60c1ee452cbc4ee0046f",
+          "size": 331217,
+          "observed_at": "2026-12-10T13:05:33.318231+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747207",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-02-06T17:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "10382"
+        },
+        "score": [
+          4,
+          5
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/21",
+          "captured_at": "2026-12-10T13:05:55.714153+00:00",
+          "sha256": "59dc65fa40bea68dd9e9643149c4a5270754a17cf8f4ed32cad2668599cd7d8c"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747207",
+          "retrieved_at": "2026-12-10T13:05:56.447649+00:00",
+          "sha256": "04cccf4b5912da7b9f75a8ae5509232fb89f5e152159a024682f0e3021f2ffc1",
+          "size": 349684,
+          "observed_at": "2026-12-10T13:05:56.447649+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747221",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-02-15T12:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "3307"
+        },
+        "score": [
+          0,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/22",
+          "captured_at": "2026-12-10T13:03:07.974783+00:00",
+          "sha256": "358d6f2b411b9f37d505a2450e6d04ce221bbc3f80047464d75a4f980374faa6"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747221",
+          "retrieved_at": "2026-12-10T13:05:34.116012+00:00",
+          "sha256": "3b3df88fbc23089a74698ceefc0a5f8d0f374ce84f6fb6a30c432cf17d996b54",
+          "size": 329722,
+          "observed_at": "2026-12-10T13:05:34.116012+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747229",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-02-20T17:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "2506"
+        },
+        "score": [
+          2,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/23",
+          "captured_at": "2026-12-10T13:05:39.262356+00:00",
+          "sha256": "9f4db023aa2f537bf825b01471925792b1aeb77993521e6e0905f97cc94c0219"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747229",
+          "retrieved_at": "2026-12-10T13:05:39.452265+00:00",
+          "sha256": "55a5d6de8834a9e8c68d2cc703952502c86e5b8855780ffbf8f7ee0ab3e72b3a",
+          "size": 336077,
+          "observed_at": "2026-12-10T13:05:39.452265+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747230",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-02-20T17:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "269"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/23",
+          "captured_at": "2026-12-08T05:57:03.005193+00:00",
+          "sha256": "1ed2baca3a3d6bfcebb575143bc22ba13983a7909ed463ea497336f58a86b744"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747230",
+          "observed_at": "2026-12-08T10:32:48.075063+00:00",
+          "sha256": "b28f42ca22fd3bd793e544a203dabe7fb4b1d28a47ee75c1ffa0283e45f8626e",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747239",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-02-28T19:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "133"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/24",
+          "captured_at": "2026-12-10T13:03:17.402993+00:00",
+          "sha256": "68f6cb3fdd263cbd07a2bb3cb46a82e73f2bc744754860a02f42d275f0f3f874"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747239",
+          "retrieved_at": "2026-12-10T13:05:40.200258+00:00",
+          "sha256": "94f030d55e7bce7150956a0916858e15ac0eef40f55d1eb2f82b9d40cbbd1431",
+          "size": 332141,
+          "observed_at": "2026-12-10T13:05:40.200258+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747243",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-03-07T19:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "130"
+        },
+        "score": [
+          3,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/25",
+          "captured_at": "2026-12-08T05:57:05.944980+00:00",
+          "sha256": "52052ac309c1652d6696a70beaecb5628306f22ae0989e85d2857610b4a13cd4"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747243",
+          "observed_at": "2026-12-08T10:32:48.114191+00:00",
+          "sha256": "48e05030edfe4cc8706732805bf883ed9ef0c4ea6acb3910468df11d1cd4a2b5",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747254",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-03-13T17:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "10388"
+        },
+        "score": [
+          2,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/26",
+          "captured_at": "2026-12-10T13:03:24.162948+00:00",
+          "sha256": "7523d46cca9941926b4f208c062803faba141c8d43e6b1bd9687cf934f91a7aa"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747254",
+          "retrieved_at": "2026-12-10T13:05:41.118128+00:00",
+          "sha256": "5d3eeb3a4a974b2d37b33775a9e2b70e43104a5cfe553a2a565ec968e67fc164",
+          "size": 327418,
+          "observed_at": "2026-12-10T13:05:41.118128+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747266",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-03-22T12:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "7884"
+        },
+        "score": [
+          2,
+          3
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/27",
+          "captured_at": "2026-12-10T13:06:00.814747+00:00",
+          "sha256": "fbd82b96025ed18ff9b0f0ad863ef25317a37df545b5ad68b3b708032d43d844"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747266",
+          "retrieved_at": "2026-12-10T13:06:01.210714+00:00",
+          "sha256": "8597538914b4db4d9be162a78cc22d5761fa8fa3cf38d5db88f0c312b9edec99",
+          "size": 339088,
+          "observed_at": "2026-12-10T13:06:01.210714+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747270",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-04-05T11:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "3307"
+        },
+        "score": [
+          0,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/28",
+          "captured_at": "2026-12-10T13:03:32.860226+00:00",
+          "sha256": "62bef064f17630d1b00add3119eef2d2cc264fe5b536933d4bb5d4655558d739"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747270",
+          "retrieved_at": "2026-12-10T13:05:41.883023+00:00",
+          "sha256": "6b38bfecd63db770b684b3ac0178c9a19236ce8055b5acae811a2d4e8e182a4d",
+          "size": 329729,
+          "observed_at": "2026-12-10T13:05:41.883023+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747284",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-04-12T11:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "3067"
+        },
+        "score": [
+          4,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/29",
+          "captured_at": "2026-12-10T13:03:41.219287+00:00",
+          "sha256": "d6794ffddea636718fdede69f456f382467b8682a9bbbb74fe53781ec38ba9f2"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747284",
+          "retrieved_at": "2026-12-10T13:06:01.883643+00:00",
+          "sha256": "ced905e757ceadc4c521a5de98efc4244d4ddf24c222c3398953dc8dab6fc066",
+          "size": 339694,
+          "observed_at": "2026-12-10T13:06:01.883643+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747293",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-04-19T11:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "3812"
+        },
+        "score": [
+          3,
+          2
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/30",
+          "captured_at": "2026-12-10T13:03:48.299382+00:00",
+          "sha256": "80ce32bfeeb72e44ed0745ba02ad1dd3add26c2033d49ebf84a4128887bb0266"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747293",
+          "retrieved_at": "2026-12-10T13:03:50.943533+00:00",
+          "sha256": "ee0e25f8e5b9f9e52452cbbc08f37fbc8aeea71c09b15a53903462968c316293",
+          "size": 335346,
+          "observed_at": "2026-12-10T13:03:50.943533+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747302",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-04-26T11:30:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "3070"
+        },
+        "score": [
+          2,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/31",
+          "captured_at": "2026-12-10T13:03:58.007084+00:00",
+          "sha256": "c4411fb37ff089510cd59dac563c66c5f113a5b269cb303dbfeaa99230e998e8"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747302",
+          "retrieved_at": "2026-12-10T13:06:03.054607+00:00",
+          "sha256": "33a04af0078ee3b576fb09c33cf75792dc76bf8bfafcf9a96b9d2573d11b03b7",
+          "size": 328884,
+          "observed_at": "2026-12-10T13:06:03.054607+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747305",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-05-03T11:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "269"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/32",
+          "captured_at": "2026-12-08T05:57:07.811314+00:00",
+          "sha256": "80893c937e9ea3d95e789c1c43c90803c607c1a954848be13998dcdb98326d54"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747305",
+          "observed_at": "2026-12-08T10:32:48.579798+00:00",
+          "sha256": "235d0338f0383b23b1ab81f6b7d763adb50222f451b0b092e9e94226c8b17ff8",
+          "via": "NEW_CAPTURE"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747315",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885028",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-05-09T11:00:00+00:00",
+        "teams": {
+          "home": "121",
+          "away": "2428"
+        },
+        "score": [
+          1,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/33",
+          "captured_at": "2026-12-10T13:04:12.642194+00:00",
+          "sha256": "129fae8012d942e4348c54a1550aba929a71f6979b26576afa7a4f02309db8f2"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747315",
+          "retrieved_at": "2026-12-10T13:04:13.919974+00:00",
+          "sha256": "fbc25a8bca4eca160bcd119f6c78d3fe8a5e42fedf8b236aec2775962a1d9adc",
+          "size": 332081,
+          "observed_at": "2026-12-10T13:04:13.919974+00:00"
+        }
+      },
+      "awaiting": null
+    },
+    {
+      "event_id": "747323",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885022",
+          "side": "home",
+          "window": "previous_season_venue"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-05-17T13:30:00+00:00",
+        "teams": {
+          "home": "3070",
+          "away": "9707"
+        },
+        "score": [
+          3,
+          0
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2025-2026/34",
+          "captured_at": "2026-12-10T13:04:22.033327+00:00",
+          "sha256": "5c8651bff3eefe6e961bce180b73f564de30478414989a1ad555d11644427e31"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=747323",
+          "retrieved_at": "2026-12-10T13:05:42.459285+00:00",
+          "sha256": "9fd8d8b81512760789ba1cfab7f07128eac352d51df2e488f3f91e1af0dd26d8",
+          "size": 339292,
+          "observed_at": "2026-12-10T13:05:42.459285+00:00"
+        }
+      },
+      "awaiting": null
+    }
+  ],
+  "de2_form_collection": {
+    "needed": 79,
+    "reused": 79,
+    "new": 0,
+    "pending": {},
+    "requests": 0
+  },
+  "reviewed_source_failures": []
+}
