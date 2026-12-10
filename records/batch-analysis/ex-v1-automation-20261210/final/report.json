@@ -1,0 +1,211 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "fixtures": {
+    "401882849": "VERIFIED_RESULT",
+    "401885024": "AWAITING_KICKOFF",
+    "401885025": "AWAITING_KICKOFF",
+    "401915283": "VERIFIED_RESULT",
+    "401915365": "VERIFIED_RESULT",
+    "401915366": "VERIFIED_RESULT",
+    "401915367": "VERIFIED_RESULT",
+    "401915368": "VERIFIED_RESULT",
+    "401915369": "VERIFIED_RESULT",
+    "401915370": "VERIFIED_RESULT",
+    "401915485": "AWAITING_KICKOFF",
+    "401915491": "AWAITING_KICKOFF",
+    "401915492": "AWAITING_KICKOFF",
+    "401915493": "AWAITING_KICKOFF",
+    "401915494": "AWAITING_KICKOFF",
+    "401915495": "AWAITING_KICKOFF",
+    "401915496": "AWAITING_KICKOFF",
+    "401915511": "AWAITING_KICKOFF",
+    "401915630": "AWAITING_KICKOFF",
+    "401915732": "AWAITING_KICKOFF",
+    "401915733": "AWAITING_KICKOFF",
+    "401915794": "AWAITING_KICKOFF",
+    "401915795": "AWAITING_KICKOFF",
+    "401915797": "AWAITING_KICKOFF",
+    "401915800": "AWAITING_KICKOFF"
+  },
+  "verified_fixtures": 8,
+  "markets": {
+    "2.5_UST": {
+      "identity_regularized_slope": {
+        "examples": 8,
+        "brier": 0.2533205318200372,
+        "log_loss": 0.7004515603647148,
+        "ece": 0.12762232832488818,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "intercept_only": {
+        "examples": 8,
+        "brier": 0.27124898902093,
+        "log_loss": 0.7383116201354906,
+        "ece": 0.20035427348997276,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "raw_v1": {
+        "examples": 8,
+        "brier": 0.26775505828171714,
+        "log_loss": 0.7323971437045471,
+        "ece": 0.30108036518473513,
+        "at_least_70": 1,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      }
+    },
+    "KG_VAR": {
+      "identity_regularized_slope": {
+        "examples": 8,
+        "brier": 0.251856754889271,
+        "log_loss": 0.6950317821586989,
+        "ece": 0.19069402605557476,
+        "at_least_70": 1,
+        "hits": 1,
+        "verified_price_count": 1,
+        "positive_edge_count": 1,
+        "hypothetical_net_per_pick": 0.47
+      },
+      "intercept_only": {
+        "examples": 8,
+        "brier": 0.25183164747762354,
+        "log_loss": 0.6949661852498569,
+        "ece": 0.1906230427886007,
+        "at_least_70": 1,
+        "hits": 1,
+        "verified_price_count": 1,
+        "positive_edge_count": 1,
+        "hypothetical_net_per_pick": 0.47
+      },
+      "raw_v1": {
+        "examples": 8,
+        "brier": 0.24635310371512675,
+        "log_loss": 0.6840591602340934,
+        "ece": 0.09372386176962967,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      }
+    },
+    "MS1": {
+      "class_offsets": {
+        "examples": 8,
+        "brier": 0.21800482832624973,
+        "log_loss": 0.6285104480010925,
+        "ece": 0.27695861851366804,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "identity_regularized_slope": {
+        "examples": 8,
+        "brier": 0.21203082097286616,
+        "log_loss": 0.6161906022424417,
+        "ece": 0.13741015634613518,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "raw_v1": {
+        "examples": 8,
+        "brier": 0.22518430892802316,
+        "log_loss": 0.6436406057825792,
+        "ece": 0.2800314276250888,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      }
+    },
+    "MS2": {
+      "class_offsets": {
+        "examples": 8,
+        "brier": 0.3089291770430405,
+        "log_loss": 0.8285230598650978,
+        "ece": 0.2848299908981897,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "identity_regularized_slope": {
+        "examples": 8,
+        "brier": 0.3126202270126186,
+        "log_loss": 0.8376410455431705,
+        "ece": 0.25146051819669035,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "raw_v1": {
+        "examples": 8,
+        "brier": 0.26561614322270033,
+        "log_loss": 0.7244472185733317,
+        "ece": 0.19262919688949764,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      }
+    },
+    "MSX": {
+      "class_offsets": {
+        "examples": 8,
+        "brier": 0.21757329244630247,
+        "log_loss": 0.6296032617927868,
+        "ece": 0.11396494527951678,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "identity_regularized_slope": {
+        "examples": 8,
+        "brier": 0.20862812341011513,
+        "log_loss": 0.6097418166753474,
+        "ece": 0.11405036185055517,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "raw_v1": {
+        "examples": 8,
+        "brier": 0.19855002448442557,
+        "log_loss": 0.5934289581496847,
+        "ece": 0.008973724088950696,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      }
+    }
+  },
+  "production_samples_added": 0,
+  "cutoff": "2026-12-10T05:03:33.558530+00:00",
+  "collection": null
+}

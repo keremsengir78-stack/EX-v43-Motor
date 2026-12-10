@@ -1,0 +1,172 @@
+{
+  "scope": "RESEARCH_ONLY_NON_PRODUCTION",
+  "cutoff_utc": "2026-12-10T05:02:03.088287+00:00",
+  "fixtures": [
+    {
+      "event": "401882849",
+      "league": "es.1",
+      "kickoff_utc": "2026-12-09T19:00:00+00:00",
+      "status": "AWAITING_VERIFIED_RESULT"
+    },
+    {
+      "event": "401915281",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "status": "VERIFIED_RESULT"
+    },
+    {
+      "event": "401915283",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T17:45:00+00:00",
+      "status": "VERIFIED_RESULT"
+    },
+    {
+      "event": "401915365",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "status": "VERIFIED_RESULT"
+    },
+    {
+      "event": "401915366",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "status": "VERIFIED_RESULT"
+    },
+    {
+      "event": "401915367",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "status": "VERIFIED_RESULT"
+    },
+    {
+      "event": "401915368",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "status": "VERIFIED_RESULT"
+    },
+    {
+      "event": "401915369",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "status": "VERIFIED_RESULT"
+    },
+    {
+      "event": "401915370",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "status": "VERIFIED_RESULT"
+    }
+  ],
+  "results": {
+    "UCL": {
+      "2.5_UST": {
+        "candidate_arm": "goal_environment",
+        "paired_events": [
+          "401915283",
+          "401915365",
+          "401915366",
+          "401915367",
+          "401915368",
+          "401915369",
+          "401915370"
+        ],
+        "new_coverage_events": [
+          "401915281"
+        ],
+        "v1": {
+          "brier": 0.2702751529389525,
+          "ece_10_equal_width": 0.27264693412574154,
+          "n": 7,
+          "log_loss": 0.7379715968157574,
+          "over70_n": 1,
+          "over70_hits": 0,
+          "over70_wilson_95": [
+            0.0,
+            0.7934567085261071
+          ]
+        },
+        "candidate": {
+          "brier": 0.26512933652301673,
+          "ece_10_equal_width": 0.15853926047023373,
+          "n": 7,
+          "log_loss": 0.7279693575477116,
+          "over70_n": 1,
+          "over70_hits": 0,
+          "over70_wilson_95": [
+            0.0,
+            0.7934567085261071
+          ]
+        },
+        "new_coverage_candidate": {
+          "brier": 0.12924085106656136,
+          "ece_10_equal_width": 0.359500835974774,
+          "n": 1,
+          "log_loss": 0.44550746283710385,
+          "over70_n": 0,
+          "over70_hits": 0,
+          "over70_wilson_95": null
+        }
+      },
+      "MS1": {
+        "candidate_arm": "league_and_opponent_strength",
+        "paired_events": [
+          "401915283",
+          "401915365",
+          "401915366",
+          "401915367",
+          "401915368",
+          "401915369",
+          "401915370"
+        ],
+        "new_coverage_events": [
+          "401915281"
+        ],
+        "v1": {
+          "brier": 0.23044180730602024,
+          "ece_10_equal_width": 0.3848938944704047,
+          "n": 7,
+          "log_loss": 0.6543993682337446,
+          "over70_n": 0,
+          "over70_hits": 0,
+          "over70_wilson_95": null
+        },
+        "candidate": {
+          "brier": 0.2333057856218181,
+          "ece_10_equal_width": 0.38748036928094265,
+          "n": 7,
+          "log_loss": 0.6602816742730395,
+          "over70_n": 0,
+          "over70_hits": 0,
+          "over70_wilson_95": null
+        },
+        "new_coverage_candidate": {
+          "brier": 0.09604980537313138,
+          "ece_10_equal_width": 0.30991903035007606,
+          "n": 1,
+          "log_loss": 0.37094634095675966,
+          "over70_n": 0,
+          "over70_hits": 0,
+          "over70_wilson_95": null
+        }
+      }
+    },
+    "es.1": {
+      "2.5_UST": {
+        "candidate_arm": "goal_environment",
+        "paired_events": [],
+        "new_coverage_events": [],
+        "v1": null,
+        "candidate": null,
+        "new_coverage_candidate": null
+      },
+      "MS1": {
+        "candidate_arm": "league_and_opponent_strength",
+        "paired_events": [],
+        "new_coverage_events": [],
+        "v1": null,
+        "candidate": null,
+        "new_coverage_candidate": null
+      }
+    }
+  }
+}
