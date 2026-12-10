@@ -1,0 +1,1511 @@
+{
+  "scope": "REVIEW_PACKET_NOT_PRODUCTION_REGISTRATION",
+  "source_commit": "2b5536701b0e57f246d6d710d951aab10b914d06",
+  "created_at_utc": "2026-12-10T13:19:37.221328+00:00",
+  "approval_path": {
+    "entry": "run_ex_prospective_pipeline.APPROVED_PREMATCH_REVIEWS[(de.2,event_id)].components",
+    "fixture_scope": [
+      "league",
+      "event_id",
+      "team_ids",
+      "kickoff_at"
+    ],
+    "bundle_fields": [
+      "status=COMPONENTS_CROSS_VERIFIED",
+      "accepted_at",
+      "markets"
+    ],
+    "market_component_fields": [
+      "score",
+      "verified=true",
+      "source",
+      "timestamp"
+    ],
+    "automated_controls": [
+      "fixture_acceptance",
+      "weighted_evidence",
+      "replay_production_score",
+      "production_score_status"
+    ],
+    "automated_control_confers_review": false,
+    "repository_owner": "keremsengir78-stack",
+    "repository_permission": "admin",
+    "named_component_reviewer": "NOT_DOCUMENTED"
+  },
+  "fixtures": {
+    "401885024": {
+      "fixture": {
+        "event_id": "401885024",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "1. FC Magdeburg",
+        "away": "1. FC Nürnberg",
+        "team_ids": {
+          "home": "10382",
+          "away": "269"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-10T12:58:56.160738+00:00"
+      },
+      "cutoff_utc": "2026-12-10T12:59:25.209354+00:00",
+      "official_fixture_sources": [
+        {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+          "retrieved_at": "2026-12-10T12:58:56.160738+00:00",
+          "sha256": "fbb3c12e9c6a24e49797ad9d2a9b5b97976faf1610c1f8aad5c2d1ce2a17ebae",
+          "size": 26543
+        },
+        {
+          "kind": "REVIEWED_OFFICIAL_FIXTURE_CALENDAR",
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/15",
+          "sha256": "c7750dd909a11d9ed48c6b442cfa56077415173628b1c53f5a6070003ae35c31",
+          "reviewed_at": "2026-12-10T12:59:23.915507+00:00",
+          "official_match_url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/15-spieltag/1-fc-magdeburg-1-fc-nuernberg-2419473",
+          "official_event_id": "2419473",
+          "official_team_ids": {
+            "home": "1-fc-magdeburg",
+            "away": "1-fc-nuernberg"
+          },
+          "espn_event_id": "401885024",
+          "espn_team_ids": {
+            "home": "10382",
+            "away": "269"
+          },
+          "kickoff_at": "2026-12-11T17:30:00+00:00"
+        }
+      ],
+      "fixture_summary": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885024",
+        "retrieved_at": "2026-12-10T12:58:56.862046+00:00",
+        "sha256": "b199531262dc7798b4655160949b17722f1bdfaaa3d6f77ddef0a99c95537817",
+        "size": 154492
+      },
+      "strength_windows": {
+        "home": {
+          "score": {
+            "2.5_UST": 0.6855203619909502,
+            "KG_VAR": 0.42886877828054304,
+            "MS1": 0.7924886877828055,
+            "MS2": 0.16497737556561087
+          },
+          "windows": [
+            [
+              "401885131",
+              "401885113",
+              "401885095",
+              "401885077",
+              "401885059"
+            ],
+            [
+              "747268",
+              "747285",
+              "747310",
+              "747325",
+              "401885148",
+              "401885131",
+              "401885113",
+              "401885095",
+              "401885077",
+              "401885059"
+            ],
+            [
+              "401885148",
+              "401885138",
+              "401885131",
+              "401885125",
+              "401885113",
+              "401885103",
+              "401885095",
+              "401885088",
+              "401885077",
+              "401885071",
+              "401885059",
+              "401885049",
+              "401885038"
+            ],
+            [
+              "747025",
+              "747052",
+              "747070",
+              "747090",
+              "747106",
+              "747125",
+              "747148",
+              "747160",
+              "747189",
+              "747203",
+              "747214",
+              "747232",
+              "747251",
+              "747268",
+              "747285",
+              "747310",
+              "747325"
+            ]
+          ]
+        },
+        "away": {
+          "score": {
+            "2.5_UST": 0.5814027149321267,
+            "KG_VAR": 0.8049321266968327,
+            "MS1": 0.09321266968325792,
+            "MS2": 0.4853393665158371
+          },
+          "windows": [
+            [
+              "401885139",
+              "401885123",
+              "401885107",
+              "401885084",
+              "401885073"
+            ],
+            [
+              "747256",
+              "747271",
+              "747286",
+              "747305",
+              "747322",
+              "401885139",
+              "401885123",
+              "401885107",
+              "401885084",
+              "401885073"
+            ],
+            [
+              "401885150",
+              "401885139",
+              "401885134",
+              "401885123",
+              "401885116",
+              "401885107",
+              "401885097",
+              "401885084",
+              "401885080",
+              "401885073",
+              "401885063",
+              "401885051",
+              "401885033"
+            ],
+            [
+              "747030",
+              "747047",
+              "747063",
+              "747087",
+              "747105",
+              "747123",
+              "747148",
+              "747159",
+              "747186",
+              "747212",
+              "747230",
+              "747236",
+              "747256",
+              "747271",
+              "747286",
+              "747305",
+              "747322"
+            ]
+          ]
+        }
+      },
+      "scoreboard_fallback": true,
+      "context_first_gap": "No replayable, timestamped two-team statement covering important absences and rotation.",
+      "rotation": "UNKNOWN",
+      "weather_measurement": "VALIDATED_HOURLY_FORECAST",
+      "weather_effect": "AWAITING_AUTHORIZED_MARKET_REVIEW"
+    },
+    "401885025": {
+      "fixture": {
+        "event_id": "401885025",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "Arminia Bielefeld",
+        "away": "Kaiserslautern",
+        "team_ids": {
+          "home": "2506",
+          "away": "130"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-10T12:58:56.160738+00:00"
+      },
+      "cutoff_utc": "2026-12-10T12:59:25.209354+00:00",
+      "official_fixture_sources": [
+        {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+          "retrieved_at": "2026-12-10T12:58:56.160738+00:00",
+          "sha256": "fbb3c12e9c6a24e49797ad9d2a9b5b97976faf1610c1f8aad5c2d1ce2a17ebae",
+          "size": 26543
+        },
+        {
+          "kind": "REVIEWED_OFFICIAL_FIXTURE_CALENDAR",
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/15",
+          "sha256": "c7750dd909a11d9ed48c6b442cfa56077415173628b1c53f5a6070003ae35c31",
+          "reviewed_at": "2026-12-10T12:59:23.915507+00:00",
+          "official_match_url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/15-spieltag/arminia-bielefeld-1-fc-kaiserslautern-2419472",
+          "official_event_id": "2419472",
+          "official_team_ids": {
+            "home": "arminia-bielefeld",
+            "away": "1-fc-kaiserslautern"
+          },
+          "espn_event_id": "401885025",
+          "espn_team_ids": {
+            "home": "2506",
+            "away": "130"
+          },
+          "kickoff_at": "2026-12-11T17:30:00+00:00"
+        }
+      ],
+      "fixture_summary": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885025",
+        "retrieved_at": "2026-12-10T12:58:57.775452+00:00",
+        "sha256": "e87e617750bf44d0cac0a2a4497d375d81177a80f5de77a39cbccd5b58fe81f1",
+        "size": 154737
+      },
+      "strength_windows": {
+        "home": {
+          "score": {
+            "2.5_UST": 0.748552036199095,
+            "KG_VAR": 0.7690497737556562,
+            "MS1": 0.39809954751131227,
+            "MS2": 0.2163348416289593
+          },
+          "windows": [
+            [
+              "401885104",
+              "401885086",
+              "401885068",
+              "401885049",
+              "401885031"
+            ],
+            [
+              "747286",
+              "747303",
+              "747328",
+              "401885141",
+              "401885122",
+              "401885104",
+              "401885086",
+              "401885068",
+              "401885049",
+              "401885031"
+            ],
+            [
+              "401885149",
+              "401885141",
+              "401885134",
+              "401885122",
+              "401885117",
+              "401885104",
+              "401885096",
+              "401885086",
+              "401885081",
+              "401885068",
+              "401885060",
+              "401885049",
+              "401885031"
+            ],
+            [
+              "747026",
+              "747042",
+              "747060",
+              "747072",
+              "747089",
+              "747107",
+              "747126",
+              "747141",
+              "747161",
+              "747188",
+              "747204",
+              "747233",
+              "747250",
+              "747269",
+              "747286",
+              "747303",
+              "747328"
+            ]
+          ]
+        },
+        "away": {
+          "score": {
+            "2.5_UST": 0.3952488687782806,
+            "KG_VAR": 0.191447963800905,
+            "MS1": 0.253710407239819,
+            "MS2": 0.52710407239819
+          },
+          "windows": [
+            [
+              "401885137",
+              "401885113",
+              "401885100",
+              "401885080",
+              "401885057"
+            ],
+            [
+              "747278",
+              "747290",
+              "747307",
+              "747325",
+              "401885154",
+              "401885137",
+              "401885113",
+              "401885100",
+              "401885080",
+              "401885057"
+            ],
+            [
+              "401885154",
+              "401885145",
+              "401885137",
+              "401885126",
+              "401885113",
+              "401885108",
+              "401885100",
+              "401885090",
+              "401885080",
+              "401885070",
+              "401885057",
+              "401885052",
+              "401885034"
+            ],
+            [
+              "747028",
+              "747048",
+              "747068",
+              "747086",
+              "747096",
+              "747118",
+              "747142",
+              "747161",
+              "747191",
+              "747211",
+              "747226",
+              "747243",
+              "747258",
+              "747278",
+              "747290",
+              "747307",
+              "747325"
+            ]
+          ]
+        }
+      },
+      "scoreboard_fallback": true,
+      "context_first_gap": "No replayable, timestamped two-team statement covering important absences and rotation.",
+      "rotation": "UNKNOWN",
+      "weather_measurement": "VALIDATED_HOURLY_FORECAST",
+      "weather_effect": "AWAITING_AUTHORIZED_MARKET_REVIEW"
+    },
+    "401885029": {
+      "fixture": {
+        "event_id": "401885029",
+        "date": "2026-12-12",
+        "league": "de.2",
+        "kickoff_at": "2026-12-12T12:00:00+00:00",
+        "home": "Hertha Berlin",
+        "away": "SV Darmstadt 98",
+        "team_ids": {
+          "home": "129",
+          "away": "3812"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261212",
+        "fixture_checked_at": "2026-12-10T12:59:25.848687+00:00"
+      },
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "official_fixture_sources": [
+        {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261212",
+          "retrieved_at": "2026-12-10T12:59:25.848687+00:00",
+          "sha256": "aa9de44cd299d4a8a51249a049277f49f51825ede8ae734f43251fff38a5e8b9",
+          "size": 50358
+        },
+        {
+          "kind": "REVIEWED_OFFICIAL_FIXTURE_CALENDAR",
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/15",
+          "sha256": "c7750dd909a11d9ed48c6b442cfa56077415173628b1c53f5a6070003ae35c31",
+          "reviewed_at": "2026-12-10T12:59:23.915507+00:00",
+          "official_match_url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/15-spieltag/hertha-bsc-sv-darmstadt-98-2419464",
+          "official_event_id": "2419464",
+          "official_team_ids": {
+            "home": "hertha-bsc",
+            "away": "sv-darmstadt-98"
+          },
+          "espn_event_id": "401885029",
+          "espn_team_ids": {
+            "home": "129",
+            "away": "3812"
+          },
+          "kickoff_at": "2026-12-12T12:00:00+00:00"
+        }
+      ],
+      "fixture_summary": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885029",
+        "retrieved_at": "2026-12-10T12:59:26.721356+00:00",
+        "sha256": "7d19c6e6adf34ced3daae9a511532436ce1f79fbdc2884a506b6693b6a3c4fc9",
+        "size": 154845
+      },
+      "strength_windows": {
+        "home": {
+          "score": {
+            "2.5_UST": 0.6832579185520362,
+            "KG_VAR": 0.6942533936651585,
+            "MS1": 0.8145248868778281,
+            "MS2": 0.09529411764705883
+          },
+          "windows": [
+            [
+              "401885144",
+              "401885125",
+              "401885098",
+              "401885081",
+              "401885064"
+            ],
+            [
+              "747236",
+              "747257",
+              "747278",
+              "747297",
+              "747314",
+              "401885144",
+              "401885125",
+              "401885098",
+              "401885081",
+              "401885064"
+            ],
+            [
+              "401885155",
+              "401885144",
+              "401885130",
+              "401885125",
+              "401885111",
+              "401885106",
+              "401885098",
+              "401885087",
+              "401885081",
+              "401885070",
+              "401885064",
+              "401885048",
+              "401885036"
+            ],
+            [
+              "747037",
+              "747056",
+              "747075",
+              "747091",
+              "747111",
+              "747119",
+              "747137",
+              "747155",
+              "747174",
+              "747185",
+              "747198",
+              "747218",
+              "747236",
+              "747257",
+              "747278",
+              "747297",
+              "747314"
+            ]
+          ]
+        },
+        "away": {
+          "score": {
+            "2.5_UST": 0.5923981900452489,
+            "KG_VAR": 0.42877828054298645,
+            "MS1": 0.7676018099547511,
+            "MS2": 0.07918552036199096
+          },
+          "windows": [
+            [
+              "401885143",
+              "401885126",
+              "401885110",
+              "401885089",
+              "401885063"
+            ],
+            [
+              "747251",
+              "747269",
+              "747293",
+              "747306",
+              "747316",
+              "401885143",
+              "401885126",
+              "401885110",
+              "401885089",
+              "401885063"
+            ],
+            [
+              "401885151",
+              "401885143",
+              "401885135",
+              "401885126",
+              "401885117",
+              "401885110",
+              "401885099",
+              "401885089",
+              "401885082",
+              "401885071",
+              "401885063",
+              "401885053",
+              "401885035"
+            ],
+            [
+              "747034",
+              "747051",
+              "747074",
+              "747092",
+              "747109",
+              "747129",
+              "747147",
+              "747172",
+              "747181",
+              "747198",
+              "747216",
+              "747238",
+              "747251",
+              "747269",
+              "747293",
+              "747306",
+              "747316"
+            ]
+          ]
+        }
+      },
+      "scoreboard_fallback": true,
+      "context_first_gap": "No replayable, timestamped two-team statement covering important absences and rotation.",
+      "rotation": "UNKNOWN",
+      "weather_measurement": "VALIDATED_HOURLY_FORECAST",
+      "weather_effect": "AWAITING_AUTHORIZED_MARKET_REVIEW"
+    },
+    "401885026": {
+      "fixture": {
+        "event_id": "401885026",
+        "date": "2026-12-12",
+        "league": "de.2",
+        "kickoff_at": "2026-12-12T12:00:00+00:00",
+        "home": "Holstein Kiel",
+        "away": "Hannover 96",
+        "team_ids": {
+          "home": "7884",
+          "away": "2428"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261212",
+        "fixture_checked_at": "2026-12-10T12:59:25.848687+00:00"
+      },
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "official_fixture_sources": [
+        {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261212",
+          "retrieved_at": "2026-12-10T12:59:25.848687+00:00",
+          "sha256": "aa9de44cd299d4a8a51249a049277f49f51825ede8ae734f43251fff38a5e8b9",
+          "size": 50358
+        },
+        {
+          "kind": "REVIEWED_OFFICIAL_FIXTURE_CALENDAR",
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/15",
+          "sha256": "c7750dd909a11d9ed48c6b442cfa56077415173628b1c53f5a6070003ae35c31",
+          "reviewed_at": "2026-12-10T12:59:23.915507+00:00",
+          "official_match_url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/15-spieltag/holstein-kiel-hannover-96-2419469",
+          "official_event_id": "2419469",
+          "official_team_ids": {
+            "home": "holstein-kiel",
+            "away": "hannover-96"
+          },
+          "espn_event_id": "401885026",
+          "espn_team_ids": {
+            "home": "7884",
+            "away": "2428"
+          },
+          "kickoff_at": "2026-12-12T12:00:00+00:00"
+        }
+      ],
+      "fixture_summary": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885026",
+        "retrieved_at": "2026-12-10T12:59:27.578779+00:00",
+        "sha256": "f4c97582f081e72b505f81c1c7aecefca142523ef623b5e1f2ec11d022e62d17",
+        "size": 154136
+      },
+      "strength_windows": {
+        "home": {
+          "score": {
+            "2.5_UST": 0.5593665158371041,
+            "KG_VAR": 0.5198642533936652,
+            "MS1": 0.23606334841628962,
+            "MS2": 0.27348416289592764
+          },
+          "windows": [
+            [
+              "401885123",
+              "401885105",
+              "401885087",
+              "401885078",
+              "401885060"
+            ],
+            [
+              "747273",
+              "747290",
+              "747309",
+              "747318",
+              "401885142",
+              "401885123",
+              "401885105",
+              "401885087",
+              "401885078",
+              "401885060"
+            ],
+            [
+              "401885151",
+              "401885142",
+              "401885131",
+              "401885123",
+              "401885118",
+              "401885105",
+              "401885094",
+              "401885087",
+              "401885078",
+              "401885067",
+              "401885060",
+              "401885056",
+              "401885032"
+            ],
+            [
+              "747038",
+              "747057",
+              "747076",
+              "747092",
+              "747110",
+              "747130",
+              "747149",
+              "747173",
+              "747182",
+              "747197",
+              "747219",
+              "747237",
+              "747256",
+              "747273",
+              "747290",
+              "747309",
+              "747318"
+            ]
+          ]
+        },
+        "away": {
+          "score": {
+            "2.5_UST": 0.6290497737556561,
+            "KG_VAR": 0.5490497737556561,
+            "MS1": 0.44868778280542987,
+            "MS2": 0.2844796380090498
+          },
+          "windows": [
+            [
+              "401885135",
+              "401885116",
+              "401885095",
+              "401885076",
+              "401885065"
+            ],
+            [
+              "747253",
+              "747283",
+              "747298",
+              "747315",
+              "401885147",
+              "401885135",
+              "401885116",
+              "401885095",
+              "401885076",
+              "401885065"
+            ],
+            [
+              "401885147",
+              "401885146",
+              "401885135",
+              "401885127",
+              "401885116",
+              "401885109",
+              "401885095",
+              "401885091",
+              "401885076",
+              "401885072",
+              "401885065",
+              "401885054",
+              "401885036"
+            ],
+            [
+              "747036",
+              "747057",
+              "747077",
+              "747094",
+              "747108",
+              "747115",
+              "747135",
+              "747153",
+              "747169",
+              "747180",
+              "747203",
+              "747218",
+              "747233",
+              "747253",
+              "747283",
+              "747298",
+              "747315"
+            ]
+          ]
+        }
+      },
+      "scoreboard_fallback": true,
+      "context_first_gap": "Kiel reports Hannover's Pichler injury. Hannover press briefing gives no confirmed roster/rotation. Kiel's own availability and both rotation findings remain open.",
+      "rotation": "UNKNOWN",
+      "weather_measurement": "VALIDATED_HOURLY_FORECAST",
+      "weather_effect": "AWAITING_AUTHORIZED_MARKET_REVIEW"
+    },
+    "401885023": {
+      "fixture": {
+        "event_id": "401885023",
+        "date": "2026-12-12",
+        "league": "de.2",
+        "kickoff_at": "2026-12-12T12:00:00+00:00",
+        "home": "TSV Eintracht Braunschweig",
+        "away": "Karlsruher SC",
+        "team_ids": {
+          "home": "3067",
+          "away": "4471"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261212",
+        "fixture_checked_at": "2026-12-10T12:59:25.848687+00:00"
+      },
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "official_fixture_sources": [
+        {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261212",
+          "retrieved_at": "2026-12-10T12:59:25.848687+00:00",
+          "sha256": "aa9de44cd299d4a8a51249a049277f49f51825ede8ae734f43251fff38a5e8b9",
+          "size": 50358
+        },
+        {
+          "kind": "REVIEWED_OFFICIAL_FIXTURE_CALENDAR",
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/15",
+          "sha256": "c7750dd909a11d9ed48c6b442cfa56077415173628b1c53f5a6070003ae35c31",
+          "reviewed_at": "2026-12-10T12:59:23.915507+00:00",
+          "official_match_url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/15-spieltag/eintracht-braunschweig-karlsruher-sc-2419474",
+          "official_event_id": "2419474",
+          "official_team_ids": {
+            "home": "eintracht-braunschweig",
+            "away": "karlsruher-sc"
+          },
+          "espn_event_id": "401885023",
+          "espn_team_ids": {
+            "home": "3067",
+            "away": "4471"
+          },
+          "kickoff_at": "2026-12-12T12:00:00+00:00"
+        }
+      ],
+      "fixture_summary": {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885023",
+        "retrieved_at": "2026-12-10T12:59:28.167372+00:00",
+        "sha256": "a855b93b3c874766a56a20d69b87c68a93f49cc62d223815e3fc5ffea01d3ee9",
+        "size": 154178
+      },
+      "strength_windows": {
+        "home": {
+          "score": {
+            "2.5_UST": 0.3952488687782806,
+            "KG_VAR": 0.46701357466063353,
+            "MS1": 0.3768325791855204,
+            "MS2": 0.2829864253393665
+          },
+          "windows": [
+            [
+              "401885130",
+              "401885112",
+              "401885094",
+              "401885076",
+              "401885058"
+            ],
+            [
+              "747249",
+              "747271",
+              "747287",
+              "747320",
+              "401885140",
+              "401885130",
+              "401885112",
+              "401885094",
+              "401885076",
+              "401885058"
+            ],
+            [
+              "401885148",
+              "401885140",
+              "401885130",
+              "401885120",
+              "401885112",
+              "401885108",
+              "401885094",
+              "401885085",
+              "401885076",
+              "401885068",
+              "401885058",
+              "401885051",
+              "401885035"
+            ],
+            [
+              "747035",
+              "747054",
+              "747073",
+              "747088",
+              "747108",
+              "747131",
+              "747142",
+              "747157",
+              "747168",
+              "747178",
+              "747201",
+              "747216",
+              "747234",
+              "747249",
+              "747271",
+              "747287",
+              "747320"
+            ]
+          ]
+        },
+        "away": {
+          "score": {
+            "2.5_UST": 0.6436651583710408,
+            "KG_VAR": 0.5234841628959276,
+            "MS1": 0.580633484162896,
+            "MS2": 0.09380090497737557
+          },
+          "windows": [
+            [
+              "401885145",
+              "401885127",
+              "401885101",
+              "401885077",
+              "401885062"
+            ],
+            [
+              "747232",
+              "747252",
+              "747275",
+              "747292",
+              "747317",
+              "401885145",
+              "401885127",
+              "401885101",
+              "401885077",
+              "401885062"
+            ],
+            [
+              "401885149",
+              "401885145",
+              "401885132",
+              "401885127",
+              "401885114",
+              "401885107",
+              "401885101",
+              "401885089",
+              "401885077",
+              "401885069",
+              "401885062",
+              "401885050",
+              "401885032"
+            ],
+            [
+              "747037",
+              "747055",
+              "747076",
+              "747093",
+              "747112",
+              "747126",
+              "747145",
+              "747152",
+              "747170",
+              "747183",
+              "747201",
+              "747215",
+              "747232",
+              "747252",
+              "747275",
+              "747292",
+              "747317"
+            ]
+          ]
+        }
+      },
+      "scoreboard_fallback": true,
+      "context_first_gap": "No replayable, timestamped two-team statement covering important absences and rotation.",
+      "rotation": "UNKNOWN",
+      "weather_measurement": "VALIDATED_HOURLY_FORECAST",
+      "weather_effect": "AWAITING_AUTHORIZED_MARKET_REVIEW"
+    }
+  },
+  "records": [
+    {
+      "fixture_id": "401885024",
+      "match": "1. FC Magdeburg – 1. FC Nürnberg",
+      "market": "2.5_UST",
+      "cutoff_utc": "2026-12-10T12:59:25.209354+00:00",
+      "kickoff_utc": "2026-12-11T17:30:00+00:00",
+      "candidate_team_strength_score": 0.6334615384615385,
+      "same_cutoff_league_reference": 0.6830518121040042,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885024",
+        "scoring_inputs": "strength-inputs.json#/401885024",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885024",
+      "match": "1. FC Magdeburg – 1. FC Nürnberg",
+      "market": "KG_VAR",
+      "cutoff_utc": "2026-12-10T12:59:25.209354+00:00",
+      "kickoff_utc": "2026-12-11T17:30:00+00:00",
+      "candidate_team_strength_score": 0.6169004524886879,
+      "same_cutoff_league_reference": 0.6680710672413178,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885024",
+        "scoring_inputs": "strength-inputs.json#/401885024",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885024",
+      "match": "1. FC Magdeburg – 1. FC Nürnberg",
+      "market": "MS1",
+      "cutoff_utc": "2026-12-10T12:59:25.209354+00:00",
+      "kickoff_utc": "2026-12-11T17:30:00+00:00",
+      "candidate_team_strength_score": 0.4428506787330317,
+      "same_cutoff_league_reference": 0.522779973599175,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885024",
+        "scoring_inputs": "strength-inputs.json#/401885024",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885024",
+      "match": "1. FC Magdeburg – 1. FC Nürnberg",
+      "market": "MS2",
+      "cutoff_utc": "2026-12-10T12:59:25.209354+00:00",
+      "kickoff_utc": "2026-12-11T17:30:00+00:00",
+      "candidate_team_strength_score": 0.325158371040724,
+      "same_cutoff_league_reference": 0.26575781992484054,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885024",
+        "scoring_inputs": "strength-inputs.json#/401885024",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885025",
+      "match": "Arminia Bielefeld – Kaiserslautern",
+      "market": "2.5_UST",
+      "cutoff_utc": "2026-12-10T12:59:25.209354+00:00",
+      "kickoff_utc": "2026-12-11T17:30:00+00:00",
+      "candidate_team_strength_score": 0.5719004524886878,
+      "same_cutoff_league_reference": 0.4168415349313629,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885025",
+        "scoring_inputs": "strength-inputs.json#/401885025",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885025",
+      "match": "Arminia Bielefeld – Kaiserslautern",
+      "market": "KG_VAR",
+      "cutoff_utc": "2026-12-10T12:59:25.209354+00:00",
+      "kickoff_utc": "2026-12-11T17:30:00+00:00",
+      "candidate_team_strength_score": 0.4802488687782806,
+      "same_cutoff_league_reference": 0.470140963271575,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885025",
+        "scoring_inputs": "strength-inputs.json#/401885025",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885025",
+      "match": "Arminia Bielefeld – Kaiserslautern",
+      "market": "MS1",
+      "cutoff_utc": "2026-12-10T12:59:25.209354+00:00",
+      "kickoff_utc": "2026-12-11T17:30:00+00:00",
+      "candidate_team_strength_score": 0.3259049773755657,
+      "same_cutoff_league_reference": 0.436967613492686,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885025",
+        "scoring_inputs": "strength-inputs.json#/401885025",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885025",
+      "match": "Arminia Bielefeld – Kaiserslautern",
+      "market": "MS2",
+      "cutoff_utc": "2026-12-10T12:59:25.209354+00:00",
+      "kickoff_utc": "2026-12-11T17:30:00+00:00",
+      "candidate_team_strength_score": 0.3717194570135747,
+      "same_cutoff_league_reference": 0.28704592922535677,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885025",
+        "scoring_inputs": "strength-inputs.json#/401885025",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885029",
+      "match": "Hertha Berlin – SV Darmstadt 98",
+      "market": "2.5_UST",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.6378280542986425,
+      "same_cutoff_league_reference": 0.5640501763313424,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885029",
+        "scoring_inputs": "strength-inputs.json#/401885029",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885029",
+      "match": "Hertha Berlin – SV Darmstadt 98",
+      "market": "KG_VAR",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.5615158371040725,
+      "same_cutoff_league_reference": 0.47193831702469186,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885029",
+        "scoring_inputs": "strength-inputs.json#/401885029",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885029",
+      "match": "Hertha Berlin – SV Darmstadt 98",
+      "market": "MS1",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.7910633484162897,
+      "same_cutoff_league_reference": 0.7003985389669116,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885029",
+        "scoring_inputs": "strength-inputs.json#/401885029",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885029",
+      "match": "Hertha Berlin – SV Darmstadt 98",
+      "market": "MS2",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.0872398190045249,
+      "same_cutoff_league_reference": 0.11600028999115458,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885029",
+        "scoring_inputs": "strength-inputs.json#/401885029",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885026",
+      "match": "Holstein Kiel – Hannover 96",
+      "market": "2.5_UST",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.5942081447963801,
+      "same_cutoff_league_reference": 0.4847011053483117,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885026",
+        "scoring_inputs": "strength-inputs.json#/401885026",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885026",
+      "match": "Holstein Kiel – Hannover 96",
+      "market": "KG_VAR",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.5344570135746607,
+      "same_cutoff_league_reference": 0.5222066270818825,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885026",
+        "scoring_inputs": "strength-inputs.json#/401885026",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885026",
+      "match": "Holstein Kiel – Hannover 96",
+      "market": "MS1",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.34237556561085974,
+      "same_cutoff_league_reference": 0.45793513459285123,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885026",
+        "scoring_inputs": "strength-inputs.json#/401885026",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885026",
+      "match": "Holstein Kiel – Hannover 96",
+      "market": "MS2",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.2789819004524887,
+      "same_cutoff_league_reference": 0.28430837405805265,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885026",
+        "scoring_inputs": "strength-inputs.json#/401885026",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885023",
+      "match": "TSV Eintracht Braunschweig – Karlsruher SC",
+      "market": "2.5_UST",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.5194570135746607,
+      "same_cutoff_league_reference": 0.5921154776348141,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885023",
+        "scoring_inputs": "strength-inputs.json#/401885023",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885023",
+      "match": "TSV Eintracht Braunschweig – Karlsruher SC",
+      "market": "KG_VAR",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.49524886877828056,
+      "same_cutoff_league_reference": 0.5905035779815581,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885023",
+        "scoring_inputs": "strength-inputs.json#/401885023",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885023",
+      "match": "TSV Eintracht Braunschweig – Karlsruher SC",
+      "market": "MS1",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.47873303167420816,
+      "same_cutoff_league_reference": 0.5317737490114914,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885023",
+        "scoring_inputs": "strength-inputs.json#/401885023",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    },
+    {
+      "fixture_id": "401885023",
+      "match": "TSV Eintracht Braunschweig – Karlsruher SC",
+      "market": "MS2",
+      "cutoff_utc": "2026-12-10T13:04:40.679758+00:00",
+      "kickoff_utc": "2026-12-12T12:00:00+00:00",
+      "candidate_team_strength_score": 0.18839366515837105,
+      "same_cutoff_league_reference": 0.24259792445609013,
+      "status": "AWAITING_AUTHORIZED_COMPONENT_REVIEW",
+      "missing_scope": [
+        "approved market scoring method",
+        "accepted_at",
+        "verified component score",
+        "approved component source",
+        "evidence timestamp"
+      ],
+      "sources": {
+        "fixture_evidence": "#fixtures/401885023",
+        "scoring_inputs": "strength-inputs.json#/401885023",
+        "source_archives": [
+          "ed1cc606 daily evidence and source cache",
+          "2b553670 exact-cutoff offline replay"
+        ]
+      }
+    }
+  ],
+  "verified_weather_fixtures": 5,
+  "accepted_markets": {
+    "team_strength": 0,
+    "match_conditions": 0,
+    "external_factors": 0
+  },
+  "prematch_weighted_production_seals": 0,
+  "club_context_findings": [
+    {
+      "fixture": "401885026",
+      "document": "kiel-new-0.html",
+      "published_at_utc": "2026-12-10T13:00:00+00:00",
+      "finding": "Kiel opponent preview says Hannover forward Benedikt Pichler has been sidelined with a calf injury.",
+      "scope": "PARTIAL_OPPONENT_AVAILABILITY_EVIDENCE",
+      "source": {
+        "url": "https://www.holstein-kiel.de/news-profis/ein-knipser-im-tor-ein-ehemaliger-an-der-seitenlinie-hannover-96-im-gegnercheck/",
+        "response": "200 https://www.holstein-kiel.de/news-profis/ein-knipser-im-tor-ein-ehemaliger-an-der-seitenlinie-hannover-96-im-gegnercheck/",
+        "retrieved_at": "2026-12-10T13:17:25.171761+00:00",
+        "sha256": "6d58edea295c1b67caf7691b46cfaf95144fcb449e6c3bf952d719f58d97aa98"
+      }
+    },
+    {
+      "fixture": "401885026",
+      "document": "hannover-new-0.html",
+      "published_date": "2026-12-10",
+      "finding": "Pre-match press briefing and official 11:00 live designation. No confirmed rotation or complete absence report in the archived text.",
+      "scope": "NO_COMPLETE_CONTEXT_REVIEW",
+      "source": {
+        "url": "https://www.hannover96.de/newscenter/news/details/37836-ab-11-uhr-live-die-pressekonferenz-vor-unserem-auswaertsspiel-bei-holstein-kiel.html",
+        "response": "200 https://www.hannover96.de/newscenter/news/details/37836-ab-11-uhr-live-die-pressekonferenz-vor-unserem-auswaertsspiel-bei-holstein-kiel.html",
+        "retrieved_at": "2026-12-10T13:17:25.766736+00:00",
+        "sha256": "d5d70290a5e867453050764190c7c34899eff07245f828a5fa680c07f2da185d"
+      }
+    },
+    {
+      "fixture": "401885026",
+      "document": "hannover-new-1.html",
+      "published_date": "2026-12-09",
+      "scope": "OUTSIDE_48H_FOR_CONTEXT_ACCEPTANCE",
+      "source": {
+        "url": "https://www.hannover96.de/newscenter/news/details/new6b197e7927e34179051598-thordarson-vor-dem-kiel-spiel-unsere-comebacks-zeigen-charakter-und-mentalitaet.html",
+        "response": "200 https://www.hannover96.de/newscenter/news/details/new6b197e7927e34179051598-thordarson-vor-dem-kiel-spiel-unsere-comebacks-zeigen-charakter-und-mentalitaet.html",
+        "retrieved_at": "2026-12-10T13:17:26.198164+00:00",
+        "sha256": "8c4327c658dd371f06d908dcdb1e929087a0aee45ac9e0a75ffa242d344fb641"
+      }
+    }
+  ],
+  "strength_provenance_counts": {
+    "fixture_event_links": 295,
+    "dfb_espn_links": 286,
+    "verified_official_settlement_links": 9
+  }
+}
