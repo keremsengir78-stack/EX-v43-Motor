@@ -82,7 +82,7 @@ class CupFormCrosscheckTests(unittest.TestCase):
 
             accepted, _ = review()
             self.assertEqual({"900"}, accepted.keys())
-            use = [{"fixture": {"event_id": name, "league": "UCL", "team_ids": target["teams"]},
+            use = [{"fixture": {"event_id": name, "league": "UCL", "team_ids": manifest["reports"]["UCL"]["records"][0]["teams"]},
                     "domestic_diagnostics": {"home": {"form_sample_event_ids": {
                         "venue_last5": ["900"], "venue_last10": ["900"]}}}}
                    for name in ("target-1", "target-2")]
