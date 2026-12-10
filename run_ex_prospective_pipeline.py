@@ -483,7 +483,7 @@ def archived_belgian_links(manifest, cache, cutoff):
     return belgian_links(raw, stamp)
 
 
-def read_tracked_fixtures(packs, forecast_ids):
+def read_tracked_fixtures(packs, forecast_ids, *, leagues=None, conflicts=None):
     """Track matches from sealed pregame boards even if summaries failed."""
     tracked = {}
     for receipt in sorted(packs.glob("*/receipt.json")):
@@ -497,6 +497,8 @@ def read_tracked_fixtures(packs, forecast_ids):
         day = dt.date.fromisoformat(manifest["day"])
         belgian = archived_belgian_links(manifest, cache, sealed)
         for league, report in manifest["reports"].items():
+            if leagues and league not in leagues:
+                continue
             competition = ESPN_LEAGUES[league]
             url = f"{ESPN}/{competition}/scoreboard?dates={day:%Y%m%d}"
             raw, captured = cache._load(report["board"], url)
@@ -504,7 +506,7 @@ def read_tracked_fixtures(packs, forecast_ids):
                        prematch_fixtures(raw, captured, day, competition, dt.timedelta(hours=48))}
             for record in json.loads(raw)["events"]:
                 event = record["id"]
-                if event in forecast_ids or event not in pregame:
+                if event in forecast_ids or event not in pregame or (conflicts is not None and event in conflicts):
                     continue
                 kickoff, sides = pregame[event]
                 if not captured <= sealed < kickoff:
@@ -522,7 +524,13 @@ def read_tracked_fixtures(packs, forecast_ids):
                     row["official_match_url"] = belgian_match_hint(belgian, kickoff, row["names"])
                 old = tracked.get(event)
                 if old and any(row[field] != old[field] for field in ("kickoff", "league", "teams", "season")):
-                    raise ValueError("Tracked fixture identity changed across archived packs")
+                    if conflicts is None:
+                        raise ValueError("Tracked fixture identity changed across archived packs")
+                    conflicts[event] = {"event_id": event, "reason": "ARCHIVED_FIXTURE_IDENTITY_CONFLICT",
+                                        "observations": [{k: item[k] for k in ("league", "teams", "kickoff", "season", "sealed_at")}
+                                                         for item in (old, row)]}
+                    tracked.pop(event)
+                    continue
                 tracked.setdefault(event, row)
     return list(tracked.values())
 
@@ -1040,13 +1048,18 @@ def main():
             packs = [read_forecast_pack(receipt) for receipt in sorted(args.packs.glob("*/receipt.json"))]
             if not packs:
                 raise ValueError("No forecast artifact receipts")
+            if args.league:
+                packs = [(at, [row for row in rows if row["league"] in args.league])
+                         for at, rows in packs]
             forecasts, sealed = combine_forecasts(packs), None
         else:
             if not args.forecast_ledger or not args.sealed_at:
                 parser.error("Settlement mode requires a forecast ledger and artifact creation time")
             raw = args.forecast_ledger.read_bytes()
             forecasts, sealed = (read_rows(raw) if raw.strip() else []), utc(args.sealed_at)
-        tracked = read_tracked_fixtures(args.packs, {r["event_id"] for r in forecasts}) if args.packs else []
+        tracking_conflicts = {}
+        tracked = read_tracked_fixtures(args.packs, {r["event_id"] for r in forecasts},
+                                       leagues=args.league, conflicts=tracking_conflicts) if args.packs else []
         if args.league:
             forecasts = [row for row in forecasts if row["league"] in args.league]
             tracked = [row for row in tracked if row["league"] in args.league]
@@ -1112,7 +1125,8 @@ def main():
                   "new_primary_requests": result_archive.requests,
                   "fixture_result_tracking": {"verified": len(verified_tracking),
                                               "provisional": len(provisional_tracking),
-                                              "pending": pending_tracking + quarantined_tracked},
+                                              "pending": pending_tracking + quarantined_tracked + list(tracking_conflicts.values()),
+                                              "fixture_identity_conflicts": len(tracking_conflicts)},
                   "eligible_evaluation_rows": len(cohort),
                   "components": component_audit(rows),
                   "evaluation": evaluate(model, cohort, design, evaluation_at=current) if cohort else {"status": "NO_ELIGIBLE_HOLDOUT"}}

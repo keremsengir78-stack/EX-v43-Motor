@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **🔵 24. madde, sonuç komutunda arşiv kimliği çelişkisi.** Lig kapsamı arşiv okumadan uygulanır. Çelişkili takip olayı dışarıda tutulur ve kalan maçlar işlenir. Gerçek 9 Aralık pilot paketi normal komuttan geçti ve iki maç bekliyor olarak gösterildi. 1009 test geçti. Cuma otomasyonunun ilk çıktısı ayrı doğrulanacak. [Mühürlü tekrar](../records/batch-analysis/ex-settlement-identity-repair-20261210)
+
 - **Cuma planı ve üç aylık arşiv, 10 Aralık.** Mevcut haftalık görev Cuma yaklaşık 08.00 TRT ve günlük 2. Bundesliga EX-G görevi 20.30 TRT. 10 Eylül–9 Aralık arşivinde 89 benzersiz günlük dosya, 262 maç ve 25 resmî sonuç eşleşmesi. Uygun üretim skoru ve yeni eğitim örneği 0. İlk Cuma tetik kaydı bekleniyor. [Mühürlü denetim](../records/batch-analysis/ex-production-training-3months-20261210)
 
 - **Çoklu fiyat alımı.** Açık pazarlar mevcut kaynaklardan sonra The Odds API üzerinden denenir. 10 Aralık dört aday maçın canlı tekrarında hedef dört eksik fiyat mevcut kaynaklardan doğrulanmadı. Yeni sağlayıcı için EX_ODDS_API_KEY ortam sırrı gerekiyor. [Alım sözleşmesi](EX_PRICE_FEEDS.md)
