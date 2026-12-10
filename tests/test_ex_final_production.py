@@ -90,6 +90,17 @@ class ProductionFinalTests(unittest.TestCase):
         with patch.dict("ex_decision._APPROVED_CALIBRATORS", {}, clear=True):
             daily = run(quotes=[], component_review={**params["component_review"],
                                                      "markets": dict.fromkeys(MARKETS, calibration_parts)})
+        partial = run(quotes=[], component_review={**params["component_review"],
+                      "markets": {"MS1": {"team_strength": calibration_parts["team_strength"]}}})
+        review = partial["production_evidence_status"]["component_admission"]["MS1"]
+        self.assertEqual("ACCEPTED", review["team_strength"]["status"])
+        self.assertEqual(.4, review["team_strength"]["accepted_weighted_contribution"])
+        self.assertEqual("EVIDENCE_REJECTED", review["match_conditions"]["status"])
+        self.assertEqual(["match_conditions:missing"], review["match_conditions"]["issues"])
+        self.assertIsNone(partial["markets"]["markets"]["MS1"]["weighted_score"])
+        self.assertEqual("BLOCKED", partial["production_scores"]["MS1"]["status"])
+        self.assertFalse(partial["ex_final_allowed"])
+
         for market in MARKETS:
             score = daily["markets"]["markets"][market]
             self.assertEqual(.66, score["weighted_score"])

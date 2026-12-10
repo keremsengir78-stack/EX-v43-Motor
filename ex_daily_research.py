@@ -11,7 +11,7 @@ from ex_auto_control import auto_control
 from ex_cross_verify import norm
 from ex_club_form_research import club_form_research
 from ex_calibrator_registry import MODEL_VERSION
-from ex_decision import MARKETS, assess_market_value, assess_markets
+from ex_decision import MARKETS, WEIGHTS, assess_market_value, assess_markets
 from ex_research_components import score_components, weather_vector
 from ex_fixture_odds import check_fixture, check_odds
 from ex_history_archive import utc
@@ -265,6 +265,33 @@ def fixture_acceptance(review, fixture, as_of):
     return None
 
 
+def component_admission(decisions, certified, research):
+    """Expose individually valid components without waiving full-market admission."""
+    admission = {}
+    for market in MARKETS:
+        decision = decisions[market] if market in certified else {}
+        contributions = decision.get("contributions", {})
+        admission[market] = {}
+        for component in WEIGHTS:
+            research_score = research[market]["components"][component]["score"]
+            if component in contributions:
+                status = "ACCEPTED"
+            elif decision:
+                status = "EVIDENCE_REJECTED"
+            elif research_score is not None:
+                status = "AWAITING_COMPONENT_REVIEW"
+            else:
+                status = "NO_SCORE_OR_COMPONENT_REVIEW"
+            admission[market][component] = {
+                "status": status,
+                "research_score": research_score,
+                "accepted_weighted_contribution": contributions.get(component),
+                "issues": [issue for issue in decision.get("issues", [])
+                           if issue.startswith(component + ":")],
+            }
+    return admission
+
+
 def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, by_team=None, observations=None, quotes=(), board_evidence=None, component_model=None,
                    strength=None, workload=None, weather=None, cup_evidence=None, ingestion_review=None, context_review=None, component_review=None, verified_results=None, calendar_intake=None, archived_research_only=False, form_pilot=None, de2_form_results=None):
     """Join the two models for display while leaving their evaluation cohorts separate."""
@@ -440,6 +467,7 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
             "club_form_research": club_form_research(fixture, as_of) if not values else None,
             "production_replay": production_replay,
             "production_evidence_status": {
+                "component_admission": component_admission(decisions["markets"], certified, components),
                 "components": {market: {
                     "status": decisions["markets"][market]["status"] if market in certified else "AWAITING_REVIEW",
                     "issues": decisions["markets"][market]["issues"] if market in certified else [],
