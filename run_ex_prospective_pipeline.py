@@ -11,10 +11,11 @@ from urllib.parse import urlsplit
 
 from ex_price_feeds import capture_price_feeds, fixture_quotes, load_price_feeds
 from ex_evidence_store import artifact_base_name
-from ex_cup_form_crosscheck import collect_crosschecked
+from ex_cup_form_crosscheck import collect_crosschecked, review_cup_pairs
 from ex_cup_team_history import collect_cup_history, reviewed_schedule_plan
 from ex_daily_official import BELGIUM_CALENDAR, belgian_links, belgian_match_hint, league_reviews, UEFA_NEW_CUPS, UEFA_BRIEFINGS, cup_fixture_index, cup_briefing_index
-from ex_batch_evidence import batch_source_loader, form_evidence_batch, prior_form_reviews
+from ex_batch_evidence import (APPROVED_FORM_LINEAGES, APPROVED_FORM_OBSERVATIONS, batch_source_loader,
+                               form_evidence_batch, prior_form_reviews)
 from ex_context_evidence import APPROVED_CONTEXT_REVIEWS, reviewed_context
 from ex_daily_research import daily_analysis, domestic_snapshot
 from ex_decision import MARKETS, WEIGHTS, weighted_evidence
@@ -848,21 +849,15 @@ def main():
                                            verified_results=verified_results,
                                            reviewed_source_loader=load_reviewed_source, calendar_intake=calendar_intake, form_pilot=form_pilot,
                                            de2_form_results=de2_form_results, price_feeds=price_feeds)
-        if args.component_research:
-            performance = experiment([r for r in facts if r["captured_at"] < cutoff])
-            atomic_write(args.output_dir / "performance-v1-audit.json",
-                         (json.dumps(performance, indent=2) + "\n").encode())
-            attach_daily(daily, facts, cutoff, performance)
-        elif args.frozen_v1_research:
-            from ex_performance_v1 import attach_daily
-            from research.performance_v1_approval import SETTINGS
-
-            attach_daily(daily, facts, cutoff, {"settings": SETTINGS})
+        admitted = {}
+        previous_form_reviews = prior_form_reviews(args.prior_form_reviews)
         cup_form_report = []
-        if args.export_v1_research_inputs:
+        if args.export_v1_research_inputs or args.cup_form_package:
             gaps = {side["team_id"] for row in daily if row["fixture"]["league"] in UEFA_CUPS
                     for side in row["domestic_diagnostics"].values()
-                    if side.get("reason") or side.get("missing_samples")}
+                    if side.get("reason") or side.get("missing_samples") or any(
+                        set(events) - set(side.get("independent_results", {}).get(window, {}).get("confirmed_event_ids", []))
+                        for window, events in side.get("form_sample_event_ids", {}).items())}
             extra, cup_form_report = collect_crosschecked(args.cup_form_package, manifest, cutoff, gaps)
             research_facts = {row["event_id"]: row for row in facts}
             research_conflicts = set(history_conflicts)
@@ -874,7 +869,23 @@ def main():
                     research_conflicts.add(key)
                 elif not old or old["score"] is None:
                     research_facts[key] = row
+            admitted, lineage_status = review_cup_pairs(args.cup_form_package,
+                [row for row in extra if row["event_id"] not in research_conflicts],
+                cutoff, cup_form_report, APPROVED_FORM_LINEAGES, APPROVED_FORM_OBSERVATIONS, previous_form_reviews)
+            if admitted:
+                for key, entry in admitted.items():
+                    verified_results.setdefault(key, entry)
+                accepted_facts = {row["event_id"]: row for row in facts}
+                for event in admitted:
+                    accepted_facts[event] = {**research_facts[event], "reviewed_cup_form": True}
+                facts = list(accepted_facts.values())
+                daily.clear()
+                forecasts, skipped = forecast_rows(manifest, archive, facts, cutoff, daily=daily, domestic=domestic,
+                    component_model=model, weather=weather, cup_sources=cup_sources, verified_results=verified_results,
+                    reviewed_source_loader=load_reviewed_source, calendar_intake=calendar_intake, form_pilot=form_pilot,
+                    de2_form_results=de2_form_results, price_feeds=price_feeds)
             atomic_write(args.output_dir / "cup-form-crosscheck.json", (json.dumps({
+                "independent_events": len(admitted), "lineage_status": lineage_status,
                 "gap_teams": sorted(gaps), "sources": cup_form_report,
                 "new_research_events": sum(row.get("crosscheck_sha256") is not None
                                            for key, row in research_facts.items() if key not in research_conflicts),
@@ -887,6 +898,16 @@ def main():
                 and row["score"] is not None and row["finished"]
                 and row["finished"] < cutoff and row["captured_at"] < cutoff
             ]))
+        if args.component_research:
+            performance = experiment([r for r in facts if r["captured_at"] < cutoff])
+            atomic_write(args.output_dir / "performance-v1-audit.json",
+                         (json.dumps(performance, indent=2) + "\n").encode())
+            attach_daily(daily, facts, cutoff, performance)
+        elif args.frozen_v1_research:
+            from ex_performance_v1 import attach_daily
+            from research.performance_v1_approval import SETTINGS
+
+            attach_daily(daily, facts, cutoff, {"settings": SETTINGS})
         publication_check = archive.clock()
         elapsed = {row["fixture"]["event_id"] for row in daily
                    if publication_check >= utc(row["fixture"]["kickoff_at"])}
@@ -895,8 +916,8 @@ def main():
             daily = [row for row in daily if row["fixture"]["event_id"] not in elapsed]
             forecasts = [row for row in forecasts if row["event_id"] not in elapsed]
         evidence_batch = form_evidence_batch(daily, facts, cutoff, load_reviewed_source,
-                                             previous_reviews=prior_form_reviews(args.prior_form_reviews),
-                                             de2_form_results=de2_form_results)
+                                             previous_reviews=previous_form_reviews,
+                                             de2_form_results=de2_form_results, cup_form_results=admitted)
         if de2_form_collection is not None:
             evidence_batch["de2_form_collection"] = de2_form_collection
         evidence_batch["reviewed_source_failures"] = list(load_reviewed_source.failures.values())

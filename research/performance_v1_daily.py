@@ -62,6 +62,7 @@ def main(argv=None):
     parser.add_argument("--use-capture", type=Path, action="append", default=[])
     parser.add_argument("--domestic-packs", type=Path)
     parser.add_argument("--cup-form-package", type=Path)
+    parser.add_argument("--prior-form-reviews", type=Path)
     parser.add_argument("--weekly-scoreboards", type=Path)
     parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--auto-official", action="store_true")
@@ -107,6 +108,8 @@ def main(argv=None):
                str(args.settlements), "--export-v1-research-inputs"]
         if args.domestic_packs:
             cmd.extend(["--domestic-packs",str(args.domestic_packs)])
+        if args.prior_form_reviews:
+            cmd.extend(["--prior-form-reviews", str(args.prior_form_reviews)])
         if args.cup_form_package:
             cmd.extend(["--cup-form-package", str(args.cup_form_package)])
         if args.weekly_scoreboards:

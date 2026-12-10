@@ -103,3 +103,53 @@ def collect_crosschecked(root, manifest, cutoff, gaps):
         facts.extend(rows)
         report.append({**item, "matches": len(rows), "scope": "RESEARCH_ONLY"})
     return facts, report
+
+
+def review_cup_pairs(root, facts, cutoff, sources, lineages, observations, previous_reviews=None):
+    """Replay both package bytes through the same trusted raw-lineage validator."""
+    from ex_batch_evidence import form_review_key
+    from ex_source_agreement import FIELDS, verify_archived_score_pair
+
+    proof, statuses = {}, {}
+    previous_reviews = previous_reviews or {}
+    league_by_slug = {slug: league for league, slug in DOMESTIC_SLUGS.items()}
+    locators = {item["sha256"]: item for pair in sources for item in (pair["primary"], pair["secondary"])}
+
+    def load(source, url):
+        item = locators[source["sha256"]]
+        raw, stamp = load_source(root, item, cutoff)
+        if (url != item["url"] or source["size"] != len(raw)
+                or utc(source["retrieved_at"]) != stamp):
+            raise ValueError("Lineage review locator differs from package capture")
+        return raw, stamp
+
+    for fact in facts:
+        event = fact["event_id"]
+        if event in proof:
+            continue
+        digests = {fact["source_sha256"], fact["crosscheck_sha256"]}
+        pair = observations.get(event, ())
+        if {item["source"]["sha256"] for item in pair} != digests or not digests <= lineages.keys():
+            statuses.setdefault(event, "REVIEWED_PRODUCER_LINEAGE_MISSING")
+            continue
+        league = league_by_slug[fact["competition"]]
+        expected = dict(fixture_id=event, league=league, home_team=fact["teams"]["home"],
+                        away_team=fact["teams"]["away"], home_goals=fact["score"][0],
+                        away_goals=fact["score"][1], kickoff_at=fact["kickoff"].isoformat().replace("+00:00", "Z"))
+        key = form_review_key(expected, pair, lineages)
+        prior = next((row for row in previous_reviews.get(event, ()) if key and row["key"] == key
+                      and utc(row["checked_at"]) < cutoff and row["observations"] == list(pair)
+                      and row["review"]["status"] == "CROSS_VERIFIED_INPUT"
+                      and row["review"]["agreed_fixture"] == {field: expected[field] for field in FIELDS}), None)
+        review = prior["review"] if prior else verify_archived_score_pair(
+            pair, expected, cutoff.isoformat().replace("+00:00", "Z"), load, lineages)
+        statuses[event] = review["status"]
+        if review["status"] == "CROSS_VERIFIED_INPUT":
+            observed = max(fact["captured_at"], *(utc(row["sealed_at"]) for row in pair),
+                           *(utc(lineages[d]["reviewed_at"]) for d in digests))
+            proof[event] = (observed, dict(league=league, kickoff=fact["kickoff"].isoformat(),
+                                          teams=fact["teams"], score=list(fact["score"]),
+                                          review=review, reused=prior is not None,
+                                          receipt=prior or ({"key": key, "checked_at": cutoff.isoformat(),
+                                                            "review": review, "observations": pair} if key else None)), None)
+    return proof, statuses

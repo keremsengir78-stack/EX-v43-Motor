@@ -79,7 +79,7 @@ def form_review_key(expected, pair, lineages):
     return hashlib.sha256(data).hexdigest()
 
 
-def form_evidence_batch(daily, facts, cutoff, load_source, *, previous_reviews=None, de2_form_results=None):
+def form_evidence_batch(daily, facts, cutoff, load_source, *, previous_reviews=None, de2_form_results=None, cup_form_results=None):
     uses = {}
     context_missing = Counter()
     context_by_fixture = {}
@@ -104,7 +104,9 @@ def form_evidence_batch(daily, facts, cutoff, load_source, *, previous_reviews=N
                 ],
             }
     by_event = {r["event_id"]: r for r in facts if r["event_id"] in uses}
-    leagues = {slug: league for league, slug in ESPN_LEAGUES.items()}
+    from ex_leagues import CUP_HISTORY_SLUGS
+
+    leagues = {slug: league for league, slug in (ESPN_LEAGUES | CUP_HISTORY_SLUGS).items()}
     evidence = []
     counts = Counter(reused=0, newly_accepted=0, reexamined=0, awaiting_external=0)
     previous_reviews = previous_reviews or {}
@@ -116,6 +118,13 @@ def form_evidence_batch(daily, facts, cutoff, load_source, *, previous_reviews=N
         receipt = None
         if not league:
             issues = ["form:provider_identity_unavailable"]
+        elif event in (cup_form_results or {}):
+            _, proof, _ = cup_form_results[event]
+            review = proof["review"]
+            status, issues = review["status"], review["issues"]
+            independent_sources = review["independent_sources_confirmed"]
+            receipt = proof["receipt"]
+            counts["reused" if proof["reused"] else "newly_accepted"] += 1
         elif event not in APPROVED_FORM_OBSERVATIONS:
             issues = ["form:reviewed_independent_pair_missing"]
         else:

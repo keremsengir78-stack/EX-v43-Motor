@@ -49,6 +49,11 @@ def rolling_domestic(fixture, by_team, as_of, *, retrospective=False, archive_le
     catalog = DOMESTIC_BY_SLUG | (archive_leagues or {}) if retrospective else DOMESTIC_BY_SLUG
     if fixture["league"] in UEFA_CUPS - {"UCL"}:
         catalog = catalog | {slug: league for league, slug in CUP_HISTORY_SLUGS.items()}
+    elif fixture["league"] == "UCL":
+        supported = {slug: league for league, slug in CUP_HISTORY_SLUGS.items()}
+        catalog = catalog | {r["competition"]: supported[r["competition"]]
+                             for club in fixture["team_ids"].values() for r in by_team.get(club, ())
+                             if r.get("reviewed_cup_form") and r["competition"] in supported}
     cutoff = as_of.date()
     rows, leagues = [], []
     ambiguous = False

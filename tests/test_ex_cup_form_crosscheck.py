@@ -4,7 +4,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from ex_cup_form_crosscheck import collect_crosschecked
+from ex_cup_form_crosscheck import collect_crosschecked, review_cup_pairs
+from ex_batch_evidence import form_evidence_batch
 from ex_history_archive import utc
 
 
@@ -54,3 +55,45 @@ class CupFormCrosscheckTests(unittest.TestCase):
                 self.assertEqual([], collect([invalid])[0])
             self.assertEqual([], collect([match, match])[0])
             self.assertEqual([], collect([match], cutoff.isoformat())[0])
+
+            rows, sources = collect([match])
+            self.assertEqual(({}, {"900": "REVIEWED_PRODUCER_LINEAGE_MISSING"}),
+                             review_cup_pairs(root, rows, cutoff, sources, {}, {}))
+            expected = dict(fixture_id="900", league="sco.1", home_team="262", away_team="256",
+                            kickoff_at=time, home_goals=2, away_goals=1)
+
+            def parser(raw, _):
+                json.loads(raw)
+                return expected
+
+            observations = []
+            lineages = {}
+            for index, meta in enumerate((pair["primary"], pair["secondary"])):
+                digest = meta["sha256"]
+                observations.append({"source": {**meta, "retrieved_at": meta["observed_at"],
+                     "size": (root / "raw" / digest).stat().st_size}, "sealed_at": "2026-10-02T01:00:00Z"})
+                lineages[digest] = dict(source_url=meta["url"], review_locator="reviewed",
+                    producer_id=f"producer-{index}", upstream_ids=[f"upstream-{index}"],
+                    reviewed_at="2026-10-02T02:00:00Z", parse_score=parser)
+
+            def review(previous=None):
+                return review_cup_pairs(root, rows + rows, cutoff, sources, lineages,
+                                        {"900": observations}, previous)
+
+            accepted, _ = review()
+            self.assertEqual({"900"}, accepted.keys())
+            use = [{"fixture": {"event_id": name, "league": "UCL", "team_ids": target["teams"]},
+                    "domestic_diagnostics": {"home": {"form_sample_event_ids": {
+                        "venue_last5": ["900"], "venue_last10": ["900"]}}}}
+                   for name in ("target-1", "target-2")]
+            batch = form_evidence_batch(use, rows, cutoff, None, cup_form_results=accepted)
+            self.assertEqual(1, batch["accepted_independent_events"])
+            self.assertEqual(4, batch["form_window_uses"])
+            self.assertEqual(1, batch["incremental_review_counts"]["newly_accepted"])
+            earlier = dict(batch["events"][0]["review_receipt"], checked_at="2026-10-02T23:00:00Z")
+            reused, _ = review({"900": [earlier]})
+            batch2 = form_evidence_batch(use, rows, cutoff, None, cup_form_results=reused)
+            self.assertEqual(1, batch2["incremental_review_counts"]["reused"])
+            self.assertEqual(0, batch2["incremental_review_counts"]["newly_accepted"])
+            lineages[pair["secondary"]["sha256"]]["upstream_ids"] = ["upstream-0"]
+            self.assertEqual(({}, {"900": "BLOCKED"}), review({"900": [earlier]}))
