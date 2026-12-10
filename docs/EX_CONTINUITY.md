@@ -4,6 +4,10 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **10 Aralık UEL/UECL eksik veri kapanışı.** 36 fikstür, 14 standart teyit, 16 maçta dört araştırma pazarı. Lech–Ferencváros kısa formuyla bir yeni araştırma mührü. 20 açık maç, 103 zaman damgalı fiyat, V1 onayı ve EX FINAL 0. [Rapor](../records/batch-analysis/uel-uecl-dec10-completion-20261210)
+
+- **10 Aralık 2. Bundesliga günlük kesimi.** 9 maç, 36 BLOCKED, 9/9 fikstür teyidi, beş maç canlı pencerede. 17 geçerli canlı fiyat, sıfır yeni form paketi, üretim ve EX-G 0. Haftalık okuyucu beş canlı maçın günlük kaydını iki tekrarda okudu; gerçek yeni örnek 0. [Ortak kanıt arşivi](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/8dc35aa5/daily-operations/de2/20261210T203000)
+
 - **2. Bundesliga üretim yöntemi kapanışı, 10 Aralık 16.31 TRT.** 93 benzersiz günlük belgede bilinen beş maç haricinde 22 DE2 fikstürü ve 83 hava alanı boş maç önü kaydı. Altı resmî sonuçlu maçta ortak hava örneği 0. %50 onaya hazır, %30 maç önü kanıtı eksik, %20 doğrulama verisi eksik. Yetkili kabul, yeni mühür ve eğitim 0. [Kapanış raporu](../records/batch-analysis/de2-production-method-close-20261210)
 
 - **2. Bundesliga yöntem ve yetki kararı, 10 Aralık.** 20 pazar incelemeye hazır. Yetkili inceleme ve maç önü mühür 0. %50 ve %20 üretim yöntemi ve incelemeci ataması açık. Pichler kanıtı korundu, yeni resmî bağlam yok. [Karar dosyası](../records/batch-analysis/de2-round15-production-decision-20261210)

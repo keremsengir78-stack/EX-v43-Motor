@@ -1,0 +1,71 @@
+{
+  "model": "SHORT-FORM-POISSON-V1",
+  "protocol": {
+    "sample": 5,
+    "max_history_days": 365,
+    "max_latest_age_days": 90,
+    "candidate_sources": [
+      "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "UEFA_MAIN_COMPETITIONS_BOTH_TEAMS"
+    ],
+    "production_eligible": false,
+    "minimum_matched_test": 100,
+    "minimum_completed_trt_weeks": 8,
+    "decision": "Independent review required. Compare paired Brier, log-loss, calibration and >=70% realized coverage before proposing adoption."
+  },
+  "sealed_at": "2026-12-10T17:30:37.187343+00:00",
+  "fixtures": [
+    {
+      "scope": "UEFA_MAIN_COMPETITIONS_BOTH_TEAMS",
+      "markets": {
+        "2.5_UST": 0.5768099188731564,
+        "KG_VAR": 0.6035267480710043,
+        "MS1": 0.37849982291908724,
+        "MS2": 0.37849982291908724
+      },
+      "draw": 0.2430003541618254,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 0
+        },
+        "UEFA_MAIN_COMPETITIONS_BOTH_TEAMS": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "758050",
+          "401854536",
+          "401862853",
+          "401915576",
+          "401915546"
+        ],
+        "away": [
+          "757930",
+          "401858774",
+          "401862758",
+          "401915581",
+          "401915534"
+        ]
+      },
+      "new_source_event_ids": [
+        "401854536",
+        "401858774",
+        "401915581"
+      ],
+      "event_id": "401915486",
+      "league": "UEL",
+      "teams": {
+        "home": "2990",
+        "away": "622"
+      },
+      "kickoff_at": "2026-12-10T20:00:00+00:00",
+      "observed_at": "2026-12-10T14:25:29.420166+00:00",
+      "sealed_at": "2026-12-10T17:30:37.187343+00:00",
+      "production_allowed": false,
+      "source": "round2-research.json"
+    }
+  ]
+}
