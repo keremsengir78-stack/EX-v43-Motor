@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Sezon arşivi A/B denetimi, 10 Aralık 15.53 TRT.** 15 organizasyonda 1.529 arşiv maçı ve 74 doğrulanmış normal süre sonucu. Dört pazarın A ve B sayaçları her kapsamda 0/30. Zamanı kanıtlı tam ağırlıklı tarihsel kayıt çıkmadı. Arşiv sezonun tamamını temsil etmiyor. [Rapor, maç-pazar CSV ve SHA-256](../records/batch-analysis/ex-season-training-ab-20261210)
+
 - **10 Aralık bağımsız canlı tekrar, 09.53 TRT.** 36 maç ve 144 pazar, 14 resmî çapraz fikstür teyidi. 15 maçta dört pazar; 21 maçta form açık. Önceki V1 araştırma yüzdeleri aynı. Kısa formda dört maç ve altı ≥%70 ham sinyal. 72 takım sorgusu, kabul edilmiş iki taraflı bağlam 0, fiyat kaydı 93. PASS 2, BLOCKED 142, V1 onayı ve EX FINAL 0. [Rapor ve mühür](../records/batch-analysis/ex-dec10-fresh-20261210)
 
 - **🔵 24. madde, sonuç komutunda arşiv kimliği çelişkisi.** Lig kapsamı arşiv okumadan uygulanır. Çelişkili takip olayı dışarıda tutulur ve kalan maçlar işlenir. Gerçek 9 Aralık pilot paketi normal komuttan geçti ve iki maç bekliyor olarak gösterildi. 1009 test geçti. Cuma otomasyonunun ilk çıktısı ayrı doğrulanacak. [Mühürlü tekrar](../records/batch-analysis/ex-settlement-identity-repair-20261210)

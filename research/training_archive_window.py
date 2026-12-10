@@ -21,7 +21,7 @@ def git(*args):
     return subprocess.check_output(["git", *args])
 
 
-def audit(archive, start, end, cutoff):
+def audit(archive, start, end, cutoff, *, git_objects=None):
     verified, conflicts = {}, set()
     archive_history(archive / "result", [], cutoff, verified_outcomes=verified, conflicts=conflicts)
     admitted = [r for r in settled_production_samples(archive / "pred",
@@ -34,7 +34,9 @@ def audit(archive, start, end, cutoff):
     documents = [(str(path.relative_to(archive)), path.read_bytes()) for path in local]
     packed_artifacts = {path.parent.parent.name if path.parent.name == "forecasts" else path.parent.name
                         for path in local}
-    for line in git("rev-list", "--objects", "--all").decode().splitlines():
+    if git_objects is None:
+        git_objects = git("rev-list", "--objects", "--all").decode().splitlines()
+    for line in git_objects:
         sha, _, path = line.partition(" ")
         if path.endswith("/daily-analysis.json"):
             documents.append((f"git:{sha}:{path}", git("cat-file", "blob", sha)))
