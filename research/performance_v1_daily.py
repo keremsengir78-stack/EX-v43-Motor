@@ -276,6 +276,8 @@ def main(argv=None):
                     "names": {side: f[side] for side in ("home", "away")}},
             "fixture_status": "ESPN_IDENTITY_RECHECKED" if seal < kickoff else "ARCHIVE_ONLY_STARTED",
             "official_fixture": daily["fixture_evidence"], "live_window": daily["live_evidence_window"],
+            "team_context": daily["observed_inputs"].get("fresh_team_context"),
+            "context_acceptance": daily.get("context_acceptance"),
             "markets": {},
         }
         for market in KEYS:
@@ -438,6 +440,8 @@ def main(argv=None):
              "final-selections.csv","v1-approved-selections.csv","research-candidates.csv","playable-selections.csv",
              "short-form-challenger.json","short-form-seal.json","short-form-quality.json")
     audit = dict(funnel=funnel,completed_at=observed.isoformat(),
+                 team_context={event: {"queries": item["team_context"], "accepted": item["context_acceptance"]}
+                               for event, item in decisions.items() if item["team_context"] is not None},
                  sha256={name:hashlib.sha256((args.output/name).read_bytes()).hexdigest() for name in files})
     atomic_write(args.output/"decision-audit.json",(json.dumps(audit,indent=2)+"\n").encode())
 

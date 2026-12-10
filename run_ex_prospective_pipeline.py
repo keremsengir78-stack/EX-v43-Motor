@@ -17,6 +17,7 @@ from ex_daily_official import BELGIUM_CALENDAR, belgian_links, belgian_match_hin
 from ex_batch_evidence import (APPROVED_FORM_LINEAGES, APPROVED_FORM_OBSERVATIONS, batch_source_loader,
                                form_evidence_batch, prior_form_reviews)
 from ex_context_evidence import APPROVED_CONTEXT_REVIEWS, reviewed_context
+from ex_live_team_context import collect_live_team_context
 from ex_daily_research import daily_analysis, domestic_snapshot
 from ex_decision import MARKETS, WEIGHTS, weighted_evidence
 from ex_espn_provider import ESPN_LEAGUES
@@ -255,7 +256,9 @@ def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, com
                         "rotation": "NO_REVIEWED_EVIDENCE",
                     }
                 game_info = payload.get("gameInfo") or {}
+                live_team_context = manifest.get("team_context_discovery", {}).get(event_id)
                 observations = {**observed, "workload": side_load, "summary_source": source,
+                                "fresh_team_context": live_team_context,
                                 "provider_weather_observed": bool(game_info.get("weather")),
                                 "confirmed_lineup_required": False, "individual_international_break_required": False,
                                 "recent_schedule_issue": workload_issue}
@@ -711,6 +714,9 @@ def main():
             except (OSError, ValueError, TypeError, KeyError) as exc:
                 live["errors"].append({"league": "be.1", **source_error("official_fixture_links", BELGIUM_CALENDAR, exc)})
         live["price_feeds"] = capture_price_feeds(args.output_dir, day, live["reports"])
+        team_budget = 2 * sum(len(report["records"]) for report in live["reports"].values())
+        live["team_context_discovery"] = collect_live_team_context(
+            HistoryArchive(args.cache, team_budget, fetch=paced_download(.15)), live)
         atomic_write(args.capture, json.dumps(live).encode())
     if args.capture:
         if args.forecast_ledger or (not args.historical_facts and (not args.plan or not args.history)):
@@ -981,6 +987,7 @@ def main():
                   "weather_sources_observed": len(weather), "weather_errors": weather_errors,
                   "capture_source_errors": manifest.get("errors", []),
                   "cup_source_errors": cup_source_errors,
+                  "live_team_context_discovery": manifest.get("team_context_discovery", {}),
                   "cup_team_history_sources": team_sources, "cup_team_history_errors": team_history_errors,
                   "capture_cache_hits": manifest.get("cache_hits", 0),
                   "capture_network_requests": manifest.get("requests"),
