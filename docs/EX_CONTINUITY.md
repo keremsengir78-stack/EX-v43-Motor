@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **2. Bundesliga yöntem ve yetki kararı, 10 Aralık.** 20 pazar incelemeye hazır. Yetkili inceleme ve maç önü mühür 0. %50 ve %20 üretim yöntemi ve incelemeci ataması açık. Pichler kanıtı korundu, yeni resmî bağlam yok. [Karar dosyası](../records/batch-analysis/de2-round15-production-decision-20261210)
+
 - **2. Bundesliga 20 pazar inceleme paketi, 10 Aralık.** Mevcut güvenilir bileşen girişi boş. Beş maçın 20 skoru, aynı kesim lig referansı ve form kaynakları hazır. Kiel–Hannover için yeni kulüp belgeleri kısmi. Beş hava kaydı stadyum ve başlangıçla doğrulandı, pazar etkisi onayı 0. Üretim mührü 0. [İnceleme paketi](../records/batch-analysis/de2-round15-review-packet-20261210)
 
 - **2. Bundesliga %50 bileşen tekrarı, 10 Aralık.** Önceki mühürden beş maç ve 20 takım gücü hesabı bire bir üretildi. Pazar bazlı onay kaydı açık. On yeni takım haberinde kabul edilen bağlam yok. Beş stadyumun saatli hava adayı ölçüm denetiminden geçti, üretim incelemesi açık. %50, %30 ve %20 kabulü, üretim mührü ve eğitim örneği 0. [Rapor ve mühür](../records/batch-analysis/de2-round15-component-replay-20261210)
