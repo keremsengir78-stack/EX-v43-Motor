@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 
 from ex_price_feeds import capture_price_feeds, fixture_quotes, load_price_feeds
 from ex_evidence_store import artifact_base_name
+from ex_cup_form_crosscheck import collect_crosschecked
 from ex_cup_team_history import collect_cup_history, reviewed_schedule_plan
 from ex_daily_official import BELGIUM_CALENDAR, belgian_links, belgian_match_hint, league_reviews, UEFA_NEW_CUPS, UEFA_BRIEFINGS, cup_fixture_index, cup_briefing_index
 from ex_batch_evidence import batch_source_loader, form_evidence_batch, prior_form_reviews
@@ -670,6 +671,7 @@ def main():
     parser.add_argument("--prior-form-reviews", type=Path)
     parser.add_argument("--component-archive", type=Path)
     parser.add_argument("--domestic-packs", type=Path)
+    parser.add_argument("--cup-form-package", type=Path)
     parser.add_argument("--plan", type=Path)
     parser.add_argument("--history", type=Path)
     parser.add_argument("--historical-facts", type=Path)
@@ -856,11 +858,33 @@ def main():
             from research.performance_v1_approval import SETTINGS
 
             attach_daily(daily, facts, cutoff, {"settings": SETTINGS})
+        cup_form_report = []
         if args.export_v1_research_inputs:
+            gaps = {side["team_id"] for row in daily if row["fixture"]["league"] in UEFA_CUPS
+                    for side in row["domestic_diagnostics"].values()
+                    if side.get("reason") or side.get("missing_samples")}
+            extra, cup_form_report = collect_crosschecked(args.cup_form_package, manifest, cutoff, gaps)
+            research_facts = {row["event_id"]: row for row in facts}
+            research_conflicts = set(history_conflicts)
+            for row in extra:
+                key = row["event_id"]
+                old = research_facts.get(key)
+                if old and (any(old[k] != row[k] for k in ("kickoff", "teams", "competition"))
+                            or old["score"] is not None and old["score"] != row["score"]):
+                    research_conflicts.add(key)
+                elif not old or old["score"] is None:
+                    research_facts[key] = row
+            atomic_write(args.output_dir / "cup-form-crosscheck.json", (json.dumps({
+                "gap_teams": sorted(gaps), "sources": cup_form_report,
+                "new_research_events": sum(row.get("crosscheck_sha256") is not None
+                                           for key, row in research_facts.items() if key not in research_conflicts),
+                "conflicts": sorted(research_conflicts - history_conflicts),
+            }, indent=2) + "\n").encode())
             atomic_write(args.output_dir / "v1-research-inputs.jsonl", jsonl([
                 {**row, **{field: row[field].isoformat() if row[field] is not None else None
                           for field in ("kickoff", "captured_at", "finished")}}
-                for row in facts if row["score"] is not None and row["finished"]
+                for key, row in research_facts.items() if key not in research_conflicts
+                and row["score"] is not None and row["finished"]
                 and row["finished"] < cutoff and row["captured_at"] < cutoff
             ]))
         publication_check = archive.clock()

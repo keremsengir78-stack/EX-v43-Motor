@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **UEFA yerel form ek kaynak girişi.** Normal V1 günlük komutu eksik UEFA takımları için ESPN ve OpenFootball ham sezon paketlerini çapraz denetleyebilir. 1004 yerel test geçti. 10 Aralık açık 21 maç için yeni uygun kaynak çifti veya yeni mühür yok. Üretim köken kabulü değişmedi. [Paket biçimi](EX_CUP_FORM.md)
+
 - **9–10 Aralık kısa form listeleri.** Normal günlük komutta 46 fikstür işlendi. 9 Aralık 9 yeni kısa form tahmini, 10 Aralık 15 yeniden kullanılan mühür. Ham ≥%70 sinyali sırasıyla 0 ve 6. Onaylı seçim 0. Ayrı araştırma paketini `--short-form-addition` ile taşı. 1003 test geçti. [Listeler ve mühür](../records/batch-analysis/ex-short-form-20261209-10)
 
 - **Kısa form ileri testi.** Günlük V1 akışına ayrı SHORT-FORM-POISSON-V1 kolu eklendi. 10 Aralıkta 15 ortak maç, yeni kapsam 0, dört farklı maçta altı ham ≥%70 sinyali. Çevrimde 15 mühür tekrar kullanıldı. Doğrulanmış örnek ve onay 0. Sonraki çağrıda arşivi --addition ile taşı. [Protokol ve ilk mühür](../records/batch-analysis/ex-short-form-prospective-20261210)

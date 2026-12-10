@@ -61,6 +61,7 @@ def main(argv=None):
     parser.add_argument("--short-form-addition", type=Path, action="append", default=[])
     parser.add_argument("--use-capture", type=Path, action="append", default=[])
     parser.add_argument("--domestic-packs", type=Path)
+    parser.add_argument("--cup-form-package", type=Path)
     parser.add_argument("--weekly-scoreboards", type=Path)
     parser.add_argument("--official-calendar-package", type=Path, action="append", default=[])
     parser.add_argument("--auto-official", action="store_true")
@@ -106,6 +107,8 @@ def main(argv=None):
                str(args.settlements), "--export-v1-research-inputs"]
         if args.domestic_packs:
             cmd.extend(["--domestic-packs",str(args.domestic_packs)])
+        if args.cup_form_package:
+            cmd.extend(["--cup-form-package", str(args.cup_form_package)])
         if args.weekly_scoreboards:
             cmd.extend(["--weekly-scoreboards",str(args.weekly_scoreboards)])
         for package in args.official_calendar_package:
@@ -182,7 +185,15 @@ def main(argv=None):
                 comparison_targets.append(target)
                 short_targets[event] = (facts_sha256, f"{utc_day}/{facts_path.name}")
         short_form.update((target["event_id"], sample) for target, sample in forecast_short(facts, comparison_targets))
-        for target, features in replay(facts, targets):
+        crosschecked_clubs = {club for fact in facts if fact.get("crosscheck_sha256")
+                              for club in fact["teams"].values()}
+        standard = list(replay(facts, targets))
+        covered = {target["event_id"] for target, _ in standard}
+        retry = [target for target in targets if target["event_id"] not in covered
+                 and target["competition"] == "uefa.champions"
+                 and crosschecked_clubs.intersection(target["teams"].values())]
+        for target, features in standard + list(replay(facts, retry, allow_ucl_support=True,
+                                                        require_observed=True)):
             event=target["event_id"]
             row,old,_=live[event]
             marker = hashlib.sha256(json.dumps([SETTINGS, features],sort_keys=True).encode()).hexdigest()
