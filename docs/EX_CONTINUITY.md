@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **2. Bundesliga 15. hafta, 10 Aralık canlı kesimi.** Normal akışta 9 maç ve 36 pazar, 9/9 resmî fikstür teyidi. Beş maç canlı pencere içinde. Bu beş maçta iki taraflı bağlam ve üç üretim bileşeninin kabulü açık. Hedef form pencereleri için 184 yeni DFB–ESPN ham eşleşmesi ve 43 yeniden kullanım kaydı. Maç yükünde 12 ek tamamlanma gözlemi. Üretim mührü 0. Sonraki kontroller ve resmî skor sonrası tekilleştirme mevcut günlük göreve eklendi. [Bileşen raporu, kanıt ve mühür](../records/batch-analysis/de2-round15-components-20261210)
+
 - **Sezon arşivi A/B denetimi, 10 Aralık 15.53 TRT.** 15 organizasyonda 1.529 arşiv maçı ve 74 doğrulanmış normal süre sonucu. Dört pazarın A ve B sayaçları her kapsamda 0/30. Zamanı kanıtlı tam ağırlıklı tarihsel kayıt çıkmadı. Arşiv sezonun tamamını temsil etmiyor. [Rapor, maç-pazar CSV ve SHA-256](../records/batch-analysis/ex-season-training-ab-20261210)
 
 - **10 Aralık bağımsız canlı tekrar, 09.53 TRT.** 36 maç ve 144 pazar, 14 resmî çapraz fikstür teyidi. 15 maçta dört pazar; 21 maçta form açık. Önceki V1 araştırma yüzdeleri aynı. Kısa formda dört maç ve altı ≥%70 ham sinyal. 72 takım sorgusu, kabul edilmiş iki taraflı bağlam 0, fiyat kaydı 93. PASS 2, BLOCKED 142, V1 onayı ve EX FINAL 0. [Rapor ve mühür](../records/batch-analysis/ex-dec10-fresh-20261210)

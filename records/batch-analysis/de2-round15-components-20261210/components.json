@@ -1,0 +1,1431 @@
+{
+  "normal_run_started_trt": "2026-12-10T15:58:49.439067+03:00",
+  "normal_run_errors": [],
+  "matches": [
+    {
+      "event_id": "401885024",
+      "home": "1. FC Magdeburg",
+      "away": "1. FC Nürnberg",
+      "kickoff_trt": "2026-12-11T20:30:00+03:00",
+      "live_opens_trt": "2026-12-09T20:30:00+03:00",
+      "cutoff_trt": "2026-12-10T15:59:25.209354+03:00",
+      "live_window": true,
+      "fixture_status": "FIXTURE_CROSS_VERIFIED",
+      "ingestion": "INGESTED_CROSS_VERIFIED",
+      "context": "AWAITING_REVIEW",
+      "weights_accepted_by_market": {
+        "2.5_UST": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "KG_VAR": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS1": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS2": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        }
+      },
+      "expected_missing_evidence": {
+        "team_strength": "Fixture-scoped accepted strength values per market, source URL/SHA-256 and observation timestamps for verified venue form and opponent strength.",
+        "match_conditions": "Official pre-match notes for both teams identifying absences, suspensions and planned rotation, plus verified completion timestamps for workload/rest.",
+        "external_factors": "Verified stadium location, source-timestamped kickoff-hour weather or other admissible external observation and accepted market-level scoring review."
+      },
+      "first_open_condition": "TWO_TEAM_CONTEXT_REVIEW",
+      "workload_completed_count": {
+        "home": 0,
+        "away": 1
+      },
+      "news": {
+        "event_id": "401885024",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "10382",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=10382&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=10382&limit=10",
+              "retrieved_at": "2026-12-10T12:59:09.273994+00:00",
+              "sha256": "bf208e2e48d78a98d92b5c1a4ccffa0152632e2f4d7f776fbf6dea80289cfd20",
+              "size": 7995
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "269",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=269&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=269&limit=10",
+              "retrieved_at": "2026-12-10T12:59:09.632878+00:00",
+              "sha256": "e720698ed01f6e1fcf8419aac5131711ff49d91fbbae8726b21a21577b999b8f",
+              "size": 29757
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "league_reference_available": true,
+      "full_form_windows": true,
+      "odds_verified": {
+        "2.5_UST": false,
+        "KG_VAR": false,
+        "MS1": true,
+        "MS2": true
+      },
+      "production_scores": {
+        "2.5_UST": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "KG_VAR": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS1": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS2": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        }
+      },
+      "market_blockers": {
+        "2.5_UST": [
+          "odds_lock:blocked",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "KG_VAR": [
+          "odds_lock:blocked",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS1": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS2": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ]
+      }
+    },
+    {
+      "event_id": "401885025",
+      "home": "Arminia Bielefeld",
+      "away": "Kaiserslautern",
+      "kickoff_trt": "2026-12-11T20:30:00+03:00",
+      "live_opens_trt": "2026-12-09T20:30:00+03:00",
+      "cutoff_trt": "2026-12-10T15:59:25.209354+03:00",
+      "live_window": true,
+      "fixture_status": "FIXTURE_CROSS_VERIFIED",
+      "ingestion": "INGESTED_CROSS_VERIFIED",
+      "context": "AWAITING_REVIEW",
+      "weights_accepted_by_market": {
+        "2.5_UST": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "KG_VAR": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS1": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS2": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        }
+      },
+      "expected_missing_evidence": {
+        "team_strength": "Fixture-scoped accepted strength values per market, source URL/SHA-256 and observation timestamps for verified venue form and opponent strength.",
+        "match_conditions": "Official pre-match notes for both teams identifying absences, suspensions and planned rotation, plus verified completion timestamps for workload/rest.",
+        "external_factors": "Verified stadium location, source-timestamped kickoff-hour weather or other admissible external observation and accepted market-level scoring review."
+      },
+      "first_open_condition": "TWO_TEAM_CONTEXT_REVIEW",
+      "workload_completed_count": {
+        "home": 1,
+        "away": 1
+      },
+      "news": {
+        "event_id": "401885025",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "2506",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=2506&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=2506&limit=10",
+              "retrieved_at": "2026-12-10T12:59:09.996122+00:00",
+              "sha256": "ace75848fec888720b2f59bf49046c7c9adb9b204ad58885d16ce80d861a7015",
+              "size": 60569
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "130",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=130&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=130&limit=10",
+              "retrieved_at": "2026-12-10T12:59:10.395165+00:00",
+              "sha256": "9ccc7788103e4930b64d8782819b8a2c6ad247825e4d9b1e48b7c62e8ebb44b7",
+              "size": 53295
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "league_reference_available": true,
+      "full_form_windows": true,
+      "odds_verified": {
+        "2.5_UST": true,
+        "KG_VAR": true,
+        "MS1": true,
+        "MS2": true
+      },
+      "production_scores": {
+        "2.5_UST": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "KG_VAR": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS1": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS2": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        }
+      },
+      "market_blockers": {
+        "2.5_UST": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "KG_VAR": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS1": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS2": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ]
+      }
+    },
+    {
+      "event_id": "401885023",
+      "home": "TSV Eintracht Braunschweig",
+      "away": "Karlsruher SC",
+      "kickoff_trt": "2026-12-12T15:00:00+03:00",
+      "live_opens_trt": "2026-12-10T15:00:00+03:00",
+      "cutoff_trt": "2026-12-10T16:04:40.679758+03:00",
+      "live_window": true,
+      "fixture_status": "FIXTURE_CROSS_VERIFIED",
+      "ingestion": "INGESTED_CROSS_VERIFIED",
+      "context": "AWAITING_REVIEW",
+      "weights_accepted_by_market": {
+        "2.5_UST": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "KG_VAR": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS1": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS2": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        }
+      },
+      "expected_missing_evidence": {
+        "team_strength": "Fixture-scoped accepted strength values per market, source URL/SHA-256 and observation timestamps for verified venue form and opponent strength.",
+        "match_conditions": "Official pre-match notes for both teams identifying absences, suspensions and planned rotation, plus verified completion timestamps for workload/rest.",
+        "external_factors": "Verified stadium location, source-timestamped kickoff-hour weather or other admissible external observation and accepted market-level scoring review."
+      },
+      "first_open_condition": "TWO_TEAM_CONTEXT_REVIEW",
+      "workload_completed_count": {
+        "home": 1,
+        "away": 1
+      },
+      "news": {
+        "event_id": "401885023",
+        "league": "de.2",
+        "kickoff_at": "2026-12-12T12:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3067",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3067&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3067&limit=10",
+              "retrieved_at": "2026-12-10T12:59:35.726383+00:00",
+              "sha256": "61e43b17fe57f60fb690728abcd8b44bde7be40849b89d8b4e32074c38714e50",
+              "size": 23577
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "4471",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=4471&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=4471&limit=10",
+              "retrieved_at": "2026-12-10T12:59:35.952876+00:00",
+              "sha256": "532bf79c5b8bd5e98d0a0809806790209d1b5009c14d38275de06ccf587ee67e",
+              "size": 23576
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "league_reference_available": true,
+      "full_form_windows": true,
+      "odds_verified": {
+        "2.5_UST": true,
+        "KG_VAR": true,
+        "MS1": true,
+        "MS2": true
+      },
+      "production_scores": {
+        "2.5_UST": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "KG_VAR": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS1": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS2": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        }
+      },
+      "market_blockers": {
+        "2.5_UST": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "KG_VAR": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS1": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS2": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ]
+      }
+    },
+    {
+      "event_id": "401885026",
+      "home": "Holstein Kiel",
+      "away": "Hannover 96",
+      "kickoff_trt": "2026-12-12T15:00:00+03:00",
+      "live_opens_trt": "2026-12-10T15:00:00+03:00",
+      "cutoff_trt": "2026-12-10T16:04:40.679758+03:00",
+      "live_window": true,
+      "fixture_status": "FIXTURE_CROSS_VERIFIED",
+      "ingestion": "INGESTED_CROSS_VERIFIED",
+      "context": "AWAITING_REVIEW",
+      "weights_accepted_by_market": {
+        "2.5_UST": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "KG_VAR": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS1": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS2": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        }
+      },
+      "expected_missing_evidence": {
+        "team_strength": "Fixture-scoped accepted strength values per market, source URL/SHA-256 and observation timestamps for verified venue form and opponent strength.",
+        "match_conditions": "Official pre-match notes for both teams identifying absences, suspensions and planned rotation, plus verified completion timestamps for workload/rest.",
+        "external_factors": "Verified stadium location, source-timestamped kickoff-hour weather or other admissible external observation and accepted market-level scoring review."
+      },
+      "first_open_condition": "TWO_TEAM_CONTEXT_REVIEW",
+      "workload_completed_count": {
+        "home": 1,
+        "away": 1
+      },
+      "news": {
+        "event_id": "401885026",
+        "league": "de.2",
+        "kickoff_at": "2026-12-12T12:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "7884",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7884&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7884&limit=10",
+              "retrieved_at": "2026-12-10T12:59:35.108633+00:00",
+              "sha256": "237839f0a3efe8a2eb4218b652bf437cd439c5385542425f5b64bb03b91c2f8f",
+              "size": 3509
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "2428",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=2428&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=2428&limit=10",
+              "retrieved_at": "2026-12-10T12:59:35.389544+00:00",
+              "sha256": "df87d32966cc4ed0b01ea354e3134d5ad80f7b4cee92859af69a92d310b6ca9d",
+              "size": 33214
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "league_reference_available": true,
+      "full_form_windows": true,
+      "odds_verified": {
+        "2.5_UST": true,
+        "KG_VAR": true,
+        "MS1": true,
+        "MS2": true
+      },
+      "production_scores": {
+        "2.5_UST": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "KG_VAR": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS1": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS2": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        }
+      },
+      "market_blockers": {
+        "2.5_UST": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "KG_VAR": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS1": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS2": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ]
+      }
+    },
+    {
+      "event_id": "401885029",
+      "home": "Hertha Berlin",
+      "away": "SV Darmstadt 98",
+      "kickoff_trt": "2026-12-12T15:00:00+03:00",
+      "live_opens_trt": "2026-12-10T15:00:00+03:00",
+      "cutoff_trt": "2026-12-10T16:04:40.679758+03:00",
+      "live_window": true,
+      "fixture_status": "FIXTURE_CROSS_VERIFIED",
+      "ingestion": "INGESTED_CROSS_VERIFIED",
+      "context": "AWAITING_REVIEW",
+      "weights_accepted_by_market": {
+        "2.5_UST": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "KG_VAR": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS1": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS2": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        }
+      },
+      "expected_missing_evidence": {
+        "team_strength": "Fixture-scoped accepted strength values per market, source URL/SHA-256 and observation timestamps for verified venue form and opponent strength.",
+        "match_conditions": "Official pre-match notes for both teams identifying absences, suspensions and planned rotation, plus verified completion timestamps for workload/rest.",
+        "external_factors": "Verified stadium location, source-timestamped kickoff-hour weather or other admissible external observation and accepted market-level scoring review."
+      },
+      "first_open_condition": "TWO_TEAM_CONTEXT_REVIEW",
+      "workload_completed_count": {
+        "home": 1,
+        "away": 1
+      },
+      "news": {
+        "event_id": "401885029",
+        "league": "de.2",
+        "kickoff_at": "2026-12-12T12:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "129",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=129&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=129&limit=10",
+              "retrieved_at": "2026-12-10T12:59:34.472964+00:00",
+              "sha256": "c17d032adfc45605291f55dd1125c63c93e7083f18997fec7d51341355bc1ca7",
+              "size": 38729
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3812",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3812&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3812&limit=10",
+              "retrieved_at": "2026-12-10T12:59:34.770979+00:00",
+              "sha256": "fe36cf9273c03313db19022e34dec7073fb6f134069cef11cdc3e0a7b057ecbc",
+              "size": 110734
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "league_reference_available": true,
+      "full_form_windows": true,
+      "odds_verified": {
+        "2.5_UST": false,
+        "KG_VAR": true,
+        "MS1": true,
+        "MS2": true
+      },
+      "production_scores": {
+        "2.5_UST": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "KG_VAR": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS1": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS2": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        }
+      },
+      "market_blockers": {
+        "2.5_UST": [
+          "odds_lock:blocked",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "KG_VAR": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS1": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS2": [
+          "exg:uncalibrated",
+          "context:unverified"
+        ]
+      }
+    },
+    {
+      "event_id": "401885027",
+      "home": "Dynamo Dresden",
+      "away": "Energie Cottbus",
+      "kickoff_trt": "2026-12-12T22:30:00+03:00",
+      "live_opens_trt": "2026-12-10T22:30:00+03:00",
+      "cutoff_trt": "2026-12-10T16:04:40.679758+03:00",
+      "live_window": false,
+      "fixture_status": "FIXTURE_CROSS_VERIFIED",
+      "ingestion": "AWAITING_REVIEW",
+      "context": "AWAITING_REVIEW",
+      "weights_accepted_by_market": {
+        "2.5_UST": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "KG_VAR": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS1": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS2": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        }
+      },
+      "expected_missing_evidence": {
+        "team_strength": "Fixture-scoped accepted strength values per market, source URL/SHA-256 and observation timestamps for verified venue form and opponent strength.",
+        "match_conditions": "Official pre-match notes for both teams identifying absences, suspensions and planned rotation, plus verified completion timestamps for workload/rest.",
+        "external_factors": "Verified stadium location, source-timestamped kickoff-hour weather or other admissible external observation and accepted market-level scoring review."
+      },
+      "first_open_condition": "LIVE_WINDOW_NOT_OPEN",
+      "workload_completed_count": {
+        "home": 1,
+        "away": 0
+      },
+      "news": {
+        "event_id": "401885027",
+        "league": "de.2",
+        "kickoff_at": "2026-12-12T19:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "7017",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7017&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7017&limit=10",
+              "retrieved_at": "2026-12-10T12:59:36.253705+00:00",
+              "sha256": "5925bba10cd4be2bdcba3c6875f7a9bed7fbb328a75107d2d628f948a6346f30",
+              "size": 39962
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "123",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=123&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=123&limit=10",
+              "retrieved_at": "2026-12-10T12:59:36.478803+00:00",
+              "sha256": "d7be51a0a617c4d1e66217e150f3f2329b7d7a2ee7a22491f6c8d4d33e3ddc9f",
+              "size": 10161
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "league_reference_available": false,
+      "full_form_windows": false,
+      "odds_verified": {
+        "2.5_UST": false,
+        "KG_VAR": false,
+        "MS1": false,
+        "MS2": false
+      },
+      "production_scores": {
+        "2.5_UST": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "KG_VAR": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS1": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS2": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        }
+      },
+      "market_blockers": {
+        "2.5_UST": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "KG_VAR": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS1": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS2": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ]
+      }
+    },
+    {
+      "event_id": "401885021",
+      "home": "VfL Osnabruck",
+      "away": "St. Pauli",
+      "kickoff_trt": "2026-12-13T15:30:00+03:00",
+      "live_opens_trt": "2026-12-11T15:30:00+03:00",
+      "cutoff_trt": "2026-12-10T16:06:04.148038+03:00",
+      "live_window": false,
+      "fixture_status": "FIXTURE_CROSS_VERIFIED",
+      "ingestion": "AWAITING_REVIEW",
+      "context": "AWAITING_REVIEW",
+      "weights_accepted_by_market": {
+        "2.5_UST": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "KG_VAR": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS1": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS2": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        }
+      },
+      "expected_missing_evidence": {
+        "team_strength": "Fixture-scoped accepted strength values per market, source URL/SHA-256 and observation timestamps for verified venue form and opponent strength.",
+        "match_conditions": "Official pre-match notes for both teams identifying absences, suspensions and planned rotation, plus verified completion timestamps for workload/rest.",
+        "external_factors": "Verified stadium location, source-timestamped kickoff-hour weather or other admissible external observation and accepted market-level scoring review."
+      },
+      "first_open_condition": "LIVE_WINDOW_NOT_OPEN",
+      "workload_completed_count": {
+        "home": 0,
+        "away": 0
+      },
+      "news": {
+        "event_id": "401885021",
+        "league": "de.2",
+        "kickoff_at": "2026-12-13T12:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "7013",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7013&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7013&limit=10",
+              "retrieved_at": "2026-12-10T13:04:49.866701+00:00",
+              "sha256": "24f95453d423c123567fa1366be913ca75eb553b98bf03d01e813299244956b2",
+              "size": 7068
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "270",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=270&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=270&limit=10",
+              "retrieved_at": "2026-12-10T13:04:50.260648+00:00",
+              "sha256": "7831eab574b04bd55c8472b7f7a51ff99444fca6e312255a4862afb0566ee146",
+              "size": 55417
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "league_reference_available": false,
+      "full_form_windows": false,
+      "odds_verified": {
+        "2.5_UST": false,
+        "KG_VAR": false,
+        "MS1": false,
+        "MS2": false
+      },
+      "production_scores": {
+        "2.5_UST": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "KG_VAR": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS1": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS2": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        }
+      },
+      "market_blockers": {
+        "2.5_UST": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "KG_VAR": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS1": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS2": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ]
+      }
+    },
+    {
+      "event_id": "401885022",
+      "home": "SpVgg Greuther Fürth",
+      "away": "VfL Wolfsburg",
+      "kickoff_trt": "2026-12-13T15:30:00+03:00",
+      "live_opens_trt": "2026-12-11T15:30:00+03:00",
+      "cutoff_trt": "2026-12-10T16:06:04.148038+03:00",
+      "live_window": false,
+      "fixture_status": "FIXTURE_CROSS_VERIFIED",
+      "ingestion": "AWAITING_REVIEW",
+      "context": "AWAITING_REVIEW",
+      "weights_accepted_by_market": {
+        "2.5_UST": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "KG_VAR": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS1": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS2": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        }
+      },
+      "expected_missing_evidence": {
+        "team_strength": "Fixture-scoped accepted strength values per market, source URL/SHA-256 and observation timestamps for verified venue form and opponent strength.",
+        "match_conditions": "Official pre-match notes for both teams identifying absences, suspensions and planned rotation, plus verified completion timestamps for workload/rest.",
+        "external_factors": "Verified stadium location, source-timestamped kickoff-hour weather or other admissible external observation and accepted market-level scoring review."
+      },
+      "first_open_condition": "LIVE_WINDOW_NOT_OPEN",
+      "workload_completed_count": {
+        "home": 1,
+        "away": 0
+      },
+      "news": {
+        "event_id": "401885022",
+        "league": "de.2",
+        "kickoff_at": "2026-12-13T12:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3070",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3070&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3070&limit=10",
+              "retrieved_at": "2026-12-10T13:04:48.759760+00:00",
+              "sha256": "8ce22417c7f5ee985f93438bf696a0ba18871bae2bf23d3e2f5cb7cca698a622",
+              "size": 44214
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "138",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=138&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=138&limit=10",
+              "retrieved_at": "2026-12-10T13:04:49.048729+00:00",
+              "sha256": "b3d4cd558151e32c74ef62c953ae8ed08b0f0f751b7d92d49064f5521765d008",
+              "size": 43008
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "league_reference_available": false,
+      "full_form_windows": false,
+      "odds_verified": {
+        "2.5_UST": false,
+        "KG_VAR": false,
+        "MS1": false,
+        "MS2": false
+      },
+      "production_scores": {
+        "2.5_UST": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "KG_VAR": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS1": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS2": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        }
+      },
+      "market_blockers": {
+        "2.5_UST": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "KG_VAR": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS1": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS2": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ]
+      }
+    },
+    {
+      "event_id": "401885028",
+      "home": "VfL Bochum",
+      "away": "1. FC Heidenheim 1846",
+      "kickoff_trt": "2026-12-13T15:30:00+03:00",
+      "live_opens_trt": "2026-12-11T15:30:00+03:00",
+      "cutoff_trt": "2026-12-10T16:06:04.148038+03:00",
+      "live_window": false,
+      "fixture_status": "FIXTURE_CROSS_VERIFIED",
+      "ingestion": "AWAITING_REVIEW",
+      "context": "AWAITING_REVIEW",
+      "weights_accepted_by_market": {
+        "2.5_UST": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "KG_VAR": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS1": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        },
+        "MS2": {
+          "team_strength": false,
+          "match_conditions": false,
+          "external_factors": false
+        }
+      },
+      "expected_missing_evidence": {
+        "team_strength": "Fixture-scoped accepted strength values per market, source URL/SHA-256 and observation timestamps for verified venue form and opponent strength.",
+        "match_conditions": "Official pre-match notes for both teams identifying absences, suspensions and planned rotation, plus verified completion timestamps for workload/rest.",
+        "external_factors": "Verified stadium location, source-timestamped kickoff-hour weather or other admissible external observation and accepted market-level scoring review."
+      },
+      "first_open_condition": "LIVE_WINDOW_NOT_OPEN",
+      "workload_completed_count": {
+        "home": 1,
+        "away": 0
+      },
+      "news": {
+        "event_id": "401885028",
+        "league": "de.2",
+        "kickoff_at": "2026-12-13T12:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "121",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=121&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=121&limit=10",
+              "retrieved_at": "2026-12-10T13:04:49.345087+00:00",
+              "sha256": "f20e457194b9f1a4ba4bc7c9e9109eefcd210ff7d1a2aad6898cb11ff0a5654b",
+              "size": 67872
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "6418",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=6418&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=6418&limit=10",
+              "retrieved_at": "2026-12-10T13:04:49.558442+00:00",
+              "sha256": "2e861d627d566ddc73d16dcb025eb48b3cb616cb187a71560ab861d9b8205496",
+              "size": 11753
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "league_reference_available": false,
+      "full_form_windows": false,
+      "odds_verified": {
+        "2.5_UST": false,
+        "KG_VAR": false,
+        "MS1": false,
+        "MS2": false
+      },
+      "production_scores": {
+        "2.5_UST": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "KG_VAR": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS1": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        },
+        "MS2": {
+          "status": "BLOCKED",
+          "weighted_score": null
+        }
+      },
+      "market_blockers": {
+        "2.5_UST": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "KG_VAR": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS1": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ],
+        "MS2": [
+          "historical_samples:incomplete",
+          "odds_lock:blocked",
+          "market_baselines:missing",
+          "ingestion:blocked",
+          "second_source:unverified",
+          "live_evidence:48h_pending",
+          "exg:uncalibrated",
+          "context:unverified"
+        ]
+      }
+    }
+  ],
+  "live_matches": 5,
+  "live_markets": 20,
+  "after_cutoff_matches": 4,
+  "live_missing_components": {
+    "team_strength": 5,
+    "match_conditions": 5,
+    "external_factors": 5
+  },
+  "live_first_blockers": {
+    "TWO_TEAM_CONTEXT_REVIEW": 5
+  },
+  "live_eligible_market_scores": 0
+}
