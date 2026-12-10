@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **2. Bundesliga üretim yöntemi kapanışı, 10 Aralık 16.31 TRT.** 93 benzersiz günlük belgede bilinen beş maç haricinde 22 DE2 fikstürü ve 83 hava alanı boş maç önü kaydı. Altı resmî sonuçlu maçta ortak hava örneği 0. %50 onaya hazır, %30 maç önü kanıtı eksik, %20 doğrulama verisi eksik. Yetkili kabul, yeni mühür ve eğitim 0. [Kapanış raporu](../records/batch-analysis/de2-production-method-close-20261210)
+
 - **2. Bundesliga yöntem ve yetki kararı, 10 Aralık.** 20 pazar incelemeye hazır. Yetkili inceleme ve maç önü mühür 0. %50 ve %20 üretim yöntemi ve incelemeci ataması açık. Pichler kanıtı korundu, yeni resmî bağlam yok. [Karar dosyası](../records/batch-analysis/de2-round15-production-decision-20261210)
 
 - **2. Bundesliga 20 pazar inceleme paketi, 10 Aralık.** Mevcut güvenilir bileşen girişi boş. Beş maçın 20 skoru, aynı kesim lig referansı ve form kaynakları hazır. Kiel–Hannover için yeni kulüp belgeleri kısmi. Beş hava kaydı stadyum ve başlangıçla doğrulandı, pazar etkisi onayı 0. Üretim mührü 0. [İnceleme paketi](../records/batch-analysis/de2-round15-review-packet-20261210)

@@ -1,0 +1,780 @@
+{
+  "cutoff_utc": "2026-12-10T13:31:41+00:00",
+  "app_commit": "4754b5a74ccc128126faaf8986a9d9d8f1383390",
+  "evidence_commit": "010671ac900a269ee743d53b56f9f59cb4e9e210",
+  "inventory_documents": 93,
+  "restored_forecast_indexes": 71,
+  "distinct_other_de2_fixtures": 22,
+  "other_de2_kickoff_utc_dates": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "other_de2_kickoff_elapsed_at_cutoff": 18,
+  "other_de2_official_result_overlap": 6,
+  "other_de2_row_counts": {
+    "without_weather_field": 83
+  },
+  "other_de2_inventory": [
+    {
+      "event": "401885021",
+      "kickoff": "2026-12-13T12:30:00+00:00",
+      "home": "7013",
+      "away": "270",
+      "kickoff_elapsed_at_cutoff": false,
+      "sources": [
+        {
+          "document": "HEAD:records/batch-analysis/de2-round15-components-20261210/engine/2026-12-13/daily-analysis.json",
+          "sha256": "32c3135aaaad1c127a5c81e0d02994c8039caa0625651ef8d3bd04aaa7dcb24c",
+          "decision_at": "2026-12-10T13:06:04.148038+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885022",
+      "kickoff": "2026-12-13T12:30:00+00:00",
+      "home": "3070",
+      "away": "138",
+      "kickoff_elapsed_at_cutoff": false,
+      "sources": [
+        {
+          "document": "HEAD:records/batch-analysis/de2-round15-components-20261210/engine/2026-12-13/daily-analysis.json",
+          "sha256": "32c3135aaaad1c127a5c81e0d02994c8039caa0625651ef8d3bd04aaa7dcb24c",
+          "decision_at": "2026-12-10T13:06:04.148038+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885027",
+      "kickoff": "2026-12-12T19:30:00+00:00",
+      "home": "7017",
+      "away": "123",
+      "kickoff_elapsed_at_cutoff": false,
+      "sources": [
+        {
+          "document": "HEAD:records/batch-analysis/de2-round15-components-20261210/engine/2026-12-12/daily-analysis.json",
+          "sha256": "cb629539155b91ffc81b5f8b5e61ccad79d976fc8277cdc44c9f398abff5cb66",
+          "decision_at": "2026-12-10T13:04:40.679758+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885028",
+      "kickoff": "2026-12-13T12:30:00+00:00",
+      "home": "121",
+      "away": "6418",
+      "kickoff_elapsed_at_cutoff": false,
+      "sources": [
+        {
+          "document": "HEAD:records/batch-analysis/de2-round15-components-20261210/engine/2026-12-13/daily-analysis.json",
+          "sha256": "32c3135aaaad1c127a5c81e0d02994c8039caa0625651ef8d3bd04aaa7dcb24c",
+          "decision_at": "2026-12-10T13:06:04.148038+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885030",
+      "kickoff": "2026-12-04T17:30:00+00:00",
+      "home": "123",
+      "away": "7013",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04/first-production-evidence-pilot-20261203T103735Z/daily-analysis.json",
+          "sha256": "14f7823969a5379fd2eada79f424c240d5d20b183480d32edf9e8d1551f015e3",
+          "decision_at": "2026-12-03T10:36:00.324058+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04_06/weekend-evidence-20261203T104320Z/2026-12-04/daily-analysis.json",
+          "sha256": "2bdbc1c4ccbdd6113f5403edddb055859cf74cbb1fbdada6dd6d1262a810726e",
+          "decision_at": "2026-12-03T10:41:29.171045+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04/batch-source-intake-20261203T113739Z/daily-analysis.json",
+          "sha256": "d2b37eab51ab680b71427b036332dbc68abc5387e96e7a58309b0b1a5dd92112",
+          "decision_at": "2026-12-03T11:36:41.705354+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885031",
+      "kickoff": "2026-12-04T17:30:00+00:00",
+      "home": "2506",
+      "away": "7017",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04/first-production-evidence-pilot-20261203T103735Z/daily-analysis.json",
+          "sha256": "14f7823969a5379fd2eada79f424c240d5d20b183480d32edf9e8d1551f015e3",
+          "decision_at": "2026-12-03T10:36:00.324058+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04_06/weekend-evidence-20261203T104320Z/2026-12-04/daily-analysis.json",
+          "sha256": "2bdbc1c4ccbdd6113f5403edddb055859cf74cbb1fbdada6dd6d1262a810726e",
+          "decision_at": "2026-12-03T10:41:29.171045+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04/batch-source-intake-20261203T113739Z/daily-analysis.json",
+          "sha256": "d2b37eab51ab680b71427b036332dbc68abc5387e96e7a58309b0b1a5dd92112",
+          "decision_at": "2026-12-03T11:36:41.705354+00:00"
+        }
+      ],
+      "official_normal_time_result": true
+    },
+    {
+      "event": "401885032",
+      "kickoff": "2026-12-05T12:00:00+00:00",
+      "home": "4471",
+      "away": "7884",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04_06/weekend-evidence-20261203T104320Z/2026-12-05/daily-analysis.json",
+          "sha256": "f3e6746c3dabe1d76bf1da7895e9ff45ee38b319f97874e961e9dd0ea784e2ec",
+          "decision_at": "2026-12-03T10:41:50.973853+00:00"
+        }
+      ],
+      "official_normal_time_result": true
+    },
+    {
+      "event": "401885033",
+      "kickoff": "2026-12-05T12:00:00+00:00",
+      "home": "269",
+      "away": "121",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04_06/weekend-evidence-20261203T104320Z/2026-12-05/daily-analysis.json",
+          "sha256": "f3e6746c3dabe1d76bf1da7895e9ff45ee38b319f97874e961e9dd0ea784e2ec",
+          "decision_at": "2026-12-03T10:41:50.973853+00:00"
+        }
+      ],
+      "official_normal_time_result": true
+    },
+    {
+      "event": "401885034",
+      "kickoff": "2026-12-05T12:00:00+00:00",
+      "home": "130",
+      "away": "3070",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04_06/weekend-evidence-20261203T104320Z/2026-12-05/daily-analysis.json",
+          "sha256": "f3e6746c3dabe1d76bf1da7895e9ff45ee38b319f97874e961e9dd0ea784e2ec",
+          "decision_at": "2026-12-03T10:41:50.973853+00:00"
+        }
+      ],
+      "official_normal_time_result": true
+    },
+    {
+      "event": "401885035",
+      "kickoff": "2026-12-06T12:30:00+00:00",
+      "home": "3812",
+      "away": "3067",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04_06/weekend-evidence-20261203T104320Z/2026-12-06/daily-analysis.json",
+          "sha256": "b4152f18e06cbdf7c002cfc72d3fe62c00c7a27b1819168918139b25d94b4e9f",
+          "decision_at": "2026-12-03T10:41:49.510478+00:00"
+        }
+      ],
+      "official_normal_time_result": true
+    },
+    {
+      "event": "401885036",
+      "kickoff": "2026-12-05T19:30:00+00:00",
+      "home": "2428",
+      "away": "129",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04_06/weekend-evidence-20261203T104320Z/2026-12-05/daily-analysis.json",
+          "sha256": "f3e6746c3dabe1d76bf1da7895e9ff45ee38b319f97874e961e9dd0ea784e2ec",
+          "decision_at": "2026-12-03T10:41:50.973853+00:00"
+        }
+      ],
+      "official_normal_time_result": true
+    },
+    {
+      "event": "401885037",
+      "kickoff": "2026-12-06T12:30:00+00:00",
+      "home": "270",
+      "away": "6418",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04_06/weekend-evidence-20261203T104320Z/2026-12-06/daily-analysis.json",
+          "sha256": "b4152f18e06cbdf7c002cfc72d3fe62c00c7a27b1819168918139b25d94b4e9f",
+          "decision_at": "2026-12-03T10:41:49.510478+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885038",
+      "kickoff": "2026-12-06T12:30:00+00:00",
+      "home": "138",
+      "away": "10382",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-12-04_06/weekend-evidence-20261203T104320Z/2026-12-06/daily-analysis.json",
+          "sha256": "b4152f18e06cbdf7c002cfc72d3fe62c00c7a27b1819168918139b25d94b4e9f",
+          "decision_at": "2026-12-03T10:41:49.510478+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885039",
+      "kickoff": "2026-11-28T19:30:00+00:00",
+      "home": "7013",
+      "away": "2428",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "artifact:15120047712/forecasts/daily-analysis.json",
+          "sha256": "02753de04dd616ea777b346fde3a5ded253bdad547da6f3e153adb6e165ae924",
+          "decision_at": "2026-11-26T13:07:16.077332+00:00"
+        },
+        {
+          "document": "artifact:15116993639/forecasts/daily-analysis.json",
+          "sha256": "04b9ffaa9b69407dee9c7a54f3f853e243a06e915b150363fd6ef1d9142ca0ff",
+          "decision_at": "2026-11-26T12:37:10.875819+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-28/daily-research/daily-analysis.json",
+          "sha256": "3d08c44b2d56ef08d657555b799f1944e334e898cd32e778b6e2f3e7bdc63f4e",
+          "decision_at": "2026-11-27T12:08:43.196209+00:00"
+        },
+        {
+          "document": "artifact:15118971080/forecasts/daily-analysis.json",
+          "sha256": "867d5965df331e1baeed382f28c88b530fb2e849e77d67c799a9758f457628b2",
+          "decision_at": "2026-11-26T12:51:01.112314+00:00"
+        },
+        {
+          "document": "artifact:15118434335/forecasts/daily-analysis.json",
+          "sha256": "a088cb9c1656b2e07d3d79a4a7368528f53edd8858bdecaf58a68a12882ddccf",
+          "decision_at": "2026-11-26T12:52:28.306083+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-27_2026-11-29/workload-refresh-d089584/28/daily-analysis.json",
+          "sha256": "a1c78b2c694e3b07aaebea085ee4bd83cb2f82c0216c770bd32e1697d4e067e9",
+          "decision_at": "2026-11-27T12:48:53.476318+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885040",
+      "kickoff": "2026-11-29T12:30:00+00:00",
+      "home": "3070",
+      "away": "2506",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "artifact:15118349521/forecasts/daily-analysis.json",
+          "sha256": "245f5534579dab3b1253c09e9569e61a5d699b27311fefd75eee67bf7040e7a7",
+          "decision_at": "2026-11-26T12:52:24.666258+00:00"
+        },
+        {
+          "document": "artifact:15118329312/forecasts/daily-analysis.json",
+          "sha256": "557a0e212e2fcf1c166c8a9ddd9c4b29ec5dce28b51d46ad7dc8757c0808ff05",
+          "decision_at": "2026-11-26T12:51:18.791567+00:00"
+        },
+        {
+          "document": "artifact:15117967351/forecasts/daily-analysis.json",
+          "sha256": "bf1c31ba7ba9ae47f1b58dc0ff5689918bcccac9337e44d586858acbaee9d39d",
+          "decision_at": "2026-11-26T12:37:26.140400+00:00"
+        },
+        {
+          "document": "artifact:15120800827/forecasts/daily-analysis.json",
+          "sha256": "c6ffbb3837a00e8b4ec3dce778d404b88334b70bd05ce7fd054c88d25c8d2980",
+          "decision_at": "2026-11-26T13:08:45.827408+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-27_2026-11-29/workload-refresh-d089584/29/daily-analysis.json",
+          "sha256": "cf6ca2d329e010177272d3ab1e090c590efe632d24c5106823ba753b98d1f990",
+          "decision_at": "2026-11-27T12:48:56.589449+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885041",
+      "kickoff": "2026-11-29T12:30:00+00:00",
+      "home": "3067",
+      "away": "138",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "artifact:15118349521/forecasts/daily-analysis.json",
+          "sha256": "245f5534579dab3b1253c09e9569e61a5d699b27311fefd75eee67bf7040e7a7",
+          "decision_at": "2026-11-26T12:52:24.666258+00:00"
+        },
+        {
+          "document": "artifact:15118329312/forecasts/daily-analysis.json",
+          "sha256": "557a0e212e2fcf1c166c8a9ddd9c4b29ec5dce28b51d46ad7dc8757c0808ff05",
+          "decision_at": "2026-11-26T12:51:18.791567+00:00"
+        },
+        {
+          "document": "artifact:15117967351/forecasts/daily-analysis.json",
+          "sha256": "bf1c31ba7ba9ae47f1b58dc0ff5689918bcccac9337e44d586858acbaee9d39d",
+          "decision_at": "2026-11-26T12:37:26.140400+00:00"
+        },
+        {
+          "document": "artifact:15120800827/forecasts/daily-analysis.json",
+          "sha256": "c6ffbb3837a00e8b4ec3dce778d404b88334b70bd05ce7fd054c88d25c8d2980",
+          "decision_at": "2026-11-26T13:08:45.827408+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-27_2026-11-29/workload-refresh-d089584/29/daily-analysis.json",
+          "sha256": "cf6ca2d329e010177272d3ab1e090c590efe632d24c5106823ba753b98d1f990",
+          "decision_at": "2026-11-27T12:48:56.589449+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885042",
+      "kickoff": "2026-11-29T12:30:00+00:00",
+      "home": "10382",
+      "away": "123",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "artifact:15118349521/forecasts/daily-analysis.json",
+          "sha256": "245f5534579dab3b1253c09e9569e61a5d699b27311fefd75eee67bf7040e7a7",
+          "decision_at": "2026-11-26T12:52:24.666258+00:00"
+        },
+        {
+          "document": "artifact:15118329312/forecasts/daily-analysis.json",
+          "sha256": "557a0e212e2fcf1c166c8a9ddd9c4b29ec5dce28b51d46ad7dc8757c0808ff05",
+          "decision_at": "2026-11-26T12:51:18.791567+00:00"
+        },
+        {
+          "document": "artifact:15117967351/forecasts/daily-analysis.json",
+          "sha256": "bf1c31ba7ba9ae47f1b58dc0ff5689918bcccac9337e44d586858acbaee9d39d",
+          "decision_at": "2026-11-26T12:37:26.140400+00:00"
+        },
+        {
+          "document": "artifact:15120800827/forecasts/daily-analysis.json",
+          "sha256": "c6ffbb3837a00e8b4ec3dce778d404b88334b70bd05ce7fd054c88d25c8d2980",
+          "decision_at": "2026-11-26T13:08:45.827408+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-27_2026-11-29/workload-refresh-d089584/29/daily-analysis.json",
+          "sha256": "cf6ca2d329e010177272d3ab1e090c590efe632d24c5106823ba753b98d1f990",
+          "decision_at": "2026-11-27T12:48:56.589449+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885043",
+      "kickoff": "2026-11-28T12:00:00+00:00",
+      "home": "7884",
+      "away": "130",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "artifact:15120047712/forecasts/daily-analysis.json",
+          "sha256": "02753de04dd616ea777b346fde3a5ded253bdad547da6f3e153adb6e165ae924",
+          "decision_at": "2026-11-26T13:07:16.077332+00:00"
+        },
+        {
+          "document": "artifact:15116993639/forecasts/daily-analysis.json",
+          "sha256": "04b9ffaa9b69407dee9c7a54f3f853e243a06e915b150363fd6ef1d9142ca0ff",
+          "decision_at": "2026-11-26T12:37:10.875819+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-28/daily-research/daily-analysis.json",
+          "sha256": "3d08c44b2d56ef08d657555b799f1944e334e898cd32e778b6e2f3e7bdc63f4e",
+          "decision_at": "2026-11-27T12:08:43.196209+00:00"
+        },
+        {
+          "document": "artifact:15118971080/forecasts/daily-analysis.json",
+          "sha256": "867d5965df331e1baeed382f28c88b530fb2e849e77d67c799a9758f457628b2",
+          "decision_at": "2026-11-26T12:51:01.112314+00:00"
+        },
+        {
+          "document": "artifact:15118434335/forecasts/daily-analysis.json",
+          "sha256": "a088cb9c1656b2e07d3d79a4a7368528f53edd8858bdecaf58a68a12882ddccf",
+          "decision_at": "2026-11-26T12:52:28.306083+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-27_2026-11-29/workload-refresh-d089584/28/daily-analysis.json",
+          "sha256": "a1c78b2c694e3b07aaebea085ee4bd83cb2f82c0216c770bd32e1697d4e067e9",
+          "decision_at": "2026-11-27T12:48:53.476318+00:00"
+        },
+        {
+          "document": "artifact:15117077730/forecasts/daily-analysis.json",
+          "sha256": "ad3feb50b79f22cfb992fefeb76c8112bf3af4dfefbc4fec34f569d20891353b",
+          "decision_at": "2026-11-26T12:29:42.106781+00:00"
+        },
+        {
+          "document": "artifact:15116479528/forecasts/daily-analysis.json",
+          "sha256": "d5be9dd0659889c6ec34d68ec44bdb281a9a7800e8bd01d474c3413c1ffc269e",
+          "decision_at": "2026-11-26T12:26:00.569401+00:00"
+        },
+        {
+          "document": "artifact:15115487972/forecasts/daily-analysis.json",
+          "sha256": "f1ffbf2311e4eaf4e0db533dab85d798fad6b973e2a7d6ddddbdd2e361c76e99",
+          "decision_at": "2026-11-26T12:07:11.955878+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885044",
+      "kickoff": "2026-11-28T12:00:00+00:00",
+      "home": "7017",
+      "away": "270",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "artifact:15120047712/forecasts/daily-analysis.json",
+          "sha256": "02753de04dd616ea777b346fde3a5ded253bdad547da6f3e153adb6e165ae924",
+          "decision_at": "2026-11-26T13:07:16.077332+00:00"
+        },
+        {
+          "document": "artifact:15116993639/forecasts/daily-analysis.json",
+          "sha256": "04b9ffaa9b69407dee9c7a54f3f853e243a06e915b150363fd6ef1d9142ca0ff",
+          "decision_at": "2026-11-26T12:37:10.875819+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-28/daily-research/daily-analysis.json",
+          "sha256": "3d08c44b2d56ef08d657555b799f1944e334e898cd32e778b6e2f3e7bdc63f4e",
+          "decision_at": "2026-11-27T12:08:43.196209+00:00"
+        },
+        {
+          "document": "artifact:15118971080/forecasts/daily-analysis.json",
+          "sha256": "867d5965df331e1baeed382f28c88b530fb2e849e77d67c799a9758f457628b2",
+          "decision_at": "2026-11-26T12:51:01.112314+00:00"
+        },
+        {
+          "document": "artifact:15118434335/forecasts/daily-analysis.json",
+          "sha256": "a088cb9c1656b2e07d3d79a4a7368528f53edd8858bdecaf58a68a12882ddccf",
+          "decision_at": "2026-11-26T12:52:28.306083+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-27_2026-11-29/workload-refresh-d089584/28/daily-analysis.json",
+          "sha256": "a1c78b2c694e3b07aaebea085ee4bd83cb2f82c0216c770bd32e1697d4e067e9",
+          "decision_at": "2026-11-27T12:48:53.476318+00:00"
+        },
+        {
+          "document": "artifact:15117077730/forecasts/daily-analysis.json",
+          "sha256": "ad3feb50b79f22cfb992fefeb76c8112bf3af4dfefbc4fec34f569d20891353b",
+          "decision_at": "2026-11-26T12:29:42.106781+00:00"
+        },
+        {
+          "document": "artifact:15116479528/forecasts/daily-analysis.json",
+          "sha256": "d5be9dd0659889c6ec34d68ec44bdb281a9a7800e8bd01d474c3413c1ffc269e",
+          "decision_at": "2026-11-26T12:26:00.569401+00:00"
+        },
+        {
+          "document": "artifact:15115487972/forecasts/daily-analysis.json",
+          "sha256": "f1ffbf2311e4eaf4e0db533dab85d798fad6b973e2a7d6ddddbdd2e361c76e99",
+          "decision_at": "2026-11-26T12:07:11.955878+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885045",
+      "kickoff": "2026-11-27T17:30:00+00:00",
+      "home": "121",
+      "away": "3812",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "artifact:15109982131/forecasts/daily-analysis.json",
+          "sha256": "13ce937f7194a636379f3900bbb08b982934e5cf1e21444fecf9b4cd6f1d292f",
+          "decision_at": "2026-11-26T11:04:36.817852+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-27/daily-close-1501-trt/daily-analysis.json",
+          "sha256": "1b0768f4c21c789b1368bf4d534b37ffa6679995b4de99dc2302302ac3adbb38",
+          "decision_at": "2026-11-27T12:00:39.735857+00:00"
+        },
+        {
+          "document": "artifact:15119860123/forecasts/daily-analysis.json",
+          "sha256": "36cb1d3356ac2704cd6a40d33309eda22ace42894a71caca7112706fb243528b",
+          "decision_at": "2026-11-26T12:52:21.514910+00:00"
+        },
+        {
+          "document": "artifact:15117557655/forecasts/daily-analysis.json",
+          "sha256": "500cb6cba5cf3b1607b8ed250218af3cab20ba8025b04645e5dc08ae771091b2",
+          "decision_at": "2026-11-26T12:37:14.596996+00:00"
+        },
+        {
+          "document": "artifact:15110574959/forecasts/daily-analysis.json",
+          "sha256": "67534b476a809328d7c9b98579b51d9b480dffb1383b42d0d755604fa31621b5",
+          "decision_at": "2026-11-26T11:23:19.175876+00:00"
+        },
+        {
+          "document": "artifact:15117864933/forecasts/daily-analysis.json",
+          "sha256": "bc5b66ac75e3cac6c17de3eaf9a31b3c645c1fbf88afc910b129d55d447059ca",
+          "decision_at": "2026-11-26T12:50:45.502105+00:00"
+        },
+        {
+          "document": "artifact:15109141169/forecasts/daily-analysis.json",
+          "sha256": "c6352f1a9f1e5d1b644693511e70d2b626b9ef1afc5c6879cc73da018823ee69",
+          "decision_at": "2026-11-26T10:51:04.631535+00:00"
+        },
+        {
+          "document": "artifact:15120670577/forecasts/daily-analysis.json",
+          "sha256": "c734b4129df24b23750822b63820a10398373d931ffbfbc86f49d47ef1aab193",
+          "decision_at": "2026-11-26T13:07:13.043270+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-27_2026-11-29/workload-refresh-d089584/27/daily-analysis.json",
+          "sha256": "d4d1e006c2622943c4ba3bb6fd3d85e534f8c5e715bbcb9acef189ae16d04c6c",
+          "decision_at": "2026-11-27T12:48:34.860182+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885046",
+      "kickoff": "2026-11-28T12:00:00+00:00",
+      "home": "129",
+      "away": "4471",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "artifact:15120047712/forecasts/daily-analysis.json",
+          "sha256": "02753de04dd616ea777b346fde3a5ded253bdad547da6f3e153adb6e165ae924",
+          "decision_at": "2026-11-26T13:07:16.077332+00:00"
+        },
+        {
+          "document": "artifact:15116993639/forecasts/daily-analysis.json",
+          "sha256": "04b9ffaa9b69407dee9c7a54f3f853e243a06e915b150363fd6ef1d9142ca0ff",
+          "decision_at": "2026-11-26T12:37:10.875819+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-28/daily-research/daily-analysis.json",
+          "sha256": "3d08c44b2d56ef08d657555b799f1944e334e898cd32e778b6e2f3e7bdc63f4e",
+          "decision_at": "2026-11-27T12:08:43.196209+00:00"
+        },
+        {
+          "document": "artifact:15118971080/forecasts/daily-analysis.json",
+          "sha256": "867d5965df331e1baeed382f28c88b530fb2e849e77d67c799a9758f457628b2",
+          "decision_at": "2026-11-26T12:51:01.112314+00:00"
+        },
+        {
+          "document": "artifact:15118434335/forecasts/daily-analysis.json",
+          "sha256": "a088cb9c1656b2e07d3d79a4a7368528f53edd8858bdecaf58a68a12882ddccf",
+          "decision_at": "2026-11-26T12:52:28.306083+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-27_2026-11-29/workload-refresh-d089584/28/daily-analysis.json",
+          "sha256": "a1c78b2c694e3b07aaebea085ee4bd83cb2f82c0216c770bd32e1697d4e067e9",
+          "decision_at": "2026-11-27T12:48:53.476318+00:00"
+        },
+        {
+          "document": "artifact:15117077730/forecasts/daily-analysis.json",
+          "sha256": "ad3feb50b79f22cfb992fefeb76c8112bf3af4dfefbc4fec34f569d20891353b",
+          "decision_at": "2026-11-26T12:29:42.106781+00:00"
+        },
+        {
+          "document": "artifact:15116479528/forecasts/daily-analysis.json",
+          "sha256": "d5be9dd0659889c6ec34d68ec44bdb281a9a7800e8bd01d474c3413c1ffc269e",
+          "decision_at": "2026-11-26T12:26:00.569401+00:00"
+        },
+        {
+          "document": "artifact:15115487972/forecasts/daily-analysis.json",
+          "sha256": "f1ffbf2311e4eaf4e0db533dab85d798fad6b973e2a7d6ddddbdd2e361c76e99",
+          "decision_at": "2026-11-26T12:07:11.955878+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    },
+    {
+      "event": "401885047",
+      "kickoff": "2026-11-27T17:30:00+00:00",
+      "home": "6418",
+      "away": "269",
+      "kickoff_elapsed_at_cutoff": true,
+      "sources": [
+        {
+          "document": "artifact:15109982131/forecasts/daily-analysis.json",
+          "sha256": "13ce937f7194a636379f3900bbb08b982934e5cf1e21444fecf9b4cd6f1d292f",
+          "decision_at": "2026-11-26T11:04:36.817852+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-27/daily-close-1501-trt/daily-analysis.json",
+          "sha256": "1b0768f4c21c789b1368bf4d534b37ffa6679995b4de99dc2302302ac3adbb38",
+          "decision_at": "2026-11-27T12:00:39.735857+00:00"
+        },
+        {
+          "document": "artifact:15119860123/forecasts/daily-analysis.json",
+          "sha256": "36cb1d3356ac2704cd6a40d33309eda22ace42894a71caca7112706fb243528b",
+          "decision_at": "2026-11-26T12:52:21.514910+00:00"
+        },
+        {
+          "document": "artifact:15117557655/forecasts/daily-analysis.json",
+          "sha256": "500cb6cba5cf3b1607b8ed250218af3cab20ba8025b04645e5dc08ae771091b2",
+          "decision_at": "2026-11-26T12:37:14.596996+00:00"
+        },
+        {
+          "document": "artifact:15110574959/forecasts/daily-analysis.json",
+          "sha256": "67534b476a809328d7c9b98579b51d9b480dffb1383b42d0d755604fa31621b5",
+          "decision_at": "2026-11-26T11:23:19.175876+00:00"
+        },
+        {
+          "document": "artifact:15117864933/forecasts/daily-analysis.json",
+          "sha256": "bc5b66ac75e3cac6c17de3eaf9a31b3c645c1fbf88afc910b129d55d447059ca",
+          "decision_at": "2026-11-26T12:50:45.502105+00:00"
+        },
+        {
+          "document": "artifact:15109141169/forecasts/daily-analysis.json",
+          "sha256": "c6352f1a9f1e5d1b644693511e70d2b626b9ef1afc5c6879cc73da018823ee69",
+          "decision_at": "2026-11-26T10:51:04.631535+00:00"
+        },
+        {
+          "document": "artifact:15120670577/forecasts/daily-analysis.json",
+          "sha256": "c734b4129df24b23750822b63820a10398373d931ffbfbc86f49d47ef1aab193",
+          "decision_at": "2026-11-26T13:07:13.043270+00:00"
+        },
+        {
+          "document": "origin/ex-evidence-archive:records/batch-analysis/2026-11-27_2026-11-29/workload-refresh-d089584/27/daily-analysis.json",
+          "sha256": "d4d1e006c2622943c4ba3bb6fd3d85e534f8c5e715bbcb9acef189ae16d04c6c",
+          "decision_at": "2026-11-27T12:48:34.860182+00:00"
+        }
+      ],
+      "official_normal_time_result": false
+    }
+  ],
+  "prior_five_weather_documents_reused": [
+    {
+      "event": "401885024",
+      "kickoff": "2026-12-11T17:30:00+00:00",
+      "eligible_window": true,
+      "same_cutoff_weather": false,
+      "issue_time_documented": false,
+      "weather_disposition": "REUSED_PREVIOUS_LATE_FOR_CUTOFF_EXCLUSION"
+    },
+    {
+      "event": "401885025",
+      "kickoff": "2026-12-11T17:30:00+00:00",
+      "eligible_window": true,
+      "same_cutoff_weather": false,
+      "issue_time_documented": false,
+      "weather_disposition": "REUSED_PREVIOUS_LATE_FOR_CUTOFF_EXCLUSION"
+    },
+    {
+      "event": "401885029",
+      "kickoff": "2026-12-12T12:00:00+00:00",
+      "eligible_window": true,
+      "same_cutoff_weather": false,
+      "issue_time_documented": false,
+      "weather_disposition": "REUSED_PREVIOUS_LATE_FOR_CUTOFF_EXCLUSION"
+    },
+    {
+      "event": "401885026",
+      "kickoff": "2026-12-12T12:00:00+00:00",
+      "eligible_window": true,
+      "same_cutoff_weather": false,
+      "issue_time_documented": false,
+      "weather_disposition": "REUSED_PREVIOUS_LATE_FOR_CUTOFF_EXCLUSION"
+    },
+    {
+      "event": "401885023",
+      "kickoff": "2026-12-12T12:00:00+00:00",
+      "eligible_window": true,
+      "same_cutoff_weather": false,
+      "issue_time_documented": false,
+      "weather_disposition": "REUSED_PREVIOUS_LATE_FOR_CUTOFF_EXCLUSION"
+    }
+  ],
+  "market_counts": {
+    "2.5_UST": {
+      "weather_same_cutoff": 0,
+      "common_test_samples": 0,
+      "accepted_50": 0,
+      "accepted_30": 0,
+      "accepted_20": 0,
+      "new_production_seal": 0,
+      "new_training_examples": 0,
+      "exg": 0,
+      "ex_final": 0,
+      "brier": null,
+      "log_loss": null,
+      "calibration": null,
+      "high_confidence_coverage": null,
+      "high_confidence_realization": null
+    },
+    "KG_VAR": {
+      "weather_same_cutoff": 0,
+      "common_test_samples": 0,
+      "accepted_50": 0,
+      "accepted_30": 0,
+      "accepted_20": 0,
+      "new_production_seal": 0,
+      "new_training_examples": 0,
+      "exg": 0,
+      "ex_final": 0,
+      "brier": null,
+      "log_loss": null,
+      "calibration": null,
+      "high_confidence_coverage": null,
+      "high_confidence_realization": null
+    },
+    "MS1": {
+      "weather_same_cutoff": 0,
+      "common_test_samples": 0,
+      "accepted_50": 0,
+      "accepted_30": 0,
+      "accepted_20": 0,
+      "new_production_seal": 0,
+      "new_training_examples": 0,
+      "exg": 0,
+      "ex_final": 0,
+      "brier": null,
+      "log_loss": null,
+      "calibration": null,
+      "high_confidence_coverage": null,
+      "high_confidence_realization": null
+    },
+    "MS2": {
+      "weather_same_cutoff": 0,
+      "common_test_samples": 0,
+      "accepted_50": 0,
+      "accepted_30": 0,
+      "accepted_20": 0,
+      "new_production_seal": 0,
+      "new_training_examples": 0,
+      "exg": 0,
+      "ex_final": 0,
+      "brier": null,
+      "log_loss": null,
+      "calibration": null,
+      "high_confidence_coverage": null,
+      "high_confidence_realization": null
+    }
+  },
+  "prior_comparison": {
+    "markets": 20,
+    "blocked_by_rotation_alone_now": 0,
+    "rotation_requirement_alone_removed": 20,
+    "complete_context_pass_under_v01": 0,
+    "sealable_under_v01": 0,
+    "approved_component_reviews": 0,
+    "source_requests": 0
+  },
+  "day_run": "NOT_TRIGGERED_NO_AUTHORIZED_INPUT",
+  "weekly_new_input": "NO_NEW_PRODUCTION_SEAL",
+  "model_validation": "INSUFFICIENT_DATA_NO_ESTIMATION"
+}
