@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Altı sorgu kriteri, 11 Aralık.** #3 resmî fikstür, #11 iki takım sorgusu ve #17 yedek fiyat yeşil. #8 sarı; Schalke 5→6/10. #6 ve #15 turuncu. Bielefeld–Kaiserslautern KG VAR Evet 1,80 yedekten doğrulandı. 14 hedefli test geçti. [Denetim ve mühür](../records/batch-analysis/ex-six-query-gates-20261211)
+
 - **10 Aralık UEFA sonuç denetimi, 11 Aralık.** 36/36 normal süre skoru UEFA maç merkezi ve ESPN ile eşleşti. 15 ana ve 16 kısa form maçı sonuçlandı. %70 üstü ana 1/2, kısa form 2/6. Yeni üretim örneği 0. [Sonuç ve mühür](../records/batch-analysis/uel-uecl-dec10-result-audit-20261211)
 
 - **10 Aralık UEL/UECL eksik veri kapanışı.** 36 fikstür, 14 standart teyit, 16 maçta dört araştırma pazarı. Lech–Ferencváros kısa formuyla bir yeni araştırma mührü. 20 açık maç, 103 zaman damgalı fiyat, V1 onayı ve EX FINAL 0. [Rapor](../records/batch-analysis/uel-uecl-dec10-completion-20261210)
