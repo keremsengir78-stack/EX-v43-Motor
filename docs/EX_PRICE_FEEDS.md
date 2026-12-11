@@ -42,7 +42,13 @@ Kullanılabilir bahis şirketlerini `EX_PRICE_BOOKMAKERS` ile virgülle ayırara
 belirleyin. Boşsa mevcut kaynaklardan doğrulanabilen tüm şirketler değerlendirilir.
 Tek şirketin farklı zamanlı fiyatlarında en yeni kayıt kullanılır. Aynı zamanlı
 çelişkide düşük oran esas alınır. Ardından uygun şirketlerde en yüksek oran
-seçilir.
+seçilir. PASS ve nihai karar bu yayımlanmış fiyatı kullanır.
+
+Fiyat doğrulama penceresi başlama vuruşundan 72 saat önce açılır.
+Diğer canlı kanıt kontrolleri 48 saatlik pencereyi kullanır. Günlük
+tabloda en güncel üç farklı bahis şirketine kadar aritmetik ortalama
+gösterilir. Tek fiyat varsa aynen gösterilir. Ortalama ve onu oluşturan
+gerçek fiyatlar karar izinde saklanır.
 
 Canlı koşu başarılı kaynakların ham yanıtını ve SHA-256 özetini yakalar.
 Çevrimdışı tekrar için `capture.json` ve yanındaki `price-feed-*.json` ve `oddspedia-*.html`
@@ -52,7 +58,7 @@ işlenir. Bir sonraki maç önü koşu fiyatı tekrar sorgular.
 ## Eksik pazar için The Odds API
 
 Canlı koşu ESPN, Oddspedia ve yapılandırılmış beslemelerden sonra açık
-pazarları The Odds API'ye gönderir. Çalıştırma ortamındaki EX_ODDS_API_KEY
+ve üç farklı bahis şirketine ulaşmamış pazarları The Odds API'ye gönderir. Çalıştırma ortamındaki EX_ODDS_API_KEY
 gizli değişkeni bağlantıyı açar. Varsayılan bölge eu olarak tanımlıdır ve
 EX_ODDS_API_REGIONS ile değiştirilebilir.
 

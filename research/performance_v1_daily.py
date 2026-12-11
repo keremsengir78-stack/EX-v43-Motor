@@ -288,20 +288,24 @@ def main(argv=None):
                 "model": model, "probability": (values or {}).get(market), "decision": gate, "odds": odds,
                 "selected_quote": daily["market_values"][market].get("selected_quote"),
                 "price_status": daily["market_values"][market].get("price_status"),
+                **{key: daily["market_values"][market].get(key) for key in
+                   ("reported_decimal_odds", "reported_price_method", "reported_price_quotes")},
                 "research_publication": {"status": "PUBLISHABLE_RESEARCH" if values and seal < kickoff else "BLOCKED"},
             }
             table.append([event,timestamp,f["league"],f["home"],f["away"],market,model,
                            (values or {}).get(market),gate["status"],score["status"],
-                           ";".join(gate["issues"]),bool(old),json.dumps(odds)])
+                           ";".join(gate["issues"]),bool(old),json.dumps(odds),
+                           daily["market_values"][market]["reported_decimal_odds"],
+                           daily["market_values"][market]["reported_price_method"]])
     for error in errors:
         if error.get("error") not in {"PREMATCH_SUMMARY_OR_DAILY_INPUT_UNAVAILABLE", "OUTSIDE_96_HOUR_WINDOW"} or error["event"] in decisions:
             continue
         for market in KEYS:
             table.append([error["event"],error["kickoff_trt"],error["league"],error["names"]["home"],
-                          error["names"]["away"],market,None,None,"BLOCKED","BLOCKED",error["error"],False,"[]"])
+                          error["names"]["away"],market,None,None,"BLOCKED","BLOCKED",error["error"],False,"[]",None,None])
     table.sort(key=lambda row:(row[1],row[0],tuple(KEYS).index(row[5])))
     fields=["event","kickoff_trt","league","home","away","market","model","research_probability",
-            "production_decision","production_score","issues","original_reused","verified_quotes"]
+            "production_decision","production_score","issues","original_reused","verified_quotes","reported_decimal_odds","reported_price_method"]
     with (args.output/"live-markets.csv").open("w",newline="") as f:
         writer=csv.writer(f,lineterminator="\n")
         writer.writerow(fields)

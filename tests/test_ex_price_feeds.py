@@ -105,7 +105,7 @@ class PriceFeedsTest(unittest.TestCase):
                 {"name": "Over", "point": 2.5, "price": 1.19}, {"name": "Over", "point": 3.5, "price": 2.42}]},
             {"key": "btts", "last_update": "2026-12-10T15:59:00Z", "outcomes": [
                 {"name": "No", "price": 2.1}, {"name": "Yes", "price": 1.77}]},
-            {"key": "btts", "last_update": "2026-12-08T19:59:00Z", "outcomes": [
+            {"key": "btts", "last_update": "2026-12-07T19:59:00Z", "outcomes": [
                 {"name": "Yes", "price": 9.9}]},
         ]}]}
         with TemporaryDirectory() as tmp, patch.dict("os.environ", {"EX_ODDS_API_KEY": "fixture-key"}), \
@@ -124,3 +124,25 @@ class PriceFeedsTest(unittest.TestCase):
                              {q["market"]: q["decimal_odds"] for q in quotes})
             from ex_fixture_odds import check_odds
             self.assertEqual("PASS_ODDS_1_19_OR_LOWER", check_odds(quotes[0], fixture["kickoff_at"])["decision"])
+
+    def test_72_hour_boundary_and_mean_of_distinct_bookmakers(self):
+        from ex_price_feeds import PRICE_WINDOW, eligible_book_quotes, reported_price
+
+        kickoff = dt.datetime(2026, 12, 13, 20, tzinfo=dt.timezone.utc)
+        cutoff = kickoff - dt.timedelta(hours=60)
+        start = kickoff - PRICE_WINDOW
+        def quote(book, price, stamp):
+            return dict(market="MS1", bookmaker=book, decimal_odds=price,
+                        observed_at=stamp.isoformat(), source="https://example.com")
+
+        candidates = [quote("Book A", 1.9, start), quote("Book-A", 1.2, start + dt.timedelta(hours=1)),
+                      quote("Book B", 1.4, start), quote("Old", 3.0, start - dt.timedelta(seconds=1)),
+                      quote("Future", 3.0, cutoff)]
+        with patch.dict("os.environ", {"EX_PRICE_BOOKMAKERS": ""}):
+            eligible = eligible_book_quotes(candidates, "MS1", cutoff.isoformat(), starts_at=start)
+            self.assertEqual(2, len(eligible))
+            self.assertAlmostEqual(1.3, reported_price(eligible)["reported_decimal_odds"])
+            self.assertEqual("SINGLE_BOOKMAKER", reported_price(eligible[:1])["reported_price_method"])
+            self.assertIsNone(reported_price([])["reported_decimal_odds"])
+            eligible.append(quote("Book C", 1.9, start))
+            self.assertAlmostEqual(1.5, reported_price(eligible)["reported_decimal_odds"])

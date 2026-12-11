@@ -13,9 +13,9 @@ from ex_club_form_research import club_form_research
 from ex_calibrator_registry import MODEL_VERSION
 from ex_decision import MARKETS, WEIGHTS, assess_market_value, assess_markets
 from ex_research_components import score_components, weather_vector
-from ex_fixture_odds import check_fixture, check_odds
+from ex_fixture_odds import check_fixture
 from ex_history_archive import utc
-from ex_price_feeds import best_quote
+from ex_price_feeds import PRICE_WINDOW, best_quote, eligible_book_quotes, reported_price
 from ex_engine import form_sample_rows, weighted_form
 from ex_team_identity import team_identities
 from ex_production_calibration_samples import production_score_status
@@ -353,15 +353,18 @@ def daily_analysis(fixture, window, snapshot, as_of, *, venue_recomputed=False, 
     production_replay = (seal_production_inputs(fixture, time, certified, market_percentages, decisions["markets"])
                          if certified else {"status": "WAITING_FOR_ACCEPTED_COMPONENTS"})
     values_by_market, selected_quotes = {}, {}
+    price_start = kickoff - PRICE_WINDOW
     for market in MARKETS:
-        offers = [quote for quote in quotes if quote["market"] == market
-                  and check_odds(quote, time)["status"] == "VERIFIED_INPUT"]
-        selected = best_quote(offers, market, time, starts_at=live_start if live_window else None)
+        offers = (eligible_book_quotes(quotes, market, time, starts_at=price_start)
+                  if price_start <= as_of < kickoff else [])
+        selected = best_quote(offers, market, time)
         selected_quotes[market] = selected
         value = assess_market_value(market, decisions["markets"][market]["ex_g"], selected, time)
         values_by_market[market] = {
-            **value, "observed_quotes": offers, "selected_quote": selected,
-            "price_status": "VERIFIED_PRICE" if selected else "PRICE_PENDING",
+            **value, **reported_price(offers), "observed_quotes": offers, "selected_quote": selected,
+            "price_window_starts_at": price_start.isoformat(),
+            "price_status": "VERIFIED_PRICE" if selected else
+                            "OUTSIDE_PRICE_WINDOW" if not price_start <= as_of < kickoff else "PRICE_PENDING",
             "price_selection_rule": "HIGHEST_CURRENT_ELIGIBLE_BOOKMAKER_QUOTE" if selected else None,
         }
     evidence = corroborated_fixture(fixture, board_evidence, as_of, cup_evidence, calendar_intake=calendar_intake)

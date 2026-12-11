@@ -9,7 +9,8 @@ from statistics import mean
 import sys
 from urllib.parse import urlsplit
 
-from ex_price_feeds import best_quote, capture_price_feeds, fixture_quotes, load_price_feeds
+from ex_price_feeds import (PRICE_BOOK_TARGET, PRICE_WINDOW, capture_price_feeds,
+                            eligible_book_quotes, fixture_quotes, load_price_feeds)
 from ex_odds_api_prices import capture as capture_backup_prices
 from ex_evidence_store import artifact_base_name
 from ex_cup_form_crosscheck import collect_crosschecked, review_cup_pairs
@@ -84,8 +85,8 @@ def cup_fixture_chain(archive, league, day, cutoff_count):
     return None, errors
 
 
-def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, as_of=None):
-    """Try secondary quote payloads only for markets the earlier payload lacks."""
+def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, as_of=None, target_books=1):
+    """Read secondary payloads until each market reaches its bookmaker target."""
     quotes, attempts = [], []
     for field, values, source in (
         ("board", board_odds, board),
@@ -93,7 +94,7 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
         ("summary.pickcenter", payload.get("pickcenter"), summary_source),
     ):
         missing = set(MARKETS) - ({market for market in MARKETS
-                                   if best_quote(quotes, market, as_of.isoformat())}
+                                   if len(eligible_book_quotes(quotes, market, as_of.isoformat())) >= target_books}
                                   if as_of is not None else {quote["market"] for quote in quotes})
         if not missing:
             break
@@ -105,7 +106,7 @@ def market_quote_chain(board_odds, board, payload, summary_source, kickoff, *, a
                     and (as_of is None or utc(offer["observed_at"]) < as_of)]
         research_markets = {offer["market"] for offer in research}
         found = [quote for quote in parsed if quote["market"] in missing
-                 and utc(kickoff) - LIVE_WINDOW <= utc(quote["observed_at"])
+                 and utc(kickoff) - PRICE_WINDOW <= utc(quote["observed_at"])
                  and (as_of is None or utc(quote["observed_at"]) < as_of)]
         reasons = {}
         for market in sorted(missing - {quote["market"] for quote in found}):
@@ -149,7 +150,7 @@ def missing_live_prices(manifest, archive, feeds, cutoff):
             continue
         for item in report["records"]:
             kickoff = utc(item["kickoff_at"])
-            if not kickoff - LIVE_WINDOW <= cutoff < kickoff:
+            if not kickoff - PRICE_WINDOW <= cutoff < kickoff:
                 continue
             try:
                 event = events[item["event_id"]]
@@ -159,10 +160,11 @@ def missing_live_prices(manifest, archive, feeds, cutoff):
                 fixture = {"event_id": item["event_id"], "league": league, "kickoff_at": item["kickoff_at"],
                            **{r["homeAway"]: r["team"]["displayName"] for r in match["competitors"]}}
                 initial, _ = market_quote_chain(match.get("odds") or event.get("odds"), report["board"],
-                                               payload, item["source"], item["kickoff_at"], as_of=cutoff)
+                                               payload, item["source"], item["kickoff_at"], as_of=cutoff,
+                                               target_books=PRICE_BOOK_TARGET)
                 additional, _ = fixture_quotes(feeds, fixture, cutoff.isoformat())
-                missing = {market for market in MARKETS if not best_quote(initial + additional, market,
-                                                                          cutoff.isoformat())}
+                missing = {market for market in MARKETS if len(eligible_book_quotes(
+                    initial + additional, market, cutoff.isoformat())) < PRICE_BOOK_TARGET}
                 if missing:
                     pending.append((fixture, missing))
             except (OSError, ValueError, KeyError, TypeError, StopIteration):
@@ -301,7 +303,7 @@ def forecast_rows(manifest, cache, facts, now, *, daily=None, domestic=None, com
                                 "recent_schedule_issue": workload_issue}
                 quotes, observations["odds_source_attempts"] = market_quote_chain(
                     match.get("odds") or event.get("odds"), board_source, payload, source, kickoff.isoformat(),
-                    as_of=now)
+                    as_of=now, target_books=PRICE_BOOK_TARGET)
                 extra_quotes, attempts = fixture_quotes(price_feeds, identity, now.isoformat())
                 quotes.extend(extra_quotes)
                 observations["odds_source_attempts"].extend(attempts)

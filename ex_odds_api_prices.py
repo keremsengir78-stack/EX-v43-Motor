@@ -1,5 +1,5 @@
 """The Odds API event quotes. Credentials are used for transport only."""
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 import hashlib
 import json
 import os
@@ -76,10 +76,12 @@ def capture(directory, pending, *, clock=lambda: datetime.now(timezone.utc)):
         atomic_write(directory / name, raw)
         return dict(file=name, sha256=hashlib.sha256(raw).hexdigest(), retrieved_at=clock().isoformat())
 
+    from ex_price_feeds import PRICE_WINDOW
+
     for fixture, missing in pending:
         event = fixture["event_id"]
         kickoff = utc(fixture["kickoff_at"])
-        if not kickoff - timedelta(hours=48) <= clock() < kickoff:
+        if not kickoff - PRICE_WINDOW <= clock() < kickoff:
             continue
         sport = SPORTS.get(fixture["league"])
         if not sport:

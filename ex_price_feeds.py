@@ -11,6 +11,9 @@ from ex_cross_verify import norm
 from ex_fixture_odds import check_odds
 from ex_history_archive import atomic_write, utc
 
+PRICE_WINDOW = dt.timedelta(hours=72)
+PRICE_BOOK_TARGET = 3
+
 MARKET_LINES = {"2.5_UST": ("OVER", 2.5), "KG_VAR": ("YES", None),
                 "MS1": ("HOME", None), "MS2": ("AWAY", None)}
 
@@ -19,7 +22,7 @@ def book_key(name):
     return "".join(character for character in name.casefold() if character.isalnum())
 
 
-def best_quote(quotes, market, as_of, *, starts_at=None):
+def eligible_book_quotes(quotes, market, as_of, *, starts_at=None):
     allowed = {book_key(name) for name in os.getenv("EX_PRICE_BOOKMAKERS", "").split(",")
                if name.strip()}
     latest = {}
@@ -36,9 +39,26 @@ def best_quote(quotes, market, as_of, *, starts_at=None):
         rank = (observed, -quote["decimal_odds"], quote["source"])
         if book not in latest or rank > latest[book][0]:
             latest[book] = rank, quote
-    return max((quote for _, quote in latest.values()),
+    return [quote for _, quote in latest.values()]
+
+
+def best_quote(quotes, market, as_of, *, starts_at=None):
+    return max(eligible_book_quotes(quotes, market, as_of, starts_at=starts_at),
                key=lambda quote: (quote["decimal_odds"], utc(quote["observed_at"]),
                                   book_key(quote["bookmaker"])), default=None)
+
+
+def reported_price(quotes):
+    """Average up to three distinct books, prioritizing fresh observations."""
+    sample = sorted(quotes, key=lambda quote: (
+        -utc(quote["observed_at"]).timestamp(), book_key(quote["bookmaker"])
+    ))[:PRICE_BOOK_TARGET]
+    return {
+        "reported_decimal_odds": sum(q["decimal_odds"] for q in sample) / len(sample) if sample else None,
+        "reported_price_method": ("BOOKMAKER_MEAN" if len(sample) > 1
+                                  else "SINGLE_BOOKMAKER" if sample else None),
+        "reported_price_quotes": sample,
+    }
 
 
 def capture_price_feeds(directory, day, reports=None):
@@ -163,7 +183,7 @@ def fixture_quotes(feeds, fixture, as_of):
                 quote = {key: row[key] for key in ("market", "bookmaker", "decimal_odds",
                                                   "observed_at")}
                 quote.update(source=source["source"], sha256=source["sha256"])
-                if (kickoff - dt.timedelta(hours=48) <= utc(quote["observed_at"])
+                if (kickoff - PRICE_WINDOW <= utc(quote["observed_at"])
                         <= utc(source["retrieved_at"]) < cutoff
                         and check_odds(quote, min(cutoff, kickoff).isoformat())["status"] == "VERIFIED_INPUT"):
                     quotes.append(quote)
