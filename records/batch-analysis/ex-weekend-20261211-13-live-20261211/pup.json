@@ -1,0 +1,5803 @@
+[
+  {
+    "event_id": "401888364",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401884704",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885024",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.522779973599175,
+        "draw": 0.21146220647598432,
+        "away_win": 0.26575781992484054
+      },
+      "exact_scores": {
+        "1-1": 0.08863884514210363,
+        "2-0": 0.06390691896201092,
+        "0-2": 0.030735501709902028,
+        "3-0": 0.0442924107575168,
+        "0-3": 0.014772974856552762,
+        "2-1": 0.09215030708427159,
+        "1-2": 0.06390620086297322,
+        "2-2": 0.06643786958946793
+      },
+      "home_only_three_plus": 0.08152397030868135,
+      "away_only_three_plus": 0.022095619696108706,
+      "over25_only": 0.10361959000479005,
+      "btts_only": 0.08863884514210363,
+      "both": 0.5794322220992142,
+      "neither": 0.22830934275389214,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885025",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "CALIBRATED_EX_G_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.436967613492686,
+        "draw": 0.2759864572819573,
+        "away_win": 0.28704592922535677
+      },
+      "exact_scores": {
+        "1-1": 0.12943639746210417,
+        "2-0": 0.08421787191835584,
+        "0-2": 0.04973344910748157,
+        "3-0": 0.03728387432295056,
+        "0-3": 0.016919499416950236,
+        "2-1": 0.08595367466309843,
+        "1-2": 0.06605209644697944,
+        "2-2": 0.043862626897364636
+      },
+      "home_only_three_plus": 0.05384431691768792,
+      "away_only_three_plus": 0.022292652204204018,
+      "over25_only": 0.07613696912189194,
+      "btts_only": 0.12943639746210417,
+      "both": 0.34070456580947084,
+      "neither": 0.45372206760653294,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401882773",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.3674224617165801,
+        "draw": 0.24372588625730265,
+        "away_win": 0.3888516520261172
+      },
+      "exact_scores": {
+        "1-1": 0.11263569093654874,
+        "2-0": 0.05451196594523657,
+        "0-2": 0.05818355040386478,
+        "3-0": 0.026657108019969494,
+        "0-3": 0.02939514403182877,
+        "2-1": 0.08262062452166569,
+        "1-2": 0.08535769135492138,
+        "2-2": 0.06261164386556635
+      },
+      "home_only_three_plus": 0.040182943187114545,
+      "away_only_three_plus": 0.04498900369246574,
+      "over25_only": 0.08517194687958028,
+      "btts_only": 0.11263569093654874,
+      "both": 0.48774720672820054,
+      "neither": 0.3144451554556705,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401874775",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876375",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.34867956620393786,
+        "draw": 0.25226939205964344,
+        "away_win": 0.39905104173641864
+      },
+      "exact_scores": {
+        "1-1": 0.11893875146752322,
+        "2-0": 0.05493102464811255,
+        "0-2": 0.06438268124104315,
+        "3-0": 0.024633406755133196,
+        "0-3": 0.031257303994941296,
+        "2-1": 0.08000578896759757,
+        "1-2": 0.08661579417950258,
+        "2-2": 0.05826330665896012
+      },
+      "home_only_three_plus": 0.035762452613083265,
+      "away_only_three_plus": 0.04696252375495387,
+      "over25_only": 0.08272497636803713,
+      "btts_only": 0.11893875146752322,
+      "both": 0.4482514522636031,
+      "neither": 0.3500848199008367,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875487",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.41222611986345653,
+        "draw": 0.21555995149145835,
+        "away_win": 0.3722139286450852
+      },
+      "exact_scores": {
+        "1-1": 0.08426356705922712,
+        "2-0": 0.04447203639620406,
+        "0-2": 0.03991468183673573,
+        "3-0": 0.02822253257118857,
+        "0-3": 0.023997415216146026,
+        "2-1": 0.08021213301455282,
+        "1-2": 0.0759911283240937,
+        "2-2": 0.0723374372316071
+      },
+      "home_only_three_plus": 0.048966817526089716,
+      "away_only_three_plus": 0.04028204178534613,
+      "over25_only": 0.08924885931143585,
+      "btts_only": 0.08426356705922712,
+      "both": 0.6265837801927078,
+      "neither": 0.1999037934366293,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875485",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.5203214951836087,
+        "draw": 0.2210368639982685,
+        "away_win": 0.2586416408181228
+      },
+      "exact_scores": {
+        "1-1": 0.09875154711388269,
+        "2-0": 0.07294492107326343,
+        "0-2": 0.03342202552934063,
+        "3-0": 0.047062083250438376,
+        "0-3": 0.01459579347352612,
+        "2-1": 0.095567726916492,
+        "1-2": 0.0646889512546183,
+        "2-2": 0.06260333340282949
+      },
+      "home_only_three_plus": 0.08252043776571996,
+      "away_only_three_plus": 0.020963563658114016,
+      "over25_only": 0.10348400142383397,
+      "btts_only": 0.09875154711388269,
+      "both": 0.5260586338429022,
+      "neither": 0.27170581761938106,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875486",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.3718336214834756,
+        "draw": 0.23698000365615884,
+        "away_win": 0.3911863748603656
+      },
+      "exact_scores": {
+        "1-1": 0.10689715333067853,
+        "2-0": 0.051939522445100195,
+        "0-2": 0.05500147504379193,
+        "3-0": 0.026741483899952918,
+        "0-3": 0.029140706683611916,
+        "2-1": 0.08255529807088575,
+        "1-2": 0.08495386500204394,
+        "2-2": 0.06560877842857155
+      },
+      "home_only_three_plus": 0.041301829169813835,
+      "away_only_three_plus": 0.04565085970896202,
+      "over25_only": 0.08695268887877586,
+      "btts_only": 0.10689715333067853,
+      "both": 0.5192046399453053,
+      "neither": 0.28694551784524036,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875484",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875483",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.47072789578566027,
+        "draw": 0.2366247666638069,
+        "away_win": 0.29264733755053274
+      },
+      "exact_scores": {
+        "1-1": 0.10917970557426422,
+        "2-0": 0.07167404636814574,
+        "0-2": 0.04157783993405438,
+        "3-0": 0.040977361524995766,
+        "0-3": 0.018104810805959316,
+        "2-1": 0.0936300479715395,
+        "1-2": 0.07131243168503547,
+        "2-2": 0.06115592970797404
+      },
+      "home_only_three_plus": 0.06683162500308293,
+      "away_only_three_plus": 0.025973384270365402,
+      "over25_only": 0.09280500927344833,
+      "btts_only": 0.10917970557426422,
+      "both": 0.4888014084536744,
+      "neither": 0.3092138766986131,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875482",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876069",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.4596251719867921,
+        "draw": 0.22163055054141123,
+        "away_win": 0.3187442774717965
+      },
+      "exact_scores": {
+        "1-1": 0.0937736722300675,
+        "2-0": 0.05723753917745297,
+        "0-2": 0.0384079300485374,
+        "3-0": 0.036118127662998344,
+        "0-3": 0.019853411808422764,
+        "2-1": 0.08875982913590877,
+        "1-2": 0.07270870869188446,
+        "2-2": 0.06882115637266202
+      },
+      "home_only_three_plus": 0.062442001806738284,
+      "away_only_three_plus": 0.030722874131427214,
+      "over25_only": 0.0931648759381655,
+      "btts_only": 0.0937736722300675,
+      "both": 0.5754665474808459,
+      "neither": 0.23759490435092112,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876070",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.48289232526043074,
+        "draw": 0.2437692669458089,
+        "away_win": 0.2733384077937604
+      },
+      "exact_scores": {
+        "1-1": 0.11504117113002804,
+        "2-0": 0.0803551328449785,
+        "0-2": 0.04117493987751971,
+        "3-0": 0.04411986055608088,
+        "0-3": 0.016183153614399773,
+        "2-1": 0.09474691128176489,
+        "1-2": 0.0678226470973238,
+        "2-2": 0.05585814421309622
+      },
+      "home_only_three_plus": 0.07040035630462345,
+      "away_only_three_plus": 0.022343122699772452,
+      "over25_only": 0.0927434790043959,
+      "btts_only": 0.11504117113002804,
+      "both": 0.44404484475676737,
+      "neither": 0.34817050510880865,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876071",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.5874097794500729,
+        "draw": 0.20664723505734325,
+        "away_win": 0.20594298549258383
+      },
+      "exact_scores": {
+        "1-1": 0.0930179077077901,
+        "2-0": 0.08342769311866677,
+        "0-2": 0.025927635149961426,
+        "3-0": 0.05857373098137975,
+        "0-3": 0.010148033586326231,
+        "2-1": 0.09796038399582399,
+        "1-2": 0.05461058323033284,
+        "2-2": 0.057512298817610205
+      },
+      "home_only_three_plus": 0.1088107384365511,
+      "away_only_three_plus": 0.01399028687807441,
+      "over25_only": 0.12280102531462551,
+      "btts_only": 0.0930179077077901,
+      "both": 0.5138341064302252,
+      "neither": 0.2703469605473593,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876072",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.4633967656948257,
+        "draw": 0.21840092951993229,
+        "away_win": 0.318202304785242
+      },
+      "exact_scores": {
+        "1-1": 0.09036468572021104,
+        "2-0": 0.05534743315942204,
+        "0-2": 0.03688416950516891,
+        "3-0": 0.03585359883230217,
+        "0-3": 0.019505026376353127,
+        "2-1": 0.08780621807033077,
+        "1-2": 0.07167975863804822,
+        "2-2": 0.06965031160168614
+      },
+      "home_only_three_plus": 0.0630323214848345,
+      "away_only_three_plus": 0.030526895529362386,
+      "over25_only": 0.09355921701419688,
+      "btts_only": 0.09036468572021104,
+      "both": 0.5910756099443379,
+      "neither": 0.22500048732125408,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885375",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878924",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.636319356690065,
+        "draw": 0.21832985796776477,
+        "away_win": 0.1453507853421703
+      },
+      "exact_scores": {
+        "1-1": 0.10278428731750862,
+        "2-0": 0.12685834796828718,
+        "0-2": 0.020819697498364802,
+        "3-0": 0.07854646045036448,
+        "0-3": 0.005222274122506505,
+        "2-1": 0.09546090684613613,
+        "1-2": 0.03867258810321262,
+        "2-2": 0.03591716620085872
+      },
+      "home_only_three_plus": 0.13420380450406386,
+      "away_only_three_plus": 0.006373313383415822,
+      "over25_only": 0.14057711788747967,
+      "btts_only": 0.10278428731750862,
+      "both": 0.34350084634372363,
+      "neither": 0.4131377484512881,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401888221",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401888226",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "MS1:verified_price_missing",
+      "MS2:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "VERIFIED_PRICE_REQUIRED",
+      "MS2": "VERIFIED_PRICE_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.547187967765043,
+        "draw": 0.21769164115995843,
+        "away_win": 0.23512039107499866
+      },
+      "exact_scores": {
+        "1-1": 0.09847491933625563,
+        "2-0": 0.07911797991413026,
+        "0-2": 0.03064192788038481,
+        "3-0": 0.05211643343574375,
+        "0-3": 0.012561341747526078,
+        "2-1": 0.09730079529801568,
+        "1-2": 0.06055316363439121,
+        "2-2": 0.05983118360644271
+      },
+      "home_only_three_plus": 0.0926353503290326,
+      "away_only_three_plus": 0.017608298684876275,
+      "over25_only": 0.11024364901390887,
+      "btts_only": 0.09847491933625563,
+      "both": 0.5110977622591817,
+      "neither": 0.2801836693906539,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401888227",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "PASS_ODDS_1_19_OR_LOWER"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.19309258632941714,
+        "draw": 0.2223937581583224,
+        "away_win": 0.5845136555122604
+      },
+      "exact_scores": {
+        "1-1": 0.1054109554847985,
+        "2-0": 0.027491741673146334,
+        "0-2": 0.10104370312659877,
+        "3-0": 0.008996511042593032,
+        "0-3": 0.06339202382094687,
+        "2-1": 0.05174267438040817,
+        "1-2": 0.09919787568616072,
+        "2-2": 0.04869288355513889
+      },
+      "home_only_three_plus": 0.01172034780233089,
+      "away_only_three_plus": 0.10919664771351781,
+      "over25_only": 0.1209169955158487,
+      "btts_only": 0.1054109554847985,
+      "both": 0.4247088865874551,
+      "neither": 0.34896316241189773,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401879206",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.39822110326866766,
+        "draw": 0.2620630865979384,
+        "away_win": 0.33971581013339414
+      },
+      "exact_scores": {
+        "1-1": 0.12462001740563594,
+        "2-0": 0.06857103094224912,
+        "0-2": 0.056620662270852315,
+        "3-0": 0.031387672240413986,
+        "0-3": 0.023551062647517877,
+        "2-1": 0.08556526438002152,
+        "1-2": 0.07775254790420665,
+        "2-2": 0.05338562340260796
+      },
+      "home_only_three_plus": 0.04595967059451707,
+      "away_only_three_plus": 0.033193157719727286,
+      "over25_only": 0.07915282831424436,
+      "btts_only": 0.12462001740563594,
+      "both": 0.40768981493162254,
+      "neither": 0.3885373393484972,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878744",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878743",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.46957505393063753,
+        "draw": 0.26266676291907176,
+        "away_win": 0.2677581831502908
+      },
+      "exact_scores": {
+        "1-1": 0.12454847105106001,
+        "2-0": 0.0879225084962734,
+        "0-2": 0.04410793637050922,
+        "3-0": 0.04286904548874642,
+        "0-3": 0.015232416892325655,
+        "2-1": 0.09109056649472212,
+        "1-2": 0.06451812498373738,
+        "2-2": 0.04718638859514048
+      },
+      "home_only_three_plus": 0.06453413518793592,
+      "away_only_three_plus": 0.020160335400590645,
+      "over25_only": 0.08469447058852657,
+      "btts_only": 0.12454847105106001,
+      "both": 0.37117562437988316,
+      "neither": 0.4195814339805302,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878742",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.5501050288522858,
+        "draw": 0.21813470296562593,
+        "away_win": 0.23176026818208825
+      },
+      "exact_scores": {
+        "1-1": 0.09922722831643319,
+        "2-0": 0.08074957575406727,
+        "0-2": 0.030483264919399983,
+        "3-0": 0.05297737276387938,
+        "0-3": 0.01228774708348291,
+        "2-1": 0.09765000893979561,
+        "1-2": 0.05999746526026045,
+        "2-2": 0.0590438039884183
+      },
+      "home_only_three_plus": 0.09391479706791044,
+      "away_only_three_plus": 0.017118920128324704,
+      "over25_only": 0.11103371719623514,
+      "btts_only": 0.09922722831643319,
+      "both": 0.504347860638713,
+      "neither": 0.28539119384861883,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401884709",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.5958255906558099,
+        "draw": 0.19292379656966338,
+        "away_win": 0.21125061277452678
+      },
+      "exact_scores": {
+        "1-1": 0.07898583165564813,
+        "2-0": 0.0685955175688837,
+        "0-2": 0.022737497373896968,
+        "3-0": 0.05348738539274955,
+        "0-3": 0.01020755563924412,
+        "2-1": 0.09238385614825327,
+        "1-2": 0.05318872112961225,
+        "2-2": 0.06221089350518071
+      },
+      "home_only_three_plus": 0.10775943710689219,
+      "away_only_three_plus": 0.014825835418665265,
+      "over25_only": 0.12258527252555745,
+      "btts_only": 0.07898583165564813,
+      "both": 0.5896120202520042,
+      "neither": 0.20881687556679024,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401884703",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.399190216412877,
+        "draw": 0.2233867979619188,
+        "away_win": 0.3774229856252041
+      },
+      "exact_scores": {
+        "1-1": 0.09319368971218168,
+        "2-0": 0.048035893922817714,
+        "0-2": 0.04520090651443501,
+        "3-0": 0.028296224037796715,
+        "0-3": 0.025828571473796542,
+        "2-1": 0.08234559537629979,
+        "1-2": 0.07987870358980087,
+        "2-2": 0.07058052348075815
+      },
+      "home_only_three_plus": 0.046935571739789454,
+      "away_only_three_plus": 0.042112551505915065,
+      "over25_only": 0.08904812324570452,
+      "btts_only": 0.09319368971218168,
+      "both": 0.5866589004473757,
+      "neither": 0.2310992865947381,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401884701",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401884708",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.6608715862494385,
+        "draw": 0.1866758198898223,
+        "away_win": 0.15245259386073923
+      },
+      "exact_scores": {
+        "1-1": 0.08572232927735245,
+        "2-0": 0.09743104576832076,
+        "0-2": 0.018855175162053192,
+        "3-0": 0.074094486731085,
+        "0-3": 0.006307913145123249,
+        "2-1": 0.09778534048020557,
+        "1-2": 0.043017023419180504,
+        "2-2": 0.04907046176824862
+      },
+      "home_only_three_plus": 0.14626375820976784,
+      "away_only_three_plus": 0.00827015446070167,
+      "over25_only": 0.1545339126704695,
+      "btts_only": 0.08572232927735245,
+      "both": 0.48303449541560695,
+      "neither": 0.27670926263657103,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401884705",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.40848037919812646,
+        "draw": 0.21793103495778293,
+        "away_win": 0.37358858584409055
+      },
+      "exact_scores": {
+        "1-1": 0.08704195888885399,
+        "2-0": 0.04564397004125866,
+        "0-2": 0.04149673330541005,
+        "3-0": 0.028323534362708676,
+        "0-3": 0.024552357154403577,
+        "2-1": 0.08101845363223628,
+        "1-2": 0.07725012640137525,
+        "2-2": 0.071904238643412
+      },
+      "home_only_three_plus": 0.04845885067321584,
+      "away_only_three_plus": 0.04082945135783191,
+      "over25_only": 0.08928830203104776,
+      "btts_only": 0.08704195888885399,
+      "both": 0.6143932696668998,
+      "neither": 0.20927646941319844,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885029",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "CALIBRATED_EX_G_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.7003985389669116,
+        "draw": 0.18360117104193366,
+        "away_win": 0.11600028999115458
+      },
+      "exact_scores": {
+        "1-1": 0.08732681613544022,
+        "2-0": 0.12572270231628585,
+        "0-2": 0.015164271599030702,
+        "3-0": 0.09155950163860554,
+        "0-3": 0.003835439976533121,
+        "2-1": 0.09539565588876912,
+        "1-2": 0.03313084569627143,
+        "2-2": 0.03619207587327533
+      },
+      "home_only_three_plus": 0.17474962847216732,
+      "away_only_three_plus": 0.004689046969923365,
+      "over25_only": 0.1794386754420907,
+      "btts_only": 0.08732681613544022,
+      "both": 0.38461150088925167,
+      "neither": 0.34862300753321745,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885026",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "CALIBRATED_EX_G_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.45793513459285123,
+        "draw": 0.2577564913490963,
+        "away_win": 0.28430837405805265
+      },
+      "exact_scores": {
+        "1-1": 0.12259964643775477,
+        "2-0": 0.08175333226969819,
+        "0-2": 0.04596348824374947,
+        "3-0": 0.040686154975940074,
+        "0-3": 0.017151729726915293,
+        "2-1": 0.0915211908153153,
+        "1-2": 0.06862390390708759,
+        "2-2": 0.05122805478204316
+      },
+      "home_only_three_plus": 0.06182967175416799,
+      "away_only_three_plus": 0.023264452950015946,
+      "over25_only": 0.08509412470418393,
+      "btts_only": 0.12259964643775477,
+      "both": 0.3996069806441277,
+      "neither": 0.3926992482139336,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885023",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "CALIBRATED_EX_G_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.5317737490114914,
+        "draw": 0.2256283265324185,
+        "away_win": 0.24259792445609013
+      },
+      "exact_scores": {
+        "1-1": 0.10410508071506343,
+        "2-0": 0.08145702424382138,
+        "0-2": 0.033262533008354814,
+        "3-0": 0.050843680758402114,
+        "0-3": 0.013267135054893499,
+        "2-1": 0.09747014830840428,
+        "1-2": 0.06228522187713789,
+        "2-2": 0.058315595858407177
+      },
+      "home_only_three_plus": 0.08730386077953473,
+      "away_only_three_plus": 0.018413119588784648,
+      "over25_only": 0.10571698036831938,
+      "btts_only": 0.10410508071506343,
+      "both": 0.48639849726649464,
+      "neither": 0.30377944165012255,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885027",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "CALIBRATED_EX_G_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401882771",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.46825508471530536,
+        "draw": 0.23206039815262156,
+        "away_win": 0.2996845171320731
+      },
+      "exact_scores": {
+        "1-1": 0.10503490846544926,
+        "2-0": 0.06756763566257859,
+        "0-2": 0.040819587248246025,
+        "3-0": 0.03978446737941829,
+        "0-3": 0.01868135521169415,
+        "2-1": 0.09276833165537715,
+        "1-2": 0.07210488518922316,
+        "2-2": 0.06368406466891031
+      },
+      "home_only_three_plus": 0.06597495113440248,
+      "away_only_three_plus": 0.02735224529874293,
+      "over25_only": 0.09332719643314541,
+      "btts_only": 0.10503490846544926,
+      "both": 0.5139781229542844,
+      "neither": 0.287659772147121,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401882767",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.5959504061983334,
+        "draw": 0.21344946829163203,
+        "away_win": 0.1906001255100346
+      },
+      "exact_scores": {
+        "1-1": 0.1000334386932618,
+        "2-0": 0.09644727927639467,
+        "0-2": 0.025938235199257954,
+        "3-0": 0.06396944357820823,
+        "0-3": 0.008921712778812435,
+        "2-1": 0.0995219895330256,
+        "1-2": 0.051611237316779135,
+        "2-2": 0.051347360313956515
+      },
+      "home_only_three_plus": 0.1142257572879563,
+      "away_only_three_plus": 0.011793707899277637,
+      "over25_only": 0.12601946518723392,
+      "btts_only": 0.1000334386932618,
+      "both": 0.45562433493864124,
+      "neither": 0.318322761180863,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401882770",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "PASS_ODDS_1_19_OR_LOWER"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401882775",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401874820",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401874982",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.4213276674828144,
+        "draw": 0.23806235024325803,
+        "away_win": 0.3406099822739275
+      },
+      "exact_scores": {
+        "1-1": 0.10839798768007596,
+        "2-0": 0.06115665303941353,
+        "0-2": 0.04803289237197675,
+        "3-0": 0.033344681556314155,
+        "0-3": 0.02320967818169548,
+        "2-1": 0.08865338931010422,
+        "1-2": 0.0785674863210746,
+        "2-2": 0.06425648760653851
+      },
+      "home_only_three_plus": 0.05301180031308391,
+      "away_only_three_plus": 0.03479698872667746,
+      "over25_only": 0.08780878903976137,
+      "btts_only": 0.10839798768007596,
+      "both": 0.5078406818112142,
+      "neither": 0.29595254146894856,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401874821",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.4167239107417833,
+        "draw": 0.27088294516797046,
+        "away_win": 0.3123931440902462
+      },
+      "exact_scores": {
+        "1-1": 0.12833364152108478,
+        "2-0": 0.0766466685329001,
+        "0-2": 0.05371898042441616,
+        "3-0": 0.03415534842497474,
+        "0-3": 0.020040586975068286,
+        "2-1": 0.08578220667706438,
+        "1-2": 0.07181488231192039,
+        "2-2": 0.048003306100825247
+      },
+      "home_only_three_plus": 0.0494580586199741,
+      "away_only_three_plus": 0.027180546021757183,
+      "over25_only": 0.07663860464173128,
+      "btts_only": 0.12833364152108478,
+      "both": 0.3682265839978929,
+      "neither": 0.426801169839291,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876370",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.4658275715244066,
+        "draw": 0.2652217882436157,
+        "away_win": 0.26895064023197773
+      },
+      "exact_scores": {
+        "1-1": 0.1255166170164084,
+        "2-0": 0.08807385412220169,
+        "0-2": 0.04471934748473887,
+        "3-0": 0.04224143452697563,
+        "0-3": 0.015283096072213117,
+        "2-1": 0.09029924963411294,
+        "1-2": 0.0643440465173019,
+        "2-2": 0.04629043752967997
+      },
+      "home_only_three_plus": 0.06311874663361199,
+      "away_only_three_plus": 0.02016393637197814,
+      "over25_only": 0.08328268300559012,
+      "btts_only": 0.1255166170164084,
+      "both": 0.36366504823416024,
+      "neither": 0.42753565174384134,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876376",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.3447269003728753,
+        "draw": 0.23034973957219337,
+        "away_win": 0.4249233600549314
+      },
+      "exact_scores": {
+        "1-1": 0.10122947448622709,
+        "2-0": 0.045061966640011414,
+        "0-2": 0.05685174920693997,
+        "3-0": 0.023138503238640213,
+        "0-3": 0.03278957571015597,
+        "2-1": 0.07796925094140159,
+        "1-2": 0.08757702878279049,
+        "2-2": 0.0674538257609623
+      },
+      "home_only_three_plus": 0.03569060487941537,
+      "away_only_three_plus": 0.05374009149183767,
+      "over25_only": 0.08943069637125303,
+      "btts_only": 0.10122947448622709,
+      "both": 0.5452272616725927,
+      "neither": 0.26411256746992706,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876374",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876373",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876371",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.41618785857764024,
+        "draw": 0.23394380580894072,
+        "away_win": 0.3498683356134189
+      },
+      "exact_scores": {
+        "1-1": 0.1044841153854825,
+        "2-0": 0.057583161470947865,
+        "0-2": 0.04739636592111516,
+        "3-0": 0.0321066327348323,
+        "0-3": 0.02397557702135555,
+        "2-1": 0.087385783455065,
+        "1-2": 0.07928034904940331,
+        "2-2": 0.06630649442466095
+      },
+      "home_only_three_plus": 0.05165245764062215,
+      "away_only_three_plus": 0.03671648515669135,
+      "over25_only": 0.0883689427973135,
+      "btts_only": 0.1044841153854825,
+      "both": 0.5296923891515564,
+      "neither": 0.27745455266564767,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875516",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.34985393605252596,
+        "draw": 0.22081975583199767,
+        "away_win": 0.42932630811547645
+      },
+      "exact_scores": {
+        "1-1": 0.09109714491700156,
+        "2-0": 0.040783936416328014,
+        "0-2": 0.050869843259580313,
+        "3-0": 0.022656663513398727,
+        "0-3": 0.03156115167985615,
+        "2-1": 0.0759106724647665,
+        "1-2": 0.08477903481015295,
+        "2-2": 0.07064583142771434
+      },
+      "home_only_three_plus": 0.03637795118954867,
+      "away_only_three_plus": 0.05399262941802558,
+      "over25_only": 0.09037058060757425,
+      "btts_only": 0.09109714491700156,
+      "both": 0.5939073195962605,
+      "neither": 0.22462495487916362,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875513",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.5942870283953483,
+        "draw": 0.20255192402703268,
+        "away_win": 0.20316104757761896
+      },
+      "exact_scores": {
+        "1-1": 0.0899127692647203,
+        "2-0": 0.08134513530084267,
+        "0-2": 0.024845696202213722,
+        "3-0": 0.058671033301439725,
+        "0-3": 0.009903828565983258,
+        "2-1": 0.09727579394106232,
+        "1-2": 0.05376065811015136,
+        "2-2": 0.05816315906211292
+      },
+      "home_only_three_plus": 0.11116821787094788,
+      "away_only_three_plus": 0.013742214070389473,
+      "over25_only": 0.12491043194133736,
+      "btts_only": 0.0899127692647203,
+      "both": 0.5274960982188739,
+      "neither": 0.25768070057506837,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875515",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.34394164607945493,
+        "draw": 0.22356756558292104,
+        "away_win": 0.43249078833762417
+      },
+      "exact_scores": {
+        "1-1": 0.09434736010440883,
+        "2-0": 0.04163847154969683,
+        "0-2": 0.053444711269281735,
+        "3-0": 0.022408603418681384,
+        "0-3": 0.03258590031478233,
+        "2-1": 0.07616247057685092,
+        "1-2": 0.0862871254697618,
+        "2-2": 0.06965579797335185
+      },
+      "home_only_three_plus": 0.035385434156658756,
+      "away_only_three_plus": 0.055158077884321026,
+      "over25_only": 0.09054351204097978,
+      "btts_only": 0.09434736010440883,
+      "both": 0.5780607153506091,
+      "neither": 0.23704841250400235,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885373",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.17356461246495603,
+        "draw": 0.2698744088758514,
+        "away_win": 0.5565609786591926
+      },
+      "exact_scores": {
+        "1-1": 0.11701150961968337,
+        "2-0": 0.027239894280836258,
+        "0-2": 0.1256584666070969,
+        "3-0": 0.006080582105107529,
+        "0-3": 0.06024550707839183,
+        "2-1": 0.03917956238098997,
+        "1-2": 0.08414973445149235,
+        "2-2": 0.02817628608503467
+      },
+      "home_only_three_plus": 0.0072517276955475045,
+      "away_only_three_plus": 0.09000642205522737,
+      "over25_only": 0.09725814975077487,
+      "btts_only": 0.11701150961968337,
+      "both": 0.2552663589527459,
+      "neither": 0.5304639816767958,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885371",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885372",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.2140948759526127,
+        "draw": 0.2567648728905147,
+        "away_win": 0.5291402511568727
+      },
+      "exact_scores": {
+        "1-1": 0.12038629142015607,
+        "2-0": 0.034249540112792715,
+        "0-2": 0.10578871361608036,
+        "3-0": 0.010015192317949976,
+        "0-3": 0.054367101644656204,
+        "2-1": 0.05280473213860572,
+        "1-2": 0.09280366759183208,
+        "2-2": 0.04070623615743693
+      },
+      "home_only_three_plus": 0.01266129738957868,
+      "away_only_three_plus": 0.08389485845439533,
+      "over25_only": 0.096556155843974,
+      "btts_only": 0.12038629142015607,
+      "both": 0.33869633571094215,
+      "neither": 0.44436121702492776,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878923",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878922",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.47650791113228336,
+        "draw": 0.22417703082786963,
+        "away_win": 0.2993150580398469
+      },
+      "exact_scores": {
+        "1-1": 0.09783407179545485,
+        "2-0": 0.06324816214559582,
+        "0-2": 0.037833137277747404,
+        "3-0": 0.03951838871837784,
+        "0-3": 0.018282513282644793,
+        "2-1": 0.09169226617718462,
+        "1-2": 0.07091611398617763,
+        "2-2": 0.0664641579414898
+      },
+      "home_only_three_plus": 0.06790008331003732,
+      "away_only_three_plus": 0.02741090568953814,
+      "over25_only": 0.09531098899957546,
+      "btts_only": 0.09783407179545485,
+      "both": 0.5500927932740851,
+      "neither": 0.2567621459308845,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878921",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878920",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.379317588746789,
+        "draw": 0.2300206271743787,
+        "away_win": 0.3906617840788324
+      },
+      "exact_scores": {
+        "1-1": 0.10019895091462974,
+        "2-0": 0.04928926386689147,
+        "0-2": 0.050923005218263796,
+        "3-0": 0.02693110611838209,
+        "0-3": 0.02828112826843947,
+        "2-1": 0.0821213901871153,
+        "1-2": 0.08347129272027073,
+        "2-2": 0.06841168032532188
+      },
+      "home_only_three_plus": 0.04286286296627545,
+      "away_only_three_plus": 0.0454017531981534,
+      "over25_only": 0.08826461616442885,
+      "btts_only": 0.10019895091462974,
+      "both": 0.5533677455320561,
+      "neither": 0.2581686873888853,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401888222",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.6123114345518953,
+        "draw": 0.24185936788804288,
+        "away_win": 0.1458291975600617
+      },
+      "exact_scores": {
+        "1-1": 0.10819294917857859,
+        "2-0": 0.13567566622482313,
+        "0-2": 0.0215692956918328,
+        "3-0": 0.07412741320505098,
+        "0-3": 0.004698723041887498,
+        "2-1": 0.08866803833869324,
+        "1-2": 0.035353637216882595,
+        "2-2": 0.02897358546890829
+      },
+      "home_only_three_plus": 0.11797574805864634,
+      "away_only_three_plus": 0.005578792410572461,
+      "over25_only": 0.12355454046921881,
+      "btts_only": 0.10819294917857859,
+      "both": 0.27844380710836825,
+      "neither": 0.48980870324383435,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401888225",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.40874298240139295,
+        "draw": 0.24512654378110474,
+        "away_win": 0.3461304738175022
+      },
+      "exact_scores": {
+        "1-1": 0.11395682480740928,
+        "2-0": 0.06272654171657677,
+        "0-2": 0.05175702965924357,
+        "3-0": 0.03221712762901554,
+        "0-3": 0.024147035315531258,
+        "2-1": 0.08779445196276708,
+        "1-2": 0.0797491516955381,
+        "2-2": 0.06144022597539166
+      },
+      "home_only_three_plus": 0.049700302699977564,
+      "away_only_three_plus": 0.035646333385583394,
+      "over25_only": 0.08534663608556095,
+      "btts_only": 0.11395682480740928,
+      "both": 0.4779958294997148,
+      "neither": 0.322700709607315,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401888224",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "MS1:verified_price_missing",
+      "MS2:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "VERIFIED_PRICE_REQUIRED",
+      "MS2": "VERIFIED_PRICE_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.43893089734954205,
+        "draw": 0.25590509236429076,
+        "away_win": 0.30516401028616724
+      },
+      "exact_scores": {
+        "1-1": 0.12155207403615585,
+        "2-0": 0.07552995661484342,
+        "0-2": 0.04890412812572534,
+        "3-0": 0.03744144123836265,
+        "0-3": 0.01950706745720863,
+        "2-1": 0.09038304220073073,
+        "1-2": 0.07272774094932528,
+        "2-2": 0.054078505295034496
+      },
+      "home_only_three_plus": 0.056794592889567834,
+      "away_only_three_plus": 0.02707391322409879,
+      "over25_only": 0.08386850611366663,
+      "btts_only": 0.12155207403615585,
+      "both": 0.41853050965977034,
+      "neither": 0.3760489101904071,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401888223",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.4704524263979971,
+        "draw": 0.21874750846323984,
+        "away_win": 0.3108000651387631
+      },
+      "exact_scores": {
+        "1-1": 0.09134208817572888,
+        "2-0": 0.0571696100277516,
+        "0-2": 0.0364851932182699,
+        "3-0": 0.03707260123138751,
+        "0-3": 0.01890080018642425,
+        "2-1": 0.08884848459532715,
+        "1-2": 0.07097832318820033,
+        "2-2": 0.06904064249392387
+      },
+      "home_only_three_plus": 0.06521956286325735,
+      "away_only_three_plus": 0.02928006578260021,
+      "over25_only": 0.09449962864585756,
+      "btts_only": 0.09134208817572888,
+      "both": 0.584564689188871,
+      "neither": 0.22959359398954274,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878746",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.5363220902018861,
+        "draw": 0.2373239782817564,
+        "away_win": 0.22635393151635738
+      },
+      "exact_scores": {
+        "1-1": 0.11267402010058258,
+        "2-0": 0.09398584449950205,
+        "0-2": 0.03376953963980649,
+        "3-0": 0.054248604077813116,
+        "0-3": 0.011683759413165165,
+        "2-1": 0.09755312098607223,
+        "1-2": 0.05847530749653212,
+        "2-2": 0.050627897556283954
+      },
+      "home_only_three_plus": 0.08894850014066295,
+      "away_only_three_plus": 0.015472326180331859,
+      "over25_only": 0.10442082632099481,
+      "btts_only": 0.11267402010058258,
+      "both": 0.4188367005098419,
+      "neither": 0.3640684530685807,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878745",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.6912548489115995,
+        "draw": 0.19305994650720548,
+        "away_win": 0.11568520458119524
+      },
+      "exact_scores": {
+        "1-1": 0.0912263972529,
+        "2-0": 0.13394408306889385,
+        "0-2": 0.015533077992447387,
+        "3-0": 0.09210598894377804,
+        "0-3": 0.003637381502360959,
+        "2-1": 0.09409707406524075,
+        "1-2": 0.032043733707132004,
+        "2-2": 0.03305207346518335
+      },
+      "home_only_three_plus": 0.1685904655948205,
+      "away_only_three_plus": 0.004377626105171405,
+      "over25_only": 0.1729680916999919,
+      "btts_only": 0.0912263972529,
+      "both": 0.34930087220859907,
+      "neither": 0.38650463883850905,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878741",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.3617543521887627,
+        "draw": 0.29404595113960186,
+        "away_win": 0.34419969667163547
+      },
+      "exact_scores": {
+        "1-1": 0.13442724967338213,
+        "2-0": 0.06939922165505942,
+        "0-2": 0.06509685924349413,
+        "3-0": 0.02544564540361799,
+        "0-3": 0.02311647578244728,
+        "2-1": 0.07393284923512825,
+        "1-2": 0.07160447441754952,
+        "2-2": 0.03938132204992611
+      },
+      "home_only_three_plus": 0.03431585780520454,
+      "away_only_three_plus": 0.030858596602526673,
+      "over25_only": 0.06517445440773122,
+      "btts_only": 0.13442724967338213,
+      "both": 0.30279194621610306,
+      "neither": 0.4976063497027836,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401879208",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401879207",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.36785670567251283,
+        "draw": 0.23925894013797727,
+        "away_win": 0.3928843541895099
+      },
+      "exact_scores": {
+        "1-1": 0.10893644845075252,
+        "2-0": 0.05246904863004136,
+        "0-2": 0.056543572405603364,
+        "3-0": 0.026435620263886152,
+        "0-3": 0.02957396712466622,
+        "2-1": 0.08232861065709303,
+        "1-2": 0.0854654952303966,
+        "2-2": 0.06459046151683455
+      },
+      "home_only_three_plus": 0.04040689553137087,
+      "away_only_three_plus": 0.04603160565110181,
+      "over25_only": 0.08643850118247268,
+      "btts_only": 0.10893644845075252,
+      "both": 0.508181744534322,
+      "neither": 0.2964433058324528,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401884706",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.29570727988765677,
+        "draw": 0.2282519043814922,
+        "away_win": 0.476040815730851
+      },
+      "exact_scores": {
+        "1-1": 0.10193307024571384,
+        "2-0": 0.039044726829274366,
+        "0-2": 0.06652851520225844,
+        "3-0": 0.018151970061217552,
+        "0-3": 0.040373084417170906,
+        "2-1": 0.07108332633899632,
+        "1-2": 0.09278771149679692,
+        "2-2": 0.06470578351732514
+      },
+      "home_only_three_plus": 0.026755566350466116,
+      "away_only_three_plus": 0.06814711499133404,
+      "over25_only": 0.09490268134180016,
+      "btts_only": 0.10193307024571384,
+      "both": 0.5283707896908235,
+      "neither": 0.27479345872166244,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401884707",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.2996648697295969,
+        "draw": 0.22069466993833992,
+        "away_win": 0.4796404603320632
+      },
+      "exact_scores": {
+        "1-1": 0.09434140069198442,
+        "2-0": 0.03646950285361114,
+        "0-2": 0.061011935919797346,
+        "3-0": 0.01809368400935043,
+        "0-3": 0.03915204444051167,
+        "2-1": 0.07020866859518722,
+        "1-2": 0.09080990440939678,
+        "2-2": 0.06758053661568825
+      },
+      "home_only_three_plus": 0.027456846803476816,
+      "away_only_three_plus": 0.06841315796418466,
+      "over25_only": 0.09587000476766148,
+      "btts_only": 0.09434140069198442,
+      "both": 0.5669926270541008,
+      "neither": 0.24279596748625332,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401884702",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.47486995789401887,
+        "draw": 0.2028883933163548,
+        "away_win": 0.3222416487896262
+      },
+      "exact_scores": {
+        "1-1": 0.07175632569760115,
+        "2-0": 0.04377402764058671,
+        "0-2": 0.029406537135996585,
+        "3-0": 0.032249858123740024,
+        "0-3": 0.017756970585382795,
+        "2-1": 0.07929809459946356,
+        "1-2": 0.06499447514857498,
+        "2-2": 0.07182555668324138
+      },
+      "home_only_three_plus": 0.06209680249501847,
+      "away_only_three_plus": 0.029883921426622405,
+      "over25_only": 0.09198072392164088,
+      "btts_only": 0.07175632569760115,
+      "both": 0.6730838504977236,
+      "neither": 0.16317909988303445,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885022",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885028",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885021",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401882776",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.42178247631966626,
+        "draw": 0.24072105736247063,
+        "away_win": 0.3374964663178631
+      },
+      "exact_scores": {
+        "1-1": 0.11068975642597637,
+        "2-0": 0.06287491361158055,
+        "0-2": 0.04871665611078198,
+        "3-0": 0.033701636547834694,
+        "0-3": 0.02298534861186782,
+        "2-1": 0.08899636738306838,
+        "1-2": 0.0783379702856097,
+        "2-2": 0.06298500429210353
+      },
+      "home_only_three_plus": 0.05310858480500554,
+      "away_only_three_plus": 0.034097584332268775,
+      "over25_only": 0.08720616913727432,
+      "btts_only": 0.11068975642597637,
+      "both": 0.4948444370203815,
+      "neither": 0.3072596374163678,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401882774",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401882768",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.48344516955736283,
+        "draw": 0.255445463241009,
+        "away_win": 0.2611093672016281
+      },
+      "exact_scores": {
+        "1-1": 0.12146690644237661,
+        "2-0": 0.08823415773862685,
+        "0-2": 0.041804131582428024,
+        "3-0": 0.0451542172146622,
+        "0-3": 0.01472556646706171,
+        "2-1": 0.09324183318221382,
+        "1-2": 0.06418034306628556,
+        "2-2": 0.04926685808535656
+      },
+      "home_only_three_plus": 0.06953573847790982,
+      "away_only_three_plus": 0.01960806044981619,
+      "over25_only": 0.08914379892772602,
+      "btts_only": 0.12146690644237661,
+      "both": 0.3904208313086818,
+      "neither": 0.3989684633212155,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401882769",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "PASS_ODDS_1_19_OR_LOWER",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.7648229050776528,
+        "draw": 0.14214544173460103,
+        "away_win": 0.0930316531877462
+      },
+      "exact_scores": {
+        "1-1": 0.06469827681804191,
+        "2-0": 0.10185569877541324,
+        "0-2": 0.010274012827828142,
+        "3-0": 0.0928401505003464,
+        "0-3": 0.0029741850919255378,
+        "2-1": 0.0884574623086775,
+        "1-2": 0.028093888961909515,
+        "2-2": 0.03841082399986389
+      },
+      "home_only_three_plus": 0.21600022074985983,
+      "away_only_three_plus": 0.003750574015075614,
+      "over25_only": 0.21975079476493545,
+      "btts_only": 0.06469827681804191,
+      "both": 0.4780189981622443,
+      "neither": 0.23753193025477834,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875007",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.35299203379362576,
+        "draw": 0.22343019817016266,
+        "away_win": 0.42357776803621167
+      },
+      "exact_scores": {
+        "1-1": 0.09382982516752285,
+        "2-0": 0.04248744781284635,
+        "0-2": 0.05180374760181493,
+        "3-0": 0.02328868318610626,
+        "0-3": 0.031354200758350846,
+        "2-1": 0.07714654036268606,
+        "1-2": 0.08518570503923548,
+        "2-2": 0.07003937629000218
+      },
+      "home_only_three_plus": 0.03712768524588089,
+      "away_only_three_plus": 0.05284028366514155,
+      "over25_only": 0.08996796891102243,
+      "btts_only": 0.09382982516752285,
+      "both": 0.5817496806192779,
+      "neither": 0.23445252530217686,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401874766",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.5970968743168569,
+        "draw": 0.2038630334486065,
+        "away_win": 0.19904009223453667
+      },
+      "exact_scores": {
+        "1-1": 0.09172454744791689,
+        "2-0": 0.08454430079332417,
+        "0-2": 0.024878650972264875,
+        "3-0": 0.0602187034240385,
+        "0-3": 0.009612694412778889,
+        "2-1": 0.09799950915035079,
+        "1-2": 0.053161245303265346,
+        "2-2": 0.05679805559683589
+      },
+      "home_only_three_plus": 0.11304559175155343,
+      "away_only_three_plus": 0.013192977676905101,
+      "over25_only": 0.12623856942845854,
+      "btts_only": 0.09172454744791689,
+      "both": 0.5135253155022055,
+      "neither": 0.26851156762141903,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401874761",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.3275367001511854,
+        "draw": 0.23256201461279213,
+        "away_win": 0.4399012852360224
+      },
+      "exact_scores": {
+        "1-1": 0.1040021060566092,
+        "2-0": 0.04407197078935838,
+        "0-2": 0.06135667335996424,
+        "3-0": 0.021502383463147215,
+        "0-3": 0.03532121243762782,
+        "2-1": 0.07611276936397268,
+        "1-2": 0.08980637999475954,
+        "2-2": 0.06572378721094217
+      },
+      "home_only_three_plus": 0.032378749709333264,
+      "away_only_three_plus": 0.05782824145148513,
+      "over25_only": 0.0902069911608184,
+      "btts_only": 0.1040021060566092,
+      "both": 0.5279424928048356,
+      "neither": 0.27784840997773685,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875028",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.3459355029882682,
+        "draw": 0.2653464427229828,
+        "away_win": 0.38871805428874884
+      },
+      "exact_scores": {
+        "1-1": 0.1262037175302363,
+        "2-0": 0.058792166530892656,
+        "0-2": 0.06772746803812095,
+        "3-0": 0.024297588499892806,
+        "0-3": 0.030042165608534694,
+        "2-1": 0.07823608594425013,
+        "1-2": 0.08397109235625168,
+        "2-2": 0.052055277982142746
+      },
+      "home_only_three_plus": 0.034162876504922016,
+      "away_only_three_plus": 0.04342051254566707,
+      "over25_only": 0.07758338905058909,
+      "btts_only": 0.1262037175302363,
+      "both": 0.39657169295828887,
+      "neither": 0.3996412004608857,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876372",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.2709860650509486,
+        "draw": 0.2834868815074381,
+        "away_win": 0.44552705344161325
+      },
+      "exact_scores": {
+        "1-1": 0.13042362730813942,
+        "2-0": 0.04747168808065838,
+        "0-2": 0.08958140761347314,
+        "3-0": 0.014838498865211856,
+        "0-3": 0.03846491510333595,
+        "2-1": 0.06115089616742991,
+        "1-2": 0.0840029290484523,
+        "2-2": 0.03938591877885388
+      },
+      "home_only_three_plus": 0.019086919691661933,
+      "away_only_three_plus": 0.05487830254835465,
+      "over25_only": 0.07396522224001659,
+      "btts_only": 0.13042362730813942,
+      "both": 0.3102527399005679,
+      "neither": 0.48535841055127615,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876369",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.5202694988798378,
+        "draw": 0.2199986432330808,
+        "away_win": 0.25973185788708125
+      },
+      "exact_scores": {
+        "1-1": 0.0977008477113854,
+        "2-0": 0.07189835265015279,
+        "0-2": 0.033190800942165394,
+        "3-0": 0.04673798765605252,
+        "0-3": 0.014659467628249863,
+        "2-1": 0.09526659887201663,
+        "1-2": 0.06472768238283662,
+        "2-2": 0.06311497083113235
+      },
+      "home_only_three_plus": 0.08235457972202392,
+      "away_only_three_plus": 0.02115073986248684,
+      "over25_only": 0.10350531958451076,
+      "btts_only": 0.0977008477113854,
+      "both": 0.5320607421770169,
+      "neither": 0.2667330905270869,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401876368",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.4760395952017265,
+        "draw": 0.23851233756429213,
+        "away_win": 0.2854480672339813
+      },
+      "exact_scores": {
+        "1-1": 0.11096831936837588,
+        "2-0": 0.07453532741694106,
+        "0-2": 0.04130245458827567,
+        "3-0": 0.04219771281604861,
+        "0-3": 0.01740642007746415,
+        "2-1": 0.09423603748714432,
+        "1-2": 0.0701493846360086,
+        "2-2": 0.05957195781540261
+      },
+      "home_only_three_plus": 0.06845125716739531,
+      "away_only_three_plus": 0.024655223764321985,
+      "over25_only": 0.09310648093171729,
+      "btts_only": 0.11096831936837588,
+      "both": 0.475305177290633,
+      "neither": 0.3206200224092738,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875514",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "PASS_ODDS_1_19_OR_LOWER",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.720967350598592,
+        "draw": 0.15736205871953912,
+        "away_win": 0.12167059068186886
+      },
+      "exact_scores": {
+        "1-1": 0.06883397802112066,
+        "2-0": 0.08955514892593193,
+        "0-2": 0.013226812157196175,
+        "3-0": 0.07912837087241271,
+        "0-3": 0.004491373399877049,
+        "2-1": 0.09122960444156385,
+        "1-2": 0.035060499939539295,
+        "2-2": 0.046467684027010826
+      },
+      "home_only_three_plus": 0.1784477406884528,
+      "away_only_three_plus": 0.005914406694536676,
+      "over25_only": 0.18436214738298948,
+      "btts_only": 0.06883397802112066,
+      "both": 0.5249917878890084,
+      "neither": 0.2218120867068814,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875518",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.273854687993887,
+        "draw": 0.1907994577364852,
+        "away_win": 0.5353458542696277
+      },
+      "exact_scores": {
+        "1-1": 0.06344338154367776,
+        "2-0": 0.022637833958051277,
+        "0-2": 0.04445061604784339,
+        "3-0": 0.013277163596246611,
+        "0-3": 0.036531682768731796,
+        "2-1": 0.055814625910018865,
+        "1-2": 0.07821129472653385,
+        "2-2": 0.0688067699243678
+      },
+      "home_only_three_plus": 0.02196809410599444,
+      "away_only_three_plus": 0.07699667017328535,
+      "over25_only": 0.09896476427927979,
+      "btts_only": 0.06344338154367776,
+      "both": 0.6940894919783902,
+      "neither": 0.14350236219865223,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875512",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875519",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.3998639004034223,
+        "draw": 0.23228835700736364,
+        "away_win": 0.36784774258921404
+      },
+      "exact_scores": {
+        "1-1": 0.10255269264890285,
+        "2-0": 0.05371704112576643,
+        "0-2": 0.04894654726475441,
+        "3-0": 0.029721924743900955,
+        "0-3": 0.025851866161080584,
+        "2-1": 0.08511442596192345,
+        "1-2": 0.08124715530425998,
+        "2-2": 0.0674317251565146
+      },
+      "home_only_three_plus": 0.04762001619470914,
+      "away_only_three_plus": 0.04043505971489487,
+      "over25_only": 0.08805507590960401,
+      "btts_only": 0.10255269264890285,
+      "both": 0.5412326881043839,
+      "neither": 0.2681595433371093,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401875520",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885374",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.3116928097383679,
+        "draw": 0.2757812079979876,
+        "away_win": 0.41252598226364456
+      },
+      "exact_scores": {
+        "1-1": 0.12996702428772236,
+        "2-0": 0.0545713902429999,
+        "0-2": 0.07738224794617611,
+        "3-0": 0.019801128806095646,
+        "0-3": 0.03343523921376746,
+        "2-1": 0.07073744439183309,
+        "1-2": 0.08423401999094272,
+        "2-2": 0.04584623936467822
+      },
+      "home_only_three_plus": 0.026613926481201537,
+      "away_only_three_plus": 0.04781961139402562,
+      "over25_only": 0.07443353787522716,
+      "btts_only": 0.12996702428772236,
+      "both": 0.3518765665265715,
+      "neither": 0.44372287131047894,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885370",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.33367490359337915,
+        "draw": 0.2441884059723013,
+        "away_win": 0.42213669043431956
+      },
+      "exact_scores": {
+        "1-1": 0.1134885519269243,
+        "2-0": 0.04953585652595081,
+        "0-2": 0.06500165900897874,
+        "3-0": 0.02267353893625431,
+        "0-3": 0.03408210872196886,
+        "2-1": 0.0779189242317693,
+        "1-2": 0.08925762567701455,
+        "2-2": 0.06128246465522956
+      },
+      "home_only_three_plus": 0.0331993191416661,
+      "away_only_three_plus": 0.05311386266618787,
+      "over25_only": 0.08631318180785397,
+      "btts_only": 0.1134885519269243,
+      "both": 0.4783220738551808,
+      "neither": 0.321876192410041,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885367",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.4688038935766457,
+        "draw": 0.260523987255117,
+        "away_win": 0.27067211916823725
+      },
+      "exact_scores": {
+        "1-1": 0.12374656727766692,
+        "2-0": 0.08652774817777584,
+        "0-2": 0.04424364794962749,
+        "3-0": 0.04268110996197463,
+        "0-3": 0.015605546948364595,
+        "2-1": 0.09155977631378286,
+        "1-2": 0.06547152941194744,
+        "2-2": 0.04844222122483899
+      },
+      "home_only_three_plus": 0.06459401334797571,
+      "away_only_three_plus": 0.020788346190462728,
+      "over25_only": 0.08538235953843844,
+      "btts_only": 0.12374656727766692,
+      "both": 0.3805017270630033,
+      "neither": 0.41036934612089143,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401885369",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "PASS_ODDS_1_19_OR_LOWER",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.6428962842437314,
+        "draw": 0.1961077813807125,
+        "away_win": 0.16099593437555623
+      },
+      "exact_scores": {
+        "1-1": 0.09132670332031216,
+        "2-0": 0.10032134383326523,
+        "0-2": 0.020784626732119924,
+        "3-0": 0.0724379115031371,
+        "0-3": 0.006831078138723205,
+        "2-1": 0.09891487793442633,
+        "1-2": 0.04502316937707742,
+        "2-2": 0.04876406506796693
+      },
+      "home_only_three_plus": 0.1373668719812298,
+      "away_only_three_plus": 0.008910262325162104,
+      "over25_only": 0.1462771343063919,
+      "btts_only": 0.09132670332031216,
+      "both": 0.4637447934816384,
+      "neither": 0.29865136889165755,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878919",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.36991875630975873,
+        "draw": 0.26210480718057105,
+        "away_win": 0.3679764365096701
+      },
+      "exact_scores": {
+        "1-1": 0.12461467567537186,
+        "2-0": 0.06250501340189177,
+        "0-2": 0.06211028743339218,
+        "3-0": 0.027450118385664135,
+        "0-3": 0.027190503609729466,
+        "2-1": 0.0820899176011512,
+        "1-2": 0.0818303036934942,
+        "2-2": 0.0539057125580893
+      },
+      "home_only_three_plus": 0.03951444743831902,
+      "away_only_three_plus": 0.03909107234642763,
+      "over25_only": 0.07860551978474664,
+      "btts_only": 0.12461467567537186,
+      "both": 0.41067761695092275,
+      "neither": 0.3861021875889587,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878918",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.6355226139883741,
+        "draw": 0.19124066674576143,
+        "away_win": 0.1732367192658646
+      },
+      "exact_scores": {
+        "1-1": 0.08554951633341407,
+        "2-0": 0.08766898633266534,
+        "0-2": 0.020870321567052656,
+        "3-0": 0.06648231463560456,
+        "0-3": 0.0077220189798094824,
+        "2-1": 0.09731257482925852,
+        "1-2": 0.0474799815650448,
+        "2-2": 0.05400847903023847
+      },
+      "home_only_three_plus": 0.13094069606044037,
+      "away_only_three_plus": 0.010444761518860897,
+      "over25_only": 0.14138545757930127,
+      "btts_only": 0.08554951633341407,
+      "both": 0.5159722565017848,
+      "neither": 0.25709276958549987,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878916",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.1662242427197141,
+        "draw": 0.1943483371064898,
+        "away_win": 0.6394274201737962
+      },
+      "exact_scores": {
+        "1-1": 0.08929746681203263,
+        "2-0": 0.02094173976218741,
+        "0-2": 0.09519311276902674,
+        "3-0": 0.007224900217954657,
+        "0-3": 0.07001982294788413,
+        "2-1": 0.046211439075226894,
+        "1-2": 0.0985248717159427,
+        "2-2": 0.05098662111300035
+      },
+      "home_only_three_plus": 0.009559381427663095,
+      "away_only_three_plus": 0.13465684613923487,
+      "over25_only": 0.14421622756689798,
+      "btts_only": 0.08929746681203263,
+      "both": 0.4845079010979241,
+      "neither": 0.2819784045231454,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401878917",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "CALIBRATED_EX_G_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.5198522852546401,
+        "draw": 0.22461445930425455,
+        "away_win": 0.2555332554411053
+      },
+      "exact_scores": {
+        "1-1": 0.10213756825284731,
+        "2-0": 0.07626631085898623,
+        "0-2": 0.03419623530726955,
+        "3-0": 0.04796303549576245,
+        "0-3": 0.014400414646061288,
+        "2-1": 0.09634977271851927,
+        "1-2": 0.06451689727971521,
+        "2-2": 0.06086093976719801
+      },
+      "home_only_three_plus": 0.08274397010247242,
+      "away_only_three_plus": 0.020391339303968123,
+      "over25_only": 0.10313530940644054,
+      "btts_only": 0.10213756825284731,
+      "both": 0.5064282496762396,
+      "neither": 0.2882988726644725,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401843507",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "PASS_ODDS_1_19_OR_LOWER",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.6000589880862872,
+        "draw": 0.1985130499471044,
+        "away_win": 0.20142796196660845
+      },
+      "exact_scores": {
+        "1-1": 0.0865569497538984,
+        "2-0": 0.07862158094017818,
+        "0-2": 0.023823311173300842,
+        "3-0": 0.05829852624794322,
+        "0-3": 0.009724070584467162,
+        "2-1": 0.09627399780365152,
+        "1-2": 0.05299552292670232,
+        "2-2": 0.05894490127430712
+      },
+      "home_only_three_plus": 0.11281394046808613,
+      "away_only_three_plus": 0.013609368265097748,
+      "over25_only": 0.1264233087331839,
+      "btts_only": 0.0865569497538984,
+      "both": 0.5432024251465228,
+      "neither": 0.24381731636639495,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401843509",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.3114814891603334,
+        "draw": 0.20423831102203924,
+        "away_win": 0.48428019981762727
+      },
+      "exact_scores": {
+        "1-1": 0.07457134785884072,
+        "2-0": 0.029674700315163005,
+        "0-2": 0.04684871171759367,
+        "3-0": 0.017263139151598796,
+        "0-3": 0.0342441773745268,
+        "2-1": 0.0650723785482503,
+        "1-2": 0.0817621564023718,
+        "2-2": 0.07134721505111731
+      },
+      "home_only_three_plus": 0.0284309704140707,
+      "away_only_three_plus": 0.0655409390791672,
+      "over25_only": 0.09397190949323789,
+      "btts_only": 0.07457134785884072,
+      "both": 0.658713091784546,
+      "neither": 0.17274365086337554,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401843513",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401843514",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401843511",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "PASS_ODDS_1_19_OR_LOWER",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.6249970848629202,
+        "draw": 0.18782467229757271,
+        "away_win": 0.18717824283950713
+      },
+      "exact_scores": {
+        "1-1": 0.07936132540783046,
+        "2-0": 0.07585225471791969,
+        "0-2": 0.020758183108430518,
+        "3-0": 0.05998950144952934,
+        "0-3": 0.008588286392400658,
+        "2-1": 0.09414709615345604,
+        "1-2": 0.049251260637026215,
+        "2-2": 0.05842723955332932
+      },
+      "home_only_three_plus": 0.12229899207072352,
+      "away_only_three_plus": 0.012080217202709251,
+      "over25_only": 0.13437920927343278,
+      "btts_only": 0.07936132540783046,
+      "both": 0.5653115288143963,
+      "neither": 0.22094793650434053,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401843512",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.46527605582066967,
+        "draw": 0.23880027137683693,
+        "away_win": 0.2959236728024934
+      },
+      "exact_scores": {
+        "1-1": 0.11069285837544252,
+        "2-0": 0.07180735177736239,
+        "0-2": 0.042658963852739394,
+        "3-0": 0.04034889290347029,
+        "0-3": 0.018475394106698323,
+        "2-1": 0.09329826634501584,
+        "1-2": 0.07191082478033213,
+        "2-2": 0.06061055231485138
+      },
+      "home_only_three_plus": 0.06518450968825694,
+      "away_only_three_plus": 0.02644829657306538,
+      "over25_only": 0.09163280626132232,
+      "btts_only": 0.11069285837544252,
+      "both": 0.4818080980898317,
+      "neither": 0.31586623727340346,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401843508",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing",
+      "pup:score_distribution_unavailable"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "CALIBRATED_EX_G_REQUIRED",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": null,
+    "eligible_markets": [],
+    "selection": null
+  },
+  {
+    "event_id": "401843510",
+    "status": "BLOCKED",
+    "issues": [
+      "2.5_UST:calibrated_probability_missing",
+      "KG_VAR:calibrated_probability_missing",
+      "MS1:calibrated_probability_missing",
+      "MS2:calibrated_probability_missing",
+      "2.5_UST:verified_price_missing",
+      "KG_VAR:verified_price_missing"
+    ],
+    "markets_checked": [
+      "2.5_UST",
+      "KG_VAR",
+      "MS1",
+      "MS2"
+    ],
+    "pup_allowed": false,
+    "ex_final_allowed": false,
+    "market_reasons": {
+      "2.5_UST": "VERIFIED_PRICE_REQUIRED",
+      "KG_VAR": "VERIFIED_PRICE_REQUIRED",
+      "MS1": "PASS_ODDS_1_19_OR_LOWER",
+      "MS2": "CALIBRATED_EX_G_REQUIRED"
+    },
+    "score_scenarios": {
+      "model": "INDEPENDENT_POISSON_RESEARCH",
+      "result_probabilities": {
+        "home_win": 0.7270651081874506,
+        "draw": 0.1452087295039177,
+        "away_win": 0.12772616230863146
+      },
+      "exact_scores": {
+        "1-1": 0.05453148765034816,
+        "2-0": 0.06584893571822216,
+        "0-2": 0.01128979197964917,
+        "3-0": 0.06532650532783595,
+        "0-3": 0.004637620378635361,
+        "2-1": 0.08114827095541403,
+        "1-2": 0.03360066405923485,
+        "2-2": 0.050001126117145696
+      },
+      "home_only_three_plus": 0.16664206208019097,
+      "away_only_three_plus": 0.0065058786517701635,
+      "over25_only": 0.17314794073196113,
+      "btts_only": 0.05453148765034816,
+      "both": 0.6177408710187469,
+      "neither": 0.15457970059894371,
+      "exclusive_events": {
+        "1-1": {
+          "KG_VAR": true,
+          "2.5_UST": false
+        },
+        "2-0": {
+          "KG_VAR": false,
+          "2.5_UST": false
+        },
+        "3-0": {
+          "KG_VAR": false,
+          "2.5_UST": true
+        }
+      }
+    },
+    "eligible_markets": [],
+    "selection": null
+  }
+]

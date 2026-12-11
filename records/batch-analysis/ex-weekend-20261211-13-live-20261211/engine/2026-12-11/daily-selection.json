@@ -1,0 +1,881 @@
+{
+  "mode": "NORMAL",
+  "verified_fixture_count": 19,
+  "limits": {
+    "per_market": 3,
+    "combined": 6,
+    "evidence": 3
+  },
+  "markets": {
+    "2.5_UST": [
+      {
+        "event_id": "401884704",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.8,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": true
+      },
+      {
+        "event_id": "401888364",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.8,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": true
+      },
+      {
+        "event_id": "401875487",
+        "market": "2.5_UST",
+        "EX-V43-POISSON": 0.7158326395041436,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": false
+      }
+    ],
+    "KG_VAR": [
+      {
+        "event_id": "401875487",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.7108473472519349,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": false
+      },
+      {
+        "event_id": "401876072",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.681440295664549,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": false
+      },
+      {
+        "event_id": "401876069",
+        "market": "KG_VAR",
+        "EX-V43-POISSON": 0.6692402197109134,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": false
+      }
+    ],
+    "MS1": [
+      {
+        "event_id": "401884704",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.7,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": true
+      },
+      {
+        "event_id": "401878924",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.636319356690065,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": true
+      },
+      {
+        "event_id": "401876071",
+        "market": "MS1",
+        "EX-V43-POISSON": 0.5874097794500729,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": true
+      }
+    ],
+    "MS2": [
+      {
+        "event_id": "401874775",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.5,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": true
+      },
+      {
+        "event_id": "401888364",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.4,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": true
+      },
+      {
+        "event_id": "401876375",
+        "market": "MS2",
+        "EX-V43-POISSON": 0.39905104173641864,
+        "EX-V43-PERFORMANCE-V1": null,
+        "verified_price": true
+      }
+    ]
+  },
+  "combined": [
+    {
+      "event_id": "401884704",
+      "fixture": {
+        "event_id": "401884704",
+        "date": "2026-12-11",
+        "league": "de.1",
+        "kickoff_at": "2026-12-11T19:30:00+00:00",
+        "home": "Hamburg SV",
+        "away": "Schalke 04",
+        "team_ids": {
+          "home": "127",
+          "away": "133"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-11T10:48:38.015969+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401884704",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.8,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        },
+        "KG_VAR": {
+          "event_id": "401884704",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.6,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401884704",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.7,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401884704",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.2,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401888364",
+      "fixture": {
+        "event_id": "401888364",
+        "date": "2026-12-11",
+        "league": "tr.1",
+        "kickoff_at": "2026-12-11T17:00:00+00:00",
+        "home": "Çorum FK",
+        "away": "Amed SFK",
+        "team_ids": {
+          "home": "132334",
+          "away": "132335"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-11T10:48:35.767843+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401888364",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.8,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        },
+        "KG_VAR": {
+          "event_id": "401888364",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.6000000000000001,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401888364",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.4,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401888364",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.4,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401875487",
+      "fixture": {
+        "event_id": "401875487",
+        "date": "2026-12-11",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-11T19:00:00+00:00",
+        "home": "Almere City",
+        "away": "VVV-Venlo",
+        "team_ids": {
+          "home": "5291",
+          "away": "3731"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-11T10:48:47.094525+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401875487",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.7158326395041436,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401875487",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.7108473472519349,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401875487",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.41222611986345653,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401875487",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.3722139286450852,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401876072",
+      "fixture": {
+        "event_id": "401876072",
+        "date": "2026-12-11",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-11T19:00:00+00:00",
+        "home": "Vitesse",
+        "away": "Helmond Sport",
+        "team_ids": {
+          "home": "154",
+          "away": "3775"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-11T10:48:47.094525+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401876072",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.6846348269585347,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        },
+        "KG_VAR": {
+          "event_id": "401876072",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.681440295664549,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401876072",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.4633967656948257,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401876072",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.318202304785242,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401885024",
+      "fixture": {
+        "event_id": "401885024",
+        "date": "2026-12-11",
+        "league": "de.2",
+        "kickoff_at": "2026-12-11T17:30:00+00:00",
+        "home": "1. FC Magdeburg",
+        "away": "1. FC Nürnberg",
+        "team_ids": {
+          "home": "10382",
+          "away": "269"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-11T10:48:39.665101+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401885024",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.6830518121040042,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401885024",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.6680710672413178,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401885024",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.522779973599175,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401885024",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.26575781992484054,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        }
+      }
+    },
+    {
+      "event_id": "401876069",
+      "fixture": {
+        "event_id": "401876069",
+        "date": "2026-12-11",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-11T19:00:00+00:00",
+        "home": "Jong FC Utrecht",
+        "away": "RKC Waalwijk",
+        "team_ids": {
+          "home": "18278",
+          "away": "155"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261211",
+        "fixture_checked_at": "2026-12-11T10:48:47.094525+00:00"
+      },
+      "markets": {
+        "2.5_UST": {
+          "event_id": "401876069",
+          "market": "2.5_UST",
+          "EX-V43-POISSON": 0.6686314234190114,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "KG_VAR": {
+          "event_id": "401876069",
+          "market": "KG_VAR",
+          "EX-V43-POISSON": 0.6692402197109134,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": false
+        },
+        "MS1": {
+          "event_id": "401876069",
+          "market": "MS1",
+          "EX-V43-POISSON": 0.4596251719867921,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        },
+        "MS2": {
+          "event_id": "401876069",
+          "market": "MS2",
+          "EX-V43-POISSON": 0.3187442774717965,
+          "EX-V43-PERFORMANCE-V1": null,
+          "verified_price": true
+        }
+      }
+    }
+  ],
+  "evidence": [],
+  "pup": [],
+  "research_publications": [
+    {
+      "event_id": "401888364",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.8
+    },
+    {
+      "event_id": "401888364",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.6000000000000001
+    },
+    {
+      "event_id": "401888364",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.4
+    },
+    {
+      "event_id": "401888364",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.4
+    },
+    {
+      "event_id": "401884704",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.8
+    },
+    {
+      "event_id": "401884704",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.6
+    },
+    {
+      "event_id": "401884704",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.7
+    },
+    {
+      "event_id": "401884704",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.2
+    },
+    {
+      "event_id": "401885024",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6830518121040042
+    },
+    {
+      "event_id": "401885024",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6680710672413178
+    },
+    {
+      "event_id": "401885024",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.522779973599175
+    },
+    {
+      "event_id": "401885024",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.26575781992484054
+    },
+    {
+      "event_id": "401885025",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.4168415349313629
+    },
+    {
+      "event_id": "401885025",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.470140963271575
+    },
+    {
+      "event_id": "401885025",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.436967613492686
+    },
+    {
+      "event_id": "401885025",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.28704592922535677
+    },
+    {
+      "event_id": "401882773",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.5729191536077808
+    },
+    {
+      "event_id": "401882773",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6003828976647493
+    },
+    {
+      "event_id": "401882773",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.3674224617165801
+    },
+    {
+      "event_id": "401882773",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.3888516520261172
+    },
+    {
+      "event_id": "401874775",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.6
+    },
+    {
+      "event_id": "401874775",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.5
+    },
+    {
+      "event_id": "401874775",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.3
+    },
+    {
+      "event_id": "401874775",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.5
+    },
+    {
+      "event_id": "401876375",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.5309764286316401
+    },
+    {
+      "event_id": "401876375",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.5671902037311263
+    },
+    {
+      "event_id": "401876375",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.34867956620393786
+    },
+    {
+      "event_id": "401876375",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.39905104173641864
+    },
+    {
+      "event_id": "401875487",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.7158326395041436
+    },
+    {
+      "event_id": "401875487",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.7108473472519349
+    },
+    {
+      "event_id": "401875487",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.41222611986345653
+    },
+    {
+      "event_id": "401875487",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.3722139286450852
+    },
+    {
+      "event_id": "401875485",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6295426352667364
+    },
+    {
+      "event_id": "401875485",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6248101809567849
+    },
+    {
+      "event_id": "401875485",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.5203214951836087
+    },
+    {
+      "event_id": "401875485",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.2586416408181228
+    },
+    {
+      "event_id": "401875486",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6061573288240811
+    },
+    {
+      "event_id": "401875486",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6261017932759838
+    },
+    {
+      "event_id": "401875486",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.3718336214834756
+    },
+    {
+      "event_id": "401875486",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.3911863748603656
+    },
+    {
+      "event_id": "401875483",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.5816064177271227
+    },
+    {
+      "event_id": "401875483",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.5979811140279386
+    },
+    {
+      "event_id": "401875483",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.47072789578566027
+    },
+    {
+      "event_id": "401875483",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.29264733755053274
+    },
+    {
+      "event_id": "401876069",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6686314234190114
+    },
+    {
+      "event_id": "401876069",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6692402197109134
+    },
+    {
+      "event_id": "401876069",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.4596251719867921
+    },
+    {
+      "event_id": "401876069",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.3187442774717965
+    },
+    {
+      "event_id": "401876070",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.5367883237611633
+    },
+    {
+      "event_id": "401876070",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.5590860158867954
+    },
+    {
+      "event_id": "401876070",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.48289232526043074
+    },
+    {
+      "event_id": "401876070",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.2733384077937604
+    },
+    {
+      "event_id": "401876071",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6366351317448505
+    },
+    {
+      "event_id": "401876071",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6068520141380153
+    },
+    {
+      "event_id": "401876071",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.5874097794500729
+    },
+    {
+      "event_id": "401876071",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.20594298549258383
+    },
+    {
+      "event_id": "401876072",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.6846348269585347
+    },
+    {
+      "event_id": "401876072",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.681440295664549
+    },
+    {
+      "event_id": "401876072",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.4633967656948257
+    },
+    {
+      "event_id": "401876072",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.318202304785242
+    },
+    {
+      "event_id": "401885375",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.6000000000000001
+    },
+    {
+      "event_id": "401885375",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.5
+    },
+    {
+      "event_id": "401885375",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.5
+    },
+    {
+      "event_id": "401885375",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "Saha-5",
+      "probability": 0.30000000000000004
+    },
+    {
+      "event_id": "401878924",
+      "market": "2.5_UST",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.4840779642312033
+    },
+    {
+      "event_id": "401878924",
+      "market": "KG_VAR",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.44628513366123224
+    },
+    {
+      "event_id": "401878924",
+      "market": "MS1",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.636319356690065
+    },
+    {
+      "event_id": "401878924",
+      "market": "MS2",
+      "status": "PUBLISHABLE_RESEARCH",
+      "model": "EX-V43-POISSON",
+      "probability": 0.1453507853421703
+    }
+  ],
+  "production_allowed": false,
+  "ex_final_allowed": false
+}
