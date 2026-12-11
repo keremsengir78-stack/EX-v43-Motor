@@ -1,0 +1,610 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "fixtures": {
+    "401882849": "VERIFIED_RESULT",
+    "401885024": "AWAITING_KICKOFF",
+    "401885025": "AWAITING_KICKOFF",
+    "401915283": "VERIFIED_RESULT",
+    "401915365": "VERIFIED_RESULT",
+    "401915366": "VERIFIED_RESULT",
+    "401915367": "VERIFIED_RESULT",
+    "401915368": "VERIFIED_RESULT",
+    "401915369": "VERIFIED_RESULT",
+    "401915370": "VERIFIED_RESULT",
+    "401915485": "AWAITING_VERIFIED_RESULT",
+    "401915491": "VERIFIED_RESULT",
+    "401915492": "AWAITING_VERIFIED_RESULT",
+    "401915493": "AWAITING_VERIFIED_RESULT",
+    "401915494": "AWAITING_VERIFIED_RESULT",
+    "401915495": "AWAITING_VERIFIED_RESULT",
+    "401915496": "AWAITING_VERIFIED_RESULT",
+    "401915511": "AWAITING_VERIFIED_RESULT",
+    "401915630": "AWAITING_VERIFIED_RESULT",
+    "401915732": "AWAITING_VERIFIED_RESULT",
+    "401915733": "AWAITING_VERIFIED_RESULT",
+    "401915794": "AWAITING_VERIFIED_RESULT",
+    "401915795": "AWAITING_VERIFIED_RESULT",
+    "401915797": "AWAITING_VERIFIED_RESULT",
+    "401915800": "AWAITING_VERIFIED_RESULT"
+  },
+  "verified_fixtures": 9,
+  "markets": {
+    "2.5_UST": {
+      "identity_regularized_slope": {
+        "examples": 9,
+        "brier": 0.24678390652412824,
+        "log_loss": 0.6872487085233406,
+        "ece": 0.16244331729543657,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "intercept_only": {
+        "examples": 9,
+        "brier": 0.2633069075240318,
+        "log_loss": 0.7220902075948554,
+        "ece": 0.192893302924581,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "raw_v1": {
+        "examples": 9,
+        "brier": 0.25799496661120813,
+        "log_loss": 0.7123453065135985,
+        "ece": 0.3147562112287783,
+        "at_least_70": 1,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      }
+    },
+    "KG_VAR": {
+      "identity_regularized_slope": {
+        "examples": 9,
+        "brier": 0.2436373583669428,
+        "log_loss": 0.6786691045102327,
+        "ece": 0.15954773433780386,
+        "at_least_70": 1,
+        "hits": 1,
+        "verified_price_count": 1,
+        "positive_edge_count": 1,
+        "hypothetical_net_per_pick": 0.47
+      },
+      "intercept_only": {
+        "examples": 9,
+        "brier": 0.2436279334270554,
+        "log_loss": 0.6786372277181428,
+        "ece": 0.1596816742014684,
+        "at_least_70": 1,
+        "hits": 1,
+        "verified_price_count": 1,
+        "positive_edge_count": 1,
+        "hypothetical_net_per_pick": 0.47
+      },
+      "raw_v1": {
+        "examples": 9,
+        "brier": 0.24120187823769718,
+        "log_loss": 0.6739156503037034,
+        "ece": 0.09900346242399236,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      }
+    },
+    "MS1": {
+      "class_offsets": {
+        "examples": 9,
+        "brier": 0.215659404706328,
+        "log_loss": 0.6238427192412095,
+        "ece": 0.19688214254943281,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "identity_regularized_slope": {
+        "examples": 9,
+        "brier": 0.2190687760293168,
+        "log_loss": 0.6303843191046037,
+        "ece": 0.12032302583001463,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "raw_v1": {
+        "examples": 9,
+        "brier": 0.21870412740585246,
+        "log_loss": 0.6304665142970791,
+        "ece": 0.20352923784393345,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      }
+    },
+    "MS2": {
+      "class_offsets": {
+        "examples": 9,
+        "brier": 0.27646941304614525,
+        "log_loss": 0.7518850381558462,
+        "ece": 0.2675801311068292,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "identity_regularized_slope": {
+        "examples": 9,
+        "brier": 0.28153073438397686,
+        "log_loss": 0.7667756603118696,
+        "ece": 0.24364807611678374,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "raw_v1": {
+        "examples": 9,
+        "brier": 0.24024046565016013,
+        "log_loss": 0.6677738396955246,
+        "ece": 0.19266637989560934,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      }
+    },
+    "MSX": {
+      "class_offsets": {
+        "examples": 9,
+        "brier": 0.2043639516196264,
+        "log_loss": 0.6015466792882299,
+        "ece": 0.13620755273607096,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "identity_regularized_slope": {
+        "examples": 9,
+        "brier": 0.19856593369781744,
+        "log_loss": 0.5887706647036103,
+        "ece": 0.13955708271752246,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      },
+      "raw_v1": {
+        "examples": 9,
+        "brier": 0.18165010873190587,
+        "log_loss": 0.5544635023979211,
+        "ece": 0.01597051597213343,
+        "at_least_70": 0,
+        "hits": 0,
+        "verified_price_count": 0,
+        "positive_edge_count": 0,
+        "hypothetical_net_per_pick": null
+      }
+    }
+  },
+  "production_samples_added": 0,
+  "cutoff": "2026-12-11T04:59:14.903138+00:00",
+  "collection": {
+    "due": 15,
+    "accepted": 1,
+    "provisional": [
+      {
+        "event_id": "401915511",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "teams": {
+          "home": "441",
+          "away": "7911"
+        },
+        "finished": "2026-12-10T19:35:50+00:00",
+        "settled_at": "2026-12-11T04:59:04.663546+00:00",
+        "league": "UEL",
+        "season": 2026,
+        "score": [
+          1,
+          4
+        ],
+        "labels": {
+          "2.5_UST": 1,
+          "KG_VAR": 1,
+          "MS1": 0,
+          "MS2": 1
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915511",
+          "retrieved_at": "2026-12-11T04:59:04.663546+00:00",
+          "sha256": "d1b3b2e9f96cba7723be54fe80968d5ac80c9101ded6f193045b47bd08208b5c",
+          "size": 449399
+        }
+      },
+      {
+        "event_id": "401915494",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "teams": {
+          "home": "140",
+          "away": "3746"
+        },
+        "finished": "2026-12-10T19:35:48+00:00",
+        "settled_at": "2026-12-11T04:59:05.458349+00:00",
+        "league": "UEL",
+        "season": 2026,
+        "score": [
+          1,
+          0
+        ],
+        "labels": {
+          "2.5_UST": 0,
+          "KG_VAR": 0,
+          "MS1": 1,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915494",
+          "retrieved_at": "2026-12-11T04:59:05.458349+00:00",
+          "sha256": "42661e7293b09b4b445864cc3ad71cc7f122c446d9bfa226a499b2495722fe18",
+          "size": 447840
+        }
+      },
+      {
+        "event_id": "401915496",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "teams": {
+          "home": "11505",
+          "away": "384"
+        },
+        "finished": "2026-12-10T19:41:58+00:00",
+        "settled_at": "2026-12-11T04:59:06.143734+00:00",
+        "league": "UEL",
+        "season": 2026,
+        "score": [
+          2,
+          2
+        ],
+        "labels": {
+          "2.5_UST": 1,
+          "KG_VAR": 1,
+          "MS1": 0,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915496",
+          "retrieved_at": "2026-12-11T04:59:06.143734+00:00",
+          "sha256": "7558446b40e34e76fac592b8494175fede6695423110851a473c8af95da7bbf6",
+          "size": 371003
+        }
+      },
+      {
+        "event_id": "401915495",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "teams": {
+          "home": "176",
+          "away": "85"
+        },
+        "finished": "2026-12-10T19:37:13+00:00",
+        "settled_at": "2026-12-11T04:59:06.845708+00:00",
+        "league": "UEL",
+        "season": 2026,
+        "score": [
+          1,
+          1
+        ],
+        "labels": {
+          "2.5_UST": 0,
+          "KG_VAR": 1,
+          "MS1": 0,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915495",
+          "retrieved_at": "2026-12-11T04:59:06.845708+00:00",
+          "sha256": "3f88cf8193422173b0e643c065c34b08aa0fa3bb43f20340641333e6eb71462b",
+          "size": 418998
+        }
+      },
+      {
+        "event_id": "401915800",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "teams": {
+          "home": "909",
+          "away": "7672"
+        },
+        "finished": "2026-12-10T19:36:33+00:00",
+        "settled_at": "2026-12-11T04:59:07.535906+00:00",
+        "league": "UECL",
+        "season": 2026,
+        "score": [
+          1,
+          1
+        ],
+        "labels": {
+          "2.5_UST": 0,
+          "KG_VAR": 1,
+          "MS1": 0,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915800",
+          "retrieved_at": "2026-12-11T04:59:07.535906+00:00",
+          "sha256": "4854e0708edf780c9a3dbc9732aa69cfd09fd886dc71fec878123abb4cfa84ac",
+          "size": 400840
+        }
+      },
+      {
+        "event_id": "401915733",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "teams": {
+          "home": "126",
+          "away": "443"
+        },
+        "finished": "2026-12-10T19:36:35+00:00",
+        "settled_at": "2026-12-11T04:59:08.160429+00:00",
+        "league": "UECL",
+        "season": 2026,
+        "score": [
+          2,
+          1
+        ],
+        "labels": {
+          "2.5_UST": 1,
+          "KG_VAR": 1,
+          "MS1": 1,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915733",
+          "retrieved_at": "2026-12-11T04:59:08.160429+00:00",
+          "sha256": "71350de6dc96d5b70d13ac2c85e448f18f44cf9dff4cf657a1d9ec31da59a4b6",
+          "size": 396997
+        }
+      },
+      {
+        "event_id": "401915797",
+        "kickoff": "2026-12-10T17:45:00+00:00",
+        "teams": {
+          "home": "620",
+          "away": "2994"
+        },
+        "finished": "2026-12-10T19:35:08+00:00",
+        "settled_at": "2026-12-11T04:59:09.062110+00:00",
+        "league": "UECL",
+        "season": 2026,
+        "score": [
+          1,
+          0
+        ],
+        "labels": {
+          "2.5_UST": 0,
+          "KG_VAR": 0,
+          "MS1": 1,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915797",
+          "retrieved_at": "2026-12-11T04:59:09.062110+00:00",
+          "sha256": "e32a003717b7af3c0f639a35c0a6acb1dd7e410cf70fc7b64a67d4e6b2214da9",
+          "size": 319274
+        }
+      },
+      {
+        "event_id": "401915493",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "teams": {
+          "home": "103",
+          "away": "366"
+        },
+        "finished": "2026-12-10T21:54:54+00:00",
+        "settled_at": "2026-12-11T04:59:09.666286+00:00",
+        "league": "UEL",
+        "season": 2026,
+        "score": [
+          3,
+          0
+        ],
+        "labels": {
+          "2.5_UST": 1,
+          "KG_VAR": 0,
+          "MS1": 1,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915493",
+          "retrieved_at": "2026-12-11T04:59:09.666286+00:00",
+          "sha256": "fc138cef0ea6eedd884c92710cb200dce27ec92deae5bafa1cf820feb2b1a70c",
+          "size": 370695
+        }
+      },
+      {
+        "event_id": "401915492",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "teams": {
+          "home": "131",
+          "away": "1895"
+        },
+        "finished": "2026-12-10T22:06:27+00:00",
+        "settled_at": "2026-12-11T04:59:10.415048+00:00",
+        "league": "UEL",
+        "season": 2026,
+        "score": [
+          4,
+          0
+        ],
+        "labels": {
+          "2.5_UST": 1,
+          "KG_VAR": 0,
+          "MS1": 1,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915492",
+          "retrieved_at": "2026-12-11T04:59:10.415048+00:00",
+          "sha256": "b54ec86bb33eb7f442642414e922aea2e04289445ef05cbe6770386b01334b8e",
+          "size": 447320
+        }
+      },
+      {
+        "event_id": "401915485",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "teams": {
+          "home": "167",
+          "away": "5807"
+        },
+        "finished": "2026-12-10T21:53:15+00:00",
+        "settled_at": "2026-12-11T04:59:12.005632+00:00",
+        "league": "UEL",
+        "season": 2026,
+        "score": [
+          2,
+          2
+        ],
+        "labels": {
+          "2.5_UST": 1,
+          "KG_VAR": 1,
+          "MS1": 0,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915485",
+          "retrieved_at": "2026-12-11T04:59:12.005632+00:00",
+          "sha256": "207bb6fb609649199285886bfa520cfeb7efccb01c630e71edefc1bfc93f8769",
+          "size": 439969
+        }
+      },
+      {
+        "event_id": "401915795",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "teams": {
+          "home": "7853",
+          "away": "152"
+        },
+        "finished": "2026-12-10T21:52:03+00:00",
+        "settled_at": "2026-12-11T04:59:12.787238+00:00",
+        "league": "UECL",
+        "season": 2026,
+        "score": [
+          1,
+          0
+        ],
+        "labels": {
+          "2.5_UST": 0,
+          "KG_VAR": 0,
+          "MS1": 1,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915795",
+          "retrieved_at": "2026-12-11T04:59:12.787238+00:00",
+          "sha256": "ba127379ad61abd3b7a2b0ee46960e12c38602168d49595991d934765eeebb26",
+          "size": 331790
+        }
+      },
+      {
+        "event_id": "401915732",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "teams": {
+          "home": "331",
+          "away": "174"
+        },
+        "finished": "2026-12-10T21:53:24+00:00",
+        "settled_at": "2026-12-11T04:59:13.383699+00:00",
+        "league": "UECL",
+        "season": 2026,
+        "score": [
+          2,
+          2
+        ],
+        "labels": {
+          "2.5_UST": 1,
+          "KG_VAR": 1,
+          "MS1": 0,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915732",
+          "retrieved_at": "2026-12-11T04:59:13.383699+00:00",
+          "sha256": "dd833bb8dab0fd9a989cb6ed9f053dea5d79ea37faee98cfe255e0eac0d16653",
+          "size": 344057
+        }
+      },
+      {
+        "event_id": "401915794",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "teams": {
+          "home": "3024",
+          "away": "3611"
+        },
+        "finished": "2026-12-10T21:52:32+00:00",
+        "settled_at": "2026-12-11T04:59:14.254528+00:00",
+        "league": "UECL",
+        "season": 2026,
+        "score": [
+          2,
+          3
+        ],
+        "labels": {
+          "2.5_UST": 1,
+          "KG_VAR": 1,
+          "MS1": 0,
+          "MS2": 1
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915794",
+          "retrieved_at": "2026-12-11T04:59:14.254528+00:00",
+          "sha256": "83465d7222dd09a063d1c2abf7aed11295d61eb403b18ebe9af7e1100787a17e",
+          "size": 410225
+        }
+      },
+      {
+        "event_id": "401915630",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "teams": {
+          "home": "936",
+          "away": "139"
+        },
+        "finished": "2026-12-10T21:53:04+00:00",
+        "settled_at": "2026-12-11T04:59:14.892793+00:00",
+        "league": "UECL",
+        "season": 2026,
+        "score": [
+          2,
+          0
+        ],
+        "labels": {
+          "2.5_UST": 0,
+          "KG_VAR": 0,
+          "MS1": 1,
+          "MS2": 0
+        },
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/summary?event=401915630",
+          "retrieved_at": "2026-12-11T04:59:14.892793+00:00",
+          "sha256": "9fb6b33299d17fc0d1fb9a620e68e221c2bbb83d3f46767e3c6e22abca0d70f4",
+          "size": 339150
+        }
+      }
+    ],
+    "pending": [],
+    "source_errors": []
+  }
+}
