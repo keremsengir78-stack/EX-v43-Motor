@@ -57,8 +57,14 @@ işlenir. Bir sonraki maç önü koşu fiyatı tekrar sorgular.
 
 ## Eksik pazar için The Odds API
 
-Canlı koşu ESPN, Oddspedia ve yapılandırılmış beslemelerden sonra açık
-ve üç farklı bahis şirketine ulaşmamış pazarları The Odds API'ye gönderir. Çalıştırma ortamındaki EX_ODDS_API_KEY
+Canlı koşu ESPN, Oddspedia ve yapılandırılmış beslemelerden sonra hâlâ
+geçerli fiyatı olmayan pazarları The Odds API'ye gönderir. Sonraki canlı
+koşu, aynı önbellekten başarılı ham fiyat kayıtlarını yeniden kullanır.
+Doğrulanmış fiyatı bulunan pazar için hedefli yedek istek kapanır.
+Birincil pano ile ortak beslemeler başka açık pazarlar için çalışmaya
+devam eder. Açık pazar, 72 saatlik pencere içinde sonraki canlı
+koşuda yeniden değerlendirilir. Başlamış maça istek açılmaz.
+Çalıştırma ortamındaki EX_ODDS_API_KEY
 gizli değişkeni bağlantıyı açar. Varsayılan bölge eu olarak tanımlıdır ve
 EX_ODDS_API_REGIONS ile değiştirilebilir.
 

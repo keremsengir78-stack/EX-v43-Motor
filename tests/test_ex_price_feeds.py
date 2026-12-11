@@ -146,3 +146,28 @@ class PriceFeedsTest(unittest.TestCase):
             self.assertIsNone(reported_price([])["reported_decimal_odds"])
             eligible.append(quote("Book C", 1.9, start))
             self.assertAlmostEqual(1.5, reported_price(eligible)["reported_decimal_odds"])
+
+    def test_reuses_successful_capture_only_while_current_and_intact(self):
+        from ex_price_feeds import remember_price_captures, reuse_price_captures
+
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cache, first, second = (root / name for name in ("cache", "first", "second"))
+            first.mkdir()
+            second.mkdir()
+            raw = b"[]"
+            (first / "source.json").write_bytes(raw)
+            digest = hashlib.sha256(raw).hexdigest()
+            timestamp = dt.datetime(2026, 12, 11, 10, tzinfo=dt.timezone.utc)
+            entry = {"source": "https://example.com", "status": "CAPTURED",
+                     "file": "source.json", "sha256": digest, "retrieved_at": timestamp.isoformat()}
+            remember_price_captures(cache, first, timestamp.date(),
+                                    [entry, {"status": "UNAVAILABLE"}])
+            later = timestamp + dt.timedelta(hours=1)
+            reused, = reuse_price_captures(cache, second, timestamp.date(), later)
+            self.assertEqual(raw, (second / reused["file"]).read_bytes())
+            self.assertEqual(timestamp.isoformat(), reused["retrieved_at"])
+            self.assertEqual([], reuse_price_captures(cache, second, timestamp.date(),
+                                                     timestamp + dt.timedelta(hours=73)))
+            (cache / "price-captures" / digest).write_bytes(b"changed")
+            self.assertEqual([], reuse_price_captures(cache, second, timestamp.date(), later))

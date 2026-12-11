@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Eksik fiyat takibi, 11 Aralık.** Günlük komut 72 saat içinde fiyatı açık kalan pazarları yeniden arar. Ortak önbellekteki başarılı ham kaynak kayıtları SHA-256 ile doğrulanır ve ilk gözlem zamanıyla yeniden kullanılır. Doğru pazar için geçerli fiyat bulunduğunda hedefli The Odds API isteği kapanır. Maç başlama son sınırdır. [Fiyat akışı](EX_PRICE_FEEDS.md)
+
 - **72 saat fiyat penceresi, 11 Aralık.** Günlük akış en fazla üç farklı bahis şirketinin doğrulanmış fiyatını ortalama olarak gösterir. PASS ve EX FINAL gerçek sağlayıcı fiyatıyla değerlendirilir. Diğer canlı kanıtlar 48 saat kapsamındadır. 13 Aralık 2. Bundesliga canlı denemesinde 3 maç, 12 pazar, 7 tek şirket fiyatı ve 5 açık pazar. DFB yenilemesi HTTP 403 nedeniyle komut hata kodu döndürdü. 1011 test geçti. [Fiyat akışı](EX_PRICE_FEEDS.md)
 
 - **Ortak açık kriter kuyruğu, 11 Aralık.** Mevcut günlük ve haftalık görevler araştırma/kanıt kuyruğunu paylaşır. 19 maçlık normal günlük mühürden bir kayıt devralındı, ikinci çevrimdışı uygulama 0 değişiklik. Altı doğrulanmış maddede 3 yeşil, 1 sarı, 2 turuncu; 27 operasyon eşlemesinin özgün numarası ve rengi açık. [Kuyruk devri](../records/batch-analysis/ex-open-criteria-20261211)

@@ -145,6 +145,52 @@ def load_price_feeds(directory, manifest):
     return feeds
 
 
+def reuse_price_captures(cache, directory, day, cutoff):
+    """Carry intact source captures into the next live run for the same day."""
+    manifest = cache / "price-captures" / f"{day}.json"
+    try:
+        entries = json.loads(manifest.read_bytes())
+    except (OSError, ValueError):
+        return []
+    reused = []
+    for entry in entries:
+        try:
+            digest = entry["sha256"]
+            if not isinstance(digest, str) or len(digest) != 64 or any(
+                    character not in "0123456789abcdef" for character in digest):
+                continue
+            observed = utc(entry["retrieved_at"])
+            if not cutoff - PRICE_WINDOW <= observed < cutoff:
+                continue
+            raw = (manifest.parent / digest).read_bytes()
+            if hashlib.sha256(raw).hexdigest() != digest:
+                continue
+            name = f"reused-price-{digest}"
+            atomic_write(directory / name, raw)
+            reused.append({**entry, "file": name})
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+    return reused
+
+
+def remember_price_captures(cache, directory, day, entries):
+    root = cache / "price-captures"
+    saved = {}
+    for entry in entries:
+        if entry["status"] != "CAPTURED":
+            continue
+        name = entry["file"]
+        if name != os.path.basename(name):
+            continue
+        raw = (directory / name).read_bytes()
+        digest = hashlib.sha256(raw).hexdigest()
+        if digest == entry["sha256"]:
+            atomic_write(root / digest, raw)
+            key = (entry["source"], entry.get("fixture_id"), digest)
+            saved[key] = entry
+    atomic_write(root / f"{day}.json", json.dumps(list(saved.values())).encode())
+
+
 def fixture_quotes(feeds, fixture, as_of):
     quotes, attempts = [], []
     cutoff, kickoff = utc(as_of), utc(fixture["kickoff_at"])

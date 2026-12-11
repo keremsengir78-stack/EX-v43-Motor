@@ -10,7 +10,8 @@ import sys
 from urllib.parse import urlsplit
 
 from ex_price_feeds import (PRICE_BOOK_TARGET, PRICE_WINDOW, capture_price_feeds,
-                            eligible_book_quotes, fixture_quotes, load_price_feeds)
+                            eligible_book_quotes, fixture_quotes, load_price_feeds,
+                            remember_price_captures, reuse_price_captures)
 from ex_odds_api_prices import capture as capture_backup_prices
 from ex_evidence_store import artifact_base_name
 from ex_cup_form_crosscheck import collect_crosschecked, review_cup_pairs
@@ -163,8 +164,7 @@ def missing_live_prices(manifest, archive, feeds, cutoff):
                                                payload, item["source"], item["kickoff_at"], as_of=cutoff,
                                                target_books=PRICE_BOOK_TARGET)
                 additional, _ = fixture_quotes(feeds, fixture, cutoff.isoformat())
-                missing = {market for market in MARKETS if len(eligible_book_quotes(
-                    initial + additional, market, cutoff.isoformat())) < PRICE_BOOK_TARGET}
+                missing = {market for market in MARKETS if not eligible_book_quotes(initial + additional, market, cutoff.isoformat())}
                 if missing:
                     pending.append((fixture, missing))
             except (OSError, ValueError, KeyError, TypeError, StopIteration):
@@ -760,10 +760,12 @@ def main():
                     BELGIUM_CALENDAR, belgian_links, max_age=dt.timedelta(hours=6))
             except (OSError, ValueError, TypeError, KeyError) as exc:
                 live["errors"].append({"league": "be.1", **source_error("official_fixture_links", BELGIUM_CALENDAR, exc)})
-        live["price_feeds"] = capture_price_feeds(args.output_dir, day, live["reports"])
+        live["price_feeds"] = reuse_price_captures(args.cache, args.output_dir, day, daily_archive.clock())
+        live["price_feeds"].extend(capture_price_feeds(args.output_dir, day, live["reports"]))
         initial_feeds = load_price_feeds(args.output_dir, live["price_feeds"])
         pending_prices = missing_live_prices(live, daily_archive, initial_feeds, daily_archive.clock())
         live["price_feeds"].extend(capture_backup_prices(args.output_dir, pending_prices))
+        remember_price_captures(args.cache, args.output_dir, day, live["price_feeds"])
         team_budget = 2 * sum(len(report["records"]) for report in live["reports"].values())
         live["team_context_discovery"] = collect_live_team_context(
             HistoryArchive(args.cache, team_budget, fetch=paced_download(.15)), live)
