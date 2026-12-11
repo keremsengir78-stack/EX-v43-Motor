@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **Ortak açık kriter kuyruğu, 11 Aralık.** Mevcut günlük ve haftalık görevler araştırma/kanıt kuyruğunu paylaşır. 19 maçlık normal günlük mühürden bir kayıt devralındı, ikinci çevrimdışı uygulama 0 değişiklik. Altı doğrulanmış maddede 3 yeşil, 1 sarı, 2 turuncu; 27 operasyon eşlemesinin özgün numarası ve rengi açık. [Kuyruk devri](../records/batch-analysis/ex-open-criteria-20261211)
+
 - **Altı sorgu kriteri, 11 Aralık.** #3 resmî fikstür, #11 iki takım sorgusu ve #17 yedek fiyat yeşil. #8 sarı; Schalke 5→6/10. #6 ve #15 turuncu. Bielefeld–Kaiserslautern KG VAR Evet 1,80 yedekten doğrulandı. 14 hedefli test geçti. [Denetim ve mühür](../records/batch-analysis/ex-six-query-gates-20261211)
 
 - **10 Aralık UEFA sonuç denetimi, 11 Aralık.** 36/36 normal süre skoru UEFA maç merkezi ve ESPN ile eşleşti. 15 ana ve 16 kısa form maçı sonuçlandı. %70 üstü ana 1/2, kısa form 2/6. Yeni üretim örneği 0. [Sonuç ve mühür](../records/batch-analysis/uel-uecl-dec10-result-audit-20261211)
