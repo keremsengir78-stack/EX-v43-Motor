@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **10 Aralık UEFA sonuç denetimi, 11 Aralık.** 36/36 normal süre skoru UEFA maç merkezi ve ESPN ile eşleşti. 15 ana ve 16 kısa form maçı sonuçlandı. %70 üstü ana 1/2, kısa form 2/6. Yeni üretim örneği 0. [Sonuç ve mühür](../records/batch-analysis/uel-uecl-dec10-result-audit-20261211)
+
 - **10 Aralık UEL/UECL eksik veri kapanışı.** 36 fikstür, 14 standart teyit, 16 maçta dört araştırma pazarı. Lech–Ferencváros kısa formuyla bir yeni araştırma mührü. 20 açık maç, 103 zaman damgalı fiyat, V1 onayı ve EX FINAL 0. [Rapor](../records/batch-analysis/uel-uecl-dec10-completion-20261210)
 
 - **10 Aralık 2. Bundesliga günlük kesimi.** 9 maç, 36 BLOCKED, 9/9 fikstür teyidi, beş maç canlı pencerede. 17 geçerli canlı fiyat, sıfır yeni form paketi, üretim ve EX-G 0. Haftalık okuyucu beş canlı maçın günlük kaydını iki tekrarda okudu; gerçek yeni örnek 0. [Ortak kanıt arşivi](https://github.com/keremsengir78-stack/EX-v43-Motor/tree/8dc35aa5/daily-operations/de2/20261210T203000)
