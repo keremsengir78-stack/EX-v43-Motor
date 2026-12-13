@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **13 Aralık V1 ileri test.** 9 Aralık challenger 9/9. Araştırma kollarında 14 yeni resmî UEFA eşleşmesiyle toplam 23 doğrulanmış, 13 açık. 37 ileri araştırma maçı mühürlendi. #8 üç Hollanda penceresi 10/10, Schalke 7/10. Dondurulmuş V1 adayları 0/100 ve 0/8. [Rapor ve mühür](../records/batch-analysis/ex-v1-automation-20261213)
+
 - **11–13 Aralık gerçek günlük parti.** af36ade9 ile 60 pano, 104 maç, 416 pazar. 76 V1, 22 Saha-5, 104 kısa form. 263 geçerli fiyat, 153 açık fiyat, 8 PASS, üretim mührü ve EX FINAL 0. Ayrı DFB kimlik tekrarında 9/9 ve PUP 104 BLOCKED. [Üç günlük rapor](../records/batch-analysis/ex-weekend-20261211-13-live-20261211)
 
 - **Eksik fiyat takibi, 11 Aralık.** Günlük komut 72 saat içinde fiyatı açık kalan pazarları yeniden arar. Ortak önbellekteki başarılı ham kaynak kayıtları SHA-256 ile doğrulanır ve ilk gözlem zamanıyla yeniden kullanılır. Doğru pazar için geçerli fiyat bulunduğunda hedefli The Odds API isteği kapanır. Maç başlama son sınırdır. [Fiyat akışı](EX_PRICE_FEEDS.md)
