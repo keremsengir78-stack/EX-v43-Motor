@@ -1,0 +1,5371 @@
+{
+  "funnel": {
+    "2.5_UST": {
+      "raw_high": 22,
+      "verified_price": 31,
+      "nonpass_with_price": 31,
+      "raw_high_nonpass_with_price": 3,
+      "approved": 0,
+      "calibrated_high": 0
+    },
+    "KG_VAR": {
+      "raw_high": 14,
+      "verified_price": 4,
+      "nonpass_with_price": 4,
+      "raw_high_nonpass_with_price": 0,
+      "approved": 0,
+      "calibrated_high": 0
+    },
+    "MS1": {
+      "raw_high": 5,
+      "verified_price": 58,
+      "nonpass_with_price": 56,
+      "raw_high_nonpass_with_price": 3,
+      "approved": 0,
+      "calibrated_high": 0
+    },
+    "MS2": {
+      "raw_high": 0,
+      "verified_price": 58,
+      "nonpass_with_price": 58,
+      "raw_high_nonpass_with_price": 0,
+      "approved": 0,
+      "calibrated_high": 0
+    }
+  },
+  "completed_at": "2026-12-17T12:56:31.729992+00:00",
+  "team_context": {
+    "401888363": {
+      "queries": {
+        "event_id": "401888363",
+        "league": "tr.1",
+        "kickoff_at": "2026-12-18T17:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "132335",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=132335&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=132335&limit=10",
+              "retrieved_at": "2026-12-17T12:50:36.964647+00:00",
+              "sha256": "cff458c61b34f71f65c246710845a2082c546a39d093eab6cb1938ecba6e1c31",
+              "size": 3076
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "789",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=789&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=789&limit=10",
+              "retrieved_at": "2026-12-17T12:50:37.149448+00:00",
+              "sha256": "972d309d0d2cc1ee86d81e5ae61ec5e1df303ef89255062eda2065f94b5ac825",
+              "size": 8390
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401888219": {
+      "queries": {
+        "event_id": "401888219",
+        "league": "tr.1",
+        "kickoff_at": "2026-12-18T17:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "6870",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=6870&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=6870&limit=10",
+              "retrieved_at": "2026-12-17T12:50:37.264241+00:00",
+              "sha256": "9b10f9dd973e48c564ba1f37ab63d3f83cc06e567ec891d51f229e7df5e8697d",
+              "size": 6179
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "436",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=436&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=436&limit=10",
+              "retrieved_at": "2026-12-17T12:50:37.438617+00:00",
+              "sha256": "c6a3b98b083466c2b349a05b645f7239297d25aa0adefd8a371e4a354f8b3f8c",
+              "size": 48245
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885015": {
+      "queries": {
+        "event_id": "401885015",
+        "league": "de.2",
+        "kickoff_at": "2026-12-18T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "269",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=269&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=269&limit=10",
+              "retrieved_at": "2026-12-17T12:50:37.872672+00:00",
+              "sha256": "e720698ed01f6e1fcf8419aac5131711ff49d91fbbae8726b21a21577b999b8f",
+              "size": 29757
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "7013",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7013&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7013&limit=10",
+              "retrieved_at": "2026-12-17T12:50:38.093867+00:00",
+              "sha256": "24f95453d423c123567fa1366be913ca75eb553b98bf03d01e813299244956b2",
+              "size": 7068
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885012": {
+      "queries": {
+        "event_id": "401885012",
+        "league": "de.2",
+        "kickoff_at": "2026-12-18T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "123",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=123&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=123&limit=10",
+              "retrieved_at": "2026-12-17T12:50:38.216424+00:00",
+              "sha256": "d7be51a0a617c4d1e66217e150f3f2329b7d7a2ee7a22491f6c8d4d33e3ddc9f",
+              "size": 10161
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "7884",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7884&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7884&limit=10",
+              "retrieved_at": "2026-12-17T12:50:38.366610+00:00",
+              "sha256": "237839f0a3efe8a2eb4218b652bf437cd439c5385542425f5b64bb03b91c2f8f",
+              "size": 3509
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875016": {
+      "queries": {
+        "event_id": "401875016",
+        "league": "it.1",
+        "kickoff_at": "2026-12-18T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "4057",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=4057&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=4057&limit=10",
+              "retrieved_at": "2026-12-17T12:50:38.510691+00:00",
+              "sha256": "2465480c46a739f5697a327ce7d0db99bd5fffc95f0a681b9296314b5fa64319",
+              "size": 125897
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "112",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=112&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=112&limit=10",
+              "retrieved_at": "2026-12-17T12:50:38.645389+00:00",
+              "sha256": "c07bdc35e2f3d7cff6ca82225321f25df3d4434c6d3e6884e24ed321252ed99b",
+              "size": 39543
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875503": {
+      "queries": {
+        "event_id": "401875503",
+        "league": "nl.1",
+        "kickoff_at": "2026-12-18T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3735",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=3735&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=3735&limit=10",
+              "retrieved_at": "2026-12-17T12:50:39.175736+00:00",
+              "sha256": "583a193ea3d5fc331d861e83809a56c4e49a212e431f41c98c14783842356ba4",
+              "size": 20785
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "156",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=156&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=156&limit=10",
+              "retrieved_at": "2026-12-17T12:50:39.433329+00:00",
+              "sha256": "31a3653c2bada29c1d2c6cbb7111c30a194e6f4cd021afc0abd36ef109f34967",
+              "size": 18249
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875480": {
+      "queries": {
+        "event_id": "401875480",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-18T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "144",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=144&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=144&limit=10",
+              "retrieved_at": "2026-12-17T12:50:39.542585+00:00",
+              "sha256": "83951b868c3d7917fbfc412e3213463bf5dd2c02bde7d99fbb5ae08a85bb662f",
+              "size": 5174
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3708",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3708&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3708&limit=10",
+              "retrieved_at": "2026-12-17T12:50:39.684311+00:00",
+              "sha256": "860a1058ec11d06f3c56e9b6afad52e63c0663b60b4aec2da9d1c58fb0783b1d",
+              "size": 77613
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875479": {
+      "queries": {
+        "event_id": "401875479",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-18T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "4426",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=4426&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=4426&limit=10",
+              "retrieved_at": "2026-12-17T12:50:39.918825+00:00",
+              "sha256": "01e4546f861babc27b28c2dc74b27df42bfdc6fae3da94c692d6e7cba7915069",
+              "size": 7591
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "271",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=271&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=271&limit=10",
+              "retrieved_at": "2026-12-17T12:50:40.162994+00:00",
+              "sha256": "017360b290da5cb95786ac5203322c31e5fc1c30cf4510a7854ba3a825f93ad4",
+              "size": 5012
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401876073": {
+      "queries": {
+        "event_id": "401876073",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-18T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "2727",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=2727&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=2727&limit=10",
+              "retrieved_at": "2026-12-17T12:50:40.295344+00:00",
+              "sha256": "6c69b99aa13f892f43dfbc35b6369c2828e66a4ad04f99c2b8624cd6f6da6793",
+              "size": 27958
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3707",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3707&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3707&limit=10",
+              "retrieved_at": "2026-12-17T12:50:40.624895+00:00",
+              "sha256": "4e2da16d8ee04e41ba43b2db224da7a835fcc73bd5d552ef7e45136111476b40",
+              "size": 4815
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875478": {
+      "queries": {
+        "event_id": "401875478",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-18T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3775",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3775&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3775&limit=10",
+              "retrieved_at": "2026-12-17T12:50:40.722752+00:00",
+              "sha256": "e00d29e707bc3338b1411804bcd9ad498beaeed0823dbd66df666755c59e936d",
+              "size": 63223
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "18748",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=18748&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=18748&limit=10",
+              "retrieved_at": "2026-12-17T12:50:40.990795+00:00",
+              "sha256": "e00d29e707bc3338b1411804bcd9ad498beaeed0823dbd66df666755c59e936d",
+              "size": 63223
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401876078": {
+      "queries": {
+        "event_id": "401876078",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-18T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "9983",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=9983&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=9983&limit=10",
+              "retrieved_at": "2026-12-17T12:50:41.122611+00:00",
+              "sha256": "a300992854d45f79178a8ee9fa902e81258c54d7ebea5c8e62e79e605c8139e1",
+              "size": 3958
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3732",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3732&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3732&limit=10",
+              "retrieved_at": "2026-12-17T12:50:41.249235+00:00",
+              "sha256": "25abc25c1c5f4328b7adf27eaf388b91058770cf34f205fe1751cef72dfe37c8",
+              "size": 4693
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401876074": {
+      "queries": {
+        "event_id": "401876074",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-18T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3730",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3730&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3730&limit=10",
+              "retrieved_at": "2026-12-17T12:50:41.550390+00:00",
+              "sha256": "50be5b0b6825a5ec374f2c2c96c8669e5e1f65a3d4a46422796e09dafc7e093d",
+              "size": 7976
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3728",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3728&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3728&limit=10",
+              "retrieved_at": "2026-12-17T12:50:41.636868+00:00",
+              "sha256": "8c5f49546c7fe6648d290eb8ae40f0dfa8d8eb540585751ad80d97d40bc053b1",
+              "size": 3943
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401876075": {
+      "queries": {
+        "event_id": "401876075",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-18T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "141",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=141&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=141&limit=10",
+              "retrieved_at": "2026-12-17T12:50:41.815756+00:00",
+              "sha256": "57636c4d31269ba5831d30db689a4a9981ccaa2866dd7214171914939a8150d1",
+              "size": 32354
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "149",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=149&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=149&limit=10",
+              "retrieved_at": "2026-12-17T12:50:41.936555+00:00",
+              "sha256": "31d9d69c277a3302c49a2cf2fcd04a6277aef6906189566507a1fc57d152dac5",
+              "size": 14241
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401876076": {
+      "queries": {
+        "event_id": "401876076",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-18T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "155",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=155&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=155&limit=10",
+              "retrieved_at": "2026-12-17T12:50:42.105768+00:00",
+              "sha256": "897d8c97e63a0c554244267b1d851480beadc2b3ee2f30178794464994d62e22",
+              "size": 3072
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "10597",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=10597&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=10597&limit=10",
+              "retrieved_at": "2026-12-17T12:50:42.456192+00:00",
+              "sha256": "a830a1304f2b57bec98c63858a75a896c47e39982c8f84664c64823e72611871",
+              "size": 6827
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401884700": {
+      "queries": {
+        "event_id": "401884700",
+        "league": "de.1",
+        "kickoff_at": "2026-12-18T19:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "132",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=132&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=132&limit=10",
+              "retrieved_at": "2026-12-17T12:50:37.574658+00:00",
+              "sha256": "9d1fe7df41515e37bab4c3739bf7eff9f0fcbf20926ea9908b593c6285ed69f7",
+              "size": 47006
+            },
+            "topics": {
+              "important_absences": {
+                "status": "REVIEW_REQUIRED",
+                "leads": [
+                  {
+                    "article_id": 50796781,
+                    "headline": "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
+                    "description": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
+                    "published_at": "2026-12-17T11:04:35+00:00",
+                    "last_modified_at": "2026-12-17T11:04:35+00:00",
+                    "article_url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
+                    "binding": "TEAM_ONLY"
+                  }
+                ]
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "137",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=137&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=137&limit=10",
+              "retrieved_at": "2026-12-17T12:50:37.726054+00:00",
+              "sha256": "50c398134bc7cb54bba6c750c652c97504790839e264b9e18cc568a6cf2fb2fc",
+              "size": 18205
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401874996": {
+      "queries": {
+        "event_id": "401874996",
+        "league": "it.1",
+        "kickoff_at": "2026-12-18T19:45:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "113",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=113&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=113&limit=10",
+              "retrieved_at": "2026-12-17T12:50:38.909431+00:00",
+              "sha256": "cb39c686b9529ddc55bb98fe1f4eab3424405e5513ba6843b9b6edc36d08b9af",
+              "size": 35487
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "110",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=110&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=110&limit=10",
+              "retrieved_at": "2026-12-17T12:50:39.047591+00:00",
+              "sha256": "0e4c5ecc9b7d4fc23092e45dcc79af672397bf4abce290d6e71ebe26602ccb18",
+              "size": 69331
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878914": {
+      "queries": {
+        "event_id": "401878914",
+        "league": "be.1",
+        "kickoff_at": "2026-12-18T19:45:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "17544",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=17544&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=17544&limit=10",
+              "retrieved_at": "2026-12-17T12:50:42.653805+00:00",
+              "sha256": "d94a573368a9a2b95d3fdf9a57da43e9a01f4595de618dd9af8c87f2d397dd18",
+              "size": 49584
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "5579",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=5579&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=5579&limit=10",
+              "retrieved_at": "2026-12-17T12:50:42.753992+00:00",
+              "sha256": "88d6f6b88ea614e34dae71f6ecfc6eac4fac520133b50ec9297aeae81db81649",
+              "size": 33534
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401888217": {
+      "queries": {
+        "event_id": "401888217",
+        "league": "tr.1",
+        "kickoff_at": "2026-12-19T10:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "7648",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=7648&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=7648&limit=10",
+              "retrieved_at": "2026-12-17T12:53:14.952775+00:00",
+              "sha256": "336b21abba8adc2c0e5d9b2a2294c5e525091288317764c7b904691fd1505604",
+              "size": 45875
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "20729",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=20729&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=20729&limit=10",
+              "retrieved_at": "2026-12-17T12:53:15.199622+00:00",
+              "sha256": "4609707c22d477864f4c414168ca1cc3700f83760e944ebf23047d3f5eedee84",
+              "size": 63212
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885013": {
+      "queries": {
+        "event_id": "401885013",
+        "league": "de.2",
+        "kickoff_at": "2026-12-19T12:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "4471",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=4471&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=4471&limit=10",
+              "retrieved_at": "2026-12-17T12:53:19.919091+00:00",
+              "sha256": "532bf79c5b8bd5e98d0a0809806790209d1b5009c14d38275de06ccf587ee67e",
+              "size": 23576
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "7017",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7017&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=7017&limit=10",
+              "retrieved_at": "2026-12-17T12:53:20.033642+00:00",
+              "sha256": "5925bba10cd4be2bdcba3c6875f7a9bed7fbb328a75107d2d628f948a6346f30",
+              "size": 39962
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885019": {
+      "queries": {
+        "event_id": "401885019",
+        "league": "de.2",
+        "kickoff_at": "2026-12-19T12:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "270",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=270&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=270&limit=10",
+              "retrieved_at": "2026-12-17T12:53:20.290356+00:00",
+              "sha256": "7831eab574b04bd55c8472b7f7a51ff99444fca6e312255a4862afb0566ee146",
+              "size": 55417
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "129",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=129&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=129&limit=10",
+              "retrieved_at": "2026-12-17T12:53:20.500398+00:00",
+              "sha256": "c17d032adfc45605291f55dd1125c63c93e7083f18997fec7d51341355bc1ca7",
+              "size": 38729
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885020": {
+      "queries": {
+        "event_id": "401885020",
+        "league": "de.2",
+        "kickoff_at": "2026-12-19T12:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "138",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=138&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=138&limit=10",
+              "retrieved_at": "2026-12-17T12:53:20.721928+00:00",
+              "sha256": "b3d4cd558151e32c74ef62c953ae8ed08b0f0f751b7d92d49064f5521765d008",
+              "size": 43008
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "2506",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=2506&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=2506&limit=10",
+              "retrieved_at": "2026-12-17T12:53:20.968333+00:00",
+              "sha256": "ace75848fec888720b2f59bf49046c7c9adb9b204ad58885d16ce80d861a7015",
+              "size": 60569
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401879203": {
+      "queries": {
+        "event_id": "401879203",
+        "league": "en.1",
+        "kickoff_at": "2026-12-19T12:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "337",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=337&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=337&limit=10",
+              "retrieved_at": "2026-12-17T12:53:16.162348+00:00",
+              "sha256": "9af3ef2c32412a768f466d3e2642052d120753e890d9fe973a10dfce243085ac",
+              "size": 49144
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "361",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=361&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=361&limit=10",
+              "retrieved_at": "2026-12-17T12:53:16.272033+00:00",
+              "sha256": "38df5da8ea0c8ce495f8175feeadf9326aadbaf64027d994391d9433120ec14d",
+              "size": 35003
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401888218": {
+      "queries": {
+        "event_id": "401888218",
+        "league": "tr.1",
+        "kickoff_at": "2026-12-19T13:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "7914",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=7914&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=7914&limit=10",
+              "retrieved_at": "2026-12-17T12:53:15.462543+00:00",
+              "sha256": "b1e3bd085daf9ad5b3bef63b244be12bf0848a04af80af340edc09ed379e1474",
+              "size": 29874
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "19267",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=19267&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=19267&limit=10",
+              "retrieved_at": "2026-12-17T12:53:15.720230+00:00",
+              "sha256": "4609707c22d477864f4c414168ca1cc3700f83760e944ebf23047d3f5eedee84",
+              "size": 63212
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401882758": {
+      "queries": {
+        "event_id": "401882758",
+        "league": "es.1",
+        "kickoff_at": "2026-12-19T13:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "243",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=243&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=243&limit=10",
+              "retrieved_at": "2026-12-17T12:53:21.515867+00:00",
+              "sha256": "16a0ae367cfb545b385ba605f01068bf50f2120d971f86802b1d6a5c1e8e607c",
+              "size": 52647
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "87",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=87&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=87&limit=10",
+              "retrieved_at": "2026-12-17T12:53:21.785271+00:00",
+              "sha256": "1effb5b2920ca83de77401536b35296871021e12364ed538017e3b90a99a4585",
+              "size": 49778
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401874973": {
+      "queries": {
+        "event_id": "401874973",
+        "league": "it.1",
+        "kickoff_at": "2026-12-19T14:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3997",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=3997&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=3997&limit=10",
+              "retrieved_at": "2026-12-17T12:53:22.884743+00:00",
+              "sha256": "c5c44b623e355185f476e79f4f902ff6273f727c8e3f606c668faa3605e0fa48",
+              "size": 42902
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "115",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=115&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=115&limit=10",
+              "retrieved_at": "2026-12-17T12:53:22.974377+00:00",
+              "sha256": "e53df4cf99065cbde2cd03e29dd089521f2c63d57d87db41bf1c830e7caad3fe",
+              "size": 56043
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401884698": {
+      "queries": {
+        "event_id": "401884698",
+        "league": "de.1",
+        "kickoff_at": "2026-12-19T14:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "131",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=131&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=131&limit=10",
+              "retrieved_at": "2026-12-17T12:53:18.115702+00:00",
+              "sha256": "abcf6b5bf5af659c0fd0bbec55f41062498b67fded304b69249e17441d54ce82",
+              "size": 62792
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "125",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=125&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=125&limit=10",
+              "retrieved_at": "2026-12-17T12:53:18.249508+00:00",
+              "sha256": "c6ba09dbddeeab73b9c863ef05dc9487c3a4311485b8eca7baaa90a55ba64161",
+              "size": 40406
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401884696": {
+      "queries": {
+        "event_id": "401884696",
+        "league": "de.1",
+        "kickoff_at": "2026-12-19T14:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3841",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=3841&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=3841&limit=10",
+              "retrieved_at": "2026-12-17T12:53:18.380303+00:00",
+              "sha256": "f6993cd9ac62467dd89f0d9f0e074d53a290cdf363306e4baffaaef2ef52394a",
+              "size": 25643
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3307",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=3307&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=3307&limit=10",
+              "retrieved_at": "2026-12-17T12:53:18.509351+00:00",
+              "sha256": "2903ae233c2691537582c23f324a5598a1ffa6960d409a727969f3077bb10349",
+              "size": 50118
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401884695": {
+      "queries": {
+        "event_id": "401884695",
+        "league": "de.1",
+        "kickoff_at": "2026-12-19T14:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "2950",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=2950&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=2950&limit=10",
+              "retrieved_at": "2026-12-17T12:53:18.654704+00:00",
+              "sha256": "6f38421602a552b87aa1240dbd4ec229bcb77459239132d8c60aec64ffa0988a",
+              "size": 14253
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "122",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=122&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=122&limit=10",
+              "retrieved_at": "2026-12-17T12:53:19.058178+00:00",
+              "sha256": "69ee517e168c02c15004bb01402ea7453ac058404cd90dbb84b47e19a388ff8e",
+              "size": 54532
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401884692": {
+      "queries": {
+        "event_id": "401884692",
+        "league": "de.1",
+        "kickoff_at": "2026-12-19T14:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "10388",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=10388&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=10388&limit=10",
+              "retrieved_at": "2026-12-17T12:53:19.179705+00:00",
+              "sha256": "1bdfc69ede6a7dc646f713d1189243f57268d0b6a7471b5280345d2d8c95beed",
+              "size": 34482
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "127",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=127&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=127&limit=10",
+              "retrieved_at": "2026-12-17T12:53:19.414215+00:00",
+              "sha256": "979da31fd3f12d561fbc35f3ef3f584e026a712ed6dbb708439e6b465feb7aef",
+              "size": 10883
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878740": {
+      "queries": {
+        "event_id": "401878740",
+        "league": "en.1",
+        "kickoff_at": "2026-12-19T15:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "349",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=349&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=349&limit=10",
+              "retrieved_at": "2026-12-17T12:53:16.434548+00:00",
+              "sha256": "edb2c9874b43f3beeb68e5ba9fb8d4ca8a344af288d31714324fe2911fac29bf",
+              "size": 52372
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "388",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=388&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=388&limit=10",
+              "retrieved_at": "2026-12-17T12:53:16.590558+00:00",
+              "sha256": "a346629c6c97fb5f251c6fa37a0f7e16980495121a6cba5f9b7a0b6b5174e685",
+              "size": 45214
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401879201": {
+      "queries": {
+        "event_id": "401879201",
+        "league": "en.1",
+        "kickoff_at": "2026-12-19T15:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "357",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=357&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=357&limit=10",
+              "retrieved_at": "2026-12-17T12:53:16.812970+00:00",
+              "sha256": "9a413d15bbd633b1c2cd5f50e159dcd0f13c1a90289685a8a7356ad73ec4eb9c",
+              "size": 45646
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "370",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=370&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=370&limit=10",
+              "retrieved_at": "2026-12-17T12:53:16.979206+00:00",
+              "sha256": "373f876f79e4887359160e7a93e5760c31b160afd1c557021f6c6afdc485983f",
+              "size": 68468
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401879199": {
+      "queries": {
+        "event_id": "401879199",
+        "league": "en.1",
+        "kickoff_at": "2026-12-19T15:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "382",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=382&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=382&limit=10",
+              "retrieved_at": "2026-12-17T12:53:17.079145+00:00",
+              "sha256": "befa05f74979dc32db3b7f73e6c9406c98cf32227e6acf7e4fc15fb2a6b87eca",
+              "size": 47068
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "306",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=306&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=306&limit=10",
+              "retrieved_at": "2026-12-17T12:53:17.310973+00:00",
+              "sha256": "aa583903f03bbbefd53a51daf14f1cd0b9474ba7c1ee3eb720e7f55b6fc5a6a5",
+              "size": 41705
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878915": {
+      "queries": {
+        "event_id": "401878915",
+        "league": "be.1",
+        "kickoff_at": "2026-12-19T15:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "13450",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=13450&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=13450&limit=10",
+              "retrieved_at": "2026-12-17T12:53:26.239378+00:00",
+              "sha256": "ef45b791cffe95a1ab79f9d5b862719b87cc2bd651597378f56811392baf4156",
+              "size": 2922
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "7879",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=7879&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=7879&limit=10",
+              "retrieved_at": "2026-12-17T12:53:26.390960+00:00",
+              "sha256": "88633a8168489580b356c9d8447c20b48ba411816f897f972c3e5c7536b9492a",
+              "size": 2658
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401882757": {
+      "queries": {
+        "event_id": "401882757",
+        "league": "es.1",
+        "kickoff_at": "2026-12-19T15:15:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "94",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=94&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=94&limit=10",
+              "retrieved_at": "2026-12-17T12:53:21.892008+00:00",
+              "sha256": "b3ecc9cdeef54e433e7e647d8005fad859e3aab77684e050dd9e6e3121a8b334",
+              "size": 45273
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "88",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=88&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=88&limit=10",
+              "retrieved_at": "2026-12-17T12:53:22.059966+00:00",
+              "sha256": "fdc4bf4aaff7cdf59c16937c46774d7cbaae643146f0e1ea96ace4480822724e",
+              "size": 48439
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875511": {
+      "queries": {
+        "event_id": "401875511",
+        "league": "nl.1",
+        "kickoff_at": "2026-12-19T15:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "2566",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=2566&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=2566&limit=10",
+              "retrieved_at": "2026-12-17T12:53:23.755448+00:00",
+              "sha256": "f26131eb9586cf8ac02d77cb697cfc4cd7785ad46e755a8a6858179790db1680",
+              "size": 17993
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "140",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=140&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=140&limit=10",
+              "retrieved_at": "2026-12-17T12:53:23.982416+00:00",
+              "sha256": "cece0e1c779473b25b1b09897cca461cb2e45ac582f6136a274033ebd1ba40f7",
+              "size": 58834
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401876077": {
+      "queries": {
+        "event_id": "401876077",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-19T15:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3731",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3731&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=3731&limit=10",
+              "retrieved_at": "2026-12-17T12:53:24.831328+00:00",
+              "sha256": "312a430df6e1468fbc5454457c529985974dcdf969d825f42c43d05950c28b57",
+              "size": 31745
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "18278",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=18278&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=18278&limit=10",
+              "retrieved_at": "2026-12-17T12:53:25.002599+00:00",
+              "sha256": "709d8972c9d6113fd1d657b13863488d59b02d8bc40ff59b55576b9a33cd5543",
+              "size": 2787
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401888216": {
+      "queries": {
+        "event_id": "401888216",
+        "league": "tr.1",
+        "kickoff_at": "2026-12-19T16:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "432",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=432&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=432&limit=10",
+              "retrieved_at": "2026-12-17T12:53:15.863339+00:00",
+              "sha256": "4db08bcdf7f8a9634913d792d1372ad07f0241791d05d47f3705d16f477fa47a",
+              "size": 55197
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "9078",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=9078&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=9078&limit=10",
+              "retrieved_at": "2026-12-17T12:53:15.978484+00:00",
+              "sha256": "3ba681077540745ed4afbc1e8d8341ca5c4790782f847339e7d67bd27695bd7c",
+              "size": 9285
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875044": {
+      "queries": {
+        "event_id": "401875044",
+        "league": "it.1",
+        "kickoff_at": "2026-12-19T17:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "103",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=103&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=103&limit=10",
+              "retrieved_at": "2026-12-17T12:53:23.117453+00:00",
+              "sha256": "7f7ef983641f4e775c263ac47fb7fc411a9f833937a9c1360a017c6fe62d6359",
+              "size": 42165
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "2572",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=2572&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=2572&limit=10",
+              "retrieved_at": "2026-12-17T12:53:23.300392+00:00",
+              "sha256": "8720e51f3c08c68ed6850d84e5cc7e9ea7716e791790e4b4e0ee4d2fffcbb781",
+              "size": 56798
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878913": {
+      "queries": {
+        "event_id": "401878913",
+        "league": "be.1",
+        "kickoff_at": "2026-12-19T17:15:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3610",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=3610&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=3610&limit=10",
+              "retrieved_at": "2026-12-17T12:53:26.575758+00:00",
+              "sha256": "7d8757e6860a251ae6885c9538c5916dcff8950f6488251d7d68e4ee633ba1c8",
+              "size": 13776
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "4691",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=4691&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=4691&limit=10",
+              "retrieved_at": "2026-12-17T12:53:26.677244+00:00",
+              "sha256": "6e4929d2a6fa857232d8a3edaff69434a93452ad7251ef2820666cd699133fb5",
+              "size": 18821
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401879200": {
+      "queries": {
+        "event_id": "401879200",
+        "league": "en.1",
+        "kickoff_at": "2026-12-19T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "364",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=364&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=364&limit=10",
+              "retrieved_at": "2026-12-17T12:53:17.477221+00:00",
+              "sha256": "a79f5e812f8b8d3bb7b39cd761802ae5fefee24d6f12df30d6dc850d94099ca3",
+              "size": 46840
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "367",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=367&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=367&limit=10",
+              "retrieved_at": "2026-12-17T12:53:17.606434+00:00",
+              "sha256": "8c30d8c6eba348041f4a30b03b4eaf15c95adb2e2bfc4939b7d2eb131dbf3913",
+              "size": 46616
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401884699": {
+      "queries": {
+        "event_id": "401884699",
+        "league": "de.1",
+        "kickoff_at": "2026-12-19T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "11420",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=11420&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=11420&limit=10",
+              "retrieved_at": "2026-12-17T12:53:19.534477+00:00",
+              "sha256": "caf6bbe8f2ca34d28b6211cd4e3babe99d558ca5036904ea8df45451905cb70f",
+              "size": 55033
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "124",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=124&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=124&limit=10",
+              "retrieved_at": "2026-12-17T12:53:19.668734+00:00",
+              "sha256": "aeaeebcc8adeb71bb8c19273dba40e57bf2c541533c1eac48fd59fdaa82f131b",
+              "size": 69162
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401882760": {
+      "queries": {
+        "event_id": "401882760",
+        "league": "es.1",
+        "kickoff_at": "2026-12-19T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "97",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=97&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=97&limit=10",
+              "retrieved_at": "2026-12-17T12:53:22.201418+00:00",
+              "sha256": "5ab7d887db37c4c16f4650ef4efd0479b7ac840d61559b466b17eb1bc4223215",
+              "size": 45398
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "102",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=102&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=102&limit=10",
+              "retrieved_at": "2026-12-17T12:53:22.338973+00:00",
+              "sha256": "b9b4dc4f0d9c20280b548c88d8a582c3c3b3f67b9eca86dcd6b65ea1d3062193",
+              "size": 56377
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875508": {
+      "queries": {
+        "event_id": "401875508",
+        "league": "nl.1",
+        "kickoff_at": "2026-12-19T17:45:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "143",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=143&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=143&limit=10",
+              "retrieved_at": "2026-12-17T12:53:24.175241+00:00",
+              "sha256": "d988db4ae6ef4a527f98ee0c1be2d1907e08c4012eac8a6f6f3935aa890bf50f",
+              "size": 10286
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "151",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=151&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=151&limit=10",
+              "retrieved_at": "2026-12-17T12:53:24.344067+00:00",
+              "sha256": "746fe23137e504cf8b34079106751c097a20ccfebe5de5296c997b24d8261bc7",
+              "size": 38799
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885366": {
+      "queries": {
+        "event_id": "401885366",
+        "league": "pt.1",
+        "kickoff_at": "2026-12-19T18:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "21613",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=21613&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=21613&limit=10",
+              "retrieved_at": "2026-12-17T12:53:25.558048+00:00",
+              "sha256": "1cdfa889c8eeff608bbfe5eb3fe13a3f89328883a5348d322168b9a084326408",
+              "size": 4249
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3699",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=3699&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=3699&limit=10",
+              "retrieved_at": "2026-12-17T12:53:25.810296+00:00",
+              "sha256": "1d75d33eb20110838f71f509d95ae0b55ba8197c96d1085f50b779c4849f5a8f",
+              "size": 57617
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875481": {
+      "queries": {
+        "event_id": "401875481",
+        "league": "nl.2",
+        "kickoff_at": "2026-12-19T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "5291",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=5291&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=5291&limit=10",
+              "retrieved_at": "2026-12-17T12:53:25.213948+00:00",
+              "sha256": "b66c0fa6f2c02d7c3f842cec2fe28e1c24842c54142387003deef928422bb70a",
+              "size": 2315
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "154",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=154&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/news?team=154&limit=10",
+              "retrieved_at": "2026-12-17T12:53:25.307627+00:00",
+              "sha256": "14abb3d81ace5ff2e91ee036dbeecdbecde642b5a34ea867ecfb0983d17d8b7e",
+              "size": 34666
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885014": {
+      "queries": {
+        "event_id": "401885014",
+        "league": "de.2",
+        "kickoff_at": "2026-12-19T19:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "121",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=121&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=121&limit=10",
+              "retrieved_at": "2026-12-17T12:53:21.261718+00:00",
+              "sha256": "f20e457194b9f1a4ba4bc7c9e9109eefcd210ff7d1a2aad6898cb11ff0a5654b",
+              "size": 67872
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "10382",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=10382&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=10382&limit=10",
+              "retrieved_at": "2026-12-17T12:53:21.349776+00:00",
+              "sha256": "bf208e2e48d78a98d92b5c1a4ccffa0152632e2f4d7f776fbf6dea80289cfd20",
+              "size": 7995
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401874813": {
+      "queries": {
+        "event_id": "401874813",
+        "league": "it.1",
+        "kickoff_at": "2026-12-19T19:45:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "104",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=104&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=104&limit=10",
+              "retrieved_at": "2026-12-17T12:53:23.476332+00:00",
+              "sha256": "6836e24dde84d65ef0e4bb42214c06775344447566e0f71eecaa8e015765d93f",
+              "size": 45992
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "111",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=111&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=111&limit=10",
+              "retrieved_at": "2026-12-17T12:53:23.566448+00:00",
+              "sha256": "c73092ddee081f8bc10d77ff13a6bbe6677fc808553261d91bad2d551a5ce6ec",
+              "size": 59598
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878911": {
+      "queries": {
+        "event_id": "401878911",
+        "league": "be.1",
+        "kickoff_at": "2026-12-19T19:45:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "22269",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=22269&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=22269&limit=10",
+              "retrieved_at": "2026-12-17T12:53:26.952544+00:00",
+              "sha256": "dcad836213e5acc93ec83e26a9994a35bba14b3a114c5838e62aca55c51e6b76",
+              "size": 63213
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "131235",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=131235&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=131235&limit=10",
+              "retrieved_at": "2026-12-17T12:53:27.146765+00:00",
+              "sha256": "927cb7a2346a3d35bd960d9d36edababd400dce3c7a35c982318c382255dbeb9",
+              "size": 57627
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878912": {
+      "queries": {
+        "event_id": "401878912",
+        "league": "be.1",
+        "kickoff_at": "2026-12-19T19:45:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3616",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=3616&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=3616&limit=10",
+              "retrieved_at": "2026-12-17T12:53:27.286831+00:00",
+              "sha256": "7d300963c5a196fb44426d5b6e62efeb11f4a103413ce44d23776922e29727c3",
+              "size": 8744
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "938",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=938&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=938&limit=10",
+              "retrieved_at": "2026-12-17T12:53:27.459980+00:00",
+              "sha256": "49d19065bcf0f3b8d0c7a2d133b5b01d337e7bbff7a670323154a2cf2e07507b",
+              "size": 64595
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401882762": {
+      "queries": {
+        "event_id": "401882762",
+        "league": "es.1",
+        "kickoff_at": "2026-12-19T20:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "83",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=83&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=83&limit=10",
+              "retrieved_at": "2026-12-17T12:53:22.473716+00:00",
+              "sha256": "547615042927ea8cdcde9cab11f0bb830ff80d5d9637539e9928a34f56297c0c",
+              "size": 50063
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "89",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=89&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=89&limit=10",
+              "retrieved_at": "2026-12-17T12:53:22.635968+00:00",
+              "sha256": "c101769bd3a5fc13e268446c656b1402d8b6c2eae0437c5bcadf345874fa76f0",
+              "size": 47450
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875510": {
+      "queries": {
+        "event_id": "401875510",
+        "league": "nl.1",
+        "kickoff_at": "2026-12-19T20:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "153",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=153&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=153&limit=10",
+              "retrieved_at": "2026-12-17T12:53:24.578360+00:00",
+              "sha256": "bd4950d37bbfeb488b7d30ad0910448194aa8f0cccafef45842652a1f5bcfea2",
+              "size": 50905
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "146",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=146&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=146&limit=10",
+              "retrieved_at": "2026-12-17T12:53:24.724419+00:00",
+              "sha256": "67ccde657dd8578d639c40f240f6286bbf05832bc09b9d75e319714f26bd87a1",
+              "size": 39625
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885364": {
+      "queries": {
+        "event_id": "401885364",
+        "league": "pt.1",
+        "kickoff_at": "2026-12-19T20:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "15784",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=15784&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=15784&limit=10",
+              "retrieved_at": "2026-12-17T12:53:25.910101+00:00",
+              "sha256": "35b369a040c90c4010021590bb3e42f1640036cd457985be0c91d8ea0f96fbb7",
+              "size": 10540
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "21581",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=21581&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=21581&limit=10",
+              "retrieved_at": "2026-12-17T12:53:26.127903+00:00",
+              "sha256": "1b4a1bf0b0f4945dc78442e8fc1f2c576050bae32909cd43ec4a938c5fe42206",
+              "size": 63203
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401888362": {
+      "queries": {
+        "event_id": "401888362",
+        "league": "tr.1",
+        "kickoff_at": "2026-12-20T10:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "996",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=996&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=996&limit=10",
+              "retrieved_at": "2026-12-17T12:55:27.602895+00:00",
+              "sha256": "f1f702899984a9aa3dbde498545899770eef26e3f9b0301c5cd93b049f937784",
+              "size": 6506
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "132334",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=132334&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=132334&limit=10",
+              "retrieved_at": "2026-12-17T12:55:27.831867+00:00",
+              "sha256": "3c8a30575cbb9810e2e536dc5f94ad21b4890f98d6e1963c01913deffcc5219a",
+              "size": 63577
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875506": {
+      "queries": {
+        "event_id": "401875506",
+        "league": "nl.1",
+        "kickoff_at": "2026-12-20T11:15:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "147",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=147&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=147&limit=10",
+              "retrieved_at": "2026-12-17T12:55:36.472639+00:00",
+              "sha256": "ffbf762ce5c93f0a9f572688caeb747cf1f4b3a6f145c4f6108b9ff657297368",
+              "size": 25340
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "2726",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=2726&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=2726&limit=10",
+              "retrieved_at": "2026-12-17T12:55:36.556314+00:00",
+              "sha256": "a9c6de473ff0d61e777e53e12caa0286c47ebb12a6374caea6fda42ff9b0299b",
+              "size": 31296
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401874836": {
+      "queries": {
+        "event_id": "401874836",
+        "league": "it.1",
+        "kickoff_at": "2026-12-20T11:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "109",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=109&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=109&limit=10",
+              "retrieved_at": "2026-12-17T12:55:34.590838+00:00",
+              "sha256": "e320c3551e1e87764b1f46ba1136b3c5749e7093e379cd7197bfbb2813a9739b",
+              "size": 47431
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "107",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=107&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=107&limit=10",
+              "retrieved_at": "2026-12-17T12:55:34.725686+00:00",
+              "sha256": "aecbaf2450635435112e0a4b3661429c4a40c60b010c91a25985ba51b5b3bbe6",
+              "size": 36772
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885018": {
+      "queries": {
+        "event_id": "401885018",
+        "league": "de.2",
+        "kickoff_at": "2026-12-20T12:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "6418",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=6418&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=6418&limit=10",
+              "retrieved_at": "2026-12-17T12:55:31.886729+00:00",
+              "sha256": "2e861d627d566ddc73d16dcb025eb48b3cb616cb187a71560ab861d9b8205496",
+              "size": 11753
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3067",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3067&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3067&limit=10",
+              "retrieved_at": "2026-12-17T12:55:31.991845+00:00",
+              "sha256": "61e43b17fe57f60fb690728abcd8b44bde7be40849b89d8b4e32074c38714e50",
+              "size": 23577
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885017": {
+      "queries": {
+        "event_id": "401885017",
+        "league": "de.2",
+        "kickoff_at": "2026-12-20T12:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "2428",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=2428&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=2428&limit=10",
+              "retrieved_at": "2026-12-17T12:55:32.247212+00:00",
+              "sha256": "df87d32966cc4ed0b01ea354e3134d5ad80f7b4cee92859af69a92d310b6ca9d",
+              "size": 33214
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "130",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=130&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=130&limit=10",
+              "retrieved_at": "2026-12-17T12:55:32.408123+00:00",
+              "sha256": "9ccc7788103e4930b64d8782819b8a2c6ad247825e4d9b1e48b7c62e8ebb44b7",
+              "size": 53295
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885016": {
+      "queries": {
+        "event_id": "401885016",
+        "league": "de.2",
+        "kickoff_at": "2026-12-20T12:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3812",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3812&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3812&limit=10",
+              "retrieved_at": "2026-12-17T12:55:32.503551+00:00",
+              "sha256": "fe36cf9273c03313db19022e34dec7073fb6f134069cef11cdc3e0a7b057ecbc",
+              "size": 110734
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3070",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3070&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=3070&limit=10",
+              "retrieved_at": "2026-12-17T12:55:32.682349+00:00",
+              "sha256": "8ce22417c7f5ee985f93438bf696a0ba18871bae2bf23d3e2f5cb7cca698a622",
+              "size": 44214
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878910": {
+      "queries": {
+        "event_id": "401878910",
+        "league": "be.1",
+        "kickoff_at": "2026-12-20T12:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "559",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=559&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=559&limit=10",
+              "retrieved_at": "2026-12-17T12:55:38.949910+00:00",
+              "sha256": "5d48d21eb2ba67d6b35b515f676e0a13d53a9717df99ff242e68e16bcdf4fb9e",
+              "size": 37826
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "441",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=441&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=441&limit=10",
+              "retrieved_at": "2026-12-17T12:55:39.082507+00:00",
+              "sha256": "67fc5c2f89dc98d977fa0f0c981238df299d0a80cd79e328dd38ccaf76f7e8f6",
+              "size": 42498
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401888214": {
+      "queries": {
+        "event_id": "401888214",
+        "league": "tr.1",
+        "kickoff_at": "2026-12-20T13:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "11429",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=11429&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=11429&limit=10",
+              "retrieved_at": "2026-12-17T12:55:27.929891+00:00",
+              "sha256": "091d73071146a8ea06527dfd537d35c48c0bda1122ee5a068f3805b7854a4a47",
+              "size": 11307
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "20070",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=20070&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=20070&limit=10",
+              "retrieved_at": "2026-12-17T12:55:28.078519+00:00",
+              "sha256": "6e3f54e90faaf975e70aa8ff5a234df07027aca7cdf8250d36566fcd05a50404",
+              "size": 4109
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401882759": {
+      "queries": {
+        "event_id": "401882759",
+        "league": "es.1",
+        "kickoff_at": "2026-12-20T13:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "101",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=101&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=101&limit=10",
+              "retrieved_at": "2026-12-17T12:55:33.051956+00:00",
+              "sha256": "1aa791a0a330a8537fc7b95413b14ca0dfcf27b88a7225404eecdac340ad4bc0",
+              "size": 53216
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "99",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=99&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=99&limit=10",
+              "retrieved_at": "2026-12-17T12:55:33.153433+00:00",
+              "sha256": "eba5249bfe6a31080b30701123ab1c67ab7185ca5b143588269e177602397823",
+              "size": 46814
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875509": {
+      "queries": {
+        "event_id": "401875509",
+        "league": "nl.1",
+        "kickoff_at": "2026-12-20T13:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "142",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=142&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=142&limit=10",
+              "retrieved_at": "2026-12-17T12:55:36.841836+00:00",
+              "sha256": "ce477a9f2100d23eddc28e44b001250e5cf063fbfa546d4e7d0c07b53dfb7142",
+              "size": 97847
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "152",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=152&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=152&limit=10",
+              "retrieved_at": "2026-12-17T12:55:36.938911+00:00",
+              "sha256": "64af698ab447992ce1e057fe9df562f3efe17e8af9eb321e5ad953f815ff7422",
+              "size": 60163
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875504": {
+      "queries": {
+        "event_id": "401875504",
+        "league": "nl.1",
+        "kickoff_at": "2026-12-20T13:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3736",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=3736&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=3736&limit=10",
+              "retrieved_at": "2026-12-17T12:55:37.109123+00:00",
+              "sha256": "8cd00d5b8c50d3963878cad3fa2ca317b02e8053963d20f536b16bd6f75f8ef3",
+              "size": 6202
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "145",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=145&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=145&limit=10",
+              "retrieved_at": "2026-12-17T12:55:37.262512+00:00",
+              "sha256": "5094850ec96584bf9548f347b6d69ef3306f3f0520b082e52ee3063b49a13dad",
+              "size": 35743
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878739": {
+      "queries": {
+        "event_id": "401878739",
+        "league": "en.1",
+        "kickoff_at": "2026-12-20T14:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "331",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=331&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=331&limit=10",
+              "retrieved_at": "2026-12-17T12:55:28.632992+00:00",
+              "sha256": "f84dccb199376966c7649606c702b58be4433e0bb14fde245508130a470a1c84",
+              "size": 60126
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "373",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=373&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=373&limit=10",
+              "retrieved_at": "2026-12-17T12:55:28.903013+00:00",
+              "sha256": "90dfd674a36c1a0429f83c0f292bcdb3773c409844d791e48f4fea6dca8c691d",
+              "size": 57217
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401879198": {
+      "queries": {
+        "event_id": "401879198",
+        "league": "en.1",
+        "kickoff_at": "2026-12-20T14:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "393",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=393&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=393&limit=10",
+              "retrieved_at": "2026-12-17T12:55:29.059156+00:00",
+              "sha256": "f9616067bc02a4407604bf2f9dee0232f06dfa2b78833ad9f2fbb1fc4aac4c44",
+              "size": 84297
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "368",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=368&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=368&limit=10",
+              "retrieved_at": "2026-12-17T12:55:29.178167+00:00",
+              "sha256": "de86479f982782366758cbdb446abf4beac36388c335fa7dab8d8a471faee67b",
+              "size": 72749
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878738": {
+      "queries": {
+        "event_id": "401878738",
+        "league": "en.1",
+        "kickoff_at": "2026-12-20T14:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "366",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=366&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=366&limit=10",
+              "retrieved_at": "2026-12-17T12:55:29.430658+00:00",
+              "sha256": "28b9d898b5868bfdbad1cef1957b4c0d404e347c46ed138c7f65975413c97883",
+              "size": 40134
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "384",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=384&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=384&limit=10",
+              "retrieved_at": "2026-12-17T12:55:29.523615+00:00",
+              "sha256": "ecafe663cb5c7283883413c6d75de6b8f9438210e9569b373a26f10c124ce029",
+              "size": 36613
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401874785": {
+      "queries": {
+        "event_id": "401874785",
+        "league": "it.1",
+        "kickoff_at": "2026-12-20T14:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "239",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=239&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=239&limit=10",
+              "retrieved_at": "2026-12-17T12:55:35.020664+00:00",
+              "sha256": "4028fe1800c9019d472d47f2e7828c7806ca1d73195623598f251693f920999e",
+              "size": 39556
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "2925",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=2925&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=2925&limit=10",
+              "retrieved_at": "2026-12-17T12:55:35.117805+00:00",
+              "sha256": "8ccc134bad2fc2657016f7d6dc9d39dd3780c4c50d8f268219d830198147fca9",
+              "size": 82706
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875118": {
+      "queries": {
+        "event_id": "401875118",
+        "league": "it.1",
+        "kickoff_at": "2026-12-20T14:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "17530",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=17530&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=17530&limit=10",
+              "retrieved_at": "2026-12-17T12:55:35.387682+00:00",
+              "sha256": "71fe3871b7bfa4245fe9b7adbcdff65ad93f1e3d043f968a32cc7a421b0c9030",
+              "size": 60763
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "4007",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=4007&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=4007&limit=10",
+              "retrieved_at": "2026-12-17T12:55:35.592033+00:00",
+              "sha256": "fbd6d999c5a2f6798bdd3658ab64c277e6cd684c58815965f9ecb84af6c7ed95",
+              "size": 78397
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401884697": {
+      "queries": {
+        "event_id": "401884697",
+        "league": "de.1",
+        "kickoff_at": "2026-12-20T14:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "126",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=126&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=126&limit=10",
+              "retrieved_at": "2026-12-17T12:55:30.333486+00:00",
+              "sha256": "79300572f187dc34bfb0800888fce480cd705cb8f8ff2449323c84fc8e732b60",
+              "size": 34850
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "134",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=134&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=134&limit=10",
+              "retrieved_at": "2026-12-17T12:55:30.597627+00:00",
+              "sha256": "9ce43ad819200630262ec95c12bbeb0abdeb73550df8bff53b0157029c23051e",
+              "size": 103643
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878909": {
+      "queries": {
+        "event_id": "401878909",
+        "league": "be.1",
+        "kickoff_at": "2026-12-20T15:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "936",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=936&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=936&limit=10",
+              "retrieved_at": "2026-12-17T12:55:39.213321+00:00",
+              "sha256": "c798e1cc53603be53b0c3b56489b34b074807f914de09710325ff364feafe999",
+              "size": 18259
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "5786",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=5786&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=5786&limit=10",
+              "retrieved_at": "2026-12-17T12:55:39.428344+00:00",
+              "sha256": "596d3a296fe81552241a5a712b0bf6b968831f109317f6560f2289dd66dde7de",
+              "size": 6456
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401882764": {
+      "queries": {
+        "event_id": "401882764",
+        "league": "es.1",
+        "kickoff_at": "2026-12-20T15:15:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "85",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=85&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=85&limit=10",
+              "retrieved_at": "2026-12-17T12:55:33.296634+00:00",
+              "sha256": "8b7d05da9a38a07848304cf08e1cdcac56e11c1ede67ab2a8b1570cc2150fc64",
+              "size": 41249
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "1068",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=1068&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=1068&limit=10",
+              "retrieved_at": "2026-12-17T12:55:33.486970+00:00",
+              "sha256": "bc2b4563cf83d484e97998f467abd7d578b38679cb286ba8d8e22004c54dacc3",
+              "size": 65335
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885361": {
+      "queries": {
+        "event_id": "401885361",
+        "league": "pt.1",
+        "kickoff_at": "2026-12-20T15:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3472",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=3472&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=3472&limit=10",
+              "retrieved_at": "2026-12-17T12:55:38.088322+00:00",
+              "sha256": "8362620ac88702b7f0dbebab1db2f180278f2969476d59591718cb2c953a6d84",
+              "size": 15156
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3696",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=3696&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=3696&limit=10",
+              "retrieved_at": "2026-12-17T12:55:38.196906+00:00",
+              "sha256": "1b4a1bf0b0f4945dc78442e8fc1f2c576050bae32909cd43ec4a938c5fe42206",
+              "size": 63203
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875507": {
+      "queries": {
+        "event_id": "401875507",
+        "league": "nl.1",
+        "kickoff_at": "2026-12-20T15:45:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3706",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=3706&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=3706&limit=10",
+              "retrieved_at": "2026-12-17T12:55:37.405659+00:00",
+              "sha256": "1ddb2fc88b50405317e4d782e716ef3fff67beb61259445d017e9b568eb84d7a",
+              "size": 45897
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "139",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=139&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=139&limit=10",
+              "retrieved_at": "2026-12-17T12:55:37.548409+00:00",
+              "sha256": "314d96345049a21081bd84e3eebb99cc92b645a2d8a47a38f4621fcc14bd1080",
+              "size": 70672
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401888215": {
+      "queries": {
+        "event_id": "401888215",
+        "league": "tr.1",
+        "kickoff_at": "2026-12-20T16:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "1895",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=1895&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=1895&limit=10",
+              "retrieved_at": "2026-12-17T12:55:28.335644+00:00",
+              "sha256": "f96c2ed3a2442ee1890cdf10581d6b5e567746474982eac645ca088142656512",
+              "size": 40602
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "7656",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=7656&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/news?team=7656&limit=10",
+              "retrieved_at": "2026-12-17T12:55:28.448684+00:00",
+              "sha256": "0e91ad25765c53b4109d747d9975cac82245cad39ee4ec19cfc3a72f97d96734",
+              "size": 12793
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401879204": {
+      "queries": {
+        "event_id": "401879204",
+        "league": "en.1",
+        "kickoff_at": "2026-12-20T16:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "359",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=359&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=359&limit=10",
+              "retrieved_at": "2026-12-17T12:55:29.818794+00:00",
+              "sha256": "b9abd31bc78a4940fe1d8bcaed4409254dfbf696df5934ebb05b62c0dce01334",
+              "size": 45565
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "360",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=360&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=360&limit=10",
+              "retrieved_at": "2026-12-17T12:55:29.944754+00:00",
+              "sha256": "a75a9bc27022a478ce1e997873aab51bcea349af29bf3b78419615939c19ca49",
+              "size": 47486
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401884694": {
+      "queries": {
+        "event_id": "401884694",
+        "league": "de.1",
+        "kickoff_at": "2026-12-20T16:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "598",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=598&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=598&limit=10",
+              "retrieved_at": "2026-12-17T12:55:30.904648+00:00",
+              "sha256": "e11eebc296dde2f1f252ca138b3d0347dc018f44d4b1f6f39aa7cb9047630d47",
+              "size": 28460
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "7911",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=7911&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=7911&limit=10",
+              "retrieved_at": "2026-12-17T12:55:31.144309+00:00",
+              "sha256": "d4a29d1a90c34af6580ecc8c70e5e6dbd6088b59d360af1309f32303b1fcf39e",
+              "size": 35829
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875045": {
+      "queries": {
+        "event_id": "401875045",
+        "league": "it.1",
+        "kickoff_at": "2026-12-20T17:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3263",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=3263&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=3263&limit=10",
+              "retrieved_at": "2026-12-17T12:55:35.701083+00:00",
+              "sha256": "56c1b43df2196ec78110b89ed67445a99e0999cabb1584141cee72399dea0f57",
+              "size": 40221
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "118",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=118&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=118&limit=10",
+              "retrieved_at": "2026-12-17T12:55:35.834686+00:00",
+              "sha256": "07c88803828eef8449f281b2fd0e890c423614f8419e840be09e4a2c8994c45d",
+              "size": 39053
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401882766": {
+      "queries": {
+        "event_id": "401882766",
+        "league": "es.1",
+        "kickoff_at": "2026-12-20T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "96",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=96&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=96&limit=10",
+              "retrieved_at": "2026-12-17T12:55:33.604728+00:00",
+              "sha256": "2e17543dcd25d061b9d69f2ef9f542d44d2b5d971504dcf6d02d7326baffca30",
+              "size": 47566
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3751",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=3751&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=3751&limit=10",
+              "retrieved_at": "2026-12-17T12:55:33.839367+00:00",
+              "sha256": "8cdff9bbfcbb6f362ef1f9b15212bfa95595e68eb179da84e050b4172ea488d2",
+              "size": 49991
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401882761": {
+      "queries": {
+        "event_id": "401882761",
+        "league": "es.1",
+        "kickoff_at": "2026-12-20T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "2922",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=2922&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=2922&limit=10",
+              "retrieved_at": "2026-12-17T12:55:33.967612+00:00",
+              "sha256": "f1d1fb8fceb4e6e1bf12eb5be2c6071d641023bb90a478970583e8b1715e0aae",
+              "size": 46629
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "1538",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=1538&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=1538&limit=10",
+              "retrieved_at": "2026-12-17T12:55:34.113826+00:00",
+              "sha256": "66a0fac1bc6aa2b6dcdaf5ab564084f7e8b823303c6f7ea45a0538b7b43891cb",
+              "size": 50564
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878908": {
+      "queries": {
+        "event_id": "401878908",
+        "league": "be.1",
+        "kickoff_at": "2026-12-20T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "5807",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=5807&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=5807&limit=10",
+              "retrieved_at": "2026-12-17T12:55:39.651772+00:00",
+              "sha256": "c1b0762538c524c9d5e7a39420bcb005242c703e566710d34f2470162675bff0",
+              "size": 65375
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "570",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=570&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=570&limit=10",
+              "retrieved_at": "2026-12-17T12:55:39.879287+00:00",
+              "sha256": "bf2543f9edc795be187d0d42572763c96850e7dc022cf79b14fcb48dc9cf7248",
+              "size": 55655
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885365": {
+      "queries": {
+        "event_id": "401885365",
+        "league": "pt.1",
+        "kickoff_at": "2026-12-20T18:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "21610",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=21610&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=21610&limit=10",
+              "retrieved_at": "2026-12-17T12:55:38.345708+00:00",
+              "sha256": "3465184b5f600962340a0f48b1fb3a2dd165fa2cd45c25b69379a415ac126d40",
+              "size": 10074
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "552",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=552&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=552&limit=10",
+              "retrieved_at": "2026-12-17T12:55:38.470924+00:00",
+              "sha256": "1b4a1bf0b0f4945dc78442e8fc1f2c576050bae32909cd43ec4a938c5fe42206",
+              "size": 63203
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878907": {
+      "queries": {
+        "event_id": "401878907",
+        "league": "be.1",
+        "kickoff_at": "2026-12-20T18:15:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "606",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=606&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=606&limit=10",
+              "retrieved_at": "2026-12-17T12:55:39.968360+00:00",
+              "sha256": "8a8eb3018fbf0eabb806a069600e5d055bf48221ec5fb77fb8df400c40a3ce91",
+              "size": 11517
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3611",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=3611&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=3611&limit=10",
+              "retrieved_at": "2026-12-17T12:55:40.130841+00:00",
+              "sha256": "3749b5e05c9729e0943e70541f3718363e99a1c7d5d1a44a9df72e618eb469fc",
+              "size": 34328
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401884693": {
+      "queries": {
+        "event_id": "401884693",
+        "league": "de.1",
+        "kickoff_at": "2026-12-20T18:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "133",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=133&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=133&limit=10",
+              "retrieved_at": "2026-12-17T12:55:31.396072+00:00",
+              "sha256": "e9e5058f80d5d2de2f3a8393c42541aca24ccb5ee30fc8d20cba5b697ab62072",
+              "size": 55327
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "268",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=268&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/news?team=268&limit=10",
+              "retrieved_at": "2026-12-17T12:55:31.619572+00:00",
+              "sha256": "493e9137728228f19eb6f57c04873ec3dc155b0d34e8b6eea7f8cd6f80396bea",
+              "size": 41107
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401875505": {
+      "queries": {
+        "event_id": "401875505",
+        "league": "nl.1",
+        "kickoff_at": "2026-12-20T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "148",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=148&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=148&limit=10",
+              "retrieved_at": "2026-12-17T12:55:37.788967+00:00",
+              "sha256": "941a84515e9904faeb3974c88f4074fcc941a39d225a2d9333219cd317e56da1",
+              "size": 52381
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "2565",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=2565&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/news?team=2565&limit=10",
+              "retrieved_at": "2026-12-17T12:55:37.885747+00:00",
+              "sha256": "de3d90c8eb9bc1fccdf8ee52633f69554771a357d8b3e402ddd81a03331fe0a4",
+              "size": 29445
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401874777": {
+      "queries": {
+        "event_id": "401874777",
+        "league": "it.1",
+        "kickoff_at": "2026-12-20T19:45:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "105",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=105&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=105&limit=10",
+              "retrieved_at": "2026-12-17T12:55:36.019523+00:00",
+              "sha256": "9fe04d17eff4f899ab07658c021d605c5262f3154dd51b6c345c18c9ef292a63",
+              "size": 48377
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "114",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=114&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/news?team=114&limit=10",
+              "retrieved_at": "2026-12-17T12:55:36.258515+00:00",
+              "sha256": "4adbf328d42817482a30eed1a19d5c5f10e46f2ae3dbe3276797fddee026e506",
+              "size": 50107
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401882763": {
+      "queries": {
+        "event_id": "401882763",
+        "league": "es.1",
+        "kickoff_at": "2026-12-20T20:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "90",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=90&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=90&limit=10",
+              "retrieved_at": "2026-12-17T12:55:34.255716+00:00",
+              "sha256": "11acbe0b45937fd93263687cb0bd4dc96bcc9402accf6cd0f3424e0b7a027ebf",
+              "size": 44341
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "86",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=86&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/news?team=86&limit=10",
+              "retrieved_at": "2026-12-17T12:55:34.478593+00:00",
+              "sha256": "65d711596f002556c98a8eb80687c1d7d2dc294816d61678c530109fa7a67497",
+              "size": 48977
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885359": {
+      "queries": {
+        "event_id": "401885359",
+        "league": "pt.1",
+        "kickoff_at": "2026-12-20T20:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "12215",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=12215&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=12215&limit=10",
+              "retrieved_at": "2026-12-17T12:55:38.632050+00:00",
+              "sha256": "14fe95e85c4b030d3b6cf7a5f212fc3c708890314aac28bb528335fd4141ae0c",
+              "size": 8525
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "5309",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=5309&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=5309&limit=10",
+              "retrieved_at": "2026-12-17T12:55:38.798604+00:00",
+              "sha256": "a74b52d7a2b88321e9d174867d1cbbdc13a4a3d1a236c84749d188e59446cf3e",
+              "size": 49405
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    }
+  },
+  "sha256": {
+    "report.json": "351f46182e8a904f6c986bc25b0e4fde7a88f13e66c44e10cf7113856b4b3225",
+    "live-markets.csv": "f949447b98512c840190021bd4e3bec65e0bbb7ce76eca4c8c5902a92007523f",
+    "research-directions.csv": "9ea54dad39dfbf7e400f79e9fed53fc22c44d04a7f6556fa3abaa44332ad4f84",
+    "seal.json": "f6ad07f1e4a5b301f681dc667fbbecf85080ea8a6d0c62751928814a0d1abeb1",
+    "settlement-progress.json": "c00f64932c7b51f90ab1618d27be26f91ca87234ff2f06cf2468a57f27a2fbd2",
+    "v1-approval.json": "3337365dc32c1463a5de0b72b04a757cc4810b2755090cf478b12e4e2ef99cb9",
+    "final-selections.csv": "b79f0002767fb81003411769ae27b46e7a10f9aee4479bde5699bd3224b304b6",
+    "v1-approved-selections.csv": "321b213a52a77079b73eb7d429dbc846e77c642b07278ed25ac9f1c1f999785e",
+    "research-candidates.csv": "14304964a315964edde55df597afdc56247bc1c5416d407b6f83205deca7e62c",
+    "playable-selections.csv": "9b3264267552ee7ca17578d9aeca232c3450a3716ff76643f7b47a971f7fe4af",
+    "short-form-challenger.json": "bbc0d8444e8f2c2749fc5621beb4777fc6b74f9f9bd0b417a7b74628e2c567e7",
+    "short-form-seal.json": "61bff8ceb3f798eded78a7cd42865b6be6fd59e2802791d0504cfb6842193fca",
+    "short-form-quality.json": "b165ae4af43d7c53b13e9261306db08e32ec9abafe93d977fa78424f207d9384"
+  }
+}

@@ -1,0 +1,5286 @@
+{
+  "model": "SHORT-FORM-POISSON-V1",
+  "protocol": {
+    "sample": 5,
+    "max_history_days": 365,
+    "max_latest_age_days": 90,
+    "candidate_sources": [
+      "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "UEFA_MAIN_COMPETITIONS_BOTH_TEAMS"
+    ],
+    "production_eligible": false,
+    "minimum_matched_test": 100,
+    "minimum_completed_trt_weeks": 8,
+    "decision": "Independent review required. Compare paired Brier, log-loss, calibration and >=70% realized coverage before proposing adoption."
+  },
+  "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+  "fixtures": [
+    {
+      "event_id": "401888363",
+      "kickoff_at": "2026-12-18T17:00:00+00:00",
+      "league": "tr.1",
+      "teams": {
+        "home": "132335",
+        "away": "789"
+      },
+      "names": {
+        "home": "Amed SFK",
+        "away": "Goztepe"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7,
+        "KG_VAR": 0.5,
+        "MS1": 0.4,
+        "MS2": 0.5
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5448113207547169,
+        "KG_VAR": 0.5259433962264151,
+        "MS1": 0.4363207547169811,
+        "MS2": 0.3018867924528302
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5988368526853677,
+        "KG_VAR": 0.6157687143992167,
+        "MS1": 0.3173643850184372,
+        "MS2": 0.446940218810245
+      },
+      "draw": 0.2356953961713178,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401888382",
+          "401888378",
+          "401888374",
+          "401888369",
+          "401888365"
+        ],
+        "away": [
+          "401888296",
+          "401888284",
+          "401888272",
+          "401888258",
+          "401888243"
+        ]
+      }
+    },
+    {
+      "event_id": "401888219",
+      "kickoff_at": "2026-12-18T17:00:00+00:00",
+      "league": "tr.1",
+      "teams": {
+        "home": "6870",
+        "away": "436"
+      },
+      "names": {
+        "home": "Kasimpasa",
+        "away": "Fenerbahce"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5970237932133701,
+        "KG_VAR": 0.6152957794047383,
+        "MS1": 0.32352846043250083,
+        "MS2": 0.4398655223031434
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5448113207547169,
+        "KG_VAR": 0.5259433962264151,
+        "MS1": 0.4363207547169811,
+        "MS2": 0.3018867924528302
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6791528011378659,
+        "KG_VAR": 0.678732246205028,
+        "MS1": 0.3284627981606538,
+        "MS2": 0.4511346472689858
+      },
+      "draw": 0.2204025545703604,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401888386",
+          "401888290",
+          "401888276",
+          "401888262",
+          "401888248"
+        ],
+        "away": [
+          "401888282",
+          "401888265",
+          "401888372",
+          "401888244",
+          "401888234"
+        ]
+      }
+    },
+    {
+      "event_id": "401885015",
+      "kickoff_at": "2026-12-18T17:30:00+00:00",
+      "league": "de.2",
+      "teams": {
+        "home": "269",
+        "away": "7013"
+      },
+      "names": {
+        "home": "1. FC N\u00fcrnberg",
+        "away": "VfL Osnabruck"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": null,
+      "current_model_name": null,
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5839243498817966,
+        "KG_VAR": 0.5862884160756501,
+        "MS1": 0.46335697399527187,
+        "MS2": 0.28841607565011823
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333173,
+        "KG_VAR": 0.5651481094427755,
+        "MS1": 0.41959328367974996,
+        "MS2": 0.3290322325982757
+      },
+      "draw": 0.2513744837219743,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885097",
+          "401885080",
+          "401885063",
+          "401885051",
+          "401885033"
+        ],
+        "away": [
+          "401885105",
+          "401885086",
+          "401885074",
+          "401885050",
+          "401885030"
+        ]
+      }
+    },
+    {
+      "event_id": "401885012",
+      "kickoff_at": "2026-12-18T17:30:00+00:00",
+      "league": "de.2",
+      "teams": {
+        "home": "123",
+        "away": "7884"
+      },
+      "names": {
+        "home": "Energie Cottbus",
+        "away": "Holstein Kiel"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": null,
+      "current_model_name": null,
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5839243498817966,
+        "KG_VAR": 0.5862884160756501,
+        "MS1": 0.46335697399527187,
+        "MS2": 0.28841607565011823
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.35036864811793106,
+        "KG_VAR": 0.4217059033834601,
+        "MS1": 0.3761260288365581,
+        "MS2": 0.3248195276439861
+      },
+      "draw": 0.2990544435194559,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885102",
+          "401885084",
+          "401885066",
+          "401885048",
+          "401885030"
+        ],
+        "away": [
+          "401885118",
+          "401885094",
+          "401885067",
+          "401885056",
+          "401885032"
+        ]
+      }
+    },
+    {
+      "event_id": "401875016",
+      "kickoff_at": "2026-12-18T17:30:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "4057",
+        "away": "112"
+      },
+      "names": {
+        "home": "Frosinone",
+        "away": "Lazio"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6,
+        "KG_VAR": 0.6,
+        "MS1": 0.5,
+        "MS2": 0.4
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492156862745098,
+        "KG_VAR": 0.47843137254901963,
+        "MS1": 0.40980392156862744,
+        "MS2": 0.34901960784313724
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7897620129769027,
+        "KG_VAR": 0.770082720314514,
+        "MS1": 0.3992113079736831,
+        "MS2": 0.3992113079736831
+      },
+      "draw": 0.2015773840526339,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874752",
+          "401874959",
+          "401874976",
+          "401874782",
+          "401875023"
+        ],
+        "away": [
+          "401874962",
+          "401874956",
+          "401874765",
+          "401874980",
+          "401874810"
+        ]
+      }
+    },
+    {
+      "event_id": "401875503",
+      "kickoff_at": "2026-12-18T19:00:00+00:00",
+      "league": "nl.1",
+      "teams": {
+        "home": "3735",
+        "away": "156"
+      },
+      "names": {
+        "home": "Telstar",
+        "away": "Willem II"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.8,
+        "KG_VAR": 0.9,
+        "MS1": 0.5,
+        "MS2": 0.2
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6474654377880185,
+        "KG_VAR": 0.6474654377880185,
+        "MS1": 0.41705069124423966,
+        "MS2": 0.3225806451612903
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.8148577142617279,
+        "KG_VAR": 0.762388303110584,
+        "MS1": 0.5902620580108375,
+        "MS2": 0.23202166125826443
+      },
+      "draw": 0.17771628073089815,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875585",
+          "401875580",
+          "401875558",
+          "401875539",
+          "401875522"
+        ],
+        "away": [
+          "401875587",
+          "401875579",
+          "401875564",
+          "401875545",
+          "401875536"
+        ]
+      }
+    },
+    {
+      "event_id": "401875480",
+      "kickoff_at": "2026-12-18T19:00:00+00:00",
+      "league": "nl.2",
+      "teams": {
+        "home": "144",
+        "away": "3708"
+      },
+      "names": {
+        "home": "De Graafschap",
+        "away": "Heracles Almelo"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": null,
+      "current_model_name": null,
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.644808743169399,
+        "KG_VAR": 0.6284153005464481,
+        "MS1": 0.4517304189435337,
+        "MS2": 0.3442622950819672
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333173,
+        "KG_VAR": 0.567616134742005,
+        "MS1": 0.37359723314922016,
+        "MS2": 0.37359723314922016
+      },
+      "draw": 0.2528055337015597,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875913",
+          "401875902",
+          "401875883",
+          "401875852",
+          "401875845"
+        ],
+        "away": [
+          "401875930",
+          "401875912",
+          "401875888",
+          "401875878",
+          "401875851"
+        ]
+      }
+    },
+    {
+      "event_id": "401875479",
+      "kickoff_at": "2026-12-18T19:00:00+00:00",
+      "league": "nl.2",
+      "teams": {
+        "home": "4426",
+        "away": "271"
+      },
+      "names": {
+        "home": "FC Dordrecht",
+        "away": "FC Den Bosch"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6329947659259186,
+        "KG_VAR": 0.6442175644659539,
+        "MS1": 0.33522287139165785,
+        "MS2": 0.43467093774658405
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.644808743169399,
+        "KG_VAR": 0.6284153005464481,
+        "MS1": 0.4517304189435337,
+        "MS2": 0.3442622950819672
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5768099188731565,
+        "KG_VAR": 0.5945717512811167,
+        "MS1": 0.2936853435610937,
+        "MS2": 0.46852342040440886
+      },
+      "draw": 0.2377912360344974,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875920",
+          "401875903",
+          "401875875",
+          "401875864",
+          "401875851"
+        ],
+        "away": [
+          "401875933",
+          "401875913",
+          "401875899",
+          "401875874",
+          "401875850"
+        ]
+      }
+    },
+    {
+      "event_id": "401876073",
+      "kickoff_at": "2026-12-18T19:00:00+00:00",
+      "league": "nl.2",
+      "teams": {
+        "home": "2727",
+        "away": "3707"
+      },
+      "names": {
+        "home": "FC Volendam",
+        "away": "FC Emmen"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": null,
+      "current_model_name": null,
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.644808743169399,
+        "KG_VAR": 0.6284153005464481,
+        "MS1": 0.4517304189435337,
+        "MS2": 0.3442622950819672
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7618966944464557,
+        "KG_VAR": 0.7131004801164056,
+        "MS1": 0.5940608030781966,
+        "MS2": 0.22038180929909024
+      },
+      "draw": 0.18555738762271307,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875917",
+          "401875895",
+          "401875880",
+          "401875873",
+          "401875843"
+        ],
+        "away": [
+          "401875903",
+          "401875876",
+          "401875854",
+          "401875840",
+          "401875825"
+        ]
+      }
+    },
+    {
+      "event_id": "401875478",
+      "kickoff_at": "2026-12-18T19:00:00+00:00",
+      "league": "nl.2",
+      "teams": {
+        "home": "3775",
+        "away": "18748"
+      },
+      "names": {
+        "home": "Helmond Sport",
+        "away": "Jong AZ"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7972323151212787,
+        "KG_VAR": 0.770473802333012,
+        "MS1": 0.4832319716499865,
+        "MS2": 0.3205485229722324
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.644808743169399,
+        "KG_VAR": 0.6284153005464481,
+        "MS1": 0.4517304189435337,
+        "MS2": 0.3442622950819672
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.8026453091675375,
+        "KG_VAR": 0.7566114567451324,
+        "MS1": 0.572218335369302,
+        "MS2": 0.24462936772209673
+      },
+      "draw": 0.18315229690860133,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875892",
+          "401875872",
+          "401875862",
+          "401875842",
+          "401875826"
+        ],
+        "away": [
+          "401875891",
+          "401875869",
+          "401875838",
+          "401875836",
+          "401876064"
+        ]
+      }
+    },
+    {
+      "event_id": "401876078",
+      "kickoff_at": "2026-12-18T19:00:00+00:00",
+      "league": "nl.2",
+      "teams": {
+        "home": "9983",
+        "away": "3732"
+      },
+      "names": {
+        "home": "Jong PSV",
+        "away": "FC Eindhoven"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5914715461420135,
+        "KG_VAR": 0.5991171276429291,
+        "MS1": 0.5005396472945064,
+        "MS2": 0.2685810724126831
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.644808743169399,
+        "KG_VAR": 0.6284153005464481,
+        "MS1": 0.4517304189435337,
+        "MS2": 0.3442622950819672
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5988368526853678,
+        "KG_VAR": 0.6072185211379587,
+        "MS1": 0.491951317748383,
+        "MS2": 0.2773034732021227
+      },
+      "draw": 0.23074520904949433,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875943",
+          "401875932",
+          "401875885",
+          "401875865",
+          "401875835"
+        ],
+        "away": [
+          "401875944",
+          "401875915",
+          "401875904",
+          "401875872",
+          "401875848"
+        ]
+      }
+    },
+    {
+      "event_id": "401876074",
+      "kickoff_at": "2026-12-18T19:00:00+00:00",
+      "league": "nl.2",
+      "teams": {
+        "home": "3730",
+        "away": "3728"
+      },
+      "names": {
+        "home": "MVV Maastricht",
+        "away": "TOP Oss"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5476813310497658,
+        "KG_VAR": 0.5807466622802259,
+        "MS1": 0.362453374179121,
+        "MS2": 0.38855766748313536
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.644808743169399,
+        "KG_VAR": 0.6284153005464481,
+        "MS1": 0.4517304189435337,
+        "MS2": 0.3442622950819672
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5540368014428193,
+        "KG_VAR": 0.5852960959663709,
+        "MS1": 0.3986111731052321,
+        "MS2": 0.3539756514457718
+      },
+      "draw": 0.2474131754489961,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875916",
+          "401875888",
+          "401875868",
+          "401875847",
+          "401875824"
+        ],
+        "away": [
+          "401875935",
+          "401875918",
+          "401875894",
+          "401875871",
+          "401875852"
+        ]
+      }
+    },
+    {
+      "event_id": "401876075",
+      "kickoff_at": "2026-12-18T19:00:00+00:00",
+      "league": "nl.2",
+      "teams": {
+        "home": "141",
+        "away": "149"
+      },
+      "names": {
+        "home": "NAC Breda",
+        "away": "Roda JC Kerkrade"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": null,
+      "current_model_name": null,
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.644808743169399,
+        "KG_VAR": 0.6284153005464481,
+        "MS1": 0.4517304189435337,
+        "MS2": 0.3442622950819672
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.620096258921627,
+        "KG_VAR": 0.6042327088295516,
+        "MS1": 0.559110253049971,
+        "MS2": 0.22535890072256268
+      },
+      "draw": 0.21553084622746657,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875915",
+          "401875898",
+          "401875878",
+          "401875854",
+          "401876067"
+        ],
+        "away": [
+          "401875886",
+          "401875884",
+          "401875861",
+          "401875839",
+          "401875823"
+        ]
+      }
+    },
+    {
+      "event_id": "401876076",
+      "kickoff_at": "2026-12-18T19:00:00+00:00",
+      "league": "nl.2",
+      "teams": {
+        "home": "155",
+        "away": "10597"
+      },
+      "names": {
+        "home": "RKC Waalwijk",
+        "away": "Jong Ajax"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7130338041632512,
+        "KG_VAR": 0.6848639720200402,
+        "MS1": 0.5516972303934937,
+        "MS2": 0.24665044486016224
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.644808743169399,
+        "KG_VAR": 0.6284153005464481,
+        "MS1": 0.4517304189435337,
+        "MS2": 0.3442622950819672
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7311033222888894,
+        "KG_VAR": 0.698981767984932,
+        "MS1": 0.5557065250650868,
+        "MS2": 0.24631949151329427
+      },
+      "draw": 0.19797398342161887,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875907",
+          "401875889",
+          "401875870",
+          "401875850",
+          "401876064"
+        ],
+        "away": [
+          "401875931",
+          "401875877",
+          "401875863",
+          "401875843",
+          "401875827"
+        ]
+      }
+    },
+    {
+      "event_id": "401884700",
+      "kickoff_at": "2026-12-18T19:30:00+00:00",
+      "league": "de.1",
+      "teams": {
+        "home": "132",
+        "away": "137"
+      },
+      "names": {
+        "home": "Bayern Munich",
+        "away": "Werder Bremen"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7201673570415021,
+        "KG_VAR": 0.6440208359933265,
+        "MS1": 0.6617778854929691,
+        "MS2": 0.16333680208281728
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6479217603911981,
+        "KG_VAR": 0.6112469437652812,
+        "MS1": 0.45232273838630804,
+        "MS2": 0.31295843520782396
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6972531552839986,
+        "KG_VAR": 0.6123676401253143,
+        "MS1": 0.6786900814591355,
+        "MS2": 0.14836682722803407
+      },
+      "draw": 0.17294309131283056,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401884790",
+          "401884772",
+          "401884754",
+          "401884736",
+          "401884718"
+        ],
+        "away": [
+          "401884792",
+          "401884781",
+          "401884757",
+          "401884743",
+          "401884714"
+        ]
+      }
+    },
+    {
+      "event_id": "401874996",
+      "kickoff_at": "2026-12-18T19:45:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "113",
+        "away": "110"
+      },
+      "names": {
+        "home": "Lecce",
+        "away": "Internazionale"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7189939686337785,
+        "KG_VAR": 0.6900819246084792,
+        "MS1": 0.24811345110843477,
+        "MS2": 0.5511090127139137
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492156862745098,
+        "KG_VAR": 0.47843137254901963,
+        "MS1": 0.40980392156862744,
+        "MS2": 0.34901960784313724
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7897620129769026,
+        "KG_VAR": 0.7589787353094787,
+        "MS1": 0.29103400411542346,
+        "MS2": 0.5148039005348877
+      },
+      "draw": 0.1941620953496889,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874936",
+          "401874776",
+          "401874772",
+          "401874968",
+          "401875095"
+        ],
+        "away": [
+          "401874953",
+          "401874773",
+          "401874795",
+          "401875001",
+          "401875023"
+        ]
+      }
+    },
+    {
+      "event_id": "401878914",
+      "kickoff_at": "2026-12-18T19:45:00+00:00",
+      "league": "be.1",
+      "teams": {
+        "home": "17544",
+        "away": "5579"
+      },
+      "names": {
+        "home": "Antwerp",
+        "away": "OH Leuven"
+      },
+      "observed_at": "2026-12-17T12:52:24.850495+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-18/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5995579639181525,
+        "KG_VAR": 0.6185686101782284,
+        "MS1": 0.42890057650142993,
+        "MS2": 0.3342332820456186
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5285714285714286,
+        "KG_VAR": 0.5238095238095238,
+        "MS1": 0.43333333333333335,
+        "MS2": 0.33095238095238094
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6200962589216268,
+        "KG_VAR": 0.6349485197772017,
+        "MS1": 0.4261284607058077,
+        "MS2": 0.3408066062210126
+      },
+      "draw": 0.23306493307317963,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879019",
+          "401879009",
+          "401878982",
+          "401878968",
+          "401878950"
+        ],
+        "away": [
+          "401879020",
+          "401878997",
+          "401878975",
+          "401878952",
+          "401878941"
+        ]
+      }
+    },
+    {
+      "event_id": "401888217",
+      "kickoff_at": "2026-12-19T10:30:00+00:00",
+      "league": "tr.1",
+      "teams": {
+        "home": "7648",
+        "away": "20729"
+      },
+      "names": {
+        "home": "Konyaspor",
+        "away": "Eyupspor"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5329643014912023,
+        "KG_VAR": 0.5205509745931578,
+        "MS1": 0.5816903236629937,
+        "MS2": 0.192996067454242
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5448113207547169,
+        "KG_VAR": 0.5259433962264151,
+        "MS1": 0.4363207547169811,
+        "MS2": 0.3018867924528302
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5988368526853678,
+        "KG_VAR": 0.5276763842906249,
+        "MS1": 0.6695972584767373,
+        "MS2": 0.14098708067310173
+      },
+      "draw": 0.18941566085016098,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401888281",
+          "401888266",
+          "401888259",
+          "401888246",
+          "401888232"
+        ],
+        "away": [
+          "401888287",
+          "401888271",
+          "401888374",
+          "401888249",
+          "401888233"
+        ]
+      }
+    },
+    {
+      "event_id": "401885013",
+      "kickoff_at": "2026-12-19T12:00:00+00:00",
+      "league": "de.2",
+      "teams": {
+        "home": "4471",
+        "away": "7017"
+      },
+      "names": {
+        "home": "Karlsruher SC",
+        "away": "Dynamo Dresden"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5124190671961669,
+        "KG_VAR": 0.5411989502188821,
+        "MS1": 0.47455459296543395,
+        "MS2": 0.27564016183583134
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5839243498817966,
+        "KG_VAR": 0.5862884160756501,
+        "MS1": 0.46335697399527187,
+        "MS2": 0.28841607565011823
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.35036864811793095,
+        "KG_VAR": 0.3792741605199659,
+        "MS1": 0.5378672661929809,
+        "MS2": 0.18686169540283404
+      },
+      "draw": 0.27527103840418504,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885107",
+          "401885089",
+          "401885069",
+          "401885050",
+          "401885032"
+        ],
+        "away": [
+          "401885093",
+          "401885078",
+          "401885072",
+          "401885052",
+          "401885031"
+        ]
+      }
+    },
+    {
+      "event_id": "401885019",
+      "kickoff_at": "2026-12-19T12:00:00+00:00",
+      "league": "de.2",
+      "teams": {
+        "home": "270",
+        "away": "129"
+      },
+      "names": {
+        "home": "St. Pauli",
+        "away": "Hertha Berlin"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": null,
+      "current_model_name": null,
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5839243498817966,
+        "KG_VAR": 0.5862884160756501,
+        "MS1": 0.46335697399527187,
+        "MS2": 0.28841607565011823
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333174,
+        "KG_VAR": 0.5577193327183606,
+        "MS1": 0.2863223506303184,
+        "MS2": 0.4665629806520398
+      },
+      "draw": 0.2471146687176419,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885119",
+          "401885101",
+          "401885073",
+          "401885055",
+          "401885037"
+        ],
+        "away": [
+          "401885106",
+          "401885087",
+          "401885070",
+          "401885048",
+          "401885036"
+        ]
+      }
+    },
+    {
+      "event_id": "401885020",
+      "kickoff_at": "2026-12-19T12:00:00+00:00",
+      "league": "de.2",
+      "teams": {
+        "home": "138",
+        "away": "2506"
+      },
+      "names": {
+        "home": "VfL Wolfsburg",
+        "away": "Arminia Bielefeld"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": null,
+      "current_model_name": null,
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5839243498817966,
+        "KG_VAR": 0.5862884160756501,
+        "MS1": 0.46335697399527187,
+        "MS2": 0.28841607565011823
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5988368526853678,
+        "KG_VAR": 0.5547133329691336,
+        "MS1": 0.6264152786821555,
+        "MS2": 0.1710199458610732
+      },
+      "draw": 0.20256477545677146,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885110",
+          "401885092",
+          "401885074",
+          "401885056",
+          "401885038"
+        ],
+        "away": [
+          "401885134",
+          "401885117",
+          "401885096",
+          "401885081",
+          "401885060"
+        ]
+      }
+    },
+    {
+      "event_id": "401879203",
+      "kickoff_at": "2026-12-19T12:30:00+00:00",
+      "league": "en.1",
+      "teams": {
+        "home": "337",
+        "away": "361"
+      },
+      "names": {
+        "home": "Brentford",
+        "away": "Newcastle United"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5213134218096639,
+        "KG_VAR": 0.5218396132579715,
+        "MS1": 0.5565918480315246,
+        "MS2": 0.21003717318293705
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5339805825242718,
+        "KG_VAR": 0.5514563106796116,
+        "MS1": 0.4330097087378641,
+        "MS2": 0.287378640776699
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5540368014428195,
+        "KG_VAR": 0.5568532481367412,
+        "MS1": 0.5375990200754001,
+        "MS2": 0.23104816932348207
+      },
+      "draw": 0.23135281060111793,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879262",
+          "401879249",
+          "401879237",
+          "401878750",
+          "401879214"
+        ],
+        "away": [
+          "401879312",
+          "401879280",
+          "401879267",
+          "401879254",
+          "401879241"
+        ]
+      }
+    },
+    {
+      "event_id": "401888218",
+      "kickoff_at": "2026-12-19T13:00:00+00:00",
+      "league": "tr.1",
+      "teams": {
+        "home": "7914",
+        "away": "19267"
+      },
+      "names": {
+        "home": "Istanbul Basaksehir",
+        "away": "Erzurum BB"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.8,
+        "KG_VAR": 0.7,
+        "MS1": 0.6000000000000001,
+        "MS2": 0.2
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5448113207547169,
+        "KG_VAR": 0.5259433962264151,
+        "MS1": 0.4363207547169811,
+        "MS2": 0.3018867924528302
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6972531552839986,
+        "KG_VAR": 0.635411557245678,
+        "MS1": 0.6390629166085766,
+        "MS2": 0.1764604455065964
+      },
+      "draw": 0.18447663788482718,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401888289",
+          "401888275",
+          "401888261",
+          "401888370",
+          "401888234"
+        ],
+        "away": [
+          "401888309",
+          "401888292",
+          "401888283",
+          "401888270",
+          "401888253"
+        ]
+      }
+    },
+    {
+      "event_id": "401882758",
+      "kickoff_at": "2026-12-19T13:00:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "243",
+        "away": "87"
+      },
+      "names": {
+        "home": "Sevilla",
+        "away": "Racing Santander"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5,
+        "KG_VAR": 0.5,
+        "MS1": 0.6000000000000001,
+        "MS2": 0.2
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5191570881226054,
+        "KG_VAR": 0.5651340996168582,
+        "MS1": 0.47509578544061304,
+        "MS2": 0.2777777777777778
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6405735336749162,
+        "KG_VAR": 0.568744882506994,
+        "MS1": 0.6651490811745322,
+        "MS2": 0.14992517665702904
+      },
+      "draw": 0.18492574216843885,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882878",
+          "401882859",
+          "401882828",
+          "401882809",
+          "401882797"
+        ],
+        "away": [
+          "401882889",
+          "401882871",
+          "401882864",
+          "401882840",
+          "401882812"
+        ]
+      }
+    },
+    {
+      "event_id": "401874973",
+      "kickoff_at": "2026-12-19T14:00:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "3997",
+        "away": "115"
+      },
+      "names": {
+        "home": "Sassuolo",
+        "away": "Parma"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6214647977715902,
+        "KG_VAR": 0.6353528239918586,
+        "MS1": 0.3347262201446122,
+        "MS2": 0.4328676526081935
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492156862745098,
+        "KG_VAR": 0.47843137254901963,
+        "MS1": 0.40980392156862744,
+        "MS2": 0.34901960784313724
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6972531552839986,
+        "KG_VAR": 0.6900919212160246,
+        "MS1": 0.31183060520984796,
+        "MS2": 0.47291906805024275
+      },
+      "draw": 0.21525032673990935,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874750",
+          "401874789",
+          "401874980",
+          "401874963",
+          "401874960"
+        ],
+        "away": [
+          "401874933",
+          "401875021",
+          "401874955",
+          "401874971",
+          "401874995"
+        ]
+      }
+    },
+    {
+      "event_id": "401884698",
+      "kickoff_at": "2026-12-19T14:30:00+00:00",
+      "league": "de.1",
+      "teams": {
+        "home": "131",
+        "away": "125"
+      },
+      "names": {
+        "home": "Bayer Leverkusen",
+        "away": "Eintracht Frankfurt"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.74192204466728,
+        "KG_VAR": 0.6963240396068259,
+        "MS1": 0.5915339547847773,
+        "MS2": 0.21923177456534443
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6479217603911981,
+        "KG_VAR": 0.6112469437652812,
+        "MS1": 0.45232273838630804,
+        "MS2": 0.31295843520782396
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7618966944464557,
+        "KG_VAR": 0.6974450967327939,
+        "MS1": 0.6327853982722005,
+        "MS2": 0.1905405749553921
+      },
+      "draw": 0.17667402677240748,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401884788",
+          "401884771",
+          "401884753",
+          "401884735",
+          "401884716"
+        ],
+        "away": [
+          "401884811",
+          "401884794",
+          "401884780",
+          "401884763",
+          "401884737"
+        ]
+      }
+    },
+    {
+      "event_id": "401884696",
+      "kickoff_at": "2026-12-19T14:30:00+00:00",
+      "league": "de.1",
+      "teams": {
+        "home": "3841",
+        "away": "3307"
+      },
+      "names": {
+        "home": "FC Augsburg",
+        "away": "SC Paderborn 07"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7,
+        "KG_VAR": 0.6,
+        "MS1": 0.30000000000000004,
+        "MS2": 0.1
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6479217603911981,
+        "KG_VAR": 0.6112469437652812,
+        "MS1": 0.45232273838630804,
+        "MS2": 0.31295843520782396
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5063755089265379,
+        "KG_VAR": 0.4683079293998931,
+        "MS1": 0.6334295806558674,
+        "MS2": 0.15117638209720413
+      },
+      "draw": 0.2153940372469284,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401884777",
+          "401884758",
+          "401884751",
+          "401884733",
+          "401884713"
+        ],
+        "away": [
+          "401884799",
+          "401884766",
+          "401884749",
+          "401884735",
+          "401884718"
+        ]
+      }
+    },
+    {
+      "event_id": "401884695",
+      "kickoff_at": "2026-12-19T14:30:00+00:00",
+      "league": "de.1",
+      "teams": {
+        "home": "2950",
+        "away": "122"
+      },
+      "names": {
+        "home": "Mainz",
+        "away": "FC Cologne"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6543295278718008,
+        "KG_VAR": 0.6633837707974073,
+        "MS1": 0.38061110076608184,
+        "MS2": 0.39183242786848543
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6479217603911981,
+        "KG_VAR": 0.6112469437652812,
+        "MS1": 0.45232273838630804,
+        "MS2": 0.31295843520782396
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6602601118038804,
+        "KG_VAR": 0.6606744905892611,
+        "MS1": 0.3063379525325765,
+        "MS2": 0.4716513628060479
+      },
+      "draw": 0.22201068466137544,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401884794",
+          "401884776",
+          "401884757",
+          "401884740",
+          "401884706"
+        ],
+        "away": [
+          "401884785",
+          "401884770",
+          "401884750",
+          "401884736",
+          "401884713"
+        ]
+      }
+    },
+    {
+      "event_id": "401884692",
+      "kickoff_at": "2026-12-19T14:30:00+00:00",
+      "league": "de.1",
+      "teams": {
+        "home": "10388",
+        "away": "127"
+      },
+      "names": {
+        "home": "SV Elversberg",
+        "away": "Hamburg SV"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.8,
+        "KG_VAR": 0.6000000000000001,
+        "MS1": 0.7,
+        "MS2": 0.30000000000000004
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6479217603911981,
+        "KG_VAR": 0.6112469437652812,
+        "MS1": 0.45232273838630804,
+        "MS2": 0.31295843520782396
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7618966944464557,
+        "KG_VAR": 0.7131004801164056,
+        "MS1": 0.5940608030781966,
+        "MS2": 0.22038180929909024
+      },
+      "draw": 0.18555738762271307,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401884791",
+          "401884764",
+          "401884746",
+          "401884728",
+          "401884710"
+        ],
+        "away": [
+          "401884779",
+          "401884755",
+          "401884752",
+          "401884730",
+          "401884712"
+        ]
+      }
+    },
+    {
+      "event_id": "401878740",
+      "kickoff_at": "2026-12-19T15:00:00+00:00",
+      "league": "en.1",
+      "teams": {
+        "home": "349",
+        "away": "388"
+      },
+      "names": {
+        "home": "AFC Bournemouth",
+        "away": "Coventry City"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.4,
+        "KG_VAR": 0.30000000000000004,
+        "MS1": 0.7,
+        "MS2": 0.2
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5339805825242718,
+        "KG_VAR": 0.5514563106796116,
+        "MS1": 0.4330097087378641,
+        "MS2": 0.287378640776699
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.3772862500036836,
+        "KG_VAR": 0.36009500427365204,
+        "MS1": 0.6174732171680868,
+        "MS2": 0.13693061577641233
+      },
+      "draw": 0.24559616705550086,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879263",
+          "401879251",
+          "401879238",
+          "401879223",
+          "401879216"
+        ],
+        "away": [
+          "401879287",
+          "401879270",
+          "401879257",
+          "401879242",
+          "401879210"
+        ]
+      }
+    },
+    {
+      "event_id": "401879201",
+      "kickoff_at": "2026-12-19T15:00:00+00:00",
+      "league": "en.1",
+      "teams": {
+        "home": "357",
+        "away": "370"
+      },
+      "names": {
+        "home": "Leeds United",
+        "away": "Fulham"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.37703112256474847,
+        "KG_VAR": 0.4273059868109353,
+        "MS1": 0.4734926683594781,
+        "MS2": 0.24512091324437332
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5339805825242718,
+        "KG_VAR": 0.5514563106796116,
+        "MS1": 0.4330097087378641,
+        "MS2": 0.287378640776699
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.3772862500036836,
+        "KG_VAR": 0.4317017055877222,
+        "MS1": 0.4580965566004633,
+        "MS2": 0.2582335244039337
+      },
+      "draw": 0.28366991899560307,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879280",
+          "401879273",
+          "401879260",
+          "401878758",
+          "401879211"
+        ],
+        "away": [
+          "401879255",
+          "401879250",
+          "401879233",
+          "401878749",
+          "401879212"
+        ]
+      }
+    },
+    {
+      "event_id": "401879199",
+      "kickoff_at": "2026-12-19T15:00:00+00:00",
+      "league": "en.1",
+      "teams": {
+        "home": "382",
+        "away": "306"
+      },
+      "names": {
+        "home": "Manchester City",
+        "away": "Hull City"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.4,
+        "KG_VAR": 0.5,
+        "MS1": 0.6,
+        "MS2": 0.2
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5339805825242718,
+        "KG_VAR": 0.5514563106796116,
+        "MS1": 0.4330097087378641,
+        "MS2": 0.287378640776699
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5540368014428194,
+        "KG_VAR": 0.5711454840914706,
+        "MS1": 0.490884025777674,
+        "MS2": 0.2698260381938753
+      },
+      "draw": 0.23928993602845086,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879272",
+          "401879259",
+          "401879245",
+          "401879233",
+          "401879218"
+        ],
+        "away": [
+          "401879283",
+          "401879271",
+          "401878770",
+          "401878760",
+          "401879216"
+        ]
+      }
+    },
+    {
+      "event_id": "401878915",
+      "kickoff_at": "2026-12-19T15:00:00+00:00",
+      "league": "be.1",
+      "teams": {
+        "home": "13450",
+        "away": "7879"
+      },
+      "names": {
+        "home": "Waasland-Beveren",
+        "away": "KV Mechelen"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5,
+        "KG_VAR": 0.4,
+        "MS1": 0.5,
+        "MS2": 0.30000000000000004
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5285714285714286,
+        "KG_VAR": 0.5238095238095238,
+        "MS1": 0.43333333333333335,
+        "MS2": 0.33095238095238094
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.45618688411667047,
+        "KG_VAR": 0.49107539730402666,
+        "MS1": 0.48794568331620397,
+        "MS2": 0.252206942426039
+      },
+      "draw": 0.259847374257757,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401878997",
+          "401878995",
+          "401878976",
+          "401878957",
+          "401878942"
+        ],
+        "away": [
+          "401879021",
+          "401879014",
+          "401878983",
+          "401878967",
+          "401878949"
+        ]
+      }
+    },
+    {
+      "event_id": "401882757",
+      "kickoff_at": "2026-12-19T15:15:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "94",
+        "away": "88"
+      },
+      "names": {
+        "home": "Valencia",
+        "away": "Espanyol"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.46715785777225505,
+        "KG_VAR": 0.5001810088894676,
+        "MS1": 0.25429531352459633,
+        "MS2": 0.48833247255850953
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5191570881226054,
+        "KG_VAR": 0.5651340996168582,
+        "MS1": 0.47509578544061304,
+        "MS2": 0.2777777777777778
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5063755089265379,
+        "KG_VAR": 0.4683079293998931,
+        "MS1": 0.15117638209720413,
+        "MS2": 0.6334295806558674
+      },
+      "draw": 0.2153940372469284,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882888",
+          "401882858",
+          "401882838",
+          "401882827",
+          "401882808"
+        ],
+        "away": [
+          "401882851",
+          "401882831",
+          "401882817",
+          "401882805",
+          "401882786"
+        ]
+      }
+    },
+    {
+      "event_id": "401875511",
+      "kickoff_at": "2026-12-19T15:30:00+00:00",
+      "league": "nl.1",
+      "teams": {
+        "home": "2566",
+        "away": "140"
+      },
+      "names": {
+        "home": "Excelsior",
+        "away": "AZ Alkmaar"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6959330564633625,
+        "KG_VAR": 0.645133160965688,
+        "MS1": 0.1926119554608105,
+        "MS2": 0.6169831905179844
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6474654377880185,
+        "KG_VAR": 0.6474654377880185,
+        "MS1": 0.41705069124423966,
+        "MS2": 0.3225806451612903
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7618966944464557,
+        "KG_VAR": 0.6563113643513141,
+        "MS1": 0.13752663613067279,
+        "MS2": 0.7069719757617412
+      },
+      "draw": 0.15550138810758607,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875629",
+          "401875606",
+          "401875584",
+          "401875559",
+          "401875554"
+        ],
+        "away": [
+          "401875615",
+          "401875591",
+          "401875576",
+          "401875562",
+          "401875540"
+        ]
+      }
+    },
+    {
+      "event_id": "401876077",
+      "kickoff_at": "2026-12-19T15:30:00+00:00",
+      "league": "nl.2",
+      "teams": {
+        "home": "3731",
+        "away": "18278"
+      },
+      "names": {
+        "home": "VVV-Venlo",
+        "away": "Jong FC Utrecht"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7495632802657922,
+        "KG_VAR": 0.7106796968030781,
+        "MS1": 0.5691907003692286,
+        "MS2": 0.23831951719386932
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.644808743169399,
+        "KG_VAR": 0.6284153005464481,
+        "MS1": 0.4517304189435337,
+        "MS2": 0.3442622950819672
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7761860186992143,
+        "KG_VAR": 0.7191689370389975,
+        "MS1": 0.6123059136925639,
+        "MS2": 0.20834612985892587
+      },
+      "draw": 0.17934795644851018,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875935",
+          "401875905",
+          "401875891",
+          "401875858",
+          "401875848"
+        ],
+        "away": [
+          "401875902",
+          "401875880",
+          "401875857",
+          "401875835",
+          "401875826"
+        ]
+      }
+    },
+    {
+      "event_id": "401888216",
+      "kickoff_at": "2026-12-19T16:00:00+00:00",
+      "league": "tr.1",
+      "teams": {
+        "home": "432",
+        "away": "9078"
+      },
+      "names": {
+        "home": "Galatasaray",
+        "away": "Alanyaspor"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6655504758601302,
+        "KG_VAR": 0.6055887441219928,
+        "MS1": 0.6414546939660082,
+        "MS2": 0.17015202274022734
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5448113207547169,
+        "KG_VAR": 0.5259433962264151,
+        "MS1": 0.4363207547169811,
+        "MS2": 0.3018867924528302
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7311033222888896,
+        "KG_VAR": 0.6469029817296297,
+        "MS1": 0.6744670313177675,
+        "MS2": 0.15586881192469668
+      },
+      "draw": 0.16966415675753596,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401888280",
+          "401888265",
+          "401888371",
+          "401888245",
+          "401888231"
+        ],
+        "away": [
+          "401888381",
+          "401888273",
+          "401888260",
+          "401888248",
+          "401888365"
+        ]
+      }
+    },
+    {
+      "event_id": "401875044",
+      "kickoff_at": "2026-12-19T17:00:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "103",
+        "away": "2572"
+      },
+      "names": {
+        "home": "AC Milan",
+        "away": "Como"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6226535669978982,
+        "KG_VAR": 0.6303313346967563,
+        "MS1": 0.4733070466597504,
+        "MS2": 0.2980216671531036
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492156862745098,
+        "KG_VAR": 0.47843137254901963,
+        "MS1": 0.40980392156862744,
+        "MS2": 0.34901960784313724
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6972531552839986,
+        "KG_VAR": 0.6699236001433523,
+        "MS1": 0.5568056819424756,
+        "MS2": 0.2398934266390644
+      },
+      "draw": 0.20330089141846006,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874978",
+          "401874993",
+          "401874795",
+          "401874989",
+          "401874995"
+        ],
+        "away": [
+          "401874752",
+          "401874774",
+          "401874786",
+          "401874808",
+          "401874975"
+        ]
+      }
+    },
+    {
+      "event_id": "401878913",
+      "kickoff_at": "2026-12-19T17:15:00+00:00",
+      "league": "be.1",
+      "teams": {
+        "home": "3610",
+        "away": "4691"
+      },
+      "names": {
+        "home": "Cercle Brugge KSV",
+        "away": "Zulte-Waregem"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5721888742120561,
+        "KG_VAR": 0.5971415771354575,
+        "MS1": 0.42796990613128977,
+        "MS2": 0.32971894170537575
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5285714285714286,
+        "KG_VAR": 0.5238095238095238,
+        "MS1": 0.43333333333333335,
+        "MS2": 0.33095238095238094
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333174,
+        "KG_VAR": 0.5577193327183606,
+        "MS1": 0.4665629806520398,
+        "MS2": 0.2863223506303184
+      },
+      "draw": 0.2471146687176419,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879012",
+          "401879000",
+          "401878977",
+          "401878959",
+          "401878937"
+        ],
+        "away": [
+          "401879007",
+          "401878999",
+          "401878984",
+          "401878966",
+          "401878944"
+        ]
+      }
+    },
+    {
+      "event_id": "401879200",
+      "kickoff_at": "2026-12-19T17:30:00+00:00",
+      "league": "en.1",
+      "teams": {
+        "home": "364",
+        "away": "367"
+      },
+      "names": {
+        "home": "Liverpool",
+        "away": "Tottenham Hotspur"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.3861686855279616,
+        "KG_VAR": 0.43695381249738585,
+        "MS1": 0.4675408673672649,
+        "MS2": 0.25255021306049713
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5339805825242718,
+        "KG_VAR": 0.5514563106796116,
+        "MS1": 0.4330097087378641,
+        "MS2": 0.287378640776699
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.350368648117931,
+        "KG_VAR": 0.4005956711017477,
+        "MS1": 0.4832979700647505,
+        "MS2": 0.22969303612061384
+      },
+      "draw": 0.2870089938146356,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879264",
+          "401878765",
+          "401879246",
+          "401878755",
+          "401879219"
+        ],
+        "away": [
+          "401879321",
+          "401878780",
+          "401878773",
+          "401878767",
+          "401878758"
+        ]
+      }
+    },
+    {
+      "event_id": "401884699",
+      "kickoff_at": "2026-12-19T17:30:00+00:00",
+      "league": "de.1",
+      "teams": {
+        "home": "11420",
+        "away": "124"
+      },
+      "names": {
+        "home": "RB Leipzig",
+        "away": "Borussia Dortmund"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6303238143078785,
+        "KG_VAR": 0.6082390129899573,
+        "MS1": 0.571087405102762,
+        "MS2": 0.21759457870568225
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6479217603911981,
+        "KG_VAR": 0.6112469437652812,
+        "MS1": 0.45232273838630804,
+        "MS2": 0.31295843520782396
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6405735336749162,
+        "KG_VAR": 0.568744882506994,
+        "MS1": 0.6651490811745322,
+        "MS2": 0.14992517665702904
+      },
+      "draw": 0.18492574216843885,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401884798",
+          "401884780",
+          "401884762",
+          "401884744",
+          "401884717"
+        ],
+        "away": [
+          "401884789",
+          "401884769",
+          "401884754",
+          "401884731",
+          "401884711"
+        ]
+      }
+    },
+    {
+      "event_id": "401882760",
+      "kickoff_at": "2026-12-19T17:30:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "97",
+        "away": "102"
+      },
+      "names": {
+        "home": "Osasuna",
+        "away": "Villarreal"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.44413558269219516,
+        "KG_VAR": 0.4990588472724596,
+        "MS1": 0.3810937401335598,
+        "MS2": 0.34606735023427393
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5191570881226054,
+        "KG_VAR": 0.5651340996168582,
+        "MS1": 0.47509578544061304,
+        "MS2": 0.2777777777777778
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4039611740679318,
+        "KG_VAR": 0.4470922200405982,
+        "MS1": 0.4858997346658272,
+        "MS2": 0.24168994021024268
+      },
+      "draw": 0.2724103251239302,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882860",
+          "401882840",
+          "401882811",
+          "401882801",
+          "401882781"
+        ],
+        "away": [
+          "401882906",
+          "401882869",
+          "401882848",
+          "401882827",
+          "401882804"
+        ]
+      }
+    },
+    {
+      "event_id": "401875508",
+      "kickoff_at": "2026-12-19T17:45:00+00:00",
+      "league": "nl.1",
+      "teams": {
+        "home": "143",
+        "away": "151"
+      },
+      "names": {
+        "home": "Fortuna Sittard",
+        "away": "Sparta Rotterdam"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.682057233649224,
+        "KG_VAR": 0.6791149975193118,
+        "MS1": 0.4652088970294503,
+        "MS2": 0.31608790993837144
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6474654377880185,
+        "KG_VAR": 0.6474654377880185,
+        "MS1": 0.41705069124423966,
+        "MS2": 0.3225806451612903
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6972531552839983,
+        "KG_VAR": 0.6950715791719229,
+        "MS1": 0.43128055849114344,
+        "MS2": 0.3504025485331042
+      },
+      "draw": 0.2183168929757523,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875608",
+          "401875588",
+          "401875570",
+          "401875555",
+          "401875526"
+        ],
+        "away": [
+          "401875629",
+          "401875605",
+          "401875590",
+          "401875557",
+          "401875552"
+        ]
+      }
+    },
+    {
+      "event_id": "401885366",
+      "kickoff_at": "2026-12-19T18:00:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "21613",
+        "away": "3699"
+      },
+      "names": {
+        "home": "Alverca",
+        "away": "Gil Vicente"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.37868160252293753,
+        "KG_VAR": 0.44585332019550017,
+        "MS1": 0.3380323768838682,
+        "MS2": 0.37127186444435006
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5410628019323671,
+        "KG_VAR": 0.4806763285024155,
+        "MS1": 0.4106280193236715,
+        "MS2": 0.3309178743961353
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.35036864811793106,
+        "KG_VAR": 0.4217059033834601,
+        "MS1": 0.3248195276439861,
+        "MS2": 0.3761260288365581
+      },
+      "draw": 0.2990544435194559,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885464",
+          "401885456",
+          "401885438",
+          "401885420",
+          "401885402"
+        ],
+        "away": [
+          "401885439",
+          "401885423",
+          "401885480",
+          "401885396",
+          "401885383"
+        ]
+      }
+    },
+    {
+      "event_id": "401875481",
+      "kickoff_at": "2026-12-19T19:00:00+00:00",
+      "league": "nl.2",
+      "teams": {
+        "home": "5291",
+        "away": "154"
+      },
+      "names": {
+        "home": "Almere City",
+        "away": "Vitesse"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5997509338831947,
+        "KG_VAR": 0.5983971474778352,
+        "MS1": 0.5268038812088631,
+        "MS2": 0.24803033558456136
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.644808743169399,
+        "KG_VAR": 0.6284153005464481,
+        "MS1": 0.4517304189435337,
+        "MS2": 0.3442622950819672
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5988368526853679,
+        "KG_VAR": 0.5768428354588657,
+        "MS1": 0.5821282046440369,
+        "MS2": 0.2038765959362466
+      },
+      "draw": 0.21399519941971665,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875910",
+          "401875904",
+          "401875884",
+          "401875853",
+          "401875846"
+        ],
+        "away": [
+          "401875919",
+          "401875895",
+          "401875893",
+          "401875867",
+          "401875847"
+        ]
+      }
+    },
+    {
+      "event_id": "401885014",
+      "kickoff_at": "2026-12-19T19:30:00+00:00",
+      "league": "de.2",
+      "teams": {
+        "home": "121",
+        "away": "10382"
+      },
+      "names": {
+        "home": "VfL Bochum",
+        "away": "1. FC Magdeburg"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5003432419351947,
+        "KG_VAR": 0.5381022708074436,
+        "MS1": 0.3029191667284144,
+        "MS2": 0.44091518717976247
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5839243498817966,
+        "KG_VAR": 0.5862884160756501,
+        "MS1": 0.46335697399527187,
+        "MS2": 0.28841607565011823
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4039611740679318,
+        "KG_VAR": 0.4598476095173488,
+        "MS1": 0.28640257531288627,
+        "MS2": 0.4340002042817011
+      },
+      "draw": 0.2795972204054126,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885133",
+          "401885115",
+          "401885096",
+          "401885079",
+          "401885062"
+        ],
+        "away": [
+          "401885103",
+          "401885088",
+          "401885071",
+          "401885049",
+          "401885038"
+        ]
+      }
+    },
+    {
+      "event_id": "401874813",
+      "kickoff_at": "2026-12-19T19:45:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "104",
+        "away": "111"
+      },
+      "names": {
+        "home": "AS Roma",
+        "away": "Juventus"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5795842752524507,
+        "KG_VAR": 0.5686691981761562,
+        "MS1": 0.562828616948529,
+        "MS2": 0.21556734626294521
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492156862745098,
+        "KG_VAR": 0.47843137254901963,
+        "MS1": 0.40980392156862744,
+        "MS2": 0.34901960784313724
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6405735336749163,
+        "KG_VAR": 0.6132325272360561,
+        "MS1": 0.5802684432398149,
+        "MS2": 0.21208969074577882
+      },
+      "draw": 0.20764186601440643,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874781",
+          "401874753",
+          "401874935",
+          "401874780",
+          "401874803"
+        ],
+        "away": [
+          "401874750",
+          "401874764",
+          "401874772",
+          "401874988",
+          "401875003"
+        ]
+      }
+    },
+    {
+      "event_id": "401878911",
+      "kickoff_at": "2026-12-19T19:45:00+00:00",
+      "league": "be.1",
+      "teams": {
+        "home": "22269",
+        "away": "131235"
+      },
+      "names": {
+        "home": "Lommel SK",
+        "away": "RAAL La Louvi\u00e8re"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5,
+        "KG_VAR": 0.2,
+        "MS1": 0.7,
+        "MS2": 0.2
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5285714285714286,
+        "KG_VAR": 0.5238095238095238,
+        "MS1": 0.43333333333333335,
+        "MS2": 0.33095238095238094
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333173,
+        "KG_VAR": 0.3540205591897808,
+        "MS1": 0.7819487852891804,
+        "MS2": 0.06444181961368119
+      },
+      "draw": 0.15360939509713836,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879017",
+          "401879005",
+          "401878983",
+          "401878954",
+          "401878934"
+        ],
+        "away": [
+          "401879023",
+          "401879001",
+          "401878986",
+          "401878955",
+          "401878939"
+        ]
+      }
+    },
+    {
+      "event_id": "401878912",
+      "kickoff_at": "2026-12-19T19:45:00+00:00",
+      "league": "be.1",
+      "teams": {
+        "home": "3616",
+        "away": "938"
+      },
+      "names": {
+        "home": "Royal Charleroi SC",
+        "away": "Racing Genk"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6311154816127081,
+        "KG_VAR": 0.6271192360352539,
+        "MS1": 0.5166671384537926,
+        "MS2": 0.26198765346446984
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5285714285714286,
+        "KG_VAR": 0.5238095238095238,
+        "MS1": 0.43333333333333335,
+        "MS2": 0.33095238095238094
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6972531552839984,
+        "KG_VAR": 0.6545330856904762,
+        "MS1": 0.5983191910640124,
+        "MS2": 0.20701645972072216
+      },
+      "draw": 0.1946643492152654,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879021",
+          "401879004",
+          "401878985",
+          "401878955",
+          "401878940"
+        ],
+        "away": [
+          "401879019",
+          "401878998",
+          "401878980",
+          "401878958",
+          "401878943"
+        ]
+      }
+    },
+    {
+      "event_id": "401882762",
+      "kickoff_at": "2026-12-19T20:00:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "83",
+        "away": "89"
+      },
+      "names": {
+        "home": "Barcelona",
+        "away": "Real Sociedad"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.809015999519491,
+        "KG_VAR": 0.7357530374998003,
+        "MS1": 0.6470933388158082,
+        "MS2": 0.18687535587205395
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5191570881226054,
+        "KG_VAR": 0.5651340996168582,
+        "MS1": 0.47509578544061304,
+        "MS2": 0.2777777777777778
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.8476995849321035,
+        "KG_VAR": 0.7987165952538428,
+        "MS1": 0.5695336460189255,
+        "MS2": 0.2548040565977801
+      },
+      "draw": 0.17566229738329425,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882832",
+          "401882822",
+          "401882804",
+          "401882700",
+          "401882783"
+        ],
+        "away": [
+          "401882858",
+          "401882841",
+          "401882826",
+          "401882800",
+          "401882777"
+        ]
+      }
+    },
+    {
+      "event_id": "401875510",
+      "kickoff_at": "2026-12-19T20:00:00+00:00",
+      "league": "nl.1",
+      "teams": {
+        "home": "153",
+        "away": "146"
+      },
+      "names": {
+        "home": "FC Utrecht",
+        "away": "Heerenveen"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.746887114573432,
+        "KG_VAR": 0.7279773986684198,
+        "MS1": 0.30742372547413094,
+        "MS2": 0.4876478282745564
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6474654377880185,
+        "KG_VAR": 0.6474654377880185,
+        "MS1": 0.41705069124423966,
+        "MS2": 0.3225806451612903
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7761860186992143,
+        "KG_VAR": 0.751014943457371,
+        "MS1": 0.30596103293854177,
+        "MS2": 0.49515010591055486
+      },
+      "draw": 0.1988888611509034,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875619",
+          "401875587",
+          "401875573",
+          "401875549",
+          "401875544"
+        ],
+        "away": [
+          "401875625",
+          "401875601",
+          "401875592",
+          "401875571",
+          "401875546"
+        ]
+      }
+    },
+    {
+      "event_id": "401885364",
+      "kickoff_at": "2026-12-19T20:30:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "15784",
+        "away": "21581"
+      },
+      "names": {
+        "home": "Arouca",
+        "away": "Casa Pia"
+      },
+      "observed_at": "2026-12-17T12:54:39.053375+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-19/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.4419716845269548,
+        "KG_VAR": 0.4787728269339658,
+        "MS1": 0.4889161331680516,
+        "MS2": 0.2481960307599998
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5410628019323671,
+        "KG_VAR": 0.4806763285024155,
+        "MS1": 0.4106280193236715,
+        "MS2": 0.3309178743961353
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4039611740679318,
+        "KG_VAR": 0.4598476095173488,
+        "MS1": 0.4340002042817011,
+        "MS2": 0.28640257531288627
+      },
+      "draw": 0.2795972204054126,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885481",
+          "401885463",
+          "401885446",
+          "401885428",
+          "401885410"
+        ],
+        "away": [
+          "401885448",
+          "401885436",
+          "401885419",
+          "401885402",
+          "401885378"
+        ]
+      }
+    },
+    {
+      "event_id": "401888362",
+      "kickoff_at": "2026-12-20T10:30:00+00:00",
+      "league": "tr.1",
+      "teams": {
+        "home": "996",
+        "away": "132334"
+      },
+      "names": {
+        "home": "Genclerbirligi",
+        "away": "\u00c7orum FK"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7,
+        "KG_VAR": 0.5,
+        "MS1": 0.4,
+        "MS2": 0.5
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5448113207547169,
+        "KG_VAR": 0.5259433962264151,
+        "MS1": 0.4363207547169811,
+        "MS2": 0.3018867924528302
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5540368014428195,
+        "KG_VAR": 0.5568532481367412,
+        "MS1": 0.5375990200754001,
+        "MS2": 0.23104816932348207
+      },
+      "draw": 0.23135281060111793,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401888379",
+          "401888274",
+          "401888260",
+          "401888247",
+          "401888233"
+        ],
+        "away": [
+          "401888380",
+          "401888376",
+          "401888373",
+          "401888370",
+          "401888366"
+        ]
+      }
+    },
+    {
+      "event_id": "401875506",
+      "kickoff_at": "2026-12-20T11:15:00+00:00",
+      "league": "nl.1",
+      "teams": {
+        "home": "147",
+        "away": "2726"
+      },
+      "names": {
+        "home": "NEC Nijmegen",
+        "away": "ADO Den Haag"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7,
+        "KG_VAR": 0.7,
+        "MS1": 0.3,
+        "MS2": 0.1
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6474654377880185,
+        "KG_VAR": 0.6474654377880185,
+        "MS1": 0.41705069124423966,
+        "MS2": 0.3225806451612903
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6405735336749161,
+        "KG_VAR": 0.6484541190312236,
+        "MS1": 0.44916646161078094,
+        "MS2": 0.32318071142158433
+      },
+      "draw": 0.22765282696763467,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875636",
+          "401875594",
+          "401875581",
+          "401875569",
+          "401875541"
+        ],
+        "away": [
+          "401875624",
+          "401875610",
+          "401875585",
+          "401875560",
+          "401875547"
+        ]
+      }
+    },
+    {
+      "event_id": "401874836",
+      "kickoff_at": "2026-12-20T11:30:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "109",
+        "away": "107"
+      },
+      "names": {
+        "home": "Fiorentina",
+        "away": "Bologna"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5560807461169633,
+        "KG_VAR": 0.568232760428269,
+        "MS1": 0.2559366874741493,
+        "MS2": 0.5077369421691157
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492156862745098,
+        "KG_VAR": 0.47843137254901963,
+        "MS1": 0.40980392156862744,
+        "MS2": 0.34901960784313724
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.620096258921627,
+        "KG_VAR": 0.6042327088295516,
+        "MS1": 0.22535890072256268,
+        "MS2": 0.559110253049971
+      },
+      "draw": 0.21553084622746657,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874939",
+          "401874934",
+          "401874774",
+          "401874969",
+          "401875003"
+        ],
+        "away": [
+          "401874792",
+          "401874776",
+          "401874958",
+          "401874993",
+          "401874974"
+        ]
+      }
+    },
+    {
+      "event_id": "401885018",
+      "kickoff_at": "2026-12-20T12:30:00+00:00",
+      "league": "de.2",
+      "teams": {
+        "home": "6418",
+        "away": "3067"
+      },
+      "names": {
+        "home": "1. FC Heidenheim 1846",
+        "away": "TSV Eintracht Braunschweig"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": null,
+      "current_model_name": null,
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5839243498817966,
+        "KG_VAR": 0.5862884160756501,
+        "MS1": 0.46335697399527187,
+        "MS2": 0.28841607565011823
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4815704240639495,
+        "KG_VAR": 0.48502039442100014,
+        "MS1": 0.5626489099354226,
+        "MS2": 0.19783108663894242
+      },
+      "draw": 0.23952000342563504,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885136",
+          "401885118",
+          "401885100",
+          "401885083",
+          "401885065"
+        ],
+        "away": [
+          "401885108",
+          "401885085",
+          "401885068",
+          "401885051",
+          "401885035"
+        ]
+      }
+    },
+    {
+      "event_id": "401885017",
+      "kickoff_at": "2026-12-20T12:30:00+00:00",
+      "league": "de.2",
+      "teams": {
+        "home": "2428",
+        "away": "130"
+      },
+      "names": {
+        "home": "Hannover 96",
+        "away": "Kaiserslautern"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.4637089702017305,
+        "KG_VAR": 0.5137819218607853,
+        "MS1": 0.3981606500722054,
+        "MS2": 0.3343776916452905
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5839243498817966,
+        "KG_VAR": 0.5862884160756501,
+        "MS1": 0.46335697399527187,
+        "MS2": 0.28841607565011823
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4561868841166705,
+        "KG_VAR": 0.5026169509842128,
+        "MS1": 0.438042706920536,
+        "MS2": 0.2956124388047762
+      },
+      "draw": 0.26634485427468785,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885109",
+          "401885091",
+          "401885072",
+          "401885054",
+          "401885036"
+        ],
+        "away": [
+          "401885137",
+          "401885113",
+          "401885100",
+          "401885080",
+          "401885057"
+        ]
+      }
+    },
+    {
+      "event_id": "401885016",
+      "kickoff_at": "2026-12-20T12:30:00+00:00",
+      "league": "de.2",
+      "teams": {
+        "home": "3812",
+        "away": "3070"
+      },
+      "names": {
+        "home": "SV Darmstadt 98",
+        "away": "SpVgg Greuther F\u00fcrth"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5615208973125522,
+        "KG_VAR": 0.5498198876559315,
+        "MS1": 0.5712121940783651,
+        "MS2": 0.20595082161544034
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5839243498817966,
+        "KG_VAR": 0.5862884160756501,
+        "MS1": 0.46335697399527187,
+        "MS2": 0.28841607565011823
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333174,
+        "KG_VAR": 0.44176833058082654,
+        "MS1": 0.6989581341237693,
+        "MS2": 0.11210103403370872
+      },
+      "draw": 0.18894083184252206,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885099",
+          "401885082",
+          "401885071",
+          "401885053",
+          "401885035"
+        ],
+        "away": [
+          "401885098",
+          "401885075",
+          "401885061",
+          "401885054",
+          "401885034"
+        ]
+      }
+    },
+    {
+      "event_id": "401878910",
+      "kickoff_at": "2026-12-20T12:30:00+00:00",
+      "league": "be.1",
+      "teams": {
+        "home": "559",
+        "away": "441"
+      },
+      "names": {
+        "home": "Standard Liege",
+        "away": "Anderlecht"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.4292022609192764,
+        "KG_VAR": 0.46325922868969555,
+        "MS1": 0.5034252115945833,
+        "MS2": 0.23330580203373796
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5285714285714286,
+        "KG_VAR": 0.5238095238095238,
+        "MS1": 0.43333333333333335,
+        "MS2": 0.33095238095238094
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.3772862500036836,
+        "KG_VAR": 0.36009500427365204,
+        "MS1": 0.6174732171680868,
+        "MS2": 0.13693061577641233
+      },
+      "draw": 0.24559616705550086,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879023",
+          "401879002",
+          "401878971",
+          "401878953",
+          "401878951"
+        ],
+        "away": [
+          "401879008",
+          "401878996",
+          "401878977",
+          "401878962",
+          "401878946"
+        ]
+      }
+    },
+    {
+      "event_id": "401888214",
+      "kickoff_at": "2026-12-20T13:00:00+00:00",
+      "league": "tr.1",
+      "teams": {
+        "home": "11429",
+        "away": "20070"
+      },
+      "names": {
+        "home": "Samsunspor",
+        "away": "Gaziantep FK"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5318181185296929,
+        "KG_VAR": 0.5676883746392007,
+        "MS1": 0.40168061984493053,
+        "MS2": 0.34632523858071057
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5448113207547169,
+        "KG_VAR": 0.5259433962264151,
+        "MS1": 0.4363207547169811,
+        "MS2": 0.3018867924528302
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4561868841166705,
+        "KG_VAR": 0.5083589936776841,
+        "MS1": 0.3413620804386708,
+        "MS2": 0.38900443774265586
+      },
+      "draw": 0.26963348181867347,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401888306",
+          "401888383",
+          "401888278",
+          "401888375",
+          "401888250"
+        ],
+        "away": [
+          "401888286",
+          "401888275",
+          "401888263",
+          "401888247",
+          "401888232"
+        ]
+      }
+    },
+    {
+      "event_id": "401882759",
+      "kickoff_at": "2026-12-20T13:00:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "101",
+        "away": "99"
+      },
+      "names": {
+        "home": "Rayo Vallecano",
+        "away": "M\u00e1laga"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5,
+        "KG_VAR": 0.4,
+        "MS1": 0.5,
+        "MS2": 0.3
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5191570881226054,
+        "KG_VAR": 0.5651340996168582,
+        "MS1": 0.47509578544061304,
+        "MS2": 0.2777777777777778
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4302912533424896,
+        "KG_VAR": 0.4853150765573204,
+        "MS1": 0.3141317783831727,
+        "MS2": 0.41097967201939073
+      },
+      "draw": 0.27488854959743664,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882830",
+          "401882818",
+          "401882799",
+          "401882779",
+          "401882849"
+        ],
+        "away": [
+          "401882885",
+          "401882861",
+          "401882836",
+          "401882825",
+          "401882801"
+        ]
+      }
+    },
+    {
+      "event_id": "401875509",
+      "kickoff_at": "2026-12-20T13:30:00+00:00",
+      "league": "nl.1",
+      "teams": {
+        "home": "142",
+        "away": "152"
+      },
+      "names": {
+        "home": "Feyenoord Rotterdam",
+        "away": "FC Twente"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7358743221984313,
+        "KG_VAR": 0.7261772335353137,
+        "MS1": 0.3649883989893007,
+        "MS2": 0.4235465720750602
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6474654377880185,
+        "KG_VAR": 0.6474654377880185,
+        "MS1": 0.41705069124423966,
+        "MS2": 0.3225806451612903
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7618966944464558,
+        "KG_VAR": 0.7422135923048139,
+        "MS1": 0.32151801674359526,
+        "MS2": 0.4750316348486026
+      },
+      "draw": 0.20345034840780224,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875624",
+          "401875596",
+          "401875591",
+          "401875565",
+          "401875543"
+        ],
+        "away": [
+          "401875616",
+          "401875588",
+          "401875566",
+          "401875559",
+          "401875525"
+        ]
+      }
+    },
+    {
+      "event_id": "401875504",
+      "kickoff_at": "2026-12-20T13:30:00+00:00",
+      "league": "nl.1",
+      "teams": {
+        "home": "3736",
+        "away": "145"
+      },
+      "names": {
+        "home": "SC Cambuur",
+        "away": "FC Groningen"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.8,
+        "KG_VAR": 0.8,
+        "MS1": 0.30000000000000004,
+        "MS2": 0.30000000000000004
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6474654377880185,
+        "KG_VAR": 0.6474654377880185,
+        "MS1": 0.41705069124423966,
+        "MS2": 0.3225806451612903
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.8148577142617279,
+        "KG_VAR": 0.7895620679272829,
+        "MS1": 0.3652509606127541,
+        "MS2": 0.438966125308765
+      },
+      "draw": 0.19578291407848097,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875622",
+          "401875604",
+          "401875576",
+          "401875561",
+          "401875553"
+        ],
+        "away": [
+          "401875609",
+          "401875584",
+          "401875569",
+          "401875548",
+          "401875522"
+        ]
+      }
+    },
+    {
+      "event_id": "401878739",
+      "kickoff_at": "2026-12-20T14:00:00+00:00",
+      "league": "en.1",
+      "teams": {
+        "home": "331",
+        "away": "373"
+      },
+      "names": {
+        "home": "Brighton & Hove Albion",
+        "away": "Ipswich Town"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6,
+        "KG_VAR": 0.5,
+        "MS1": 0.7,
+        "MS2": 0.1
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5339805825242718,
+        "KG_VAR": 0.5514563106796116,
+        "MS1": 0.4330097087378641,
+        "MS2": 0.287378640776699
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5988368526853677,
+        "KG_VAR": 0.45774594531273577,
+        "MS1": 0.7510630977195607,
+        "MS2": 0.08981789296066361
+      },
+      "draw": 0.15911900931977568,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879290",
+          "401879274",
+          "401879261",
+          "401879244",
+          "401878745"
+        ],
+        "away": [
+          "401879259",
+          "401878763",
+          "401878754",
+          "401879221",
+          "401879211"
+        ]
+      }
+    },
+    {
+      "event_id": "401879198",
+      "kickoff_at": "2026-12-20T14:00:00+00:00",
+      "league": "en.1",
+      "teams": {
+        "home": "393",
+        "away": "368"
+      },
+      "names": {
+        "home": "Nottingham Forest",
+        "away": "Everton"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.41833971398060366,
+        "KG_VAR": 0.4607553096991207,
+        "MS1": 0.48164078120791054,
+        "MS2": 0.24874768970749403
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5339805825242718,
+        "KG_VAR": 0.5514563106796116,
+        "MS1": 0.4330097087378641,
+        "MS2": 0.287378640776699
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4302912533424895,
+        "KG_VAR": 0.43949247117753554,
+        "MS1": 0.5637418653056785,
+        "MS2": 0.18653321111079432
+      },
+      "draw": 0.2497249235835271,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879270",
+          "401878769",
+          "401878757",
+          "401879225",
+          "401878747"
+        ],
+        "away": [
+          "401878768",
+          "401878762",
+          "401879237",
+          "401878751",
+          "401878745"
+        ]
+      }
+    },
+    {
+      "event_id": "401878738",
+      "kickoff_at": "2026-12-20T14:00:00+00:00",
+      "league": "en.1",
+      "teams": {
+        "home": "366",
+        "away": "384"
+      },
+      "names": {
+        "home": "Sunderland",
+        "away": "Crystal Palace"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5447248096415876,
+        "KG_VAR": 0.5653585666137578,
+        "MS1": 0.4836613630867174,
+        "MS2": 0.27423381885362214
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5339805825242718,
+        "KG_VAR": 0.5514563106796116,
+        "MS1": 0.4330097087378641,
+        "MS2": 0.287378640776699
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5768099188731566,
+        "KG_VAR": 0.5832939682340754,
+        "MS1": 0.5144184751939207,
+        "MS2": 0.25419127633282784
+      },
+      "draw": 0.23139024847325157,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401878779",
+          "401878772",
+          "401878764",
+          "401879239",
+          "401878741"
+        ],
+        "away": [
+          "401879261",
+          "401878761",
+          "401879235",
+          "401879222",
+          "401879215"
+        ]
+      }
+    },
+    {
+      "event_id": "401874785",
+      "kickoff_at": "2026-12-20T14:00:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "239",
+        "away": "2925"
+      },
+      "names": {
+        "home": "Torino",
+        "away": "Cagliari"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5629332339449445,
+        "KG_VAR": 0.5854207654541758,
+        "MS1": 0.4580917337910571,
+        "MS2": 0.30029964599629283
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492156862745098,
+        "KG_VAR": 0.47843137254901963,
+        "MS1": 0.40980392156862744,
+        "MS2": 0.34901960784313724
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6200962589216269,
+        "KG_VAR": 0.6186617917217185,
+        "MS1": 0.5146688977087883,
+        "MS2": 0.2617390114251872
+      },
+      "draw": 0.2235920908660245,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874950",
+          "401874763",
+          "401874957",
+          "401874786",
+          "401874811"
+        ],
+        "away": [
+          "401874964",
+          "401874762",
+          "401874780",
+          "401874983",
+          "401875056"
+        ]
+      }
+    },
+    {
+      "event_id": "401875118",
+      "kickoff_at": "2026-12-20T14:00:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "17530",
+        "away": "4007"
+      },
+      "names": {
+        "home": "Venezia",
+        "away": "Monza"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6000000000000001,
+        "KG_VAR": 0.7,
+        "MS1": 0.6000000000000001,
+        "MS2": 0.3
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492156862745098,
+        "KG_VAR": 0.47843137254901963,
+        "MS1": 0.40980392156862744,
+        "MS2": 0.34901960784313724
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6405735336749162,
+        "KG_VAR": 0.6523031253538499,
+        "MS1": 0.4060799018595878,
+        "MS2": 0.3639615129099602
+      },
+      "draw": 0.22995858523045196,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874759",
+          "401874956",
+          "401874760",
+          "401874773",
+          "401874815"
+        ],
+        "away": [
+          "401874987",
+          "401874936",
+          "401874951",
+          "401874957",
+          "401874798"
+        ]
+      }
+    },
+    {
+      "event_id": "401884697",
+      "kickoff_at": "2026-12-20T14:30:00+00:00",
+      "league": "de.1",
+      "teams": {
+        "home": "126",
+        "away": "134"
+      },
+      "names": {
+        "home": "SC Freiburg",
+        "away": "VfB Stuttgart"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6730888867967914,
+        "KG_VAR": 0.6570187433088708,
+        "MS1": 0.5330357762205628,
+        "MS2": 0.25546009360102834
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6479217603911981,
+        "KG_VAR": 0.6112469437652812,
+        "MS1": 0.45232273838630804,
+        "MS2": 0.31295843520782396
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6200962589216269,
+        "KG_VAR": 0.6186617917217185,
+        "MS1": 0.5146688977087883,
+        "MS2": 0.2617390114251872
+      },
+      "draw": 0.2235920908660245,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401884796",
+          "401884778",
+          "401884759",
+          "401884741",
+          "401884715"
+        ],
+        "away": [
+          "401884773",
+          "401884767",
+          "401884753",
+          "401884729",
+          "401884710"
+        ]
+      }
+    },
+    {
+      "event_id": "401878909",
+      "kickoff_at": "2026-12-20T15:00:00+00:00",
+      "league": "be.1",
+      "teams": {
+        "home": "936",
+        "away": "5786"
+      },
+      "names": {
+        "home": "Sint-Truidense",
+        "away": "KV Kortrijk"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6000000000000001,
+        "KG_VAR": 0.30000000000000004,
+        "MS1": 0.6000000000000001,
+        "MS2": 0.3
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5285714285714286,
+        "KG_VAR": 0.5238095238095238,
+        "MS1": 0.43333333333333335,
+        "MS2": 0.33095238095238094
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.506375508926538,
+        "KG_VAR": 0.49533696477756417,
+        "MS1": 0.586071274230206,
+        "MS2": 0.1849618077592141
+      },
+      "draw": 0.22896691801058003,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879006",
+          "401879001",
+          "401878981",
+          "401878952",
+          "401878944"
+        ],
+        "away": [
+          "401879018",
+          "401878988",
+          "401878973",
+          "401878953",
+          "401878945"
+        ]
+      }
+    },
+    {
+      "event_id": "401882764",
+      "kickoff_at": "2026-12-20T15:15:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "85",
+        "away": "1068"
+      },
+      "names": {
+        "home": "Celta Vigo",
+        "away": "Atl\u00e9tico Madrid"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.4651106611793813,
+        "KG_VAR": 0.5139182411721213,
+        "MS1": 0.32437876816412037,
+        "MS2": 0.4090628770733322
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5191570881226054,
+        "KG_VAR": 0.5651340996168582,
+        "MS1": 0.47509578544061304,
+        "MS2": 0.2777777777777778
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.37728625000368365,
+        "KG_VAR": 0.44506099096617485,
+        "MS1": 0.3543413334654755,
+        "MS2": 0.3543413334654755
+      },
+      "draw": 0.2913173330690491,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882885",
+          "401882864",
+          "401882845",
+          "401882833",
+          "401882815"
+        ],
+        "away": [
+          "401882856",
+          "401882843",
+          "401882820",
+          "401882803",
+          "401882700"
+        ]
+      }
+    },
+    {
+      "event_id": "401885361",
+      "kickoff_at": "2026-12-20T15:30:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "3472",
+        "away": "3696"
+      },
+      "names": {
+        "home": "C.D. Nacional",
+        "away": "Moreirense"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.4922609390596415,
+        "KG_VAR": 0.5319206677534394,
+        "MS1": 0.3031310626144217,
+        "MS2": 0.4387414249195722
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5410628019323671,
+        "KG_VAR": 0.4806763285024155,
+        "MS1": 0.4106280193236715,
+        "MS2": 0.3309178743961353
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.45618688411667047,
+        "KG_VAR": 0.45007251045394253,
+        "MS1": 0.17395099826660917,
+        "MS2": 0.5881216359127671
+      },
+      "draw": 0.2379273658206237,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885441",
+          "401885434",
+          "401885416",
+          "401885398",
+          "401885379"
+        ],
+        "away": [
+          "401885461",
+          "401885451",
+          "401885430",
+          "401885418",
+          "401885395"
+        ]
+      }
+    },
+    {
+      "event_id": "401875507",
+      "kickoff_at": "2026-12-20T15:45:00+00:00",
+      "league": "nl.1",
+      "teams": {
+        "home": "3706",
+        "away": "139"
+      },
+      "names": {
+        "home": "Go Ahead Eagles",
+        "away": "Ajax Amsterdam"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7479918908411414,
+        "KG_VAR": 0.7139871801842488,
+        "MS1": 0.25069365244816255,
+        "MS2": 0.5537737057200249
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6474654377880185,
+        "KG_VAR": 0.6474654377880185,
+        "MS1": 0.41705069124423966,
+        "MS2": 0.3225806451612903
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.8026453091675376,
+        "KG_VAR": 0.7444665282777959,
+        "MS1": 0.21434762814228464,
+        "MS2": 0.6099672428210512
+      },
+      "draw": 0.17568512903666428,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875609",
+          "401875590",
+          "401875574",
+          "401875542",
+          "401875525"
+        ],
+        "away": [
+          "401875623",
+          "401875608",
+          "401875575",
+          "401875567",
+          "401875550"
+        ]
+      }
+    },
+    {
+      "event_id": "401888215",
+      "kickoff_at": "2026-12-20T16:00:00+00:00",
+      "league": "tr.1",
+      "teams": {
+        "home": "1895",
+        "away": "7656"
+      },
+      "names": {
+        "home": "Besiktas",
+        "away": "Caykur Rizespor"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5995437550442791,
+        "KG_VAR": 0.5829263596186224,
+        "MS1": 0.5692539451539518,
+        "MS2": 0.21393793844015493
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5448113207547169,
+        "KG_VAR": 0.5259433962264151,
+        "MS1": 0.4363207547169811,
+        "MS2": 0.3018867924528302
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.620096258921627,
+        "KG_VAR": 0.5854346920273049,
+        "MS1": 0.6031004870438816,
+        "MS2": 0.19142809210366576
+      },
+      "draw": 0.20547142085245274,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401888279",
+          "401888264",
+          "401888251",
+          "401888237",
+          "401888230"
+        ],
+        "away": [
+          "401888288",
+          "401888377",
+          "401888257",
+          "401888369",
+          "401888231"
+        ]
+      }
+    },
+    {
+      "event_id": "401879204",
+      "kickoff_at": "2026-12-20T16:30:00+00:00",
+      "league": "en.1",
+      "teams": {
+        "home": "359",
+        "away": "360"
+      },
+      "names": {
+        "home": "Arsenal",
+        "away": "Manchester United"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5126351521846255,
+        "KG_VAR": 0.4560846511726823,
+        "MS1": 0.6597272056086307,
+        "MS2": 0.13449294465330683
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5339805825242718,
+        "KG_VAR": 0.5514563106796116,
+        "MS1": 0.4330097087378641,
+        "MS2": 0.287378640776699
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333173,
+        "KG_VAR": 0.40119526816885764,
+        "MS1": 0.7415969427324438,
+        "MS2": 0.08661173938189287
+      },
+      "draw": 0.1717913178856633,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879292",
+          "401879268",
+          "401878768",
+          "401878760",
+          "401878746"
+        ],
+        "away": [
+          "401879260",
+          "401879248",
+          "401878755",
+          "401879217",
+          "401879207"
+        ]
+      }
+    },
+    {
+      "event_id": "401884694",
+      "kickoff_at": "2026-12-20T16:30:00+00:00",
+      "league": "de.1",
+      "teams": {
+        "home": "598",
+        "away": "7911"
+      },
+      "names": {
+        "home": "1. FC Union Berlin",
+        "away": "TSG Hoffenheim"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5659817150103238,
+        "KG_VAR": 0.5951048681078921,
+        "MS1": 0.3831708353378078,
+        "MS2": 0.37160639883300867
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6479217603911981,
+        "KG_VAR": 0.6112469437652812,
+        "MS1": 0.45232273838630804,
+        "MS2": 0.31295843520782396
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4302912533424896,
+        "KG_VAR": 0.4883295294650084,
+        "MS1": 0.3616888384665432,
+        "MS2": 0.3616888384665432
+      },
+      "draw": 0.2766223230669138,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401884775",
+          "401884769",
+          "401884750",
+          "401884732",
+          "401884712"
+        ],
+        "away": [
+          "401884782",
+          "401884768",
+          "401884748",
+          "401884734",
+          "401884715"
+        ]
+      }
+    },
+    {
+      "event_id": "401875045",
+      "kickoff_at": "2026-12-20T17:00:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "3263",
+        "away": "118"
+      },
+      "names": {
+        "home": "Genoa",
+        "away": "Udinese"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5228924254636463,
+        "KG_VAR": 0.546855086488501,
+        "MS1": 0.48640542044964835,
+        "MS2": 0.2675566859707433
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492156862745098,
+        "KG_VAR": 0.47843137254901963,
+        "MS1": 0.40980392156862744,
+        "MS2": 0.34901960784313724
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.45618688411667047,
+        "KG_VAR": 0.45007251045394253,
+        "MS1": 0.5881216359127671,
+        "MS2": 0.17395099826660917
+      },
+      "draw": 0.2379273658206237,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874947",
+          "401874952",
+          "401874988",
+          "401875018",
+          "401875017"
+        ],
+        "away": [
+          "401874763",
+          "401874965",
+          "401874815",
+          "401875047",
+          "401875006"
+        ]
+      }
+    },
+    {
+      "event_id": "401882766",
+      "kickoff_at": "2026-12-20T17:30:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "96",
+        "away": "3751"
+      },
+      "names": {
+        "home": "Alav\u00e9s",
+        "away": "Elche"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.49373186362435967,
+        "KG_VAR": 0.5381996673228264,
+        "MS1": 0.3916291020226296,
+        "MS2": 0.34764230938993246
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5191570881226054,
+        "KG_VAR": 0.5651340996168582,
+        "MS1": 0.47509578544061304,
+        "MS2": 0.2777777777777778
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4561868841166705,
+        "KG_VAR": 0.5026169509842128,
+        "MS1": 0.2956124388047762,
+        "MS2": 0.438042706920536
+      },
+      "draw": 0.26634485427468785,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882876",
+          "401882856",
+          "401882836",
+          "401882806",
+          "401882786"
+        ],
+        "away": [
+          "401882862",
+          "401882837",
+          "401882830",
+          "401882802",
+          "401882781"
+        ]
+      }
+    },
+    {
+      "event_id": "401882761",
+      "kickoff_at": "2026-12-20T17:30:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "2922",
+        "away": "1538"
+      },
+      "names": {
+        "home": "Getafe",
+        "away": "Levante"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.43938558272024175,
+        "KG_VAR": 0.49423517225138136,
+        "MS1": 0.3964607315056473,
+        "MS2": 0.3300759429911301
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5191570881226054,
+        "KG_VAR": 0.5651340996168582,
+        "MS1": 0.47509578544061304,
+        "MS2": 0.2777777777777778
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4561868841166705,
+        "KG_VAR": 0.5083589936776841,
+        "MS1": 0.38900443774265586,
+        "MS2": 0.3413620804386708
+      },
+      "draw": 0.26963348181867347,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882861",
+          "401882842",
+          "401882821",
+          "401882803",
+          "401882782"
+        ],
+        "away": [
+          "401882857",
+          "401882844",
+          "401882829",
+          "401882815",
+          "401882779"
+        ]
+      }
+    },
+    {
+      "event_id": "401878908",
+      "kickoff_at": "2026-12-20T17:30:00+00:00",
+      "league": "be.1",
+      "teams": {
+        "home": "5807",
+        "away": "570"
+      },
+      "names": {
+        "home": "Union St.-Gilloise",
+        "away": "Club Brugge"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6794609560019343,
+        "KG_VAR": 0.6789413053819132,
+        "MS1": 0.4514193694849173,
+        "MS2": 0.3282558869301139
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5285714285714286,
+        "KG_VAR": 0.5238095238095238,
+        "MS1": 0.43333333333333335,
+        "MS2": 0.33095238095238094
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7468748973702162,
+        "KG_VAR": 0.732486594971236,
+        "MS1": 0.45446663954978433,
+        "MS2": 0.3377197101083009
+      },
+      "draw": 0.2078136503419149,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879008",
+          "401878992",
+          "401878975",
+          "401878961",
+          "401878943"
+        ],
+        "away": [
+          "401879010",
+          "401879005",
+          "401878978",
+          "401878956",
+          "401878935"
+        ]
+      }
+    },
+    {
+      "event_id": "401885365",
+      "kickoff_at": "2026-12-20T18:00:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "21610",
+        "away": "552"
+      },
+      "names": {
+        "home": "Estrela",
+        "away": "Maritimo"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7,
+        "KG_VAR": 0.7,
+        "MS1": 0.4,
+        "MS2": 0.4
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5410628019323671,
+        "KG_VAR": 0.4806763285024155,
+        "MS1": 0.4106280193236715,
+        "MS2": 0.3309178743961353
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6200962589216269,
+        "KG_VAR": 0.6186617917217185,
+        "MS1": 0.5146688977087883,
+        "MS2": 0.2617390114251872
+      },
+      "draw": 0.2235920908660245,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885474",
+          "401885437",
+          "401885419",
+          "401885401",
+          "401885383"
+        ],
+        "away": [
+          "401885463",
+          "401885442",
+          "401885435",
+          "401885412",
+          "401885376"
+        ]
+      }
+    },
+    {
+      "event_id": "401878907",
+      "kickoff_at": "2026-12-20T18:15:00+00:00",
+      "league": "be.1",
+      "teams": {
+        "home": "606",
+        "away": "3611"
+      },
+      "names": {
+        "home": "KVC Westerlo",
+        "away": "KAA Gent"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7158339448445825,
+        "KG_VAR": 0.7100623102626317,
+        "MS1": 0.3578511272403445,
+        "MS2": 0.42708518337661505
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5285714285714286,
+        "KG_VAR": 0.5238095238095238,
+        "MS1": 0.43333333333333335,
+        "MS2": 0.33095238095238094
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7618966944464558,
+        "KG_VAR": 0.7476450724155089,
+        "MS1": 0.39649903938800674,
+        "MS2": 0.39649903938800674
+      },
+      "draw": 0.20700192122398672,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879007",
+          "401878994",
+          "401878970",
+          "401878965",
+          "401878947"
+        ],
+        "away": [
+          "401879000",
+          "401878990",
+          "401878974",
+          "401878954",
+          "401878942"
+        ]
+      }
+    },
+    {
+      "event_id": "401884693",
+      "kickoff_at": "2026-12-20T18:30:00+00:00",
+      "league": "de.1",
+      "teams": {
+        "home": "133",
+        "away": "268"
+      },
+      "names": {
+        "home": "Schalke 04",
+        "away": "Borussia M\u00f6nchengladbach"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5,
+        "KG_VAR": 0.5,
+        "MS1": 0.3,
+        "MS2": 0.30000000000000004
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6479217603911981,
+        "KG_VAR": 0.6112469437652812,
+        "MS1": 0.45232273838630804,
+        "MS2": 0.31295843520782396
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.48157042406394956,
+        "KG_VAR": 0.5292099921463087,
+        "MS1": 0.3680430020620486,
+        "MS2": 0.3680430020620486
+      },
+      "draw": 0.2639139958759028,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401884783",
+          "401884765",
+          "401884747",
+          "401884729",
+          "401884711"
+        ],
+        "away": [
+          "401884774",
+          "401884761",
+          "401884739",
+          "401884720",
+          "401884716"
+        ]
+      }
+    },
+    {
+      "event_id": "401875505",
+      "kickoff_at": "2026-12-20T19:00:00+00:00",
+      "league": "nl.1",
+      "teams": {
+        "home": "148",
+        "away": "2565"
+      },
+      "names": {
+        "home": "PSV Eindhoven",
+        "away": "PEC Zwolle"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7286104349060716,
+        "KG_VAR": 0.6134927637029512,
+        "MS1": 0.7202359890965518,
+        "MS2": 0.12451148579087805
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.6474654377880185,
+        "KG_VAR": 0.6474654377880185,
+        "MS1": 0.41705069124423966,
+        "MS2": 0.3225806451612903
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6405735336749162,
+        "KG_VAR": 0.5054692046601197,
+        "MS1": 0.7444127153531755,
+        "MS2": 0.09874711530931905
+      },
+      "draw": 0.15684016933750544,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401875632",
+          "401875605",
+          "401875592",
+          "401875568",
+          "401875564"
+        ],
+        "away": [
+          "401875599",
+          "401875573",
+          "401875556",
+          "401875539",
+          "401875526"
+        ]
+      }
+    },
+    {
+      "event_id": "401874777",
+      "kickoff_at": "2026-12-20T19:45:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "105",
+        "away": "114"
+      },
+      "names": {
+        "home": "Atalanta",
+        "away": "Napoli"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6438541061183314,
+        "KG_VAR": 0.653791497005393,
+        "MS1": 0.3480748309610629,
+        "MS2": 0.4232364445805798
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492156862745098,
+        "KG_VAR": 0.47843137254901963,
+        "MS1": 0.40980392156862744,
+        "MS2": 0.34901960784313724
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7761860186992144,
+        "KG_VAR": 0.7587809639121668,
+        "MS1": 0.378928738807838,
+        "MS2": 0.4170526517254144
+      },
+      "draw": 0.20401860946674777,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874979",
+          "401875005",
+          "401874972",
+          "401874971",
+          "401875001"
+        ],
+        "away": [
+          "401874937",
+          "401874934",
+          "401874760",
+          "401874799",
+          "401874949"
+        ]
+      }
+    },
+    {
+      "event_id": "401882763",
+      "kickoff_at": "2026-12-20T20:00:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "90",
+        "away": "86"
+      },
+      "names": {
+        "home": "Deportivo",
+        "away": "Real Madrid"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7,
+        "KG_VAR": 0.7,
+        "MS1": 0.30000000000000004,
+        "MS2": 0.5
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5191570881226054,
+        "KG_VAR": 0.5651340996168582,
+        "MS1": 0.47509578544061304,
+        "MS2": 0.2777777777777778
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.506375508926538,
+        "KG_VAR": 0.49533696477756417,
+        "MS1": 0.1849618077592141,
+        "MS2": 0.586071274230206
+      },
+      "draw": 0.22896691801058003,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882904",
+          "401882873",
+          "401882863",
+          "401882844",
+          "401882824"
+        ],
+        "away": [
+          "401882832",
+          "401882819",
+          "401882808",
+          "401882698",
+          "401882785"
+        ]
+      }
+    },
+    {
+      "event_id": "401885359",
+      "kickoff_at": "2026-12-20T20:30:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "12215",
+        "away": "5309"
+      },
+      "names": {
+        "home": "Santa Clara",
+        "away": "Vit\u00f3ria de Guimaraes"
+      },
+      "observed_at": "2026-12-17T12:56:28.633241+00:00",
+      "sealed_at": "2026-12-17T12:56:30.443820+00:00",
+      "facts_sha256": "5bd806c042ed0b4f7f9c505ee159930e6cfb2a97777c29a0c3f10b67965cd125",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.3712075455189958,
+        "KG_VAR": 0.40818679551220316,
+        "MS1": 0.5145688801020168,
+        "MS2": 0.21025230211499688
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5410628019323671,
+        "KG_VAR": 0.4806763285024155,
+        "MS1": 0.4106280193236715,
+        "MS2": 0.3309178743961353
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.32332358381693654,
+        "KG_VAR": 0.3662181864111906,
+        "MS1": 0.5096320644779972,
+        "MS2": 0.20085971034648467
+      },
+      "draw": 0.2895082251755181,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885450",
+          "401885432",
+          "401885414",
+          "401885396",
+          "401885377"
+        ],
+        "away": [
+          "401885462",
+          "401885447",
+          "401885421",
+          "401885407",
+          "401885381"
+        ]
+      }
+    }
+  ]
+}
