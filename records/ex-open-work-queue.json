@@ -98,7 +98,7 @@
       "id": "criterion-06",
       "criterion": 6,
       "job": "daily-v1",
-      "status": "WAITING_TIME",
+      "status": "WAITING_INPUT",
       "title": "UEFA yerel takım formu",
       "season": "2026/27",
       "league": "UEL/UECL",
@@ -110,14 +110,15 @@
         "previous_season_venue"
       ],
       "missing_field": "Takım/lig/sezon/UTC ve ikinci kaynak zinciri",
-      "last_source": "73f9cb4f",
-      "last_attempt_at": null,
+      "last_source": "records/batch-analysis/ex-v1-automation-20261217/criterion-06.json",
+      "last_attempt_at": "2026-12-17T04:58:47.318118+00:00",
       "evidence_sha256": [
-        "37c9f1040ca9e235be518234fb6ecbc0bd6e4e9d9e2cd144d239f2a996b7c006"
+        "37c9f1040ca9e235be518234fb6ecbc0bd6e4e9d9e2cd144d239f2a996b7c006",
+        "c57f6804a61c326d5f7ea0607f3032e83a677d67b576ae538a95b82c93859473"
       ],
       "alternative": "Approved federation/club season archive",
-      "next_trigger": "17 Aralık 23.00 TRT fikstürü araştırma penceresine girince",
-      "not_before": "2026-12-13T20:00:00Z"
+      "next_trigger": "Kalan takım/saha pencereleri için yeni tamamlanmış olay veya ikinci kaynak kanıtı",
+      "not_before": null
     },
     {
       "id": "criterion-07",
