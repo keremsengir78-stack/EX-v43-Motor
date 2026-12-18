@@ -461,11 +461,13 @@
       "fixtures": [],
       "windows": [],
       "missing_field": "Yeni sonuç veya ertelenen maç",
-      "last_source": "docs/EX_CONTINUITY.md",
-      "last_attempt_at": null,
-      "evidence_sha256": [],
+      "last_source": "records/weekly-audit/2026-12-18/matches.json",
+      "last_attempt_at": "2026-12-18T05:47:23.395078+00:00",
+      "evidence_sha256": [
+        "117a825639de9920f0818698992c9dce55561e7f776a39db5722f7ba1b2259dd"
+      ],
       "alternative": null,
-      "next_trigger": "Yeni sonuç veya ertelenen maç",
+      "next_trigger": "Yeni resmî sonuç veya geç teyit",
       "not_before": null
     },
     {
@@ -616,18 +618,20 @@
       "id": "criterion-33",
       "criterion": 33,
       "job": "weekly",
-      "status": "READY",
+      "status": "WAITING_INPUT",
       "title": "Otomatik devir ve yeniden oynatma",
       "season": "2026/27",
       "league": "job scope",
       "fixtures": [],
       "windows": [],
       "missing_field": "İlk kuyruk bağlantılı zamanlanmış sonuç",
-      "last_source": "docs/EX_CONTINUITY.md",
-      "last_attempt_at": null,
-      "evidence_sha256": [],
+      "last_source": "records/weekly-audit/2026-12-18/delta-evidence.json",
+      "last_attempt_at": "2026-12-18T05:47:23.395078+00:00",
+      "evidence_sha256": [
+        "14b8499fe038b9e2db9957f3f83c9ff176b2c94c2eb4b9a298d2e5e946520d9f"
+      ],
       "alternative": null,
-      "next_trigger": "İlk kuyruk bağlantılı zamanlanmış sonuç",
+      "next_trigger": "İlk geçerli üretim mührü ve resmî skor ile tekil eşleştirme",
       "not_before": null
     }
   ]
