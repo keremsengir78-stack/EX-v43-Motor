@@ -1,0 +1,239 @@
+{
+  "incremental_review_counts": {
+    "reused": 0,
+    "newly_accepted": 0,
+    "reexamined": 0,
+    "awaiting_external": 3
+  },
+  "research_form_admission_B": {
+    "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+    "protocol": "88b6c7d8",
+    "common_matches": 0,
+    "B_only_matches": 0
+  },
+  "unique_form_events": 4,
+  "form_window_uses": 14,
+  "accepted_independent_events": 0,
+  "accepted_de2_dfb_espn_events": 1,
+  "missing_bilateral_context_by_league": {
+    "de.2": 3
+  },
+  "context_gaps_by_fixture": {
+    "401885018": {
+      "status": "BLOCKED",
+      "required_review": [
+        "important_absences",
+        "rotation",
+        "published_at",
+        "retrieved_at"
+      ],
+      "teams": {
+        "home": "6418",
+        "away": "3067"
+      },
+      "missing_timed_workload_sides": [
+        "home"
+      ]
+    },
+    "401885017": {
+      "status": "BLOCKED",
+      "required_review": [
+        "important_absences",
+        "rotation",
+        "published_at",
+        "retrieved_at"
+      ],
+      "teams": {
+        "home": "2428",
+        "away": "130"
+      },
+      "missing_timed_workload_sides": [
+        "home",
+        "away"
+      ]
+    },
+    "401885016": {
+      "status": "BLOCKED",
+      "required_review": [
+        "important_absences",
+        "rotation",
+        "published_at",
+        "retrieved_at"
+      ],
+      "teams": {
+        "home": "3812",
+        "away": "3070"
+      },
+      "missing_timed_workload_sides": [
+        "away"
+      ]
+    }
+  },
+  "events": [
+    {
+      "event_id": "401885034",
+      "league": "de.2",
+      "status": "BLOCKED",
+      "issues": [
+        "form:reviewed_independent_pair_missing"
+      ],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885017",
+          "side": "away",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885016",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885016",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885016",
+          "side": "away",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": null,
+      "awaiting": {
+        "required": "reviewed independent raw score pair with kickoff and producer lineage",
+        "sources": []
+      }
+    },
+    {
+      "event_id": "401885035",
+      "league": "de.2",
+      "status": "BLOCKED",
+      "issues": [
+        "form:reviewed_independent_pair_missing"
+      ],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885018",
+          "side": "away",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885018",
+          "side": "away",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885018",
+          "side": "away",
+          "window": "current_season"
+        },
+        {
+          "fixture": "401885016",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885016",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885016",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": null,
+      "awaiting": {
+        "required": "reviewed independent raw score pair with kickoff and producer lineage",
+        "sources": []
+      }
+    },
+    {
+      "event_id": "401885036",
+      "league": "de.2",
+      "status": "BLOCKED",
+      "issues": [
+        "form:reviewed_independent_pair_missing"
+      ],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885017",
+          "side": "home",
+          "window": "venue_last5"
+        },
+        {
+          "fixture": "401885017",
+          "side": "home",
+          "window": "venue_last10"
+        },
+        {
+          "fixture": "401885017",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": null,
+      "awaiting": {
+        "required": "reviewed independent raw score pair with kickoff and producer lineage",
+        "sources": []
+      }
+    },
+    {
+      "event_id": "401885037",
+      "league": "de.2",
+      "status": "DE2_DFB_ESPN_FORM_ACCEPTED",
+      "issues": [],
+      "independent_sources_confirmed": 0,
+      "uses": [
+        {
+          "fixture": "401885018",
+          "side": "home",
+          "window": "current_season"
+        }
+      ],
+      "review_receipt": null,
+      "de2_form_proof": {
+        "league": "de.2",
+        "kickoff": "2026-12-06T12:30:00+00:00",
+        "teams": {
+          "home": "270",
+          "away": "6418"
+        },
+        "score": [
+          2,
+          1
+        ],
+        "policy": "DE2_DFB_ESPN_FORM_V1",
+        "dfb": {
+          "url": "https://datencenter.dfb.de/datencenter/2-bundesliga/2026-2027/14",
+          "captured_at": "2026-12-10T12:59:18.321952+00:00",
+          "sha256": "4ccf92cefdc761019c90dcd6b327fa6e581813985956e31147cdcf41f17606e0"
+        },
+        "espn": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885037",
+          "retrieved_at": "2026-12-10T13:05:02.485459+00:00",
+          "sha256": "332edcd4eec2abcd3b2b248d09b586e48230c1768a171d0b25131d490f5db501",
+          "size": 303191,
+          "observed_at": "2026-12-10T13:05:02.485459+00:00"
+        }
+      },
+      "awaiting": null
+    }
+  ],
+  "de2_form_collection": {
+    "needed": 1,
+    "reused": 1,
+    "new": 0,
+    "pending": {},
+    "requests": 0
+  },
+  "reviewed_source_failures": []
+}

@@ -1,0 +1,497 @@
+{
+  "forecasts": 0,
+  "historical_matches": 7010,
+  "supplemental_scoreboard_records": 0,
+  "reused_verified_outcomes": 101,
+  "rolling_scoreboard_matches": 89,
+  "skipped": [
+    {
+      "event_id": "401885014",
+      "league": "de.2",
+      "teams": {
+        "home": "121",
+        "away": "10382"
+      },
+      "missing_venue5": [
+        "home",
+        "away"
+      ],
+      "reason": "VENUE5_HISTORY_INCOMPLETE"
+    }
+  ],
+  "daily_fixture_records": 1,
+  "historical_sample_gaps": [
+    {
+      "fixture": {
+        "event_id": "401885014",
+        "date": "2026-12-19",
+        "league": "de.2",
+        "kickoff_at": "2026-12-19T19:30:00+00:00",
+        "home": "VfL Bochum",
+        "away": "1. FC Magdeburg",
+        "team_ids": {
+          "home": "121",
+          "away": "10382"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261219",
+        "fixture_checked_at": "2026-12-19T17:32:11.463108+00:00"
+      },
+      "teams": {
+        "home": {
+          "team_id": "121",
+          "eligible_rows": 1,
+          "current_competitions": [
+            "ger.2"
+          ],
+          "archived_competitions": [
+            "ger.2"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [],
+            "venue_last10": [],
+            "current_season": [
+              "401885033"
+            ],
+            "previous_season_venue": []
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 1,
+              "confirmed_event_ids": [
+                "401885033"
+              ]
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "dfb_espn_form_results": {
+            "venue_last5": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 1,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "de.2",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 0,
+            "venue_last10": 0,
+            "current_season": 1,
+            "previous_season_venue": 0
+          },
+          "missing_samples": [
+            "venue_last5",
+            "venue_last10",
+            "previous_season_venue"
+          ],
+          "team": "VfL Bochum",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        },
+        "away": {
+          "team_id": "10382",
+          "eligible_rows": 1,
+          "current_competitions": [
+            "ger.2"
+          ],
+          "archived_competitions": [
+            "ger.2"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [
+              "401885038"
+            ],
+            "venue_last10": [
+              "401885038"
+            ],
+            "current_season": [
+              "401885038"
+            ],
+            "previous_season_venue": []
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 1,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 1,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 1,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "dfb_espn_form_results": {
+            "venue_last5": {
+              "sample_count": 1,
+              "confirmed_event_ids": [
+                "401885038"
+              ]
+            },
+            "venue_last10": {
+              "sample_count": 1,
+              "confirmed_event_ids": [
+                "401885038"
+              ]
+            },
+            "current_season": {
+              "sample_count": 1,
+              "confirmed_event_ids": [
+                "401885038"
+              ]
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "de.2",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 1,
+            "venue_last10": 1,
+            "current_season": 1,
+            "previous_season_venue": 0
+          },
+          "missing_samples": [
+            "venue_last5",
+            "venue_last10",
+            "previous_season_venue"
+          ],
+          "team": "1. FC Magdeburg",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        }
+      }
+    }
+  ],
+  "paired_model_gaps": [
+    {
+      "fixture": {
+        "event_id": "401885014",
+        "date": "2026-12-19",
+        "league": "de.2",
+        "kickoff_at": "2026-12-19T19:30:00+00:00",
+        "home": "VfL Bochum",
+        "away": "1. FC Magdeburg",
+        "team_ids": {
+          "home": "121",
+          "away": "10382"
+        },
+        "season": 2026,
+        "season_basis": "PROVIDER_SEASON",
+        "fixture_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261219",
+        "fixture_checked_at": "2026-12-19T17:32:11.463108+00:00"
+      },
+      "teams": {
+        "home": {
+          "team_id": "121",
+          "eligible_rows": 1,
+          "current_competitions": [
+            "ger.2"
+          ],
+          "archived_competitions": [
+            "ger.2"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [],
+            "venue_last10": [],
+            "current_season": [
+              "401885033"
+            ],
+            "previous_season_venue": []
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 1,
+              "confirmed_event_ids": [
+                "401885033"
+              ]
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "dfb_espn_form_results": {
+            "venue_last5": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 1,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "de.2",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 0,
+            "venue_last10": 0,
+            "current_season": 1,
+            "previous_season_venue": 0
+          },
+          "missing_samples": [
+            "venue_last5",
+            "venue_last10",
+            "previous_season_venue"
+          ],
+          "team": "VfL Bochum",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        },
+        "away": {
+          "team_id": "10382",
+          "eligible_rows": 1,
+          "current_competitions": [
+            "ger.2"
+          ],
+          "archived_competitions": [
+            "ger.2"
+          ],
+          "form_sample_event_ids": {
+            "venue_last5": [
+              "401885038"
+            ],
+            "venue_last10": [
+              "401885038"
+            ],
+            "current_season": [
+              "401885038"
+            ],
+            "previous_season_venue": []
+          },
+          "independent_results": {
+            "venue_last5": {
+              "sample_count": 1,
+              "confirmed_event_ids": []
+            },
+            "venue_last10": {
+              "sample_count": 1,
+              "confirmed_event_ids": []
+            },
+            "current_season": {
+              "sample_count": 1,
+              "confirmed_event_ids": []
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "dfb_espn_form_results": {
+            "venue_last5": {
+              "sample_count": 1,
+              "confirmed_event_ids": [
+                "401885038"
+              ]
+            },
+            "venue_last10": {
+              "sample_count": 1,
+              "confirmed_event_ids": [
+                "401885038"
+              ]
+            },
+            "current_season": {
+              "sample_count": 1,
+              "confirmed_event_ids": [
+                "401885038"
+              ]
+            },
+            "previous_season_venue": {
+              "sample_count": 0,
+              "confirmed_event_ids": []
+            }
+          },
+          "league": "de.2",
+          "current_season_start": "2026-07-01",
+          "previous_season_start": "2025-07-01",
+          "sample_counts": {
+            "venue_last5": 1,
+            "venue_last10": 1,
+            "current_season": 1,
+            "previous_season_venue": 0
+          },
+          "missing_samples": [
+            "venue_last5",
+            "venue_last10",
+            "previous_season_venue"
+          ],
+          "team": "1. FC Magdeburg",
+          "source_errors": [],
+          "schedule_source_state": "NO_REVIEWED_BINDING"
+        }
+      }
+    }
+  ],
+  "archived_independent_results": 101,
+  "form_evidence_batch": {
+    "incremental_review_counts": {
+      "reused": 0,
+      "newly_accepted": 0,
+      "reexamined": 0,
+      "awaiting_external": 1
+    },
+    "research_form_admission_B": {
+      "status": "AWAITING_DOCUMENTED_PRIMARY_ARCHIVE",
+      "protocol": "88b6c7d8",
+      "common_matches": 0,
+      "B_only_matches": 0
+    },
+    "unique_form_events": 2,
+    "form_window_uses": 4,
+    "accepted_independent_events": 0,
+    "accepted_de2_dfb_espn_events": 1,
+    "missing_bilateral_context_by_league": {
+      "de.2": 1
+    },
+    "de2_form_collection": {
+      "needed": 1,
+      "reused": 1,
+      "new": 0,
+      "pending": {},
+      "requests": 0
+    },
+    "reviewed_source_failures": []
+  },
+  "fixtures_with_independent_performance_samples": 1,
+  "fixtures_with_timed_workload_both_sides": 0,
+  "domestic_source_coverage": [],
+  "domestic_baselines": 0,
+  "daily_research_covered": 0,
+  "final_markets": 0,
+  "market_blockers": {
+    "historical_samples:incomplete": 4,
+    "market_baselines:missing": 4,
+    "exg:uncalibrated": 4,
+    "context:unverified": 4,
+    "odds_lock:blocked": 1
+  },
+  "historical_events_quarantined": [
+    "401876378",
+    "401876382",
+    "401876384",
+    "401876385"
+  ],
+  "weather_sources_observed": 0,
+  "weather_errors": {},
+  "capture_source_errors": [],
+  "cup_source_errors": {},
+  "live_team_context_discovery": {
+    "401885014": {
+      "event_id": "401885014",
+      "league": "de.2",
+      "kickoff_at": "2026-12-19T19:30:00+00:00",
+      "status": "DISCOVERY_ONLY",
+      "teams": {
+        "home": {
+          "team_id": "121",
+          "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=121&limit=10",
+          "query_status": "OBSERVED",
+          "source": {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=121&limit=10",
+            "retrieved_at": "2026-12-19T17:32:15.238286+00:00",
+            "sha256": "f20e457194b9f1a4ba4bc7c9e9109eefcd210ff7d1a2aad6898cb11ff0a5654b",
+            "size": 67872
+          },
+          "topics": {
+            "important_absences": {
+              "status": "UNKNOWN",
+              "leads": []
+            },
+            "suspensions": {
+              "status": "UNKNOWN",
+              "leads": []
+            },
+            "rotation": {
+              "status": "UNKNOWN",
+              "leads": []
+            }
+          }
+        },
+        "away": {
+          "team_id": "10382",
+          "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=10382&limit=10",
+          "query_status": "OBSERVED",
+          "source": {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/news?team=10382&limit=10",
+            "retrieved_at": "2026-12-19T17:32:15.506114+00:00",
+            "sha256": "bf208e2e48d78a98d92b5c1a4ccffa0152632e2f4d7f776fbf6dea80289cfd20",
+            "size": 7995
+          },
+          "topics": {
+            "important_absences": {
+              "status": "UNKNOWN",
+              "leads": []
+            },
+            "suspensions": {
+              "status": "UNKNOWN",
+              "leads": []
+            },
+            "rotation": {
+              "status": "UNKNOWN",
+              "leads": []
+            }
+          }
+        }
+      }
+    }
+  },
+  "cup_team_history_sources": [],
+  "cup_team_history_errors": [],
+  "capture_cache_hits": 0,
+  "capture_network_requests": 2,
+  "alternate_fixtures": {},
+  "alternate_calendar_issues": {},
+  "generated_at": "2026-12-19T17:32:11.162130+00:00",
+  "production_allowed": false,
+  "ex_final_allowed": false
+}
