@@ -4,6 +4,8 @@ Bu belge doğrulanabilir çalışma devri için tutulur. Tarihli eski bölümler
 
 ## Güncel devir kaydı
 
+- **19 Aralık V1 ileri test.** 2 yeni resmî eşleşme, toplam 35. 24 yeni maç önü araştırma kaydı. Dondurulmuş adaylar 6/100 ve 1/8. [Rapor ve mühür](../records/batch-analysis/ex-v1-automation-20261219)
+
 - **18 Aralık V1 ileri test.** 2 yeni resmî eşleşme, toplam 33. 34 yeni maç önü araştırma mührü. Dondurulmuş adaylar 5/100 ve 1/8. [Rapor ve mühür](../records/batch-analysis/ex-v1-automation-20261218)
 
 - **17 Aralık V1 ileri test.** 8 yeni resmî eşleşme, toplam 31. 7 yeni maç önü araştırma mührü. Dondurulmuş üç V1 adayı 5/100 ve 1/8. #6 kapsamında 11 eşleşmede form yetersiz. [Rapor ve mühür](../records/batch-analysis/ex-v1-automation-20261217)
