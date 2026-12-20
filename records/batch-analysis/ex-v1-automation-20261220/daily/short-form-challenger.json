@@ -1,0 +1,18 @@
+{
+  "model": "SHORT-FORM-POISSON-V1",
+  "protocol": {
+    "sample": 5,
+    "max_history_days": 365,
+    "max_latest_age_days": 90,
+    "candidate_sources": [
+      "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "UEFA_MAIN_COMPETITIONS_BOTH_TEAMS"
+    ],
+    "production_eligible": false,
+    "minimum_matched_test": 100,
+    "minimum_completed_trt_weeks": 8,
+    "decision": "Independent review required. Compare paired Brier, log-loss, calibration and >=70% realized coverage before proposing adoption."
+  },
+  "sealed_at": "2026-12-20T04:59:15.510482+00:00",
+  "fixtures": []
+}

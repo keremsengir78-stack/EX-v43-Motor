@@ -1,0 +1,56 @@
+{
+  "sealed_at": "2026-12-20T04:59:15.510482+00:00",
+  "fixtures": [
+    {
+      "event_id": "401885018",
+      "home": "1. FC Heidenheim 1846",
+      "away": "TSV Eintracht Braunschweig",
+      "league": "de.2",
+      "kickoff_at": "2026-12-20T12:30:00+00:00",
+      "observed_at": "2026-12-20T04:59:13.109412+00:00",
+      "model": "DIVISION-TRANSITION-POISSON-V1",
+      "sides": {
+        "home": {
+          "current_league": "de.2",
+          "previous_league": "de.1",
+          "transition": "RELEGATED",
+          "samples": {
+            "last5": [],
+            "last10": [],
+            "current": [
+              "401885037"
+            ],
+            "previous_venue": [
+              "747015",
+              "746988",
+              "746970",
+              "746952",
+              "746939",
+              "746916",
+              "746898",
+              "746885",
+              "746853",
+              "746846",
+              "746830",
+              "746808",
+              "746797",
+              "746777",
+              "746754",
+              "746736",
+              "746719"
+            ]
+          },
+          "status": "INCOMPLETE_FORM"
+        },
+        "away": {
+          "status": "PREVIOUS_DIVISION_MISSING_OR_AMBIGUOUS"
+        }
+      },
+      "markets": null,
+      "scope": "RESEARCH_ONLY",
+      "supplemental_source_sha256": [],
+      "facts_sha256": "9daecdaf619075a28b3092006ebf69476bdbb39982b6dc02063f6a7363c68c0b",
+      "facts_path": "2026-12-20/v1-research-inputs.jsonl"
+    }
+  ]
+}
