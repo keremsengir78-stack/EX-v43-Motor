@@ -1,0 +1,141 @@
+{
+  "model": "SHORT-FORM-POISSON-V1",
+  "protocol": {
+    "sample": 5,
+    "max_history_days": 365,
+    "max_latest_age_days": 90,
+    "candidate_sources": [
+      "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "UEFA_MAIN_COMPETITIONS_BOTH_TEAMS"
+    ],
+    "production_eligible": false,
+    "minimum_matched_test": 100,
+    "minimum_completed_trt_weeks": 8,
+    "decision": "Independent review required. Compare paired Brier, log-loss, calibration and >=70% realized coverage before proposing adoption."
+  },
+  "sealed_at": "2026-12-21T05:03:21.230765+00:00",
+  "fixtures": [
+    {
+      "event_id": "401885363",
+      "kickoff_at": "2026-12-22T18:45:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "2994",
+        "away": "21607"
+      },
+      "names": {
+        "home": "Braga",
+        "away": "Acad\u00e9mico de Viseu"
+      },
+      "observed_at": "2026-12-21T05:03:20.871350+00:00",
+      "sealed_at": "2026-12-21T05:03:21.230765+00:00",
+      "facts_sha256": "f1a449b5dcfa7dc8b2081531318fc2fc7b98c8f0a5e20c1d9801b3d388e2dfc4",
+      "facts_path": "2026-12-22/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6000000000000001,
+        "KG_VAR": 0.5,
+        "MS1": 0.4,
+        "MS2": 0.5
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5410628019323671,
+        "KG_VAR": 0.4806763285024155,
+        "MS1": 0.4106280193236715,
+        "MS2": 0.3309178743961353
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.506375508926538,
+        "KG_VAR": 0.5480767557641307,
+        "MS1": 0.39413190137589327,
+        "MS2": 0.34806315841578356
+      },
+      "draw": 0.25780494020832323,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885445",
+          "401885427",
+          "401885480",
+          "401885409",
+          "401885382"
+        ],
+        "away": [
+          "401885453",
+          "401885437",
+          "401885413",
+          "401885398",
+          "401885380"
+        ]
+      }
+    },
+    {
+      "event_id": "401885358",
+      "kickoff_at": "2026-12-22T20:45:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "2250",
+        "away": "12216"
+      },
+      "names": {
+        "home": "Sporting CP",
+        "away": "Estoril"
+      },
+      "observed_at": "2026-12-21T05:03:20.871350+00:00",
+      "sealed_at": "2026-12-21T05:03:21.230765+00:00",
+      "facts_sha256": "f1a449b5dcfa7dc8b2081531318fc2fc7b98c8f0a5e20c1d9801b3d388e2dfc4",
+      "facts_path": "2026-12-22/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5617642286312861,
+        "KG_VAR": 0.5257557300060438,
+        "MS1": 0.6198460977284201,
+        "MS2": 0.16988225034973
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5410628019323671,
+        "KG_VAR": 0.4806763285024155,
+        "MS1": 0.4106280193236715,
+        "MS2": 0.3309178743961353
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333174,
+        "KG_VAR": 0.4761458152713837,
+        "MS1": 0.6544302264134028,
+        "MS2": 0.140888139048759
+      },
+      "draw": 0.2046816345378383,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885449",
+          "401885431",
+          "401885413",
+          "401885395",
+          "401885376"
+        ],
+        "away": [
+          "401885477",
+          "401885457",
+          "401885445",
+          "401885429",
+          "401885404"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+[
+  {
+    "fixture_id": "401885358",
+    "kickoff_at": "2026-12-22T20:45:00+00:00",
+    "competition": "pt.1",
+    "teams": {
+      "home": "2250",
+      "away": "12216"
+    },
+    "sealed_at": "2026-12-21T05:03:21.230765+00:00",
+    "names": {
+      "home": "Sporting CP",
+      "away": "Estoril"
+    },
+    "raw": [
+      0.6198460977284201,
+      0.21027165192184982,
+      0.16988225034973
+    ],
+    "quotes": {
+      "MS1": {
+        "market": "MS1",
+        "bookmaker": "DraftKings",
+        "american_odds": "-550",
+        "decimal_odds": 1.1818181818181819,
+        "observed_at": "2026-12-21T05:03:13.941215+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885358",
+        "sha256": "6f65413dc3b90ed07e1b30334f279ae627d852a3f50454b1b0bd43da4501a4e7",
+        "odds_gate": "PASS_ODDS_1_19_OR_LOWER"
+      },
+      "MS2": {
+        "market": "MS2",
+        "bookmaker": "DraftKings",
+        "american_odds": "+1000",
+        "decimal_odds": 11.0,
+        "observed_at": "2026-12-21T05:03:13.941215+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885358",
+        "sha256": "6f65413dc3b90ed07e1b30334f279ae627d852a3f50454b1b0bd43da4501a4e7",
+        "odds_gate": "NO_FINAL"
+      }
+    },
+    "scores": {
+      "raw_v1": {
+        "MS1": {
+          "probability": 0.6198460977284201,
+          "at_least_70": false,
+          "ex_d": -0.226307748425426
+        },
+        "MSX": {
+          "probability": 0.21027165192184982,
+          "at_least_70": false,
+          "ex_d": null
+        },
+        "MS2": {
+          "probability": 0.16988225034973,
+          "at_least_70": false,
+          "ex_d": 0.0789731594406391
+        }
+      },
+      "class_offsets": {
+        "MS1": {
+          "probability": 0.5808894121175734,
+          "at_least_70": false,
+          "ex_d": -0.26526443403627276
+        },
+        "MSX": {
+          "probability": 0.3054260815090108,
+          "at_least_70": false,
+          "ex_d": null
+        },
+        "MS2": {
+          "probability": 0.11368450637341579,
+          "at_least_70": false,
+          "ex_d": 0.022775415464324877
+        }
+      },
+      "identity_regularized_slope": {
+        "MS1": {
+          "probability": 0.4880493602663303,
+          "at_least_70": false,
+          "ex_d": -0.35810448588751587
+        },
+        "MSX": {
+          "probability": 0.34091359388952946,
+          "at_least_70": false,
+          "ex_d": null
+        },
+        "MS2": {
+          "probability": 0.17103704584414034,
+          "at_least_70": false,
+          "ex_d": 0.08012795493504943
+        }
+      }
+    }
+  }
+]
