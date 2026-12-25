@@ -1,0 +1,349 @@
+{
+  "markets": {
+    "2.5_UST": {
+      "verified_examples": 55,
+      "paired_examples": 51,
+      "paired_training_gap": 0,
+      "independent_examples": 17,
+      "completed_test_weeks": 2,
+      "test_example_gap": 83,
+      "test_week_gap": 6,
+      "status": "INDEPENDENT_SAMPLE_INSUFFICIENT",
+      "comparison": {
+        "v1": {
+          "status": "BLOCKED",
+          "market": "2.5_UST",
+          "sample_size": 17,
+          "brier_score": null,
+          "log_loss": null,
+          "issues": [
+            "sample:insufficient"
+          ],
+          "reliability_bins": [],
+          "expected_calibration_error": null,
+          "maximum_calibration_error": null,
+          "mean_predicted": null,
+          "observed_rate": null,
+          "calibration_certified": false,
+          "pup_allowed": false,
+          "ex_final_allowed": false,
+          "high_group": {
+            "candidates": 0,
+            "hits": 0,
+            "rate": null,
+            "wilson_95": null
+          }
+        },
+        "league": {
+          "status": "BLOCKED",
+          "market": "2.5_UST",
+          "sample_size": 17,
+          "brier_score": null,
+          "log_loss": null,
+          "issues": [
+            "sample:insufficient"
+          ],
+          "reliability_bins": [],
+          "expected_calibration_error": null,
+          "maximum_calibration_error": null,
+          "mean_predicted": null,
+          "observed_rate": null,
+          "calibration_certified": false,
+          "pup_allowed": false,
+          "ex_final_allowed": false,
+          "high_group": {
+            "candidates": 1,
+            "hits": 1,
+            "rate": 1.0,
+            "wilson_95": [
+              0.20654931437723745,
+              1.0
+            ]
+          }
+        }
+      },
+      "frozen_training_examples": 30,
+      "selection_funnel": {
+        "calibrated_high": 0
+      },
+      "eligible_prematch_examples": 214,
+      "approved_selections": 0,
+      "raw_high_candidates": 31,
+      "verified_raw_high_group": {
+        "candidates": 11,
+        "hits": 8,
+        "rate": 0.7272727272727273,
+        "wilson_95": [
+          0.43435469882387084,
+          0.902539407099751
+        ]
+      }
+    },
+    "KG_VAR": {
+      "verified_examples": 55,
+      "paired_examples": 51,
+      "paired_training_gap": 0,
+      "independent_examples": 17,
+      "completed_test_weeks": 2,
+      "test_example_gap": 83,
+      "test_week_gap": 6,
+      "status": "INDEPENDENT_SAMPLE_INSUFFICIENT",
+      "comparison": {
+        "v1": {
+          "status": "BLOCKED",
+          "market": "KG_VAR",
+          "sample_size": 17,
+          "brier_score": null,
+          "log_loss": null,
+          "issues": [
+            "sample:insufficient"
+          ],
+          "reliability_bins": [],
+          "expected_calibration_error": null,
+          "maximum_calibration_error": null,
+          "mean_predicted": null,
+          "observed_rate": null,
+          "calibration_certified": false,
+          "pup_allowed": false,
+          "ex_final_allowed": false,
+          "high_group": {
+            "candidates": 0,
+            "hits": 0,
+            "rate": null,
+            "wilson_95": null
+          }
+        },
+        "league": {
+          "status": "BLOCKED",
+          "market": "KG_VAR",
+          "sample_size": 17,
+          "brier_score": null,
+          "log_loss": null,
+          "issues": [
+            "sample:insufficient"
+          ],
+          "reliability_bins": [],
+          "expected_calibration_error": null,
+          "maximum_calibration_error": null,
+          "mean_predicted": null,
+          "observed_rate": null,
+          "calibration_certified": false,
+          "pup_allowed": false,
+          "ex_final_allowed": false,
+          "high_group": {
+            "candidates": 0,
+            "hits": 0,
+            "rate": null,
+            "wilson_95": null
+          }
+        }
+      },
+      "frozen_training_examples": 30,
+      "selection_funnel": {
+        "calibrated_high": 0
+      },
+      "eligible_prematch_examples": 214,
+      "approved_selections": 0,
+      "raw_high_candidates": 18,
+      "verified_raw_high_group": {
+        "candidates": 5,
+        "hits": 4,
+        "rate": 0.8,
+        "wilson_95": [
+          0.37553462976252533,
+          0.9637758913675698
+        ]
+      }
+    },
+    "MS1": {
+      "verified_examples": 55,
+      "paired_examples": 51,
+      "paired_training_gap": 0,
+      "independent_examples": 17,
+      "completed_test_weeks": 2,
+      "test_example_gap": 83,
+      "test_week_gap": 6,
+      "status": "INDEPENDENT_SAMPLE_INSUFFICIENT",
+      "comparison": {
+        "v1": {
+          "status": "BLOCKED",
+          "market": "MS1",
+          "sample_size": 17,
+          "brier_score": null,
+          "log_loss": null,
+          "issues": [
+            "sample:insufficient"
+          ],
+          "reliability_bins": [],
+          "expected_calibration_error": null,
+          "maximum_calibration_error": null,
+          "mean_predicted": null,
+          "observed_rate": null,
+          "calibration_certified": false,
+          "pup_allowed": false,
+          "ex_final_allowed": false,
+          "high_group": {
+            "candidates": 0,
+            "hits": 0,
+            "rate": null,
+            "wilson_95": null
+          }
+        },
+        "league": {
+          "status": "BLOCKED",
+          "market": "MS1",
+          "sample_size": 17,
+          "brier_score": null,
+          "log_loss": null,
+          "issues": [
+            "sample:insufficient"
+          ],
+          "reliability_bins": [],
+          "expected_calibration_error": null,
+          "maximum_calibration_error": null,
+          "mean_predicted": null,
+          "observed_rate": null,
+          "calibration_certified": false,
+          "pup_allowed": false,
+          "ex_final_allowed": false,
+          "high_group": {
+            "candidates": 0,
+            "hits": 0,
+            "rate": null,
+            "wilson_95": null
+          }
+        }
+      },
+      "frozen_training_examples": 30,
+      "selection_funnel": {
+        "calibrated_high": 0
+      },
+      "eligible_prematch_examples": 214,
+      "approved_selections": 0,
+      "raw_high_candidates": 9,
+      "verified_raw_high_group": {
+        "candidates": 1,
+        "hits": 1,
+        "rate": 1.0,
+        "wilson_95": [
+          0.20654931437723745,
+          1.0
+        ]
+      }
+    },
+    "MS2": {
+      "verified_examples": 55,
+      "paired_examples": 51,
+      "paired_training_gap": 0,
+      "independent_examples": 0,
+      "completed_test_weeks": 0,
+      "test_example_gap": 100,
+      "test_week_gap": 8,
+      "status": "NO_FROZEN_CANDIDATE",
+      "comparison": null,
+      "freeze_proposal": {
+        "market": "MS2",
+        "model_version": "EX-V43-PERFORMANCE-V1",
+        "settings": [
+          0.0,
+          0.5,
+          0.0,
+          1.0
+        ],
+        "frozen_at": "2026-12-25T05:04:58Z",
+        "competitions": [
+          "UECL",
+          "de.1",
+          "en.1",
+          "es.1",
+          "fr.1",
+          "it.1",
+          "nl.1",
+          "pt.1"
+        ],
+        "coefficients": [
+          -0.9211735820866828,
+          0.3886599044837028
+        ]
+      },
+      "selection_funnel": {
+        "calibrated_high": 0
+      },
+      "eligible_prematch_examples": 214,
+      "approved_selections": 0,
+      "raw_high_candidates": 0,
+      "verified_raw_high_group": {
+        "candidates": 0,
+        "hits": 0,
+        "rate": null,
+        "wilson_95": null
+      }
+    }
+  },
+  "selections": [],
+  "sealed_match_count": 214,
+  "settlement_by_league": {
+    "tr.1": {
+      "sealed_markets": 72,
+      "official_result_not_verified_markets": 72
+    },
+    "no.1": {
+      "sealed_markets": 40,
+      "official_result_not_verified_markets": 40
+    },
+    "nl.1": {
+      "sealed_markets": 72,
+      "verified_markets": 24,
+      "official_result_not_verified_markets": 48
+    },
+    "it.1": {
+      "sealed_markets": 84,
+      "verified_markets": 20,
+      "official_result_not_verified_markets": 64
+    },
+    "fr.1": {
+      "sealed_markets": 56,
+      "official_result_not_verified_markets": 48,
+      "verified_markets": 8
+    },
+    "es.1": {
+      "sealed_markets": 84,
+      "verified_markets": 24,
+      "official_result_not_verified_markets": 60
+    },
+    "en.1": {
+      "sealed_markets": 104,
+      "verified_markets": 72,
+      "official_result_not_verified_markets": 12,
+      "awaiting_full_time_markets": 20
+    },
+    "de.1": {
+      "sealed_markets": 76,
+      "official_result_not_verified_markets": 28,
+      "verified_markets": 48
+    },
+    "pt.1": {
+      "sealed_markets": 80,
+      "verified_markets": 16,
+      "official_result_not_verified_markets": 64
+    },
+    "de.2": {
+      "sealed_markets": 36,
+      "official_result_not_verified_markets": 36
+    },
+    "nl.2": {
+      "sealed_markets": 60,
+      "official_result_not_verified_markets": 60
+    },
+    "be.1": {
+      "sealed_markets": 64,
+      "official_result_not_verified_markets": 52,
+      "awaiting_full_time_markets": 12
+    },
+    "UECL": {
+      "sealed_markets": 28,
+      "official_result_not_verified_markets": 20,
+      "verified_markets": 8
+    }
+  }
+}
