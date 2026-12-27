@@ -1,0 +1,202 @@
+{
+  "model": "SHORT-FORM-POISSON-V1",
+  "protocol": {
+    "sample": 5,
+    "max_history_days": 365,
+    "max_latest_age_days": 90,
+    "candidate_sources": [
+      "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "UEFA_MAIN_COMPETITIONS_BOTH_TEAMS"
+    ],
+    "production_eligible": false,
+    "minimum_matched_test": 100,
+    "minimum_completed_trt_weeks": 8,
+    "decision": "Independent review required. Compare paired Brier, log-loss, calibration and >=70% realized coverage before proposing adoption."
+  },
+  "sealed_at": "2026-12-27T05:02:26.382748+00:00",
+  "fixtures": [
+    {
+      "event_id": "401885354",
+      "kickoff_at": "2026-12-28T18:00:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "552",
+        "away": "2994"
+      },
+      "names": {
+        "home": "Maritimo",
+        "away": "Braga"
+      },
+      "observed_at": "2026-12-27T05:02:25.883935+00:00",
+      "sealed_at": "2026-12-27T05:02:26.382748+00:00",
+      "facts_sha256": "ef7abd987c9b9767755000ffda068d76d8b528c5cfaba13d486eb4ca2476ca36",
+      "facts_path": "2026-12-28/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5,
+        "KG_VAR": 0.4,
+        "MS1": 0.30000000000000004,
+        "MS2": 0.5
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5421686746987951,
+        "KG_VAR": 0.4819277108433735,
+        "MS1": 0.40963855421686746,
+        "MS2": 0.3325301204819277
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.32332358381693654,
+        "KG_VAR": 0.38481210720718906,
+        "MS1": 0.24607735446122206,
+        "MS2": 0.45395080970362334
+      },
+      "draw": 0.29997183583515463,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885489",
+          "401885471",
+          "401885452",
+          "401885424",
+          "401885406"
+        ],
+        "away": [
+          "401885474",
+          "401885432",
+          "401885416",
+          "401885397",
+          "401885391"
+        ]
+      }
+    },
+    {
+      "event_id": "401885355",
+      "kickoff_at": "2026-12-28T18:45:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "3699",
+        "away": "15784"
+      },
+      "names": {
+        "home": "Gil Vicente",
+        "away": "Arouca"
+      },
+      "observed_at": "2026-12-27T05:02:25.883935+00:00",
+      "sealed_at": "2026-12-27T05:02:26.382748+00:00",
+      "facts_sha256": "ef7abd987c9b9767755000ffda068d76d8b528c5cfaba13d486eb4ca2476ca36",
+      "facts_path": "2026-12-28/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.30875870296878627,
+        "KG_VAR": 0.3864606633253239,
+        "MS1": 0.36316522047284033,
+        "MS2": 0.32350251949380693
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5421686746987951,
+        "KG_VAR": 0.4819277108433735,
+        "MS1": 0.40963855421686746,
+        "MS2": 0.3325301204819277
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.2427767928014149,
+        "KG_VAR": 0.32678490019491396,
+        "MS1": 0.358002004841153,
+        "MS2": 0.3021247489395105
+      },
+      "draw": 0.3398732462193365,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885472",
+          "401885453",
+          "401885435",
+          "401885417",
+          "401885407"
+        ],
+        "away": [
+          "401885454",
+          "401885431",
+          "401885420",
+          "401885399",
+          "401885382"
+        ]
+      }
+    },
+    {
+      "event_id": "401885352",
+      "kickoff_at": "2026-12-28T20:45:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "437",
+        "away": "3472"
+      },
+      "names": {
+        "home": "FC Porto",
+        "away": "C.D. Nacional"
+      },
+      "observed_at": "2026-12-27T05:02:25.883935+00:00",
+      "sealed_at": "2026-12-27T05:02:26.382748+00:00",
+      "facts_sha256": "ef7abd987c9b9767755000ffda068d76d8b528c5cfaba13d486eb4ca2476ca36",
+      "facts_path": "2026-12-28/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5001554617194279,
+        "KG_VAR": 0.413778863254542,
+        "MS1": 0.6982930328144883,
+        "MS2": 0.10794947068238522
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5421686746987951,
+        "KG_VAR": 0.4819277108433735,
+        "MS1": 0.40963855421686746,
+        "MS2": 0.3325301204819277
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333173,
+        "KG_VAR": 0.40119526816885764,
+        "MS1": 0.7415969427324438,
+        "MS2": 0.08661173938189287
+      },
+      "draw": 0.1717913178856633,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885487",
+          "401885469",
+          "401885451",
+          "401885433",
+          "401885404"
+        ],
+        "away": [
+          "401885486",
+          "401885466",
+          "401885449",
+          "401885422",
+          "401885410"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,785 @@
+{
+  "funnel": {
+    "2.5_UST": {
+      "raw_high": 2,
+      "verified_price": 8,
+      "nonpass_with_price": 8,
+      "raw_high_nonpass_with_price": 1,
+      "approved": 0,
+      "calibrated_high": 0
+    },
+    "KG_VAR": {
+      "raw_high": 0,
+      "verified_price": 0,
+      "nonpass_with_price": 0,
+      "raw_high_nonpass_with_price": 0,
+      "approved": 0,
+      "calibrated_high": 0
+    },
+    "MS1": {
+      "raw_high": 1,
+      "verified_price": 11,
+      "nonpass_with_price": 10,
+      "raw_high_nonpass_with_price": 1,
+      "approved": 0,
+      "calibrated_high": 0
+    },
+    "MS2": {
+      "raw_high": 0,
+      "verified_price": 11,
+      "nonpass_with_price": 11,
+      "raw_high_nonpass_with_price": 0,
+      "approved": 0,
+      "calibrated_high": 0
+    }
+  },
+  "completed_at": "2026-12-27T05:02:28.207323+00:00",
+  "team_context": {
+    "401878901": {
+      "queries": {
+        "event_id": "401878901",
+        "league": "be.1",
+        "kickoff_at": "2026-12-27T12:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "441",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=441&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=441&limit=10",
+              "retrieved_at": "2026-12-27T05:02:03.675148+00:00",
+              "sha256": "67fc5c2f89dc98d977fa0f0c981238df299d0a80cd79e328dd38ccaf76f7e8f6",
+              "size": 42498
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "936",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=936&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=936&limit=10",
+              "retrieved_at": "2026-12-27T05:02:03.769657+00:00",
+              "sha256": "c798e1cc53603be53b0c3b56489b34b074807f914de09710325ff364feafe999",
+              "size": 18259
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878736": {
+      "queries": {
+        "event_id": "401878736",
+        "league": "en.1",
+        "kickoff_at": "2026-12-27T14:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "388",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=388&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=388&limit=10",
+              "retrieved_at": "2026-12-27T05:02:02.327137+00:00",
+              "sha256": "cc953690eee10261fdbc2afb009a2856a86aa4b3d3ee113b3dcc51a63042984d",
+              "size": 61236
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "REVIEW_REQUIRED",
+                "leads": [
+                  {
+                    "article_id": 50847007,
+                    "headline": "Which Premier League players are banned for Boxing Day?",
+                    "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+                    "published_at": "2026-12-26T12:12:29+00:00",
+                    "last_modified_at": "2026-12-26T12:12:29+00:00",
+                    "article_url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+                    "binding": "BOTH_TEAMS"
+                  }
+                ]
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "363",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=363&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=363&limit=10",
+              "retrieved_at": "2026-12-27T05:02:02.545281+00:00",
+              "sha256": "a0bf68a210b1760ab36263a581877bda1846a12b5135f4724da5101e37e75373",
+              "size": 52823
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "REVIEW_REQUIRED",
+                "leads": [
+                  {
+                    "article_id": 50847007,
+                    "headline": "Which Premier League players are banned for Boxing Day?",
+                    "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+                    "published_at": "2026-12-26T12:12:29+00:00",
+                    "last_modified_at": "2026-12-26T12:12:29+00:00",
+                    "article_url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+                    "binding": "BOTH_TEAMS"
+                  }
+                ]
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878905": {
+      "queries": {
+        "event_id": "401878905",
+        "league": "be.1",
+        "kickoff_at": "2026-12-27T15:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "938",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=938&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=938&limit=10",
+              "retrieved_at": "2026-12-27T05:02:03.944877+00:00",
+              "sha256": "49d19065bcf0f3b8d0c7a2d133b5b01d337e7bbff7a670323154a2cf2e07507b",
+              "size": 64595
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "22269",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=22269&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=22269&limit=10",
+              "retrieved_at": "2026-12-27T05:02:04.117865+00:00",
+              "sha256": "038cd81631b3d2e7e18dbb32b2e38179d8cdff05f45ad03f45718aa19af22bee",
+              "size": 32948
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885351": {
+      "queries": {
+        "event_id": "401885351",
+        "league": "pt.1",
+        "kickoff_at": "2026-12-27T15:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "12215",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=12215&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=12215&limit=10",
+              "retrieved_at": "2026-12-27T05:02:03.360998+00:00",
+              "sha256": "14fe95e85c4b030d3b6cf7a5f212fc3c708890314aac28bb528335fd4141ae0c",
+              "size": 8525
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "21610",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=21610&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=21610&limit=10",
+              "retrieved_at": "2026-12-27T05:02:03.451206+00:00",
+              "sha256": "3465184b5f600962340a0f48b1fb3a2dd165fa2cd45c25b69379a415ac126d40",
+              "size": 10074
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401879195": {
+      "queries": {
+        "event_id": "401879195",
+        "league": "en.1",
+        "kickoff_at": "2026-12-27T16:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "360",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=360&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=360&limit=10",
+              "retrieved_at": "2026-12-27T05:02:02.726008+00:00",
+              "sha256": "ff271ec2b317a830ab69c47dcbd478f2c146d635ec9c3133b4ac8da7ed43e77a",
+              "size": 55897
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "REVIEW_REQUIRED",
+                "leads": [
+                  {
+                    "article_id": 50847007,
+                    "headline": "Which Premier League players are banned for Boxing Day?",
+                    "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+                    "published_at": "2026-12-26T12:12:29+00:00",
+                    "last_modified_at": "2026-12-26T12:12:29+00:00",
+                    "article_url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+                    "binding": "BOTH_TEAMS"
+                  }
+                ]
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "393",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=393&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=393&limit=10",
+              "retrieved_at": "2026-12-27T05:02:02.859780+00:00",
+              "sha256": "0b95c35a38e386f9cff108760119f29f902fb37007d66208d6eb36effe3d8694",
+              "size": 72454
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "REVIEW_REQUIRED",
+                "leads": [
+                  {
+                    "article_id": 50847007,
+                    "headline": "Which Premier League players are banned for Boxing Day?",
+                    "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+                    "published_at": "2026-12-26T12:12:29+00:00",
+                    "last_modified_at": "2026-12-26T12:12:29+00:00",
+                    "article_url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+                    "binding": "BOTH_TEAMS"
+                  }
+                ]
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878904": {
+      "queries": {
+        "event_id": "401878904",
+        "league": "be.1",
+        "kickoff_at": "2026-12-27T17:30:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3611",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=3611&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=3611&limit=10",
+              "retrieved_at": "2026-12-27T05:02:04.213551+00:00",
+              "sha256": "3749b5e05c9729e0943e70541f3718363e99a1c7d5d1a44a9df72e618eb469fc",
+              "size": 34328
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "17544",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=17544&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=17544&limit=10",
+              "retrieved_at": "2026-12-27T05:02:04.407389+00:00",
+              "sha256": "d94a573368a9a2b95d3fdf9a57da43e9a01f4595de618dd9af8c87f2d397dd18",
+              "size": 49584
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878900": {
+      "queries": {
+        "event_id": "401878900",
+        "league": "be.1",
+        "kickoff_at": "2026-12-27T18:15:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "7879",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=7879&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=7879&limit=10",
+              "retrieved_at": "2026-12-27T05:02:04.522070+00:00",
+              "sha256": "88633a8168489580b356c9d8447c20b48ba411816f897f972c3e5c7536b9492a",
+              "size": 2658
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "4691",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=4691&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/news?team=4691&limit=10",
+              "retrieved_at": "2026-12-27T05:02:04.818485+00:00",
+              "sha256": "6e4929d2a6fa857232d8a3edaff69434a93452ad7251ef2820666cd699133fb5",
+              "size": 18821
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401878735": {
+      "queries": {
+        "event_id": "401878735",
+        "league": "en.1",
+        "kickoff_at": "2026-12-27T19:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "384",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=384&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=384&limit=10",
+              "retrieved_at": "2026-12-27T05:02:03.034088+00:00",
+              "sha256": "b18a5a8f137bd3b8a347d5836f58b3595b8ef6fa8e078641bd569dadcb585e47",
+              "size": 62808
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "REVIEW_REQUIRED",
+                "leads": [
+                  {
+                    "article_id": 50847007,
+                    "headline": "Which Premier League players are banned for Boxing Day?",
+                    "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+                    "published_at": "2026-12-26T12:12:29+00:00",
+                    "last_modified_at": "2026-12-26T12:12:29+00:00",
+                    "article_url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+                    "binding": "BOTH_TEAMS"
+                  }
+                ]
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "359",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=359&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=359&limit=10",
+              "retrieved_at": "2026-12-27T05:02:03.202223+00:00",
+              "sha256": "6def3898cbaf7deb1fd01e2c5b78165c5b7de54113cfd6655b37b06271f440ae",
+              "size": 63223
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "REVIEW_REQUIRED",
+                "leads": [
+                  {
+                    "article_id": 50847007,
+                    "headline": "Which Premier League players are banned for Boxing Day?",
+                    "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+                    "published_at": "2026-12-26T12:12:29+00:00",
+                    "last_modified_at": "2026-12-26T12:12:29+00:00",
+                    "article_url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+                    "binding": "BOTH_TEAMS"
+                  }
+                ]
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885354": {
+      "queries": {
+        "event_id": "401885354",
+        "league": "pt.1",
+        "kickoff_at": "2026-12-28T18:00:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "552",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=552&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=552&limit=10",
+              "retrieved_at": "2026-12-27T05:02:21.259597+00:00",
+              "sha256": "01eaee8167ac3416f9b0182918bc8567d18eb6e7cf18352017374c2a75bb2016",
+              "size": 32938
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "2994",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=2994&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=2994&limit=10",
+              "retrieved_at": "2026-12-27T05:02:21.485834+00:00",
+              "sha256": "f4e65fcff70199dacbee049212034fb8f3f34602b9310198d3d9ddc6371bdd7f",
+              "size": 53488
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885355": {
+      "queries": {
+        "event_id": "401885355",
+        "league": "pt.1",
+        "kickoff_at": "2026-12-28T18:45:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "3699",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=3699&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=3699&limit=10",
+              "retrieved_at": "2026-12-27T05:02:21.737847+00:00",
+              "sha256": "01eaee8167ac3416f9b0182918bc8567d18eb6e7cf18352017374c2a75bb2016",
+              "size": 32938
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "15784",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=15784&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=15784&limit=10",
+              "retrieved_at": "2026-12-27T05:02:21.854074+00:00",
+              "sha256": "35b369a040c90c4010021590bb3e42f1640036cd457985be0c91d8ea0f96fbb7",
+              "size": 10540
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    },
+    "401885352": {
+      "queries": {
+        "event_id": "401885352",
+        "league": "pt.1",
+        "kickoff_at": "2026-12-28T20:45:00+00:00",
+        "status": "DISCOVERY_ONLY",
+        "teams": {
+          "home": {
+            "team_id": "437",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=437&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=437&limit=10",
+              "retrieved_at": "2026-12-27T05:02:21.977342+00:00",
+              "sha256": "bf1dd7454ec4a28f57fe659d2fef14a2c4a79a06ef609a881776e50a7cb02ae5",
+              "size": 64229
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          },
+          "away": {
+            "team_id": "3472",
+            "queried_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=3472&limit=10",
+            "query_status": "OBSERVED",
+            "source": {
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/news?team=3472&limit=10",
+              "retrieved_at": "2026-12-27T05:02:22.231190+00:00",
+              "sha256": "8362620ac88702b7f0dbebab1db2f180278f2969476d59591718cb2c953a6d84",
+              "size": 15156
+            },
+            "topics": {
+              "important_absences": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "suspensions": {
+                "status": "UNKNOWN",
+                "leads": []
+              },
+              "rotation": {
+                "status": "UNKNOWN",
+                "leads": []
+              }
+            }
+          }
+        }
+      },
+      "accepted": null
+    }
+  },
+  "sha256": {
+    "report.json": "0f91baad8bc2ee2e552d61bb000b28e0b8253707d4f8cbc193c331c2e7e87c7e",
+    "live-markets.csv": "08f502796eda42c8bdc9edb28c7157754e9a48ad92a0c68ee600ca33302a0e4b",
+    "research-directions.csv": "eaa1fd95b65b05a647b8ce26a93380c2c4a0af31fb5e2f38364535e30dc4360d",
+    "seal.json": "e25d847e63dc1f18aae9c2f6047500ea98227a38c3307a2eafc3bf9acf16f252",
+    "settlement-progress.json": "36b974890d0a69080b236e93ee8a72bfd4244bccae8777857fcf9d478b77e4ec",
+    "v1-approval.json": "5b03fca04321c62f0a7c9993bd9328a9191d04b01ea147c73b149f476b6aa1ea",
+    "final-selections.csv": "b79f0002767fb81003411769ae27b46e7a10f9aee4479bde5699bd3224b304b6",
+    "v1-approved-selections.csv": "321b213a52a77079b73eb7d429dbc846e77c642b07278ed25ac9f1c1f999785e",
+    "research-candidates.csv": "3d72dd551ef68953522da255323a1131f7e99b55db223c608ff046bf00ab28f3",
+    "playable-selections.csv": "9b3264267552ee7ca17578d9aeca232c3450a3716ff76643f7b47a971f7fe4af",
+    "short-form-challenger.json": "25ef26df09f0e7fd8fd1c1ef69220570340f235abd6538adcaa98a8d874c0768",
+    "short-form-seal.json": "63e9caf3c4b995b3147e7e465fcbe0e13253a0f7856f88459dbea0a13fb9f373",
+    "short-form-quality.json": "6d5b20dfac34c2469b67470964c5780483bcbfca505fe19595de4a28bc4e53da"
+  }
+}
