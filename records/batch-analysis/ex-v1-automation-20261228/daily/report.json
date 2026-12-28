@@ -1,0 +1,705 @@
+{
+  "kind": "PROSPECTIVE_RESEARCH",
+  "model": "EX-V43-PERFORMANCE-V1",
+  "settings": [
+    0.0,
+    0.5,
+    0.0,
+    1.0
+  ],
+  "cutoff": "2026-12-28T04:58:46.340912+00:00",
+  "sealed_at": "2026-12-28T04:59:38.068616+00:00",
+  "fixtures": [
+    {
+      "event_id": "401885357",
+      "kickoff": "2026-12-29T18:45:00+00:00",
+      "league": "pt.1",
+      "names": {
+        "home": "Casa Pia",
+        "away": "FC Famalicao"
+      },
+      "teams": {
+        "home": "21581",
+        "away": "12698"
+      },
+      "observed_at": "2026-12-28T04:59:37.524079+00:00",
+      "performance_v1": {
+        "2.5_UST": 0.5110107428182002,
+        "KG_VAR": 0.5259583304842145,
+        "MS1": 0.23462868534787684,
+        "MS2": 0.5231057148371032
+      },
+      "league_reference": {
+        "2.5_UST": 0.5227272727272727,
+        "KG_VAR": 0.4772727272727273,
+        "MS1": 0.4090909090909091,
+        "MS2": 0.36363636363636365
+      },
+      "league_reference_source": {
+        "method": "ORIGINAL_ARCHIVE_LEAGUE_RATE"
+      },
+      "source_evidence": {
+        "board": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229",
+          "retrieved_at": "2026-12-28T04:59:27.808637+00:00",
+          "sha256": "26c7c81f69c90630769ca0ec7d03f1f9e05f13de250fcd6b8909e636511dcf42",
+          "size": 27014
+        },
+        "summary": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885357",
+          "retrieved_at": "2026-12-28T04:59:28.486400+00:00",
+          "sha256": "2c8c25e879de9d0a2f1d9a542e62ebcfaff6c747c89c1674d3f726d23616a6ad",
+          "size": 208537
+        },
+        "facts_sha256": "ef7abd987c9b9767755000ffda068d76d8b528c5cfaba13d486eb4ca2476ca36",
+        "facts_path": "2026-12-29/v1-research-inputs.jsonl"
+      },
+      "input_fingerprint": "589bee11312c0f735352ccf915488704c4a8276b3b6dca3459e40137acf015e4",
+      "displayed_model": "PERFORMANCE-V1",
+      "displayed_markets": {
+        "2.5_UST": 0.5110107428182002,
+        "KG_VAR": 0.5259583304842145,
+        "MS1": 0.23462868534787684,
+        "MS2": 0.5231057148371032
+      }
+    },
+    {
+      "event_id": "401879190",
+      "kickoff": "2026-12-29T19:30:00+00:00",
+      "league": "en.1",
+      "names": {
+        "home": "Hull City",
+        "away": "Leeds United"
+      },
+      "teams": {
+        "home": "306",
+        "away": "357"
+      },
+      "observed_at": "2026-12-28T04:59:37.524079+00:00",
+      "performance_v1": null,
+      "league_reference": {
+        "2.5_UST": 0.5333333333333333,
+        "KG_VAR": 0.6,
+        "MS1": 0.26666666666666666,
+        "MS2": 0.3
+      },
+      "league_reference_source": {
+        "method": "ORIGINAL_ARCHIVE_LEAGUE_RATE"
+      },
+      "source_evidence": {
+        "board": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229",
+          "retrieved_at": "2026-12-28T04:59:19.475330+00:00",
+          "sha256": "58744b16b45c9cfcdde49ebe6fdb92623bb90615077404bd0e6df53193208ad1",
+          "size": 40550
+        },
+        "summary": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879190",
+          "retrieved_at": "2026-12-28T04:59:20.225472+00:00",
+          "sha256": "30ee7f659125e53938ea2c13fc85f52697cc575d568420a33ac1b12025ea857a",
+          "size": 190104
+        },
+        "facts_sha256": "ef7abd987c9b9767755000ffda068d76d8b528c5cfaba13d486eb4ca2476ca36",
+        "facts_path": "2026-12-29/v1-research-inputs.jsonl"
+      },
+      "input_fingerprint": null,
+      "displayed_model": "Saha-5",
+      "displayed_markets": {
+        "2.5_UST": 0.4,
+        "KG_VAR": 0.6,
+        "MS1": 0.30000000000000004,
+        "MS2": 0.1
+      }
+    },
+    {
+      "event_id": "401879186",
+      "kickoff": "2026-12-29T19:30:00+00:00",
+      "league": "en.1",
+      "names": {
+        "home": "Tottenham Hotspur",
+        "away": "Brighton & Hove Albion"
+      },
+      "teams": {
+        "home": "367",
+        "away": "331"
+      },
+      "observed_at": "2026-12-28T04:59:37.524079+00:00",
+      "performance_v1": {
+        "2.5_UST": 0.35617184277809316,
+        "KG_VAR": 0.4231254487485848,
+        "MS1": 0.40941856238635155,
+        "MS2": 0.2953574798359779
+      },
+      "league_reference": {
+        "2.5_UST": 0.5333333333333333,
+        "KG_VAR": 0.6,
+        "MS1": 0.26666666666666666,
+        "MS2": 0.3
+      },
+      "league_reference_source": {
+        "method": "ORIGINAL_ARCHIVE_LEAGUE_RATE"
+      },
+      "source_evidence": {
+        "board": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229",
+          "retrieved_at": "2026-12-28T04:59:19.475330+00:00",
+          "sha256": "58744b16b45c9cfcdde49ebe6fdb92623bb90615077404bd0e6df53193208ad1",
+          "size": 40550
+        },
+        "summary": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186",
+          "retrieved_at": "2026-12-28T04:59:20.975226+00:00",
+          "sha256": "fa6c015dfe16700461eb97814fa40c1556ac4db04c7ab56e70ac05bc0da196de",
+          "size": 196692
+        },
+        "facts_sha256": "ef7abd987c9b9767755000ffda068d76d8b528c5cfaba13d486eb4ca2476ca36",
+        "facts_path": "2026-12-29/v1-research-inputs.jsonl"
+      },
+      "input_fingerprint": "39b8123836be688c1eed883e0b3537dd48f198aa11e7769348ea864053b442e9",
+      "displayed_model": "PERFORMANCE-V1",
+      "displayed_markets": {
+        "2.5_UST": 0.35617184277809316,
+        "KG_VAR": 0.4231254487485848,
+        "MS1": 0.40941856238635155,
+        "MS2": 0.2953574798359779
+      }
+    },
+    {
+      "event_id": "401879192",
+      "kickoff": "2026-12-29T20:15:00+00:00",
+      "league": "en.1",
+      "names": {
+        "home": "Everton",
+        "away": "Manchester City"
+      },
+      "teams": {
+        "home": "368",
+        "away": "382"
+      },
+      "observed_at": "2026-12-28T04:59:37.524079+00:00",
+      "performance_v1": {
+        "2.5_UST": 0.5567250313308104,
+        "KG_VAR": 0.5847580338240137,
+        "MS1": 0.32518836766744125,
+        "MS2": 0.42949432380530034
+      },
+      "league_reference": {
+        "2.5_UST": 0.5333333333333333,
+        "KG_VAR": 0.6,
+        "MS1": 0.26666666666666666,
+        "MS2": 0.3
+      },
+      "league_reference_source": {
+        "method": "ORIGINAL_ARCHIVE_LEAGUE_RATE"
+      },
+      "source_evidence": {
+        "board": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229",
+          "retrieved_at": "2026-12-28T04:59:19.475330+00:00",
+          "sha256": "58744b16b45c9cfcdde49ebe6fdb92623bb90615077404bd0e6df53193208ad1",
+          "size": 40550
+        },
+        "summary": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879192",
+          "retrieved_at": "2026-12-28T04:59:21.691978+00:00",
+          "sha256": "44c88fcc7fa568504adc8cd8f2d31067c3c07788dc886291d2fba5e3e3907056",
+          "size": 189635
+        },
+        "facts_sha256": "ef7abd987c9b9767755000ffda068d76d8b528c5cfaba13d486eb4ca2476ca36",
+        "facts_path": "2026-12-29/v1-research-inputs.jsonl"
+      },
+      "input_fingerprint": "439c3e34191f7a32cc533012d38cdee2f5e38783f6ea6671e163bd2edae98368",
+      "displayed_model": "PERFORMANCE-V1",
+      "displayed_markets": {
+        "2.5_UST": 0.5567250313308104,
+        "KG_VAR": 0.5847580338240137,
+        "MS1": 0.32518836766744125,
+        "MS2": 0.42949432380530034
+      }
+    },
+    {
+      "event_id": "401885350",
+      "kickoff": "2026-12-29T20:45:00+00:00",
+      "league": "pt.1",
+      "names": {
+        "home": "Benfica",
+        "away": "Sporting CP"
+      },
+      "teams": {
+        "home": "1929",
+        "away": "2250"
+      },
+      "observed_at": "2026-12-28T04:59:37.524079+00:00",
+      "performance_v1": {
+        "2.5_UST": 0.6172480778090189,
+        "KG_VAR": 0.6318147420070785,
+        "MS1": 0.43493430155886803,
+        "MS2": 0.33198932648628904
+      },
+      "league_reference": {
+        "2.5_UST": 0.5227272727272727,
+        "KG_VAR": 0.4772727272727273,
+        "MS1": 0.4090909090909091,
+        "MS2": 0.36363636363636365
+      },
+      "league_reference_source": {
+        "method": "ORIGINAL_ARCHIVE_LEAGUE_RATE"
+      },
+      "source_evidence": {
+        "board": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229",
+          "retrieved_at": "2026-12-28T04:59:27.808637+00:00",
+          "sha256": "26c7c81f69c90630769ca0ec7d03f1f9e05f13de250fcd6b8909e636511dcf42",
+          "size": 27014
+        },
+        "summary": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885350",
+          "retrieved_at": "2026-12-28T04:59:29.236338+00:00",
+          "sha256": "0ed639e48df15f91913e9700cf1776e2e66634cef4ffafb41374cbb87e799dfe",
+          "size": 209476
+        },
+        "facts_sha256": "ef7abd987c9b9767755000ffda068d76d8b528c5cfaba13d486eb4ca2476ca36",
+        "facts_path": "2026-12-29/v1-research-inputs.jsonl"
+      },
+      "input_fingerprint": "eddd1955724c6102156f4b7b1d0fb9de7180fb30e0cf6e88575798a392ba11a4",
+      "displayed_model": "PERFORMANCE-V1",
+      "displayed_markets": {
+        "2.5_UST": 0.6172480778090189,
+        "KG_VAR": 0.6318147420070785,
+        "MS1": 0.43493430155886803,
+        "MS2": 0.33198932648628904
+      }
+    }
+  ],
+  "days": [
+    "2026-12-28",
+    "2026-12-29"
+  ],
+  "errors": [],
+  "boards_read": [
+    {
+      "utc_date": "2026-12-27",
+      "league": "tr.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:46.605679+00:00",
+      "sha256": "592a5e3cb09ae3f0851eaf471cc1c88199e16d0c97c9775fe31ddfca0316e328",
+      "size": 2700
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "en.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:47.307822+00:00",
+      "sha256": "f8bca5c647aed1b5239ca848e3627882aee15326000a2ce2bf520a12faf8d4d6",
+      "size": 38164
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "de.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:48.140853+00:00",
+      "sha256": "2e93c89827090a6748ae7bb8b2fd2ded305670481a9bb233462b34d0d499b879",
+      "size": 2492
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "de.2",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:48.858180+00:00",
+      "sha256": "108316da5785e78f35230ca3c6f53661ba8e46918420f8eb6a93fccf47793451",
+      "size": 2355
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "es.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:49.690991+00:00",
+      "sha256": "d0819fdf025df0e65f02983f259d1a80b4944c139d342101278b89a0be10fc69",
+      "size": 2867
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "it.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:50.395416+00:00",
+      "sha256": "2f2ed7a6b614424c866d13f7ec7082f38199d30ae38a671634654d073b2684fd",
+      "size": 2688
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "fr.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:51.120036+00:00",
+      "sha256": "40517d657979232c33653a580910bdcee59990751f60f11b0e6d885ecb97210f",
+      "size": 2428
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "nl.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:51.863447+00:00",
+      "sha256": "1412df6347d157a265e26b71df855ff11ba35b36863dbd50bc55391d825a253c",
+      "size": 2885
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "nl.2",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:52.521082+00:00",
+      "sha256": "1d83ad314aecba36982670c366119609846df4f6ab35d9bf7168dc7510bf7dac",
+      "size": 3246
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "pt.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:53.371769+00:00",
+      "sha256": "7e6fc9eb865a3ace779081780c1e04813d551def923fa3af6e0a44e0f1a28cae",
+      "size": 14374
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "be.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:54.033875+00:00",
+      "sha256": "a423feb8c7adc7d4c15f0c91339ba45d54bfd3b428329f635bdee2527e6b69c3",
+      "size": 42440
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "no.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:54.804590+00:00",
+      "sha256": "77ace41a9ee94a044d14c4f206fd2e00551149490e7aaae52140c5c93035f123",
+      "size": 2424
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "UCL",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:55.648649+00:00",
+      "sha256": "0a74e0ff565268e9bba896aa280e4e1327015cfae3f09087c2f944aa70dfe321",
+      "size": 1786
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "UEL",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:56.261099+00:00",
+      "sha256": "aed9a304d6471e0835fddd2225c56064da3518a1c80256d20392cc03bc52f390",
+      "size": 1786
+    },
+    {
+      "utc_date": "2026-12-27",
+      "league": "UECL",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261227",
+      "retrieved_at": "2026-12-28T04:58:57.087546+00:00",
+      "sha256": "1ea1aef43ac371972ab9a223c2efc50d4a5f4f8552b95fef406de40fc229c07f",
+      "size": 1840
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "tr.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:01.136774+00:00",
+      "sha256": "592a5e3cb09ae3f0851eaf471cc1c88199e16d0c97c9775fe31ddfca0316e328",
+      "size": 2700
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "en.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:01.869190+00:00",
+      "sha256": "707e19744ba71aa76a7c04aaa79d93a2ffe8cd7c4337a8cdefa0268aa72c397b",
+      "size": 2783
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "de.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:02.614017+00:00",
+      "sha256": "2e93c89827090a6748ae7bb8b2fd2ded305670481a9bb233462b34d0d499b879",
+      "size": 2492
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "de.2",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:03.385395+00:00",
+      "sha256": "108316da5785e78f35230ca3c6f53661ba8e46918420f8eb6a93fccf47793451",
+      "size": 2355
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "es.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:04.095590+00:00",
+      "sha256": "d0819fdf025df0e65f02983f259d1a80b4944c139d342101278b89a0be10fc69",
+      "size": 2867
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "it.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:04.905211+00:00",
+      "sha256": "2f2ed7a6b614424c866d13f7ec7082f38199d30ae38a671634654d073b2684fd",
+      "size": 2688
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "fr.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:05.644412+00:00",
+      "sha256": "40517d657979232c33653a580910bdcee59990751f60f11b0e6d885ecb97210f",
+      "size": 2428
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "nl.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:06.532054+00:00",
+      "sha256": "1412df6347d157a265e26b71df855ff11ba35b36863dbd50bc55391d825a253c",
+      "size": 2885
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "nl.2",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:07.105096+00:00",
+      "sha256": "1d83ad314aecba36982670c366119609846df4f6ab35d9bf7168dc7510bf7dac",
+      "size": 3246
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "pt.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:07.895792+00:00",
+      "sha256": "146d8f5da73a73440c182b9fad9a9b808162a9fc01c4dcbe72bf5a2d611f036e",
+      "size": 38532
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "be.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:10.899093+00:00",
+      "sha256": "9e4c495740192f8a9617c5fcf5f780b158c00d0d19952f7e3ee2d11ccb09c2e6",
+      "size": 2699
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "no.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:11.648254+00:00",
+      "sha256": "77ace41a9ee94a044d14c4f206fd2e00551149490e7aaae52140c5c93035f123",
+      "size": 2424
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "UCL",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:12.347594+00:00",
+      "sha256": "0a74e0ff565268e9bba896aa280e4e1327015cfae3f09087c2f944aa70dfe321",
+      "size": 1786
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "UEL",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:13.100884+00:00",
+      "sha256": "aed9a304d6471e0835fddd2225c56064da3518a1c80256d20392cc03bc52f390",
+      "size": 1786
+    },
+    {
+      "utc_date": "2026-12-28",
+      "league": "UECL",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261228",
+      "retrieved_at": "2026-12-28T04:59:13.890171+00:00",
+      "sha256": "1ea1aef43ac371972ab9a223c2efc50d4a5f4f8552b95fef406de40fc229c07f",
+      "size": 1840
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "tr.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:18.720450+00:00",
+      "sha256": "592a5e3cb09ae3f0851eaf471cc1c88199e16d0c97c9775fe31ddfca0316e328",
+      "size": 2700
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "en.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:19.475330+00:00",
+      "sha256": "58744b16b45c9cfcdde49ebe6fdb92623bb90615077404bd0e6df53193208ad1",
+      "size": 40550
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "de.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:22.452346+00:00",
+      "sha256": "2e93c89827090a6748ae7bb8b2fd2ded305670481a9bb233462b34d0d499b879",
+      "size": 2492
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "de.2",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:23.194131+00:00",
+      "sha256": "108316da5785e78f35230ca3c6f53661ba8e46918420f8eb6a93fccf47793451",
+      "size": 2355
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "es.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:23.945314+00:00",
+      "sha256": "d0819fdf025df0e65f02983f259d1a80b4944c139d342101278b89a0be10fc69",
+      "size": 2867
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "it.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:24.842202+00:00",
+      "sha256": "2f2ed7a6b614424c866d13f7ec7082f38199d30ae38a671634654d073b2684fd",
+      "size": 2688
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "fr.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:25.461699+00:00",
+      "sha256": "40517d657979232c33653a580910bdcee59990751f60f11b0e6d885ecb97210f",
+      "size": 2428
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "nl.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:26.248319+00:00",
+      "sha256": "1412df6347d157a265e26b71df855ff11ba35b36863dbd50bc55391d825a253c",
+      "size": 2885
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "nl.2",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:27.061795+00:00",
+      "sha256": "1d83ad314aecba36982670c366119609846df4f6ab35d9bf7168dc7510bf7dac",
+      "size": 3246
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "pt.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:27.808637+00:00",
+      "sha256": "26c7c81f69c90630769ca0ec7d03f1f9e05f13de250fcd6b8909e636511dcf42",
+      "size": 27014
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "be.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:30.095340+00:00",
+      "sha256": "9e4c495740192f8a9617c5fcf5f780b158c00d0d19952f7e3ee2d11ccb09c2e6",
+      "size": 2699
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "no.1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:30.713083+00:00",
+      "sha256": "77ace41a9ee94a044d14c4f206fd2e00551149490e7aaae52140c5c93035f123",
+      "size": 2424
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "UCL",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:31.432770+00:00",
+      "sha256": "0a74e0ff565268e9bba896aa280e4e1327015cfae3f09087c2f944aa70dfe321",
+      "size": 1786
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "UEL",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:32.217221+00:00",
+      "sha256": "aed9a304d6471e0835fddd2225c56064da3518a1c80256d20392cc03bc52f390",
+      "size": 1786
+    },
+    {
+      "utc_date": "2026-12-29",
+      "league": "UECL",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261229",
+      "retrieved_at": "2026-12-28T04:59:32.980833+00:00",
+      "sha256": "1ea1aef43ac371972ab9a223c2efc50d4a5f4f8552b95fef406de40fc229c07f",
+      "size": 1840
+    }
+  ],
+  "league_counts": {
+    "tr.1": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "en.1": {
+      "fixtures": 3,
+      "calculated": 3
+    },
+    "de.1": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "de.2": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "es.1": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "it.1": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "fr.1": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "nl.1": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "nl.2": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "pt.1": {
+      "fixtures": 5,
+      "calculated": 5
+    },
+    "be.1": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "no.1": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "UCL": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "UEL": {
+      "fixtures": 0,
+      "calculated": 0
+    },
+    "UECL": {
+      "fixtures": 0,
+      "calculated": 0
+    }
+  },
+  "live_matches": 8,
+  "original_sealed_matches": 61
+}
