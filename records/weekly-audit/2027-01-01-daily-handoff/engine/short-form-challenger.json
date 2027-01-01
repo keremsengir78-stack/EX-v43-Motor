@@ -1,0 +1,1239 @@
+{
+  "model": "SHORT-FORM-POISSON-V1",
+  "protocol": {
+    "sample": 5,
+    "max_history_days": 365,
+    "max_latest_age_days": 90,
+    "candidate_sources": [
+      "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "UEFA_MAIN_COMPETITIONS_BOTH_TEAMS"
+    ],
+    "production_eligible": false,
+    "minimum_matched_test": 100,
+    "minimum_completed_trt_weeks": 8,
+    "decision": "Independent review required. Compare paired Brier, log-loss, calibration and >=70% realized coverage before proposing adoption."
+  },
+  "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+  "fixtures": [
+    {
+      "event_id": "401874793",
+      "kickoff_at": "2027-01-03T11:30:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "110",
+        "away": "3997"
+      },
+      "names": {
+        "home": "Internazionale",
+        "away": "Sassuolo"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.7098158993483223,
+        "KG_VAR": 0.6181898737363413,
+        "MS1": 0.6879480052198176,
+        "MS2": 0.14369127004228666
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492,
+        "KG_VAR": 0.48,
+        "MS1": 0.41,
+        "MS2": 0.35
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7468748973702162,
+        "KG_VAR": 0.6265607651225069,
+        "MS1": 0.7271743642176643,
+        "MS2": 0.122216631138705
+      },
+      "draw": 0.15060900464363072,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874937",
+          "401874966",
+          "401875021",
+          "401875036",
+          "401874808"
+        ],
+        "away": [
+          "401874751",
+          "401874756",
+          "401874959",
+          "401874961",
+          "401874803"
+        ]
+      }
+    },
+    {
+      "event_id": "401882747",
+      "kickoff_at": "2027-01-03T13:00:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "102",
+        "away": "243"
+      },
+      "names": {
+        "home": "Villarreal",
+        "away": "Sevilla"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5864270966370831,
+        "KG_VAR": 0.594200927759568,
+        "MS1": 0.5036187935628352,
+        "MS2": 0.2650381776008375
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5127701375245579,
+        "KG_VAR": 0.5638506876227898,
+        "MS1": 0.4774066797642436,
+        "MS2": 0.275049115913556
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333174,
+        "KG_VAR": 0.5452554548744039,
+        "MS1": 0.5140254011693822,
+        "MS2": 0.2458494688873124
+      },
+      "draw": 0.2401251299433054,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882877",
+          "401882857",
+          "401882837",
+          "401882817",
+          "401882807"
+        ],
+        "away": [
+          "401882892",
+          "401882873",
+          "401882852",
+          "401882839",
+          "401882821"
+        ]
+      }
+    },
+    {
+      "event_id": "401879183",
+      "kickoff_at": "2027-01-03T14:00:00+00:00",
+      "league": "en.1",
+      "teams": {
+        "home": "363",
+        "away": "361"
+      },
+      "names": {
+        "home": "Chelsea",
+        "away": "Newcastle United"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6280471186451261,
+        "KG_VAR": 0.6399694535566466,
+        "MS1": 0.4379216260101894,
+        "MS2": 0.3312514593347007
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5326530612244897,
+        "KG_VAR": 0.5428571428571428,
+        "MS1": 0.42857142857142855,
+        "MS2": 0.2979591836734694
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.6791528011378659,
+        "KG_VAR": 0.678732246205028,
+        "MS1": 0.4511346472689858,
+        "MS2": 0.3284627981606538
+      },
+      "draw": 0.2204025545703604,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879283",
+          "401878775",
+          "401878767",
+          "401879248",
+          "401879236"
+        ],
+        "away": [
+          "401879312",
+          "401879280",
+          "401879267",
+          "401879254",
+          "401879241"
+        ]
+      }
+    },
+    {
+      "event_id": "401874830",
+      "kickoff_at": "2027-01-03T14:00:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "2572",
+        "away": "113"
+      },
+      "names": {
+        "home": "Como",
+        "away": "Lecce"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.47598483866767594,
+        "KG_VAR": 0.45133480870472764,
+        "MS1": 0.6168636883928259,
+        "MS2": 0.15728425371621427
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492,
+        "KG_VAR": 0.48,
+        "MS1": 0.41,
+        "MS2": 0.35
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4561868841166704,
+        "KG_VAR": 0.38370474330723725,
+        "MS1": 0.6850650315192419,
+        "MS2": 0.10897350653734696
+      },
+      "draw": 0.205961461943411,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874933",
+          "401874940",
+          "401874961",
+          "401875002",
+          "401875056"
+        ],
+        "away": [
+          "401874944",
+          "401874771",
+          "401874976",
+          "401874811",
+          "401874981"
+        ]
+      }
+    },
+    {
+      "event_id": "401874770",
+      "kickoff_at": "2027-01-03T14:00:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "118",
+        "away": "105"
+      },
+      "names": {
+        "home": "Udinese",
+        "away": "Atalanta"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5714827759012004,
+        "KG_VAR": 0.5830618785529155,
+        "MS1": 0.26558630239316566,
+        "MS2": 0.499720661952005
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492,
+        "KG_VAR": 0.48,
+        "MS1": 0.41,
+        "MS2": 0.35
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5988368526853678,
+        "KG_VAR": 0.5942863712587207,
+        "MS1": 0.23938098045531056,
+        "MS2": 0.5371609962498287
+      },
+      "draw": 0.22345802329486086,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874962",
+          "401874964",
+          "401874771",
+          "401874779",
+          "401874990"
+        ],
+        "away": [
+          "401874781",
+          "401874757",
+          "401874978",
+          "401874969",
+          "401874800"
+        ]
+      }
+    },
+    {
+      "event_id": "401876366",
+      "kickoff_at": "2027-01-03T14:00:00+00:00",
+      "league": "fr.1",
+      "teams": {
+        "home": "2697",
+        "away": "167"
+      },
+      "names": {
+        "home": "Le Mans",
+        "away": "Lyon"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5,
+        "KG_VAR": 0.5,
+        "MS1": 0.4,
+        "MS2": 0.2
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5346534653465347,
+        "KG_VAR": 0.5297029702970297,
+        "MS1": 0.45792079207920794,
+        "MS2": 0.30198019801980197
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.4302912533424896,
+        "KG_VAR": 0.4853150765573204,
+        "MS1": 0.41097967201939073,
+        "MS2": 0.3141317783831727
+      },
+      "draw": 0.27488854959743664,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401876491",
+          "401876463",
+          "401876455",
+          "401876437",
+          "401876408"
+        ],
+        "away": [
+          "401876460",
+          "401876447",
+          "401876422",
+          "401876410",
+          "401876402"
+        ]
+      }
+    },
+    {
+      "event_id": "401882749",
+      "kickoff_at": "2027-01-03T15:15:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "86",
+        "away": "2922"
+      },
+      "names": {
+        "home": "Real Madrid",
+        "away": "Getafe"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5237975942110273,
+        "KG_VAR": 0.3582626833660022,
+        "MS1": 0.7733032924431356,
+        "MS2": 0.06818100203097545
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5127701375245579,
+        "KG_VAR": 0.5638506876227898,
+        "MS1": 0.4774066797642436,
+        "MS2": 0.275049115913556
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5540368014428194,
+        "KG_VAR": 0.23993142116035548,
+        "MS1": 0.8655808982636759,
+        "MS2": 0.027346935525590105
+      },
+      "draw": 0.10707216621073398,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882899",
+          "401882880",
+          "401882848",
+          "401882839",
+          "401882798"
+        ],
+        "away": [
+          "401882901",
+          "401882874",
+          "401882853",
+          "401882835",
+          "401882807"
+        ]
+      }
+    },
+    {
+      "event_id": "401885353",
+      "kickoff_at": "2027-01-03T15:30:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "3696",
+        "away": "21607"
+      },
+      "names": {
+        "home": "Moreirense",
+        "away": "Acad\u00e9mico de Viseu"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6000000000000001,
+        "KG_VAR": 0.5,
+        "MS1": 0.30000000000000004,
+        "MS2": 0.5
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5371287128712872,
+        "KG_VAR": 0.4777227722772277,
+        "MS1": 0.4084158415841584,
+        "MS2": 0.33663366336633666
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.506375508926538,
+        "KG_VAR": 0.5324379110470149,
+        "MS1": 0.26151548222970356,
+        "MS2": 0.4895735371288617
+      },
+      "draw": 0.2489109806414348,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885488",
+          "401885470",
+          "401885442",
+          "401885423",
+          "401885405"
+        ],
+        "away": [
+          "401885471",
+          "401885453",
+          "401885437",
+          "401885413",
+          "401885398"
+        ]
+      }
+    },
+    {
+      "event_id": "401876365",
+      "kickoff_at": "2027-01-03T16:15:00+00:00",
+      "league": "fr.1",
+      "teams": {
+        "home": "166",
+        "away": "180"
+      },
+      "names": {
+        "home": "Lille",
+        "away": "Strasbourg"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5419141639159212,
+        "KG_VAR": 0.5621698264372563,
+        "MS1": 0.4873137908244618,
+        "MS2": 0.2705407142693428
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5346534653465347,
+        "KG_VAR": 0.5297029702970297,
+        "MS1": 0.45792079207920794,
+        "MS2": 0.30198019801980197
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333174,
+        "KG_VAR": 0.5452554548744039,
+        "MS1": 0.5140254011693822,
+        "MS2": 0.2458494688873124
+      },
+      "draw": 0.2401251299433054,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401876462",
+          "401876446",
+          "401876436",
+          "401876420",
+          "401876402"
+        ],
+        "away": [
+          "401876467",
+          "401876451",
+          "401876443",
+          "401876424",
+          "401876405"
+        ]
+      }
+    },
+    {
+      "event_id": "401876362",
+      "kickoff_at": "2027-01-03T16:15:00+00:00",
+      "league": "fr.1",
+      "teams": {
+        "home": "6851",
+        "away": "3236"
+      },
+      "names": {
+        "home": "Paris FC",
+        "away": "Le Havre AC"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6492404712242238,
+        "KG_VAR": 0.5979246653509009,
+        "MS1": 0.6288027471398309,
+        "MS2": 0.1769147554131959
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5346534653465347,
+        "KG_VAR": 0.5297029702970297,
+        "MS1": 0.45792079207920794,
+        "MS2": 0.30198019801980197
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.7145668868999319,
+        "KG_VAR": 0.6414443159342386,
+        "MS1": 0.6571353473436449,
+        "MS2": 0.16586901227760406
+      },
+      "draw": 0.1769956403787513,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401876460",
+          "401876451",
+          "401876433",
+          "401876415",
+          "401876397"
+        ],
+        "away": [
+          "401876481",
+          "401876450",
+          "401876446",
+          "401876426",
+          "401876395"
+        ]
+      }
+    },
+    {
+      "event_id": "401879180",
+      "kickoff_at": "2027-01-03T16:30:00+00:00",
+      "league": "en.1",
+      "teams": {
+        "home": "382",
+        "away": "367"
+      },
+      "names": {
+        "home": "Manchester City",
+        "away": "Tottenham Hotspur"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.47615182917169674,
+        "KG_VAR": 0.5062412703150919,
+        "MS1": 0.49342702581479886,
+        "MS2": 0.2519581226021354
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5326530612244897,
+        "KG_VAR": 0.5428571428571428,
+        "MS1": 0.42857142857142855,
+        "MS2": 0.2979591836734694
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.45618688411667047,
+        "KG_VAR": 0.49107539730402666,
+        "MS1": 0.48794568331620397,
+        "MS2": 0.252206942426039
+      },
+      "draw": 0.259847374257757,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401879287",
+          "401879272",
+          "401879259",
+          "401879245",
+          "401879233"
+        ],
+        "away": [
+          "401879321",
+          "401878780",
+          "401878773",
+          "401878767",
+          "401878758"
+        ]
+      }
+    },
+    {
+      "event_id": "401875020",
+      "kickoff_at": "2027-01-03T17:00:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "115",
+        "away": "114"
+      },
+      "names": {
+        "home": "Parma",
+        "away": "Napoli"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5021329188386902,
+        "KG_VAR": 0.5223119544013151,
+        "MS1": 0.24210628751244792,
+        "MS2": 0.5117873746332229
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492,
+        "KG_VAR": 0.48,
+        "MS1": 0.41,
+        "MS2": 0.35
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5768099188731566,
+        "KG_VAR": 0.5832939682340754,
+        "MS1": 0.25419127633282784,
+        "MS2": 0.5144184751939207
+      },
+      "draw": 0.23139024847325157,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874801",
+          "401874784",
+          "401874965",
+          "401874974",
+          "401874967"
+        ],
+        "away": [
+          "401874937",
+          "401874934",
+          "401874760",
+          "401874799",
+          "401874949"
+        ]
+      }
+    },
+    {
+      "event_id": "401882752",
+      "kickoff_at": "2027-01-03T17:30:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "99",
+        "away": "3751"
+      },
+      "names": {
+        "home": "M\u00e1laga",
+        "away": "Elche"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5,
+        "KG_VAR": 0.7,
+        "MS1": 0,
+        "MS2": 0.5
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5127701375245579,
+        "KG_VAR": 0.5638506876227898,
+        "MS1": 0.4774066797642436,
+        "MS2": 0.275049115913556
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5063755089265379,
+        "KG_VAR": 0.4683079293998931,
+        "MS1": 0.15117638209720413,
+        "MS2": 0.6334295806558674
+      },
+      "draw": 0.2153940372469284,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882890",
+          "401882869",
+          "401882851",
+          "401882841",
+          "401882812"
+        ],
+        "away": [
+          "401882886",
+          "401882862",
+          "401882837",
+          "401882830",
+          "401882802"
+        ]
+      }
+    },
+    {
+      "event_id": "401882751",
+      "kickoff_at": "2027-01-03T17:30:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "87",
+        "away": "93"
+      },
+      "names": {
+        "home": "Racing Santander",
+        "away": "Athletic Club"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6,
+        "KG_VAR": 0.6000000000000001,
+        "MS1": 0.5,
+        "MS2": 0.2
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5127701375245579,
+        "KG_VAR": 0.5638506876227898,
+        "MS1": 0.4774066797642436,
+        "MS2": 0.275049115913556
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333173,
+        "KG_VAR": 0.5651481094427755,
+        "MS1": 0.41959328367974996,
+        "MS2": 0.3290322325982757
+      },
+      "draw": 0.2513744837219743,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882881",
+          "401882850",
+          "401882831",
+          "401882819",
+          "401882800"
+        ],
+        "away": [
+          "401882921",
+          "401882905",
+          "401882838",
+          "401882870",
+          "401882811"
+        ]
+      }
+    },
+    {
+      "event_id": "401875000",
+      "kickoff_at": "2027-01-03T19:45:00+00:00",
+      "league": "it.1",
+      "teams": {
+        "home": "107",
+        "away": "111"
+      },
+      "names": {
+        "home": "Bologna",
+        "away": "Juventus"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.4993229824624736,
+        "KG_VAR": 0.5424920291261449,
+        "MS1": 0.346450770872858,
+        "MS2": 0.3941669092346271
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.492,
+        "KG_VAR": 0.48,
+        "MS1": 0.41,
+        "MS2": 0.35
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5768099188731564,
+        "KG_VAR": 0.6035267480710043,
+        "MS1": 0.37849982291908724,
+        "MS2": 0.37849982291908724
+      },
+      "draw": 0.2430003541618254,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401874751",
+          "401874767",
+          "401874953",
+          "401874798",
+          "401875047"
+        ],
+        "away": [
+          "401874750",
+          "401874764",
+          "401874772",
+          "401874988",
+          "401875003"
+        ]
+      }
+    },
+    {
+      "event_id": "401876359",
+      "kickoff_at": "2027-01-03T19:45:00+00:00",
+      "league": "fr.1",
+      "teams": {
+        "home": "175",
+        "away": "160"
+      },
+      "names": {
+        "home": "Lens",
+        "away": "Paris Saint-Germain"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6187777550939824,
+        "KG_VAR": 0.6248054029261604,
+        "MS1": 0.28674250478883584,
+        "MS2": 0.485285559618906
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5346534653465347,
+        "KG_VAR": 0.5297029702970297,
+        "MS1": 0.45792079207920794,
+        "MS2": 0.30198019801980197
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5988368526853679,
+        "KG_VAR": 0.5768428354588657,
+        "MS1": 0.2038765959362466,
+        "MS2": 0.5821282046440369
+      },
+      "draw": 0.21399519941971665,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401876473",
+          "401876447",
+          "401876427",
+          "401876404",
+          "401876403"
+        ],
+        "away": [
+          "401876465",
+          "401876449",
+          "401876432",
+          "401876421",
+          "401876398"
+        ]
+      }
+    },
+    {
+      "event_id": "401882755",
+      "kickoff_at": "2027-01-03T20:00:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "85",
+        "away": "90"
+      },
+      "names": {
+        "home": "Celta Vigo",
+        "away": "Deportivo"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.4,
+        "KG_VAR": 0.5,
+        "MS1": 0.5,
+        "MS2": 0
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5127701375245579,
+        "KG_VAR": 0.5638506876227898,
+        "MS1": 0.4774066797642436,
+        "MS2": 0.275049115913556
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.3772862500036836,
+        "KG_VAR": 0.36009500427365204,
+        "MS1": 0.6174732171680868,
+        "MS2": 0.13693061577641233
+      },
+      "draw": 0.24559616705550086,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882885",
+          "401882864",
+          "401882845",
+          "401882833",
+          "401882815"
+        ],
+        "away": [
+          "401882884",
+          "401882847",
+          "401882834",
+          "401882813",
+          "401882806"
+        ]
+      }
+    },
+    {
+      "event_id": "401885349",
+      "kickoff_at": "2027-01-03T20:30:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "5309",
+        "away": "3822"
+      },
+      "names": {
+        "home": "Vit\u00f3ria de Guimaraes",
+        "away": "Rio Ave"
+      },
+      "observed_at": "2027-01-01T05:09:15.213526+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-03/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.40839490640899334,
+        "KG_VAR": 0.4254373457326747,
+        "MS1": 0.5522256240106682,
+        "MS2": 0.19032108589106905
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5371287128712872,
+        "KG_VAR": 0.4777227722772277,
+        "MS1": 0.4084158415841584,
+        "MS2": 0.33663366336633666
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.3772862500036836,
+        "KG_VAR": 0.36009500427365204,
+        "MS1": 0.6174732171680868,
+        "MS2": 0.13693061577641233
+      },
+      "draw": 0.24559616705550086,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885466",
+          "401885448",
+          "401885430",
+          "401885412",
+          "401885394"
+        ],
+        "away": [
+          "401885490",
+          "401885473",
+          "401885450",
+          "401885438",
+          "401885411"
+        ]
+      }
+    },
+    {
+      "event_id": "401882756",
+      "kickoff_at": "2027-01-04T20:00:00+00:00",
+      "league": "es.1",
+      "teams": {
+        "home": "244",
+        "away": "96"
+      },
+      "names": {
+        "home": "Real Betis",
+        "away": "Alav\u00e9s"
+      },
+      "observed_at": "2027-01-01T05:09:31.319660+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-04/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.5728983013563321,
+        "KG_VAR": 0.5690771292879514,
+        "MS1": 0.5473159785145921,
+        "MS2": 0.22665063536026814
+      },
+      "current_model_name": "PERFORMANCE-V1",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5127701375245579,
+        "KG_VAR": 0.5638506876227898,
+        "MS1": 0.4774066797642436,
+        "MS2": 0.275049115913556
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.620096258921627,
+        "KG_VAR": 0.5854346920273049,
+        "MS1": 0.6031004870438816,
+        "MS2": 0.19142809210366576
+      },
+      "draw": 0.20547142085245274,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401882894",
+          "401882874",
+          "401882855",
+          "401882846",
+          "401882825"
+        ],
+        "away": [
+          "401882881",
+          "401882866",
+          "401882845",
+          "401882822",
+          "401882809"
+        ]
+      }
+    },
+    {
+      "event_id": "401885400",
+      "kickoff_at": "2027-01-04T20:15:00+00:00",
+      "league": "pt.1",
+      "teams": {
+        "home": "12216",
+        "away": "552"
+      },
+      "names": {
+        "home": "Estoril",
+        "away": "Maritimo"
+      },
+      "observed_at": "2027-01-01T05:09:31.319660+00:00",
+      "sealed_at": "2027-01-01T05:09:44.186434+00:00",
+      "facts_sha256": "8658f21c00983ffc78f5b876b5f255bfb52e549002ea88ef278bdbe2cc4f2c96",
+      "facts_path": "2027-01-04/v1-research-inputs.jsonl",
+      "current_model": {
+        "2.5_UST": 0.6000000000000001,
+        "KG_VAR": 0.7,
+        "MS1": 0.3,
+        "MS2": 0.4
+      },
+      "current_model_name": "Saha-5",
+      "current_model_original_reused": false,
+      "league_reference": {
+        "2.5_UST": 0.5371287128712872,
+        "KG_VAR": 0.4777227722772277,
+        "MS1": 0.4084158415841584,
+        "MS2": 0.33663366336633666
+      },
+      "scope": "SAME_DOMESTIC_LEAGUE_PER_TEAM",
+      "markets": {
+        "2.5_UST": 0.5305463165333173,
+        "KG_VAR": 0.5651481094427755,
+        "MS1": 0.41959328367974996,
+        "MS2": 0.3290322325982757
+      },
+      "draw": 0.2513744837219743,
+      "sample_counts": {
+        "SAME_DOMESTIC_LEAGUE_PER_TEAM": {
+          "home": 5,
+          "away": 5
+        }
+      },
+      "sample_ids": {
+        "home": [
+          "401885491",
+          "401885473",
+          "401885454",
+          "401885436",
+          "401885418"
+        ],
+        "away": [
+          "401885478",
+          "401885463",
+          "401885442",
+          "401885435",
+          "401885412"
+        ]
+      }
+    }
+  ]
+}
